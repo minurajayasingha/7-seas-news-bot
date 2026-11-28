@@ -9904,9 +9904,6 @@
   }
  },
  "seen_links": [
-  "https://www.nytimes.com/2026/11/13/world/americas/stephen-miller-mexico-immigration.html",
-  "https://www.independent.co.uk/news/world/americas/us-politics/talarico-trump-democrats-congress-b3084545.html",
-  "https://thehill.com/the-120/6218440-talarico-democrats-trump-bipartisanship/",
   "https://www.nbcnews.com/politics/white-house/trump-cuba-military-force-rubio-rcna609138",
   "https://thehill.com/homenews/administration/6218493-white-house-cftc-sec-nominations-senate/",
   "https://www.nytimes.com/2026/11/13/us/politics/stephen-miller-memo-wiles.html",
@@ -11903,7 +11900,10 @@
   "https://www.washingtonexaminer.com/policy/finance-and-economy/4816935/fdic-seize-united-fidelity-bank-failure/",
   "https://thehill.com/business/6246057-comptroller-united-fidelity-bank-failure/",
   "https://abcnews.com/International/wireStory/expert-albanese-leaves-costa-rica-after-denied-entry-138502310",
-  "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories"
+  "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+  "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
+  "https://www.washingtonexaminer.com/news/world/4816936/afghanistan-middle-school-explosion/",
+  "https://www.upi.com/Top_News/World-News/2026/11/28/10-children-killed-blast-afghanistan/1961795882492/"
  ],
  "recent_topics": [
   [
@@ -14553,17 +14553,13 @@
    "1714ba7229"
   ]
  ],
- "last_draft_at": "2026-11-28T20:45:51.343065+00:00",
+ "last_draft_at": "2026-11-28T21:00:44.834436+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-11-28T20:15:37.033787+00:00",
  "run_log": [
-  "11-28 18:30:38 run start",
-  "11-28 18:33:25 listening 9 min",
-  "11-28 18:42:13 listening done",
-  "11-28 18:42:13 run end after 694 s",
   "11-28 18:45:35 run start",
   "11-28 18:46:57 listening 10 min",
   "11-28 18:57:01 listening done",
@@ -14599,7 +14595,11 @@
   "11-28 20:45:51 run start",
   "11-28 20:45:52 listening 11 min",
   "11-28 20:57:35 listening done",
-  "11-28 20:57:35 run end after 704 s"
+  "11-28 20:57:35 run end after 704 s",
+  "11-28 21:00:44 run start",
+  "11-28 21:01:18 listening 11 min",
+  "11-28 21:12:13 listening done",
+  "11-28 21:12:13 run end after 689 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
