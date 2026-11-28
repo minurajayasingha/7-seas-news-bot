@@ -9696,8 +9696,6 @@
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/americas/nvidia-chinese-huawei-donald-trump-intel-b3084271.html",
-  "https://www.independent.co.uk/news/world/africa/africa-miss-universe-trump-travel-ban-b3084345.html",
   "https://www.bbc.co.uk/news/articles/cklyw3neqg2wo?at_medium=RSS&at_campaign=rss",
   "https://www.france24.com/en/video/20261113-peruvians-flock-to-see-pope-leo-xiv-in-city-he-served-as-bishop",
   "https://www.aljazeera.com/video/newsfeed/2026/11/13/pope-leo-xiv-warns-on-pressures-facing-modern-families?traffic_source=rss",
@@ -11695,7 +11693,9 @@
   "https://www.theguardian.com/us-news/2026/nov/28/oligarchs-trump-allies-congress-scrutiny",
   "https://www.washingtonexaminer.com/news/house/4815560/who-investigate-trump-next-congress-fight-back/",
   "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-  "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal"
+  "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
+  "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+  "https://news.sky.com/story/explosion-near-school-kills-10-and-wounds-more-than-100-in-afghanistan-13617431"
  ],
  "recent_topics": [
   [
@@ -14432,17 +14432,13 @@
    "7f3a66d555"
   ]
  ],
- "last_draft_at": "2026-11-28T13:16:21.586464+00:00",
+ "last_draft_at": "2026-11-28T13:30:44.900526+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-11-28T13:15:37.812395+00:00",
  "run_log": [
-  "11-28 11:00:46 run start",
-  "11-28 11:00:56 listening 11 min",
-  "11-28 11:12:15 listening done",
-  "11-28 11:12:15 run end after 689 s",
   "11-28 11:15:37 run start",
   "11-28 11:17:30 listening 10 min",
   "11-28 11:27:08 listening done",
@@ -14478,7 +14474,11 @@
   "11-28 13:15:37 run start",
   "11-28 13:16:29 listening 11 min",
   "11-28 13:27:25 listening done",
-  "11-28 13:27:25 run end after 708 s"
+  "11-28 13:27:25 run end after 708 s",
+  "11-28 13:30:44 run start",
+  "11-28 13:31:21 listening 11 min",
+  "11-28 13:42:16 listening done",
+  "11-28 13:42:16 run end after 691 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
