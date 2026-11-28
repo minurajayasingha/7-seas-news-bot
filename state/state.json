@@ -9603,12 +9603,101 @@
     "shares": 0
    },
    "stats_at": "2026-11-28T15:15:38.529794+00:00"
+  },
+  "15e493545b": {
+   "id": "15e493545b",
+   "headline": "Thousands of protesters clash with police in Albania",
+   "summary": "Thousands of demonstrators took to the streets in Albania demanding the resignation of Prime Minister Edi Rama. The protests turned violent as petrol bombs were hurled at police officers.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "Protesters decried alleged government corruption and a lack of jobs.",
+    "The demonstrations are part of a long series of antigovernment protests.",
+    "Clashes occurred during Saturday's demonstrations."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Albania",
+    "#WorldNews",
+    "#Protests"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "The Independent"
+   ],
+   "link": "https://www.independent.co.uk/news/world/europe/albania-protest-student-government-violent-b3093212.html",
+   "links": [
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/europe/albania-protest-student-government-violent-b3093212.html"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government?traffic_source=rss"
+    ],
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/europe/edi-rama-clashes-albania-tirana-protesters-b3093207.html"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/2026_Zv%C3%ABrnec_protests_Tirana_bulevard_June_7th_-_5.jpg/1920px-2026_Zv%C3%ABrnec_protests_Tirana_bulevard_June_7th_-_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Terfili / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 8,
+      "shows": "protest crowd with flags"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "Thousands of protesters clash with police in Albania",
+    "people": [],
+    "image_query": "Tirana street",
+    "image_queries": [
+     "Tirana city center",
+     "government building Albania",
+     "police officers",
+     "protest crowd"
+    ],
+    "image_style": "incident",
+    "location": "Albania",
+    "nearby_city": "Tirana, Albania",
+    "event_query": "Albania antigovernment protest",
+    "topic_photo": "protest crowd",
+    "label": "WORLD",
+    "action_subject": "protest crowd with flags",
+    "news_time": "2026-11-28T14:00:50+00:00"
+   },
+   "created_at": "2026-11-28T15:45:58.364998+00:00",
+   "news_time": "2026-11-28T14:00:50+00:00",
+   "news_latest": "2026-11-28T15:37:17+00:00",
+   "importance": 6,
+   "caption": "Thousands of protesters clash with police in Albania\n\nThousands of demonstrators took to the streets in Albania demanding the resignation of Prime Minister Edi Rama. The protests turned violent as petrol bombs were hurled at police officers.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Albania #WorldNews #Protests #7SeasNews",
+   "photo_line": "📷 8/10 protest crowd with flags · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1082,
+   "tg_file_id": "AgACAgUAAxkDAAIEOmsK9zlBQCsxyvWrnRC4Pa2-jJfmAAL_E2sbcIdYVPDFj3qZQKkZAQADAgADdwADPQQ",
+   "queued_at": "2026-11-28T15:46:02.334687+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-11-28T15:46:02.334714+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122113252341548584",
+   "posted_at": "2026-11-28T15:46:02.698634+00:00",
+   "log_text": "✅ <b>Published</b> · Nov 28 · 10:46 AM New York · 9:16 PM Sri Lanka\n\n<b>Thousands of protesters clash with police in Albania</b>\n<i>Al Jazeera, The Independent</i>\n🟢 <b>Latest:</b> 9:07 PM Sri Lanka (8 min ago) · first reported 7:30 PM\n📷 8/10 protest crowd with flags · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122113252341548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 790,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122113252341548584_1194840590026248"
   }
  },
  "seen_links": [
-  "https://www.upi.com/Top_News/2026/11/13/On-This-Day-Paris-terror-attacks-leave-130-dead/4391794541404/",
-  "https://www.bbc.co.uk/news/articles/cwvg238zrnm5o?at_medium=RSS&at_campaign=rss",
-  "https://www.theguardian.com/technology/2026/nov/13/microsoft-outage-hits-nhs-hospitals-gps-schools-and-police-across-uk",
   "https://www.france24.com/en/video/20261113-one-of-the-biggest-outages-ever-disruption-to-microsoft-services-enters-second-day",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-scott-colom-interview-praise-b3084510.html",
   "https://www.nytimes.com/2026/11/13/us/politics/scott-colom-mississippi-democrat-defied-odds.html",
@@ -11605,7 +11694,10 @@
   "https://www.independent.co.uk/news/world/americas/iowa-army-detonation-lead-epa-b3093209.html",
   "https://www.cbsnews.com/news/iowa-lead-detonation-epa-testing-results-soon/",
   "https://www.washingtonpost.com/world/2026/11/28/us-military-repelled-drone-incursion-british-air-base/",
-  "https://www.theguardian.com/uk-news/2026/nov/28/drones-us-army-base-raf-lakenheath-suffolk-november"
+  "https://www.theguardian.com/uk-news/2026/nov/28/drones-us-army-base-raf-lakenheath-suffolk-november",
+  "https://www.independent.co.uk/news/world/europe/albania-protest-student-government-violent-b3093212.html",
+  "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government?traffic_source=rss",
+  "https://www.independent.co.uk/news/world/europe/edi-rama-clashes-albania-tirana-protesters-b3093207.html"
  ],
  "recent_topics": [
   [
@@ -14381,19 +14473,44 @@
     "swarm"
    ],
    "a9419de7c0"
+  ],
+  [
+   "2026-11-28T15:46:02.334551+00:00",
+   [
+    "albania",
+    "bomb",
+    "call",
+    "capital",
+    "clash",
+    "edi",
+    "erupt",
+    "government",
+    "hurl",
+    "major",
+    "minister",
+    "petrol",
+    "polic",
+    "prim",
+    "protest",
+    "protester",
+    "rally",
+    "rama",
+    "resign",
+    "student",
+    "thousand",
+    "turn",
+    "violent"
+   ],
+   "15e493545b"
   ]
  ],
- "last_draft_at": "2026-11-28T15:30:41.730785+00:00",
+ "last_draft_at": "2026-11-28T15:45:39.397551+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-11-28T15:15:38.529794+00:00",
  "run_log": [
-  "11-28 13:30:44 run start",
-  "11-28 13:31:21 listening 11 min",
-  "11-28 13:42:16 listening done",
-  "11-28 13:42:16 run end after 691 s",
   "11-28 13:45:37 run start",
   "11-28 13:45:56 listening 11 min",
   "11-28 13:57:15 listening done",
@@ -14429,12 +14546,15 @@
   "11-28 15:30:41 run start",
   "11-28 15:30:50 listening 11 min",
   "11-28 15:42:09 listening done",
-  "11-28 15:42:09 run end after 688 s"
+  "11-28 15:42:09 run end after 688 s",
+  "11-28 15:45:38 run start",
+  "11-28 15:46:20 listening 11 min",
+  "11-28 15:57:14 listening done",
+  "11-28 15:57:14 run end after 696 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://upload.wikimedia.org/wikipedia/commons/7/7b/Hong_Kong_Skyline_%28108827031%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Kyiv_skyline_%2815688086793%29.jpg/1920px-Kyiv_skyline_%2815688086793%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/SECWAR_Visits_SOUTHCOM_HQ_%2810119515%29.jpg/1920px-SECWAR_Visits_SOUTHCOM_HQ_%2810119515%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Pete_Hegseth_%2852941454126%29_%28cropped%29.jpg/1280px-Pete_Hegseth_%2852941454126%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -14473,7 +14593,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Rainbow_Bridge_Canadian_Border_Crossing_%2837438587216%29.jpg/1920px-Rainbow_Bridge_Canadian_Border_Crossing_%2837438587216%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Voting_booth_at_the_Madison_Parish_Courthouse.jpg/1920px-Voting_booth_at_the_Madison_Parish_Courthouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Off_Shore_Drilling_Rig%2C_Santa_Barbara%2C_CA%2C_6_December%2C_2011.JPG/1920px-Off_Shore_Drilling_Rig%2C_Santa_Barbara%2C_CA%2C_6_December%2C_2011.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/20180512_B-1B_Lancer_Dyess_AFB_Air_Show_2018_3.jpg/1920px-20180512_B-1B_Lancer_Dyess_AFB_Air_Show_2018_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/20180512_B-1B_Lancer_Dyess_AFB_Air_Show_2018_3.jpg/1920px-20180512_B-1B_Lancer_Dyess_AFB_Air_Show_2018_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/2026_Zv%C3%ABrnec_protests_Tirana_bulevard_June_7th_-_5.jpg/1920px-2026_Zv%C3%ABrnec_protests_Tirana_bulevard_June_7th_-_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "howard lutnick": {
@@ -17740,7 +17861,6 @@
    }
   },
   "recent_ideas": [
-   "aircraft carrier",
    "mexico city, mexico",
    "voting booth",
    "parliament building",
@@ -17751,14 +17871,10 @@
    "canadian border crossing",
    "voting booth, united states",
    "offshore oil drilling rig",
-   "military air base"
+   "military air base",
+   "protest crowd with flags"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Downtown_Port_au_Prince_%284311459711%29.jpg/1920px-Downtown_Port_au_Prince_%284311459711%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|f0ed2c30": {
-    "s": 5,
-    "w": "street view in haiti",
-    "p": "shows a street scene rather than specific airstrike damage"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/IMG7218_Notarzteinsatzfahrzeug_Wei%C3%9Fes_Kreuz_Bozen%2C_Mercedes-Benz_M-Class%2C_WK419%2C_Front_Left%2C_2019.jpg/1920px-IMG7218_Notarzteinsatzfahrzeug_Wei%C3%9Fes_Kreuz_Bozen%2C_Mercedes-Benz_M-Class%2C_WK419%2C_Front_Left%2C_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|bf3df969": {
     "s": 0,
     "w": "emergency response vehicle",
@@ -20253,6 +20369,11 @@
     "s": 8,
     "w": "military bomber aircraft on runway",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/2026_Zv%C3%ABrnec_protests_Tirana_bulevard_June_7th_-_5.jpg/1920px-2026_Zv%C3%ABrnec_protests_Tirana_bulevard_June_7th_-_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|adb7002d": {
+    "s": 8,
+    "w": "protest crowd with flags",
+    "p": ""
    }
   }
  },
@@ -20264,10 +20385,10 @@
   "2026-11-25": 29,
   "2026-11-26": 28,
   "2026-11-27": 24,
-  "2026-11-28": 5
+  "2026-11-28": 6
  },
- "last_auto_at": "2026-11-28T14:50:01.802118+00:00",
- "last_post_at": "2026-11-28T14:50:06.945553+00:00",
+ "last_auto_at": "2026-11-28T15:46:02.698634+00:00",
+ "last_post_at": "2026-11-28T15:46:08.817522+00:00",
  "reels_count": {
   "2026-11-22": 1,
   "2026-11-23": 1,
