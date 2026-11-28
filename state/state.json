@@ -14271,17 +14271,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-11-28T14:25:15.309349+00:00",
+ "last_draft_at": "2026-11-28T14:37:25.093431+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-11-28T14:13:00.720950+00:00",
  "run_log": [
-  "11-28 12:15:37 run start",
-  "11-28 12:17:21 listening 10 min",
-  "11-28 12:27:25 listening done",
-  "11-28 12:27:25 run end after 708 s",
   "11-28 12:31:24 run start",
   "11-28 12:31:47 listening 11 min",
   "11-28 12:43:07 listening done",
@@ -14317,7 +14313,11 @@
   "11-28 14:25:14 run start",
   "11-28 14:25:35 listening 11 min",
   "11-28 14:36:56 listening done",
-  "11-28 14:36:56 run end after 701 s"
+  "11-28 14:36:56 run end after 701 s",
+  "11-28 14:37:24 run start",
+  "11-28 14:37:44 listening 11 min",
+  "11-28 14:49:04 listening done",
+  "11-28 14:49:04 run end after 699 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
