@@ -9989,14 +9989,94 @@
     "shares": 0
    },
    "stats_at": "2026-11-28T22:21:33.817851+00:00"
+  },
+  "e3a3c0d9da": {
+   "id": "e3a3c0d9da",
+   "headline": "College Board investigates cyberattack affecting student financial aid info",
+   "summary": "The College Board is investigating a cyberattack that may have used artificial intelligence tools to access student data. The nonprofit organization temporarily halted new account registrations following the breach.",
+   "label": "ECONOMY",
+   "hook": "",
+   "key_points": [
+    "Hackers gained access to systems used for accounts and financial aid.",
+    "The breach was disclosed in a security update on Friday.",
+    "The organization administers the SAT and Advanced Placement exams."
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#CollegeBoard",
+    "#CyberAttack",
+    "#DataBreach"
+   ],
+   "sources": [
+    "The Independent",
+    "Washington Examiner"
+   ],
+   "link": "https://www.independent.co.uk/news/world/americas/sats-college-board-financial-aid-risk-cyberattack-b3093333.html",
+   "links": [
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/americas/sats-college-board-financial-aid-risk-cyberattack-b3093333.html"
+    ],
+    [
+     "Washington Examiner",
+     "https://www.washingtonexaminer.com/policy/education/4816974/college-board-investigate-ai-cyberattack/"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "New York, US",
+    "lat": 43.0,
+    "lon": -76.0,
+    "country": "United States of America",
+    "state": "New York"
+   },
+   "img_post": {
+    "headline": "College Board investigates cyberattack affecting student financial aid info",
+    "people": [],
+    "image_query": "New York skyline",
+    "image_queries": [
+     "computer server room",
+     "digital security data",
+     "laptop computer screen",
+     "cyber security code"
+    ],
+    "image_style": "incident",
+    "location": "New York, US",
+    "nearby_city": "New York, New York",
+    "event_query": "College Board cyberattack",
+    "topic_photo": "computer server",
+    "label": "ECONOMY",
+    "action_subject": "computer security breach",
+    "news_time": "2026-11-28T21:14:01+00:00"
+   },
+   "created_at": "2026-11-28T23:02:08.436558+00:00",
+   "news_time": "2026-11-28T21:14:01+00:00",
+   "news_latest": "2026-11-28T22:14:00+00:00",
+   "importance": 7,
+   "caption": "🚨 BREAKING: College Board investigates cyberattack affecting student financial aid info\n\nThe College Board is investigating a cyberattack that may have used artificial intelligence tools to access student data. The nonprofit organization temporarily halted new account registrations following the breach.\n\nWhat we know so far:\n• Hackers gained access to systems used for accounts and financial aid.\n• The breach was disclosed in a security update on Friday.\n• The organization administers the SAT and Advanced Placement exams.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#CollegeBoard #CyberAttack #DataBreach #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1092,
+   "tg_file_id": "AgACAgUAAxkDAAIERGsLXXIX6r66F4GB8oJ9CB6meSB0AAI-FGsbcIdYVDBi1-A-LP79AQADAgADdwADPQQ",
+   "queued_at": "2026-11-28T23:02:10.332554+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-11-28T23:02:10.332586+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122113410579548584",
+   "posted_at": "2026-11-28T23:02:10.624436+00:00",
+   "log_text": "✅ <b>Published</b> · Nov 28 · 6:02 PM New York · 4:32 AM Sri Lanka\n\n<b>College Board investigates cyberattack affecting student financial aid info</b>\n<i>The Independent, Washington Examiner</i>\n🟢 <b>Latest:</b> 3:44 AM Sri Lanka (48 min ago) · first reported 2:44 AM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122113410579548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 802,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122113410579548584_1135551042653970",
+   "fb_story_id": "2611881519296063"
   }
  },
  "seen_links": [
-  "https://www.nytimes.com/2026/11/12/us/politics/rfk-jr-democrats-impeach.html",
-  "https://www.cbsnews.com/news/microsoft-battling-major-outage/",
-  "https://www.upi.com/Top_News/World-News/2026/11/13/Microsoft-outage-continues/3861794562725/",
-  "https://www.aljazeera.com/video/newsfeed/2026/11/13/13-11-sv-microsoft-global-outage?traffic_source=rss",
-  "https://www.today.com/video/global-microsoft-outage-enters-its-2nd-day-how-long-will-it-last-273437765987",
   "https://www.france24.com/en/video/20261113-microsoft-faces-a-major-outlook-outage-no-signs-of-a-cyberattack",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-midterms-approval-rating-stephen-a-smith-b3084681.html",
   "https://www.aljazeera.com/news/2026/11/13/will-democrats-try-to-strip-us-israel-initiative-from-pentagon-funding?traffic_source=rss",
@@ -11991,27 +12071,14 @@
   "https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain",
   "https://abcnews.com/International/wireStory/rivers-overflow-peru-ecuador-powerful-el-nio-drenches-138502483",
   "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss",
-  "https://abcnews.com/International/wireStory/1100-migrants-reach-greek-islands-crete-gavdos-2-138499138"
+  "https://abcnews.com/International/wireStory/1100-migrants-reach-greek-islands-crete-gavdos-2-138499138",
+  "https://www.washingtonexaminer.com/policy/technology/4816982/trump-sec-chairman-super-intelligence-vocabulary-mandatory/",
+  "https://www.independent.co.uk/news/world/americas/us-politics/trump-super-artificial-intelligence-fox-b3093332.html",
+  "https://thehill.com/homenews/administration/6246273-trump-sec-mandates-si-term/",
+  "https://www.independent.co.uk/news/world/americas/sats-college-board-financial-aid-risk-cyberattack-b3093333.html",
+  "https://www.washingtonexaminer.com/policy/education/4816974/college-board-investigate-ai-cyberattack/"
  ],
  "recent_topics": [
-  [
-   "2026-11-25T22:58:24.873662+00:00",
-   [
-    "advanc",
-    "bill",
-    "block",
-    "form",
-    "government",
-    "inquiry",
-    "israeli",
-    "lawmaker",
-    "netanyahu",
-    "october",
-    "oppos",
-    "parliament"
-   ],
-   "f9c9455fd6"
-  ],
   [
    "2026-11-25T23:22:12.070479+00:00",
    [
@@ -14504,19 +14571,59 @@
     "reach"
    ],
    "05458544ec"
+  ],
+  [
+   "2026-11-28T23:01:20.913691+00:00",
+   [
+    "artificial",
+    "atkin",
+    "chairman",
+    "erupt",
+    "fox",
+    "host",
+    "intelligenc",
+    "mak",
+    "mandatory",
+    "sec",
+    "soon",
+    "super",
+    "talk",
+    "term",
+    "trump",
+    "use",
+    "using",
+    "vocabulary"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-11-28T23:02:10.332405+00:00",
+   [
+    "access",
+    "aid",
+    "board",
+    "colleg",
+    "cyberattack",
+    "financial",
+    "gain",
+    "info",
+    "information",
+    "investigat",
+    "leav",
+    "risk",
+    "sat",
+    "student"
+   ],
+   "e3a3c0d9da"
   ]
  ],
- "last_draft_at": "2026-11-28T22:45:55.358966+00:00",
+ "last_draft_at": "2026-11-28T23:00:46.173103+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-11-28T22:21:33.817851+00:00",
  "run_log": [
-  "11-28 20:45:51 run start",
-  "11-28 20:45:52 listening 11 min",
-  "11-28 20:57:35 listening done",
-  "11-28 20:57:35 run end after 704 s",
   "11-28 21:00:44 run start",
   "11-28 21:01:18 listening 11 min",
   "11-28 21:12:13 listening done",
@@ -14552,7 +14659,11 @@
   "11-28 22:45:54 run start",
   "11-28 22:46:04 listening 11 min",
   "11-28 22:57:25 listening done",
-  "11-28 22:57:25 run end after 690 s"
+  "11-28 22:57:25 run end after 690 s",
+  "11-28 23:00:45 run start",
+  "11-28 23:02:36 listening 10 min",
+  "11-28 23:12:14 listening done",
+  "11-28 23:12:14 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -17937,46 +18048,6 @@
    "search and rescue team"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Des_Moines%2C_Iowa_skyline_after_Dark_-_pathawks.jpg/1920px-Des_Moines%2C_Iowa_skyline_after_Dark_-_pathawks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|2e648b63": {
-    "s": 3,
-    "w": "Des Moines skyline at night",
-    "p": "shows city skyline instead of ammunition plant or chemical detonation"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Skyline_downtown_Des_Moines.jpg/1920px-Skyline_downtown_Des_Moines.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|2e648b63": {
-    "s": 5,
-    "w": "Des Moines skyline and bridge",
-    "p": "City skyline for an ammunition plant story"
-   },
-   "https://upload.wikimedia.org/wikipedia/commons/7/70/China-US-Russia_trilateral_meeting_at_APEC_%282026%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|148a1ae1": {
-    "s": 0,
-    "w": "AI-generated image of Trump, Xi, Putin",
-    "p": "AI-generated or deepfake image, not a real photo of the event"
-   },
-   "https://upload.wikimedia.org/wikipedia/commons/b/bb/China-US-Russia_trilateral_meeting_at_APEC_%282026%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|148a1ae1": {
-    "s": 0,
-    "w": "AI-generated image of world leaders",
-    "p": "AI-generated image depicting an event that never occurred"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Donald_Trump_at_Inaugural_parade_01-20-17.jpg/1280px-Donald_Trump_at_Inaugural_parade_01-20-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Donald Trump": {
-    "s": 0,
-    "w": "Donald Trump waving indoors",
-    "p": "Wrong event, Xi and Putin are not present"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/2022_Reuni%C3%A3o_com_o_Presidente_da_Federa%C3%A7%C3%A3o_Russa%2C_Vladimir_Putin_05.jpg/1280px-2022_Reuni%C3%A3o_com_o_Presidente_da_Federa%C3%A7%C3%A3o_Russa%2C_Vladimir_Putin_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Putin": {
-    "s": 0,
-    "w": "Vladimir Putin sitting indoors",
-    "p": "shows Putin alone, not a three-way summit with Trump and Xi"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Putin_sem_Putin_tam.JPG/1280px-Putin_sem_Putin_tam.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Putin": {
-    "s": 0,
-    "w": "tote bag with text",
-    "p": "shows a tote bag, not Putin"
-   },
-   "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|person: Putin": {
-    "s": 10,
-    "w": "Putin close-up portrait",
-    "p": ""
-   },
    "https://upload.wikimedia.org/wikipedia/commons/b/b6/OMON_soldiers_in_Red_Square%2C_Moscow.jpg|148a1ae1": {
     "s": 10,
     "w": "OMON officers in Red Square",
@@ -20436,6 +20507,46 @@
     "s": 0,
     "w": "street corner store in Athens",
     "p": "wrong city, shows Athens instead of Crete"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Stanford_University_campus_in_2016.jpg/1920px-Stanford_University_campus_in_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|5caaa928": {
+    "s": 6,
+    "w": "Stanford University campus",
+    "p": "Generic university campus for a cyberattack story"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Architecture_Classroom_in_the_Carnegie_Mellon_College_of_Fine_Arts.jpg/1920px-Architecture_Classroom_in_the_Carnegie_Mellon_College_of_Fine_Arts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|5caaa928": {
+    "s": 2,
+    "w": "office workspace with computers",
+    "p": "photo shows an office, not a cyberattack or financial aid"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/New_York_City_skyline_aboard_USNS_Comfort%2C_April_2020.jpg/1920px-New_York_City_skyline_aboard_USNS_Comfort%2C_April_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|5caaa928": {
+    "s": 3,
+    "w": "New York skyline from ship",
+    "p": "City skyline for cyberattack story"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Conrad_New_York_Downtown%2C_Manhattan%2C_New_York%2C_US.jpg/1920px-Conrad_New_York_Downtown%2C_Manhattan%2C_New_York%2C_US.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|5caaa928": {
+    "s": 0,
+    "w": "building facade",
+    "p": "photo shows a building facade unrelated to cyberattack"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu.jpg/1920px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|5caaa928": {
+    "s": 4,
+    "w": "New York city skyline at dusk",
+    "p": "Photo shows city skyline instead of computer security breach"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/New_York_Central_Railroad_69th_Street_Transfer_Bridge_%2801590%29.jpg/1920px-New_York_Central_Railroad_69th_Street_Transfer_Bridge_%2801590%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|5caaa928": {
+    "s": 0,
+    "w": "abandoned pier structure in water",
+    "p": "Photo shows an old pier, unrelated to cyberattack or student financial aid"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Kimlau_Square%2C_Manhattan%2C_New_York%2C_US.jpg/1920px-Kimlau_Square%2C_Manhattan%2C_New_York%2C_US.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|5caaa928": {
+    "s": 0,
+    "w": "New York square street",
+    "p": "photo does not show cyberattack or financial aid info"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/At_New_York_City_2025_001_-_Hudson_Yards_skyline%2C_New_York%2C_at_night.jpg/1920px-At_New_York_City_2025_001_-_Hudson_Yards_skyline%2C_New_York%2C_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|5caaa928": {
+    "s": 3,
+    "w": "New York City skyline",
+    "p": "shows city skyline instead of cyberattack or financial aid"
    }
   }
  },
@@ -20447,10 +20558,10 @@
   "2026-11-25": 29,
   "2026-11-26": 28,
   "2026-11-27": 24,
-  "2026-11-28": 14
+  "2026-11-28": 15
  },
- "last_auto_at": "2026-11-28T22:10:02.499623+00:00",
- "last_post_at": "2026-11-28T22:10:06.832448+00:00",
+ "last_auto_at": "2026-11-28T23:02:10.624436+00:00",
+ "last_post_at": "2026-11-28T23:02:16.494542+00:00",
  "reels_count": {
   "2026-11-22": 1,
   "2026-11-23": 1,
