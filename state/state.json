@@ -9901,11 +9901,95 @@
     "shares": 0
    },
    "stats_at": "2026-11-28T21:15:41.060187+00:00"
+  },
+  "818e2bdad6": {
+   "id": "818e2bdad6",
+   "headline": "El Nino brings torrential rain and floods to Peru and Ecuador",
+   "summary": "Overflowing rivers have forced hundreds of people from their homes and damaged roads in Peru and Ecuador. Forecasters warn that further heavy rainfall is expected in the region.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "Floods disrupted preparations for Ecuador's local elections",
+    "Rivers are overflowing across northern Peru and coastal Ecuador"
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#WorldNews",
+    "#Weather",
+    "#Floods"
+   ],
+   "sources": [
+    "ABC News",
+    "Euronews"
+   ],
+   "link": "https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain",
+   "links": [
+    [
+     "Euronews",
+     "https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/International/wireStory/rivers-overflow-peru-ecuador-powerful-el-nio-drenches-138502483"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Quito_Downtown.jpg/1920px-Quito_Downtown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "szeke / Wikimedia Commons (CC BY-SA 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 5,
+      "shows": "Quito downtown street scene"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "El Nino brings torrential rain and floods to Peru and Ecuador",
+    "people": [],
+    "image_query": "coastal Ecuador landscape",
+    "image_queries": [
+     "northern Peru river",
+     "coastal Ecuador street",
+     "flooded rural road",
+     "overflowing river bank"
+    ],
+    "image_style": "incident",
+    "location": "Peru and Ecuador",
+    "nearby_city": "Quito, Ecuador",
+    "event_query": "Peru and Ecuador flood damage",
+    "topic_photo": "heavy rain",
+    "label": "WORLD",
+    "action_subject": "flood waters",
+    "news_time": "2026-11-28T19:36:00+00:00"
+   },
+   "created_at": "2026-11-28T21:46:17.216435+00:00",
+   "news_time": "2026-11-28T19:36:00+00:00",
+   "news_latest": "2026-11-28T21:42:17+00:00",
+   "importance": 6,
+   "caption": "El Nino brings torrential rain and floods to Peru and Ecuador\n\nOverflowing rivers have forced hundreds of people from their homes and damaged roads in Peru and Ecuador. Forecasters warn that further heavy rainfall is expected in the region.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#WorldNews #Weather #Floods #7SeasNews",
+   "photo_line": "📷 5/10 Quito downtown street scene",
+   "status": "posted",
+   "tg_message_id": 1090,
+   "tg_file_id": "AgACAgUAAxkDAAIEQmsLS6scgOz1XgABy-uhn7-Vt2vxtgACOhRrG3CHWFTbgf5MAAHy3aABAAMCAAN3AAM9BA",
+   "queued_at": "2026-11-28T21:46:19.533780+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-11-28T21:46:19.533816+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122113391619548584",
+   "posted_at": "2026-11-28T21:46:19.840388+00:00",
+   "log_text": "✅ <b>Published</b> · Nov 28 · 4:46 PM New York · 3:16 AM Sri Lanka\n\n<b>El Nino brings torrential rain and floods to Peru and Ecuador</b>\n<i>ABC News, Euronews</i>\n🟢 <b>Latest:</b> 3:12 AM Sri Lanka (4 min ago) · first reported 1:06 AM\n📷 5/10 Quito downtown street scene\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122113391619548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 800,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122113391619548584_1651378830067590"
   }
  },
  "seen_links": [
-  "https://www.nbcnews.com/politics/white-house/trump-cuba-military-force-rubio-rcna609138",
-  "https://thehill.com/homenews/administration/6218493-white-house-cftc-sec-nominations-senate/",
   "https://www.nytimes.com/2026/11/13/us/politics/stephen-miller-memo-wiles.html",
   "https://www.washingtonexaminer.com/news/campaigns/4802635/working-with-trump-democrats-dare-each-other-to-try/",
   "https://www.nytimes.com/2026/11/12/us/politics/rfk-jr-democrats-impeach.html",
@@ -11903,98 +11987,11 @@
   "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
   "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
   "https://www.washingtonexaminer.com/news/world/4816936/afghanistan-middle-school-explosion/",
-  "https://www.upi.com/Top_News/World-News/2026/11/28/10-children-killed-blast-afghanistan/1961795882492/"
+  "https://www.upi.com/Top_News/World-News/2026/11/28/10-children-killed-blast-afghanistan/1961795882492/",
+  "https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain",
+  "https://abcnews.com/International/wireStory/rivers-overflow-peru-ecuador-powerful-el-nio-drenches-138502483"
  ],
  "recent_topics": [
-  [
-   "2026-11-25T21:46:13.294399+00:00",
-   [
-    "ally",
-    "announc",
-    "children",
-    "civil",
-    "democrat",
-    "democratic",
-    "due",
-    "family",
-    "gop",
-    "help",
-    "melania",
-    "navarro",
-    "potential",
-    "president",
-    "prob",
-    "recip",
-    "reunion",
-    "reunit",
-    "strategy",
-    "trump",
-    "ukrain",
-    "war",
-    "warn"
-   ],
-   "skipped"
-  ],
-  [
-   "2026-11-25T21:46:50.274915+00:00",
-   [
-    "ahead",
-    "back",
-    "challeng",
-    "chri",
-    "democrat",
-    "democratic",
-    "elect",
-    "endors",
-    "highlight",
-    "hollen",
-    "israel",
-    "jackson",
-    "leader",
-    "liv",
-    "main",
-    "majority",
-    "next",
-    "pick",
-    "rift",
-    "rol",
-    "schumer",
-    "sen",
-    "senat",
-    "support",
-    "troy",
-    "van",
-    "vot"
-   ],
-   "3904eafdda"
-  ],
-  [
-   "2026-11-25T21:46:55.281541+00:00",
-   [
-    "allegation",
-    "anonymou",
-    "assur",
-    "bas",
-    "blanch",
-    "chines",
-    "doesn't",
-    "espionag",
-    "evidenc",
-    "him",
-    "huang",
-    "investigation",
-    "involv",
-    "isn't",
-    "jensen",
-    "need",
-    "nvidia",
-    "pardon",
-    "real",
-    "sourc",
-    "vanc"
-   ],
-   "skipped"
-  ],
   [
    "2026-11-25T22:01:47.246399+00:00",
    [
@@ -14551,19 +14548,34 @@
     "territory"
    ],
    "1714ba7229"
+  ],
+  [
+   "2026-11-28T21:46:19.533619+00:00",
+   [
+    "bring",
+    "drench",
+    "ecuador",
+    "flood",
+    "hit",
+    "nino",
+    "overflow",
+    "peru",
+    "powerful",
+    "rain",
+    "region",
+    "river",
+    "torrential"
+   ],
+   "818e2bdad6"
   ]
  ],
- "last_draft_at": "2026-11-28T21:30:43.941974+00:00",
+ "last_draft_at": "2026-11-28T21:45:36.788469+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-11-28T21:15:41.060187+00:00",
  "run_log": [
-  "11-28 19:15:37 run start",
-  "11-28 19:16:14 listening 11 min",
-  "11-28 19:27:07 listening done",
-  "11-28 19:27:07 run end after 690 s",
   "11-28 19:30:37 run start",
   "11-28 19:31:36 listening 11 min",
   "11-28 19:42:04 listening done",
@@ -14599,12 +14611,15 @@
   "11-28 21:30:43 run start",
   "11-28 21:30:53 listening 11 min",
   "11-28 21:42:12 listening done",
-  "11-28 21:42:12 run end after 688 s"
+  "11-28 21:42:12 run end after 688 s",
+  "11-28 21:45:36 run start",
+  "11-28 21:46:34 listening 11 min",
+  "11-28 21:57:03 listening done",
+  "11-28 21:57:03 run end after 686 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/1280px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/a/a2/StrobeTalbott.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Balotaje_Argentina_2015_04.jpg/1920px-Balotaje_Argentina_2015_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Volodymyr_Zelensky_2019_presidential_inauguration_11.jpg/1280px-Volodymyr_Zelensky_2019_presidential_inauguration_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -14643,7 +14658,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Gadi_Eisenkot_2_%28cropped_-_WD%29.jpg/1280px-Gadi_Eisenkot_2_%28cropped_-_WD%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Joshua_Tree_Search_and_Rescue_team_members_training_technical_rescue_%2851193911765%29.jpg/1920px-Joshua_Tree_Search_and_Rescue_team_members_training_technical_rescue_%2851193911765%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Downtown_Knightstown%2C_Indiana.jpg/1920px-Downtown_Knightstown%2C_Indiana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Francesca_Albanese_close-up_%28cropped%29.jpg/1280px-Francesca_Albanese_close-up_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Francesca_Albanese_close-up_%28cropped%29.jpg/1280px-Francesca_Albanese_close-up_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Quito_Downtown.jpg/1920px-Quito_Downtown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "howard lutnick": {
@@ -17984,11 +18000,6 @@
    "search and rescue team"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/United_States_Military_Police_Ford_Police_Interceptor_Utility_K-9_unit.jpg/1920px-United_States_Military_Police_Ford_Police_Interceptor_Utility_K-9_unit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|2e648b63": {
-    "s": 6,
-    "w": "military police vehicle",
-    "p": "generic military vehicle photo used as file image"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Mitsubishi_L200_in_Bruneian_military_police_service.jpg/1920px-Mitsubishi_L200_in_Bruneian_military_police_service.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|2e648b63": {
     "s": 0,
     "w": "Malaysian military police pickup truck",
@@ -20483,6 +20494,11 @@
     "s": 10,
     "w": "Francesca Albanese portrait",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Quito_Downtown.jpg/1920px-Quito_Downtown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|862fb93e": {
+    "s": 5,
+    "w": "Quito downtown street scene",
+    "p": "shows calm city street instead of floods"
    }
   }
  },
@@ -20494,10 +20510,10 @@
   "2026-11-25": 29,
   "2026-11-26": 28,
   "2026-11-27": 24,
-  "2026-11-28": 12
+  "2026-11-28": 13
  },
- "last_auto_at": "2026-11-28T19:46:14.287492+00:00",
- "last_post_at": "2026-11-28T19:46:21.361229+00:00",
+ "last_auto_at": "2026-11-28T21:46:19.840388+00:00",
+ "last_post_at": "2026-11-28T21:46:25.078664+00:00",
  "reels_count": {
   "2026-11-22": 1,
   "2026-11-23": 1,
