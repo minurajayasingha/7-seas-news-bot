@@ -9883,11 +9883,97 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122113319775548584_2196695204250246"
+  },
+  "495ebf060c": {
+   "id": "495ebf060c",
+   "headline": "UK work and pensions department hit by cyberattack",
+   "summary": "The Department for Work and Pensions confirmed it experienced an unauthorized access attempt after benefits and pension services were taken offline. Officials stated they are working with cybersecurity centers to determine the cause of the incident.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "Benefits and pension services were taken offline on Friday.",
+    "The department confirmed the attack on Saturday afternoon.",
+    "The National Cyber Security Centre is involved in the response."
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#CyberAttack",
+    "#UKNews",
+    "#WorldNews"
+   ],
+   "sources": [
+    "CBS News",
+    "The Guardian"
+   ],
+   "link": "https://www.cbsnews.com/news/cyberattack-hits-uk-work-and-pensions-department/",
+   "links": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/cyberattack-hits-uk-work-and-pensions-department/"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "London, United Kingdom",
+    "lat": 51.50722222,
+    "lon": -0.1275,
+    "country": "United Kingdom",
+    "state": "",
+    "_loaded": 0
+   },
+   "img_post": {
+    "headline": "UK work and pensions department hit by cyberattack",
+    "people": [],
+    "image_query": "London government building",
+    "image_queries": [
+     "UK government office",
+     "cyber security center",
+     "computers offline",
+     "London cityscape"
+    ],
+    "image_style": "incident",
+    "location": "London, United Kingdom",
+    "nearby_city": "London, United Kingdom",
+    "event_query": "Department for Work and Pensions cyberattack",
+    "topic_photo": "computer servers",
+    "label": "WORLD",
+    "action_subject": "cybersecurity command center",
+    "news_time": "2026-11-28T16:46:36+00:00"
+   },
+   "created_at": "2026-11-28T18:46:11.232018+00:00",
+   "news_time": "2026-11-28T16:46:36+00:00",
+   "news_latest": "2026-11-28T18:40:16+00:00",
+   "importance": 7,
+   "caption": "🚨 BREAKING: UK work and pensions department hit by cyberattack\n\nThe Department for Work and Pensions confirmed it experienced an unauthorized access attempt after benefits and pension services were taken offline. Officials stated they are working with cybersecurity centers to determine the cause of the incident.\n\nWhat we know so far:\n• Benefits and pension services were taken offline on Friday.\n• The department confirmed the attack on Saturday afternoon.\n• The National Cyber Security Centre is involved in the response.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#CyberAttack #UKNews #WorldNews #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1087,
+   "tg_file_id": "AgACAgUAAxkDAAIEP2sLIXVA0KfweJtAoCKqwRlmdjTdAAIuFGsbcIdYVEXOXCCCyBUWAQADAgADdwADPQQ",
+   "queued_at": "2026-11-28T18:46:13.346605+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-11-28T18:46:13.346635+00:00",
+   "post_label": "🤖 Auto-posting + Reel",
+   "fb_post_id": "1413030521900096_122113324719548584",
+   "posted_at": "2026-11-28T18:46:13.721068+00:00",
+   "log_text": "✅ <b>Published</b> · Nov 28 · 1:46 PM New York · 12:16 AM Sri Lanka\n\n<b>UK work and pensions department hit by cyberattack</b>\n<i>CBS News, The Guardian</i>\n🟢 <b>Latest:</b> 12:10 AM Sri Lanka (6 min ago) · first reported 10:16 PM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122113324719548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 796,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122113324719548584_1123515434011766",
+   "fb_story_id": "1130600189736876",
+   "fb_reel_id": "1140424838766493",
+   "reel_status": "live"
   }
  },
  "seen_links": [
-  "https://abcnews.com/International/wireStory/irans-revolutionary-guard-destroyed-us-radar-bahrain-mideast-138102943",
-  "https://www.newsweek.com/mary-peltola-path-winning-alaska-senate-race-outright-12709303",
   "https://thehill.com/newsletters/morning-report/6218178-alaska-senate-race-uncalled-3-scenarios-midterms/",
   "https://www.foxnews.com/politics/sound-off-whats-chuck-schumers-future-senate-dems",
   "https://www.newsweek.com/chuck-schumer-van-hollen-senate-democrats-12710602",
@@ -11885,7 +11971,9 @@
   "https://www.independent.co.uk/news/world/americas/earthquake-los-angeles-manhattan-beach-b3093275.html",
   "https://www.newsweek.com/earthquake-los-angeles-coast-california-12775940",
   "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes",
-  "https://kyivindependent.com/russian-drones-target-critical-infrastructure-in-kyiv-residential-building-in-kharkiv/"
+  "https://kyivindependent.com/russian-drones-target-critical-infrastructure-in-kyiv-residential-building-in-kharkiv/",
+  "https://www.cbsnews.com/news/cyberattack-hits-uk-work-and-pensions-department/",
+  "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services"
  ],
  "recent_topics": [
   [
@@ -14640,19 +14728,30 @@
     "ukrain"
    ],
    "f25774a0b4"
+  ],
+  [
+   "2026-11-28T18:46:13.346447+00:00",
+   [
+    "confirm",
+    "cyber-attack",
+    "cyberattack",
+    "department",
+    "hit",
+    "official",
+    "pension",
+    "system",
+    "work"
+   ],
+   "495ebf060c"
   ]
  ],
- "last_draft_at": "2026-11-28T18:30:38.967610+00:00",
+ "last_draft_at": "2026-11-28T18:45:35.989940+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-11-28T18:15:46.404229+00:00",
  "run_log": [
-  "11-28 16:15:41 run start",
-  "11-28 16:17:00 listening 10 min",
-  "11-28 16:27:30 listening done",
-  "11-28 16:27:30 run end after 708 s",
   "11-28 16:31:05 run start",
   "11-28 16:31:06 listening 11 min",
   "11-28 16:42:49 listening done",
@@ -14688,7 +14787,11 @@
   "11-28 18:30:38 run start",
   "11-28 18:33:25 listening 9 min",
   "11-28 18:42:13 listening done",
-  "11-28 18:42:13 run end after 694 s"
+  "11-28 18:42:13 run end after 694 s",
+  "11-28 18:45:35 run start",
+  "11-28 18:46:57 listening 10 min",
+  "11-28 18:57:01 listening done",
+  "11-28 18:57:01 run end after 685 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -18013,26 +18116,6 @@
    "search and rescue team"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Donsoda_Bridge_3.jpg/1920px-Donsoda_Bridge_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|6194c91a": {
-    "s": 0,
-    "w": "damaged bridge",
-    "p": "Wrong location, this is not the Crimean Bridge"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Damaged_railway_bridge_at_Sigatoka.jpg/1920px-Damaged_railway_bridge_at_Sigatoka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|6194c91a": {
-    "s": 0,
-    "w": "bridge over river",
-    "p": "wrong location"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Crimea._Yevpatoria._Revolution_street_P9161359_2600.jpg/1920px-Crimea._Yevpatoria._Revolution_street_P9161359_2600.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|6194c91a": {
-    "s": 0,
-    "w": "streetcar on city street",
-    "p": "shows a tram on a street, not the Crimean Bridge"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/One_57_Hurricane_Sandy.jpg/1920px-One_57_Hurricane_Sandy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|95a57575": {
-    "s": 0,
-    "w": "damaged crane and skyscraper",
-    "p": "Wrong specific event / different context"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Incense_souk_in_downtown_Riyadh_%2812754047044%29.jpg/1920px-Incense_souk_in_downtown_Riyadh_%2812754047044%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|95a57575": {
     "s": 0,
     "w": "street market in Riyadh",
@@ -20512,6 +20595,26 @@
     "s": 0,
     "w": "night protest and fire",
     "p": "shows a different event or protest scene, not a drone strike in Kyiv"
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/d/df/Canary_Wharf_Skyline_2%2C_London_UK_-_Oct_2012.jpg|a159201e": {
+    "s": 3,
+    "w": "London skyline at night",
+    "p": "city skyline instead of cyberattack"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/City_of_London_skyline_from_London_City_Hall_-_Oct_2008.jpg/1920px-City_of_London_skyline_from_London_City_Hall_-_Oct_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|a159201e": {
+    "s": 3,
+    "w": "London skyline",
+    "p": "shows a calm skyline instead of the cyberattack"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Baker_Street%2C_London%2C_England%2C_United_Kingdom_-_train.jpg/1920px-Baker_Street%2C_London%2C_England%2C_United_Kingdom_-_train.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|a159201e": {
+    "s": 0,
+    "w": "subway train interior seats",
+    "p": "shows train interior instead of cybersecurity command center"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/London%2C_Trafalgar_Square_--_2016_--_4856.jpg/1920px-London%2C_Trafalgar_Square_--_2016_--_4856.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|a159201e": {
+    "s": 3,
+    "w": "London fountain in a square",
+    "p": "photo shows a fountain instead of cybersecurity command center"
    }
   }
  },
@@ -20523,10 +20626,10 @@
   "2026-11-25": 29,
   "2026-11-26": 28,
   "2026-11-27": 24,
-  "2026-11-28": 9
+  "2026-11-28": 10
  },
- "last_auto_at": "2026-11-28T18:32:17.565174+00:00",
- "last_post_at": "2026-11-28T18:33:15.088831+00:00",
+ "last_auto_at": "2026-11-28T18:46:13.721068+00:00",
+ "last_post_at": "2026-11-28T18:46:18.847209+00:00",
  "reels_count": {
   "2026-11-22": 1,
   "2026-11-23": 1,
@@ -20534,7 +20637,7 @@
   "2026-11-25": 3,
   "2026-11-26": 3,
   "2026-11-27": 3,
-  "2026-11-28": 2
+  "2026-11-28": 3
  },
  "roundup": {
   "2026-11-20": {
