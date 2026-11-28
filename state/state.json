@@ -9703,14 +9703,189 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122113311789548584_1706669244436980"
+  },
+  "bb06d0f757": {
+   "id": "bb06d0f757",
+   "headline": "Earthquake strikes Los Angeles area in Southern California",
+   "summary": "An earthquake shook Southern California on Saturday morning. The United States Geological Survey reported the quake in the area of Manhattan Beach.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "The quake struck off the Los Angeles coast.",
+    "Shaking lasted for around 30 seconds."
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#Earthquake",
+    "#LosAngeles",
+    "#California"
+   ],
+   "sources": [
+    "NBC News",
+    "Newsweek",
+    "The Independent"
+   ],
+   "link": "https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686",
+   "links": [
+    [
+     "NBC News",
+     "https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686"
+    ],
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/americas/earthquake-los-angeles-manhattan-beach-b3093275.html"
+    ],
+    [
+     "Newsweek",
+     "https://www.newsweek.com/earthquake-los-angeles-coast-california-12775940"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Joshua_Tree_Search_and_Rescue_team_members_training_technical_rescue_%2851193911765%29.jpg/1920px-Joshua_Tree_Search_and_Rescue_team_members_training_technical_rescue_%2851193911765%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Joshua Tree National Park / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 8,
+      "shows": "rescuer handling climbing rope"
+     }
+    ],
+    "file_photo": true,
+    "_loaded": 1
+   },
+   "img_post": {
+    "headline": "Earthquake strikes Los Angeles area in Southern California",
+    "people": [],
+    "image_query": "Los Angeles skyline",
+    "image_queries": [
+     "Manhattan Beach California",
+     "Southern California coastline",
+     "Los Angeles street scene",
+     "California fault line"
+    ],
+    "image_style": "incident",
+    "location": "California, US",
+    "nearby_city": "Los Angeles, California",
+    "event_query": "Los Angeles earthquake",
+    "topic_photo": "seismograph",
+    "label": "WORLD",
+    "action_subject": "seismograph reading",
+    "news_time": "2026-11-28T18:01:51+00:00"
+   },
+   "created_at": "2026-11-28T18:31:36.341063+00:00",
+   "news_time": "2026-11-28T18:01:51+00:00",
+   "news_latest": "2026-11-28T18:20:25+00:00",
+   "importance": 7,
+   "caption": "🚨 BREAKING: Earthquake strikes Los Angeles area in Southern California\n\nAn earthquake shook Southern California on Saturday morning. The United States Geological Survey reported the quake in the area of Manhattan Beach.\n\nWhat we know so far:\n• The quake struck off the Los Angeles coast.\n• Shaking lasted for around 30 seconds.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Earthquake #LosAngeles #California #7SeasNews",
+   "photo_line": "📷 8/10 rescuer handling climbing rope · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1085,
+   "tg_file_id": "AgACAgUAAxkDAAIEPWsLHglbhtPFTW97eZc1LV8G_9QuAAIrFGsbcIdYVHVBnVd5mzBxAQADAgADdwADPQQ",
+   "queued_at": "2026-11-28T18:31:38.286882+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-11-28T18:31:38.286905+00:00",
+   "post_label": "🤖 Auto-posting + Reel",
+   "fb_post_id": "1413030521900096_122113319247548584",
+   "posted_at": "2026-11-28T18:32:17.565174+00:00",
+   "log_text": "✅ <b>Published</b> · Nov 28 · 1:32 PM New York · 12:02 AM Sri Lanka\n\n<b>Earthquake strikes Los Angeles area in Southern California</b>\n<i>NBC News, Newsweek, The Independent</i>\n🟢 <b>Latest:</b> 11:50 PM Sri Lanka (11 min ago) · first reported 11:31 PM\n📷 8/10 rescuer handling climbing rope · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122113319247548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 793,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122113319247548584_1847050663155683",
+   "fb_story_id": "1127596173401590",
+   "fb_reel_id": "1645716126408897",
+   "reel_status": "live"
+  },
+  "f25774a0b4": {
+   "id": "f25774a0b4",
+   "headline": "Russian drone strikes kill one in Kyiv and hit Kharkiv",
+   "summary": "Russian drones struck Kyiv and Kharkiv, killing one woman and injuring several others, authorities said. Meanwhile, Ukraine announced it will restrict media reporting on the impact of Russian strikes on critical infrastructure ahead of winter.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "A 5-year-old child was among four injured in Kyiv.",
+    "The restrictions aim to limit Russian intelligence on strike success.",
+    "Bombardments by Russia are stepping up ahead of winter."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Ukraine",
+    "#Kyiv",
+    "#WorldNews"
+   ],
+   "sources": [
+    "France 24",
+    "Kyiv Independent"
+   ],
+   "link": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes",
+   "links": [
+    [
+     "France 24",
+     "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes"
+    ],
+    [
+     "Kyiv Independent",
+     "https://kyivindependent.com/russian-drones-target-critical-infrastructure-in-kyiv-residential-building-in-kharkiv/"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Kyiv, Ukraine",
+    "lat": 50.45,
+    "lon": 30.52333333,
+    "country": "Ukraine",
+    "state": ""
+   },
+   "img_post": {
+    "headline": "Russian drone strikes kill one in Kyiv and hit Kharkiv",
+    "people": [],
+    "image_query": "Kyiv city",
+    "image_queries": [
+     "Kharkiv street",
+     "critical infrastructure",
+     "residential building damage",
+     "Kyiv skyline"
+    ],
+    "image_style": "incident",
+    "location": "Kyiv, Ukraine",
+    "nearby_city": "Kyiv, Ukraine",
+    "event_query": "Kyiv drone attack",
+    "topic_photo": "drone",
+    "label": "CONFLICT",
+    "action_subject": "damaged building",
+    "news_time": "2026-11-28T14:21:30+00:00"
+   },
+   "created_at": "2026-11-28T18:32:15.620489+00:00",
+   "news_time": "2026-11-28T14:21:30+00:00",
+   "news_latest": "2026-11-28T18:18:41+00:00",
+   "importance": 9,
+   "caption": "Russian drone strikes kill one in Kyiv and hit Kharkiv\n\nRussian drones struck Kyiv and Kharkiv, killing one woman and injuring several others, authorities said. Meanwhile, Ukraine announced it will restrict media reporting on the impact of Russian strikes on critical infrastructure ahead of winter.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Ukraine #Kyiv #WorldNews #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1086,
+   "tg_file_id": "AgACAgUAAxkDAAIEPmsLHjAOz1ZLpKVae9sif38NH0H1AAIsFGsbcIdYVBOvXBgLuZl1AQADAgADdwADPQQ",
+   "queued_at": "2026-11-28T18:32:17.270779+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_label": "🤖 Auto-posting",
+   "post_at": "2026-11-28T18:32:24.365408+00:00",
+   "fb_post_id": "1413030521900096_122113319775548584",
+   "posted_at": "2026-11-28T18:32:17.565174+00:00",
+   "log_text": "✅ <b>Published</b> · Nov 28 · 1:33 PM New York · 12:03 AM Sri Lanka\n\n<b>Russian drone strikes kill one in Kyiv and hit Kharkiv</b>\n<i>France 24, Kyiv Independent</i>\n🟢 <b>Latest:</b> 11:48 PM Sri Lanka (14 min ago) · first reported 7:51 PM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122113319775548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 795,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122113319775548584_2196695204250246"
   }
  },
  "seen_links": [
-  "https://www.theguardian.com/us-news/live/2026/nov/13/us-politics-latest-news-updates-democrats-republicans-donald-trump-van-hollen-chuck-schumer",
-  "https://www.independent.co.uk/news/world/americas/us-politics/van-hollen-schumer-senate-leader-b3084383.html",
-  "https://thehill.com/newsletters/whole-hog-politics/6217447-national-popular-vote-compact-plans/",
-  "https://www.washingtonpost.com/politics/2026/11/13/movement-end-electoral-college-gets-boost-after-democratic-wins/",
-  "https://www.theguardian.com/world/2026/nov/13/iran-us-radar-bahrain-sirik-hormuz",
   "https://abcnews.com/International/wireStory/irans-revolutionary-guard-destroyed-us-radar-bahrain-mideast-138102943",
   "https://www.newsweek.com/mary-peltola-path-winning-alaska-senate-race-outright-12709303",
   "https://thehill.com/newsletters/morning-report/6218178-alaska-senate-race-uncalled-3-scenarios-midterms/",
@@ -11705,7 +11880,12 @@
   "https://www.newsweek.com/donald-trump-golf-course-legal-battle-12775758",
   "https://www.washingtonpost.com/world/2026/11/28/benjamin-netanyahu-offers-let-gadi-eisenkot-lead-first-unity-government/",
   "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government",
-  "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal"
+  "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal",
+  "https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686",
+  "https://www.independent.co.uk/news/world/americas/earthquake-los-angeles-manhattan-beach-b3093275.html",
+  "https://www.newsweek.com/earthquake-los-angeles-coast-california-12775940",
+  "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes",
+  "https://kyivindependent.com/russian-drones-target-critical-infrastructure-in-kyiv-residential-building-in-kharkiv/"
  ],
  "recent_topics": [
   [
@@ -14424,19 +14604,51 @@
     "unity"
    ],
    "28f7593a55"
+  ],
+  [
+   "2026-11-28T18:31:38.286758+00:00",
+   [
+    "angel",
+    "area",
+    "coast",
+    "earthquak",
+    "hit",
+    "los",
+    "magnitud",
+    "shaken",
+    "strik",
+    "strong",
+    "usg"
+   ],
+   "bb06d0f757"
+  ],
+  [
+   "2026-11-28T18:32:17.270636+00:00",
+   [
+    "build",
+    "daytim",
+    "dron",
+    "hit",
+    "impact",
+    "kharkiv",
+    "kill",
+    "kyiv",
+    "residential",
+    "restrict",
+    "russian",
+    "strik",
+    "ukrain"
+   ],
+   "f25774a0b4"
   ]
  ],
- "last_draft_at": "2026-11-28T18:16:12.984001+00:00",
+ "last_draft_at": "2026-11-28T18:30:38.967610+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-11-28T18:15:46.404229+00:00",
  "run_log": [
-  "11-28 16:00:45 run start",
-  "11-28 16:01:05 listening 11 min",
-  "11-28 16:12:24 listening done",
-  "11-28 16:12:24 run end after 699 s",
   "11-28 16:15:41 run start",
   "11-28 16:17:00 listening 10 min",
   "11-28 16:27:30 listening done",
@@ -14472,12 +14684,15 @@
   "11-28 18:15:46 run start",
   "11-28 18:16:41 listening 11 min",
   "11-28 18:27:33 listening done",
-  "11-28 18:27:33 run end after 707 s"
+  "11-28 18:27:33 run end after 707 s",
+  "11-28 18:30:38 run start",
+  "11-28 18:33:25 listening 9 min",
+  "11-28 18:42:13 listening done",
+  "11-28 18:42:13 run end after 694 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Pete_Hegseth_%2852941454126%29_%28cropped%29.jpg/1280px-Pete_Hegseth_%2852941454126%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/MAC01.jpg/1920px-MAC01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Donald_Trump_RNC_July_2016.jpg/1280px-Donald_Trump_RNC_July_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/1280px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -14516,7 +14731,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/20180512_B-1B_Lancer_Dyess_AFB_Air_Show_2018_3.jpg/1920px-20180512_B-1B_Lancer_Dyess_AFB_Air_Show_2018_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/2026_Zv%C3%ABrnec_protests_Tirana_bulevard_June_7th_-_5.jpg/1920px-2026_Zv%C3%ABrnec_protests_Tirana_bulevard_June_7th_-_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Pr%C3%A6sident_Joe_Biden_m%C3%B8des_med_Premierminister_Benjamin_Netanyahu.jpg/1280px-Pr%C3%A6sident_Joe_Biden_m%C3%B8des_med_Premierminister_Benjamin_Netanyahu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Gadi_Eisenkot_2_%28cropped_-_WD%29.jpg/1280px-Gadi_Eisenkot_2_%28cropped_-_WD%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Gadi_Eisenkot_2_%28cropped_-_WD%29.jpg/1280px-Gadi_Eisenkot_2_%28cropped_-_WD%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Joshua_Tree_Search_and_Rescue_team_members_training_technical_rescue_%2851193911765%29.jpg/1920px-Joshua_Tree_Search_and_Rescue_team_members_training_technical_rescue_%2851193911765%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "howard lutnick": {
@@ -17783,7 +17999,6 @@
    }
   },
   "recent_ideas": [
-   "mexico city, mexico",
    "voting booth",
    "parliament building",
    "cargo ship",
@@ -17794,34 +18009,10 @@
    "voting booth, united states",
    "offshore oil drilling rig",
    "military air base",
-   "protest crowd with flags"
+   "protest crowd with flags",
+   "search and rescue team"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Elbridge_A._Colby_%282%29.jpg/1280px-Elbridge_A._Colby_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Elbridge Colby": {
-    "s": 10,
-    "w": "Elbridge Colby portrait",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Brussels_NATO_Headquarters.jpg/1920px-Brussels_NATO_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|bf3df969": {
-    "s": 10,
-    "w": "NATO headquarters Brussels aerial view",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/%D0%A0%D0%B0%D1%84%D0%B8%D0%BD%D0%B5%D1%80%D0%B8%D1%98%D0%B0_%D0%BD%D0%B0%D1%84%D1%82%D0%B5_%D0%91%D1%80%D0%BE%D0%B4_%28Oil_refinery_Brod%2C_Republika_Srpska%29.jpg/1920px-%D0%A0%D0%B0%D1%84%D0%B8%D0%BD%D0%B5%D1%80%D0%B8%D1%98%D0%B0_%D0%BD%D0%B0%D1%84%D1%82%D0%B5_%D0%91%D1%80%D0%BE%D0%B4_%28Oil_refinery_Brod%2C_Republika_Srpska%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|015062ad": {
-    "s": 10,
-    "w": "oil refinery",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Can_we_make_a_Star%3F_%284196928046%29.jpg/1920px-Can_we_make_a_Star%3F_%284196928046%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|9bb834a9": {
-    "s": 0,
-    "w": "people posing at facility poster",
-    "p": "contains drawings, text graphics, and specific date/event branding"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Loppusijoituskapseli.jpg/1920px-Loppusijoituskapseli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|9bb834a9": {
-    "s": 8,
-    "w": "nuclear waste canisters with fuel",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Donsoda_Bridge_3.jpg/1920px-Donsoda_Bridge_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|6194c91a": {
     "s": 0,
     "w": "damaged bridge",
@@ -20296,6 +20487,31 @@
     "s": 10,
     "w": "Gadi Eisenkot portrait",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Joshua_Tree_Search_and_Rescue_team_members_training_technical_rescue_%2851193911765%29.jpg/1920px-Joshua_Tree_Search_and_Rescue_team_members_training_technical_rescue_%2851193911765%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|67115c59": {
+    "s": 8,
+    "w": "rescuer handling climbing rope",
+    "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Drone_group_22nd_ombr.jpg/1920px-Drone_group_22nd_ombr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|7e858104": {
+    "s": 6,
+    "w": "Ukrainian soldiers holding drones",
+    "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/DJI_-_Drohne_Mavic_Air_2.JPG/1920px-DJI_-_Drohne_Mavic_Air_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|7e858104": {
+    "s": 6,
+    "w": "drone in flight",
+    "p": "Generic file photo of a drone"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Kyiv_skyline_%2815688086793%29.jpg/1920px-Kyiv_skyline_%2815688086793%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|7e858104": {
+    "s": 3,
+    "w": "Kyiv city skyline at dawn",
+    "p": "calm city skyline instead of strike damage"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Barricades_at_independence_square_on_fire_during_clashes_in_Kyiv%2C_Ukraine._Events_of_February_18%2C_2014.jpg/1920px-Barricades_at_independence_square_on_fire_during_clashes_in_Kyiv%2C_Ukraine._Events_of_February_18%2C_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|7e858104": {
+    "s": 0,
+    "w": "night protest and fire",
+    "p": "shows a different event or protest scene, not a drone strike in Kyiv"
    }
   }
  },
@@ -20307,10 +20523,10 @@
   "2026-11-25": 29,
   "2026-11-26": 28,
   "2026-11-27": 24,
-  "2026-11-28": 7
+  "2026-11-28": 9
  },
- "last_auto_at": "2026-11-28T18:16:25.924707+00:00",
- "last_post_at": "2026-11-28T18:16:29.995717+00:00",
+ "last_auto_at": "2026-11-28T18:32:17.565174+00:00",
+ "last_post_at": "2026-11-28T18:33:15.088831+00:00",
  "reels_count": {
   "2026-11-22": 1,
   "2026-11-23": 1,
@@ -20318,7 +20534,7 @@
   "2026-11-25": 3,
   "2026-11-26": 3,
   "2026-11-27": 3,
-  "2026-11-28": 1
+  "2026-11-28": 2
  },
  "roundup": {
   "2026-11-20": {
