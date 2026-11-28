@@ -9704,8 +9704,6 @@
   }
  },
  "seen_links": [
-  "https://www.nytimes.com/2026/11/13/us/politics/scott-colom-mississippi-democrat-defied-odds.html",
-  "https://www.washingtonexaminer.com/premium/4503592/poll-democrats-wish-america-was-weak/",
   "https://www.politico.com/news/2026/11/13/poll-democrats-united-for-now-2028-01163438",
   "https://www.bbc.co.uk/news/articles/cm75261e3pdko?at_medium=RSS&at_campaign=rss",
   "https://www.aljazeera.com/news/2026/11/13/un-watchdog-calls-on-iran-to-reopen-nuclear-facilities-to-inspection?traffic_source=rss",
@@ -11703,33 +11701,11 @@
   "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government?traffic_source=rss",
   "https://www.independent.co.uk/news/world/europe/edi-rama-clashes-albania-tirana-protesters-b3093207.html",
   "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-  "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss"
+  "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
+  "https://www.washingtonexaminer.com/news/white-house/4816901/trump-act-of-god-flood-dc-golf-course/",
+  "https://www.newsweek.com/donald-trump-golf-course-legal-battle-12775758"
  ],
  "recent_topics": [
-  [
-   "2026-11-25T17:51:35.447049+00:00",
-   [
-    "add",
-    "agre",
-    "cut",
-    "democrat",
-    "freshman",
-    "group",
-    "hik",
-    "hous",
-    "incom",
-    "jeffry",
-    "leadership",
-    "pay",
-    "program",
-    "push",
-    "senat",
-    "seven",
-    "spend",
-    "tax"
-   ],
-   "skipped"
-  ],
   [
    "2026-11-25T18:21:04.309429+00:00",
    [
@@ -14429,19 +14405,35 @@
     "violent"
    ],
    "15e493545b"
+  ],
+  [
+   "2026-11-28T17:45:54.256951+00:00",
+   [
+    "act",
+    "battl",
+    "center",
+    "cours",
+    "credit",
+    "destroy",
+    "flood",
+    "god",
+    "golf",
+    "hes",
+    "legal",
+    "renovat",
+    "trump",
+    "try"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-11-28T17:30:42.757960+00:00",
+ "last_draft_at": "2026-11-28T17:45:33.451935+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-11-28T17:15:37.600113+00:00",
  "run_log": [
-  "11-28 15:15:37 run start",
-  "11-28 15:17:33 listening 10 min",
-  "11-28 15:27:13 listening done",
-  "11-28 15:27:13 run end after 696 s",
   "11-28 15:30:41 run start",
   "11-28 15:30:50 listening 11 min",
   "11-28 15:42:09 listening done",
@@ -14477,7 +14469,11 @@
   "11-28 17:30:42 run start",
   "11-28 17:31:06 listening 11 min",
   "11-28 17:42:24 listening done",
-  "11-28 17:42:24 run end after 702 s"
+  "11-28 17:42:24 run end after 702 s",
+  "11-28 17:45:32 run start",
+  "11-28 17:45:54 listening 11 min",
+  "11-28 17:57:14 listening done",
+  "11-28 17:57:14 run end after 701 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
