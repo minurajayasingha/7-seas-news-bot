@@ -9509,11 +9509,97 @@
     "shares": 0
    },
    "stats_at": "2026-11-28T14:13:00.720950+00:00"
+  },
+  "a9419de7c0": {
+   "id": "a9419de7c0",
+   "headline": "US repels drone incursion at British air base",
+   "summary": "Personnel took cover at RAF Lakenheath in Suffolk after unauthorized drone activity. Officials report that U.S. electronic jamming mechanisms and other defenses deflected the drones.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "Six drones were involved in the mid-November incident",
+    "Personnel were told to take cover on November 13",
+    "Iran is suspected of being involved in the activity"
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#WorldNews",
+    "#RAFLakenheath",
+    "#UKNews"
+   ],
+   "sources": [
+    "The Guardian",
+    "Washington Post"
+   ],
+   "link": "https://www.washingtonpost.com/world/2026/11/28/us-military-repelled-drone-incursion-british-air-base/",
+   "links": [
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/world/2026/11/28/us-military-repelled-drone-incursion-british-air-base/"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/uk-news/2026/nov/28/drones-us-army-base-raf-lakenheath-suffolk-november"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/20180512_B-1B_Lancer_Dyess_AFB_Air_Show_2018_3.jpg/1920px-20180512_B-1B_Lancer_Dyess_AFB_Air_Show_2018_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Balon Greyjoy / Wikimedia Commons (CC0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 8,
+      "shows": "military bomber aircraft on runway"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "US repels drone incursion at British air base",
+    "people": [],
+    "image_query": "RAF Lakenheath air base",
+    "image_queries": [
+     "military air base",
+     "surveillance radar",
+     "control tower",
+     "security fence"
+    ],
+    "image_style": "incident",
+    "location": "Suffolk, United Kingdom",
+    "nearby_city": "London, United Kingdom",
+    "event_query": "RAF Lakenheath drone incursion",
+    "topic_photo": "radar station",
+    "label": "WORLD",
+    "action_subject": "military air base",
+    "news_time": "2026-11-28T11:53:57+00:00"
+   },
+   "created_at": "2026-11-28T14:49:59.029951+00:00",
+   "news_time": "2026-11-28T11:53:57+00:00",
+   "news_latest": "2026-11-28T14:38:49+00:00",
+   "importance": 7,
+   "caption": "US repels drone incursion at British air base\n\nPersonnel took cover at RAF Lakenheath in Suffolk after unauthorized drone activity. Officials report that U.S. electronic jamming mechanisms and other defenses deflected the drones.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#WorldNews #RAFLakenheath #UKNews #7SeasNews",
+   "photo_line": "📷 8/10 military bomber aircraft on runway · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1080,
+   "tg_file_id": "AgACAgUAAxkDAAIEOGsK6hmy4y62ZrTQSzsatY4DaLTOAALuE2sbcIdYVDlNwwIEIqF3AQADAgADdwADPQQ",
+   "queued_at": "2026-11-28T14:50:01.443902+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-11-28T14:50:01.443929+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122113233357548584",
+   "posted_at": "2026-11-28T14:50:01.802118+00:00",
+   "log_text": "✅ <b>Published</b> · Nov 28 · 9:50 AM New York · 8:20 PM Sri Lanka\n\n<b>US repels drone incursion at British air base</b>\n<i>The Guardian, Washington Post</i>\n🟢 <b>Latest:</b> 8:08 PM Sri Lanka (11 min ago) · first reported 5:23 PM\n📷 8/10 military bomber aircraft on runway · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122113233357548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 788,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122113233357548584_1951303699613509"
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/video/newsfeed/2026/11/13/pope-leo-xiv-warns-on-pressures-facing-modern-families?traffic_source=rss",
-  "https://www.france24.com/en/video/20261113-france-remembers-victims-of-2015-paris-terror-attacks",
   "https://www.upi.com/Top_News/2026/11/13/On-This-Day-Paris-terror-attacks-leave-130-dead/4391794541404/",
   "https://www.bbc.co.uk/news/articles/cwvg238zrnm5o?at_medium=RSS&at_campaign=rss",
   "https://www.theguardian.com/technology/2026/nov/13/microsoft-outage-hits-nhs-hospitals-gps-schools-and-police-across-uk",
@@ -11511,7 +11597,9 @@
   "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
   "https://news.sky.com/story/explosion-near-school-kills-10-and-wounds-more-than-100-in-afghanistan-13617431",
   "https://www.independent.co.uk/news/world/americas/iowa-army-detonation-lead-epa-b3093209.html",
-  "https://www.cbsnews.com/news/iowa-lead-detonation-epa-testing-results-soon/"
+  "https://www.cbsnews.com/news/iowa-lead-detonation-epa-testing-results-soon/",
+  "https://www.washingtonpost.com/world/2026/11/28/us-military-repelled-drone-incursion-british-air-base/",
+  "https://www.theguardian.com/uk-news/2026/nov/28/drones-us-army-base-raf-lakenheath-suffolk-november"
  ],
  "recent_topics": [
   [
@@ -14269,19 +14357,33 @@
     "water"
    ],
    "skipped"
+  ],
+  [
+   "2026-11-28T14:50:01.443763+00:00",
+   [
+    "air",
+    "army",
+    "bas",
+    "british",
+    "dron",
+    "incursion",
+    "lakenheath",
+    "november",
+    "raf",
+    "repell",
+    "suffolk",
+    "swarm"
+   ],
+   "a9419de7c0"
   ]
  ],
- "last_draft_at": "2026-11-28T14:37:25.093431+00:00",
+ "last_draft_at": "2026-11-28T14:49:43.190293+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-11-28T14:13:00.720950+00:00",
  "run_log": [
-  "11-28 12:31:24 run start",
-  "11-28 12:31:47 listening 11 min",
-  "11-28 12:43:07 listening done",
-  "11-28 12:43:07 run end after 703 s",
   "11-28 12:45:37 run start",
   "11-28 12:45:56 listening 11 min",
   "11-28 12:57:15 listening done",
@@ -14317,12 +14419,15 @@
   "11-28 14:37:24 run start",
   "11-28 14:37:44 listening 11 min",
   "11-28 14:49:04 listening done",
-  "11-28 14:49:04 run end after 699 s"
+  "11-28 14:49:04 run end after 699 s",
+  "11-28 14:49:42 run start",
+  "11-28 14:50:16 listening 11 min",
+  "11-28 15:01:10 listening done",
+  "11-28 15:01:10 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/AC_SO_Karlspreisverleihung_2026_14._Mai_Dom_Christine_Lagarde_und_Michael_Ziemons_II.jpg/1280px-AC_SO_Karlspreisverleihung_2026_14._Mai_Dom_Christine_Lagarde_und_Michael_Ziemons_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/7/7b/Hong_Kong_Skyline_%28108827031%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Kyiv_skyline_%2815688086793%29.jpg/1920px-Kyiv_skyline_%2815688086793%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/SECWAR_Visits_SOUTHCOM_HQ_%2810119515%29.jpg/1920px-SECWAR_Visits_SOUTHCOM_HQ_%2810119515%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -14361,7 +14466,8 @@
    "https://upload.wikimedia.org/wikipedia/commons/3/31/Jess_Wilson_0026_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Rainbow_Bridge_Canadian_Border_Crossing_%2837438587216%29.jpg/1920px-Rainbow_Bridge_Canadian_Border_Crossing_%2837438587216%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Voting_booth_at_the_Madison_Parish_Courthouse.jpg/1920px-Voting_booth_at_the_Madison_Parish_Courthouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Off_Shore_Drilling_Rig%2C_Santa_Barbara%2C_CA%2C_6_December%2C_2011.JPG/1920px-Off_Shore_Drilling_Rig%2C_Santa_Barbara%2C_CA%2C_6_December%2C_2011.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Off_Shore_Drilling_Rig%2C_Santa_Barbara%2C_CA%2C_6_December%2C_2011.JPG/1920px-Off_Shore_Drilling_Rig%2C_Santa_Barbara%2C_CA%2C_6_December%2C_2011.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/20180512_B-1B_Lancer_Dyess_AFB_Air_Show_2018_3.jpg/1920px-20180512_B-1B_Lancer_Dyess_AFB_Air_Show_2018_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "howard lutnick": {
@@ -17628,7 +17734,6 @@
    }
   },
   "recent_ideas": [
-   "oil refinery",
    "aircraft carrier",
    "mexico city, mexico",
    "voting booth",
@@ -17639,14 +17744,10 @@
    "voting booth",
    "canadian border crossing",
    "voting booth, united states",
-   "offshore oil drilling rig"
+   "offshore oil drilling rig",
+   "military air base"
   ],
   "checked": {
-   "https://upload.wikimedia.org/wikipedia/commons/e/e3/Downtown_Port_au_Prince_after_earthquake.jpg|f0ed2c30": {
-    "s": 0,
-    "w": "earthquake damage in Port-au-Prince",
-    "p": "shows earthquake aftermath instead of troops deployment"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Downtown_Port_au_Prince_%284311459711%29.jpg/1920px-Downtown_Port_au_Prince_%284311459711%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|f0ed2c30": {
     "s": 5,
     "w": "street view in haiti",
@@ -20141,6 +20242,11 @@
     "s": 10,
     "w": "offshore oil drilling rig",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/20180512_B-1B_Lancer_Dyess_AFB_Air_Show_2018_3.jpg/1920px-20180512_B-1B_Lancer_Dyess_AFB_Air_Show_2018_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4c422644": {
+    "s": 8,
+    "w": "military bomber aircraft on runway",
+    "p": ""
    }
   }
  },
@@ -20152,10 +20258,10 @@
   "2026-11-25": 29,
   "2026-11-26": 28,
   "2026-11-27": 24,
-  "2026-11-28": 4
+  "2026-11-28": 5
  },
- "last_auto_at": "2026-11-28T12:31:34.028615+00:00",
- "last_post_at": "2026-11-28T12:31:38.731692+00:00",
+ "last_auto_at": "2026-11-28T14:50:01.802118+00:00",
+ "last_post_at": "2026-11-28T14:50:06.945553+00:00",
  "reels_count": {
   "2026-11-22": 1,
   "2026-11-23": 1,
