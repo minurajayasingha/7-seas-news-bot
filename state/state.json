@@ -9995,11 +9995,95 @@
     "shares": 0
    },
    "stats_at": "2026-11-28T19:15:37.412970+00:00"
+  },
+  "09fb6fd55d": {
+   "id": "09fb6fd55d",
+   "headline": "Regulators seize Indiana bank in largest failure in two years",
+   "summary": "Federal regulators closed Indiana-based United Fidelity Bank, marking the nation's biggest bank failure in two years. The Office of the Comptroller of the Currency appointed the Federal Deposit Insurance Corporation as receiver for the nearly $6 billion in assets, which are being handed over to First Citizens Bank.",
+   "label": "ECONOMY",
+   "hook": "How will this affect other regional banks?",
+   "key_points": [
+    "The Office of the Comptroller of the Currency shuttered the bank.",
+    "First Citizens Bank takes over nearly $6 billion in assets."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#BankFailure",
+    "#FDIC",
+    "#Economy"
+   ],
+   "sources": [
+    "The Hill",
+    "Washington Examiner"
+   ],
+   "link": "https://www.washingtonexaminer.com/policy/finance-and-economy/4816935/fdic-seize-united-fidelity-bank-failure/",
+   "links": [
+    [
+     "Washington Examiner",
+     "https://www.washingtonexaminer.com/policy/finance-and-economy/4816935/fdic-seize-united-fidelity-bank-failure/"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/business/6246057-comptroller-united-fidelity-bank-failure/"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Downtown_Knightstown%2C_Indiana.jpg/1920px-Downtown_Knightstown%2C_Indiana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Nyttend / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 5,
+      "shows": "Indiana downtown street"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Regulators seize Indiana bank in largest failure in two years",
+    "people": [],
+    "image_query": "bank building exterior",
+    "image_queries": [
+     "bank branch building",
+     "financial district street",
+     "corporate office building",
+     "financial news screen"
+    ],
+    "image_style": "scene",
+    "location": "Indiana, US",
+    "nearby_city": "Indianapolis, Indiana",
+    "event_query": "bank failure FDIC",
+    "topic_photo": "bank building",
+    "label": "ECONOMY",
+    "action_subject": "bank building",
+    "news_time": "2026-11-28T16:39:10+00:00"
+   },
+   "created_at": "2026-11-28T19:31:21.354603+00:00",
+   "news_time": "2026-11-28T16:39:10+00:00",
+   "news_latest": "2026-11-28T19:20:53+00:00",
+   "importance": 6,
+   "caption": "Regulators seize Indiana bank in largest failure in two years\n\nFederal regulators closed Indiana-based United Fidelity Bank, marking the nation's biggest bank failure in two years. The Office of the Comptroller of the Currency appointed the Federal Deposit Insurance Corporation as receiver for the nearly $6 billion in assets, which are being handed over to First Citizens Bank.\n\n💬 How will this affect other regional banks?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#BankFailure #FDIC #Economy #7SeasNews",
+   "photo_line": "📷 5/10 Indiana downtown street",
+   "status": "posted",
+   "tg_message_id": 1088,
+   "tg_file_id": "AgACAgUAAxkDAAIEQGsLLAutTS1KmQQ3uv-QU-7LPYHZAAIyFGsbcIdYVO8X1Dd8xEzHAQADAgADdwADPQQ",
+   "queued_at": "2026-11-28T19:31:23.281912+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-11-28T19:31:23.281934+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122113354593548584",
+   "posted_at": "2026-11-28T19:31:23.583259+00:00",
+   "log_text": "✅ <b>Published</b> · Nov 28 · 2:31 PM New York · 1:01 AM Sri Lanka\n\n<b>Regulators seize Indiana bank in largest failure in two years</b>\n<i>The Hill, Washington Examiner</i>\n🟢 <b>Latest:</b> 12:50 AM Sri Lanka (10 min ago) · first reported 10:09 PM\n📷 5/10 Indiana downtown street\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122113354593548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 798,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122113354593548584_1164673422732277"
   }
  },
  "seen_links": [
-  "https://thehill.com/newsletters/morning-report/6218178-alaska-senate-race-uncalled-3-scenarios-midterms/",
-  "https://www.foxnews.com/politics/sound-off-whats-chuck-schumers-future-senate-dems",
   "https://www.newsweek.com/chuck-schumer-van-hollen-senate-democrats-12710602",
   "https://www.independent.co.uk/news/world/americas/us-politics/stephen-miller-mexico-border-crossings-rant-b3084578.html",
   "https://www.nytimes.com/2026/11/13/world/americas/stephen-miller-mexico-immigration.html",
@@ -11997,29 +12081,11 @@
   "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes",
   "https://kyivindependent.com/russian-drones-target-critical-infrastructure-in-kyiv-residential-building-in-kharkiv/",
   "https://www.cbsnews.com/news/cyberattack-hits-uk-work-and-pensions-department/",
-  "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services"
+  "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
+  "https://www.washingtonexaminer.com/policy/finance-and-economy/4816935/fdic-seize-united-fidelity-bank-failure/",
+  "https://thehill.com/business/6246057-comptroller-united-fidelity-bank-failure/"
  ],
  "recent_topics": [
-  [
-   "2026-11-25T19:31:03.502046+00:00",
-   [
-    "admin",
-    "affect",
-    "azid",
-    "detonation",
-    "food",
-    "iowa",
-    "lead",
-    "miller",
-    "nation",
-    "official",
-    "prais",
-    "stephen",
-    "supply",
-    "trump"
-   ],
-   "skipped"
-  ],
   [
    "2026-11-25T19:48:33.861840+00:00",
    [
@@ -14767,19 +14833,31 @@
     "work"
    ],
    "495ebf060c"
+  ],
+  [
+   "2026-11-28T19:31:23.281775+00:00",
+   [
+    "bank",
+    "biggest",
+    "failur",
+    "fdic",
+    "fidelity",
+    "mark",
+    "occ",
+    "seiz",
+    "shutter",
+    "unit"
+   ],
+   "09fb6fd55d"
   ]
  ],
- "last_draft_at": "2026-11-28T19:16:05.210336+00:00",
+ "last_draft_at": "2026-11-28T19:30:37.752268+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-11-28T19:15:37.412970+00:00",
  "run_log": [
-  "11-28 17:00:47 run start",
-  "11-28 17:00:56 listening 11 min",
-  "11-28 17:12:14 listening done",
-  "11-28 17:12:14 run end after 687 s",
   "11-28 17:15:37 run start",
   "11-28 17:16:26 listening 11 min",
   "11-28 17:27:21 listening done",
@@ -14815,12 +14893,15 @@
   "11-28 19:15:37 run start",
   "11-28 19:16:14 listening 11 min",
   "11-28 19:27:07 listening done",
-  "11-28 19:27:07 run end after 690 s"
+  "11-28 19:27:07 run end after 690 s",
+  "11-28 19:30:37 run start",
+  "11-28 19:31:36 listening 11 min",
+  "11-28 19:42:04 listening done",
+  "11-28 19:42:04 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/MAC01.jpg/1920px-MAC01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Donald_Trump_RNC_July_2016.jpg/1280px-Donald_Trump_RNC_July_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/1280px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/a/a2/StrobeTalbott.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -14859,7 +14940,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/2026_Zv%C3%ABrnec_protests_Tirana_bulevard_June_7th_-_5.jpg/1920px-2026_Zv%C3%ABrnec_protests_Tirana_bulevard_June_7th_-_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Pr%C3%A6sident_Joe_Biden_m%C3%B8des_med_Premierminister_Benjamin_Netanyahu.jpg/1280px-Pr%C3%A6sident_Joe_Biden_m%C3%B8des_med_Premierminister_Benjamin_Netanyahu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Gadi_Eisenkot_2_%28cropped_-_WD%29.jpg/1280px-Gadi_Eisenkot_2_%28cropped_-_WD%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Joshua_Tree_Search_and_Rescue_team_members_training_technical_rescue_%2851193911765%29.jpg/1920px-Joshua_Tree_Search_and_Rescue_team_members_training_technical_rescue_%2851193911765%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Joshua_Tree_Search_and_Rescue_team_members_training_technical_rescue_%2851193911765%29.jpg/1920px-Joshua_Tree_Search_and_Rescue_team_members_training_technical_rescue_%2851193911765%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Downtown_Knightstown%2C_Indiana.jpg/1920px-Downtown_Knightstown%2C_Indiana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "howard lutnick": {
@@ -18140,41 +18222,6 @@
    "search and rescue team"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Incense_souk_in_downtown_Riyadh_%2812754047044%29.jpg/1920px-Incense_souk_in_downtown_Riyadh_%2812754047044%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|95a57575": {
-    "s": 0,
-    "w": "street market in Riyadh",
-    "p": "shows a street market instead of a damaged skyscraper"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Batha_Street%2C_Riyadh%2C_Saudi_Arabia.JPG/1920px-Batha_Street%2C_Riyadh%2C_Saudi_Arabia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|95a57575": {
-    "s": 3,
-    "w": "street in Riyadh with tall building",
-    "p": "shows calm street instead of attack damage"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/City_Light_House%2C_Berlin-Charlottenburg.jpg/1920px-City_Light_House%2C_Berlin-Charlottenburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4c86589e": {
-    "s": 2,
-    "w": "street scene in Berlin",
-    "p": "photo shows random pedestrians instead of European leaders meeting"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Regierungsviertel%2C_Berlin-Mitte%2C_170325%2C_ako.jpg/1920px-Regierungsviertel%2C_Berlin-Mitte%2C_170325%2C_ako.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4c86589e": {
-    "s": 6,
-    "w": "Reichstag building in Berlin",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Parliament_to_vote_on_new_European_Commission_%2849131896912%29.jpg/1920px-Parliament_to_vote_on_new_European_Commission_%2849131896912%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|90c787c6": {
-    "s": 0,
-    "w": "Ursula von der Leyen",
-    "p": "shows an EU politician instead of the Danish parliament"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Vote-case-9982.jpg/1920px-Vote-case-9982.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|90c787c6": {
-    "s": 6,
-    "w": "ballot box",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Isunngua-highlands-landscape-greenland.jpg/1920px-Isunngua-highlands-landscape-greenland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|90c787c6": {
-    "s": 0,
-    "w": "Greenland landscape",
-    "p": "shows a landscape instead of the parliament voting chamber"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Danish_flag_at_stern_of_ship_Gunnar_Thorson.jpg/1920px-Danish_flag_at_stern_of_ship_Gunnar_Thorson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|90c787c6": {
     "s": 5,
     "w": "Danish flag on boat",
@@ -20639,6 +20686,41 @@
     "s": 3,
     "w": "London fountain in a square",
     "p": "photo shows a fountain instead of cybersecurity command center"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Albany_City_Savings_Bank_Building_clock_tower.jpg/1920px-Albany_City_Savings_Bank_Building_clock_tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|d091f834": {
+    "s": 5,
+    "w": "bank tower",
+    "p": "Generic building, not the specific bank from the story"
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/3/33/City_National_Bank_Building_--_Houston%2C_Texas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|d091f834": {
+    "s": 6,
+    "w": "IBC Bank building",
+    "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Bank_of_America_Building_Baltimore_MD1.jpg/1920px-Bank_of_America_Building_Baltimore_MD1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|d091f834": {
+    "s": 6,
+    "w": "bank building tower",
+    "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/United_States_Treasury_building_2023.jpg/1920px-United_States_Treasury_building_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|d091f834": {
+    "s": 0,
+    "w": "Treasury Building in Washington",
+    "p": "shows Washington Treasury instead of Indiana bank"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Mile_Rocks_Light_with_Container_ship_Sealand_Balboa_outside_the_Golden_Gate.jpg/1920px-Mile_Rocks_Light_with_Container_ship_Sealand_Balboa_outside_the_Golden_Gate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|d091f834": {
+    "s": 0,
+    "w": "container ship in water",
+    "p": "Photo shows a container ship instead of an Indiana bank or bank failure related "
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Vista_desde_la_torre_de_observaci%C3%B3n%2C_Parque_Estatal_Brown_County%2C_Indiana%2C_Estados_Unidos%2C_2012-10-14%2C_DD_07.jpg/1920px-Vista_desde_la_torre_de_observaci%C3%B3n%2C_Parque_Estatal_Brown_County%2C_Indiana%2C_Estados_Unidos%2C_2012-10-14%2C_DD_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|d091f834": {
+    "s": 0,
+    "w": "autumn leaves seen through windows",
+    "p": "shows autumn trees instead of a bank building"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Downtown_Knightstown%2C_Indiana.jpg/1920px-Downtown_Knightstown%2C_Indiana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|d091f834": {
+    "s": 5,
+    "w": "Indiana downtown street",
+    "p": "Generic street scene, bank not identified"
    }
   }
  },
@@ -20650,10 +20732,10 @@
   "2026-11-25": 29,
   "2026-11-26": 28,
   "2026-11-27": 24,
-  "2026-11-28": 10
+  "2026-11-28": 11
  },
- "last_auto_at": "2026-11-28T18:46:13.721068+00:00",
- "last_post_at": "2026-11-28T18:46:18.847209+00:00",
+ "last_auto_at": "2026-11-28T19:31:23.583259+00:00",
+ "last_post_at": "2026-11-28T19:31:27.755298+00:00",
  "reels_count": {
   "2026-11-22": 1,
   "2026-11-23": 1,
