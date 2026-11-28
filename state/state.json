@@ -9704,8 +9704,6 @@
   }
  },
  "seen_links": [
-  "https://www.france24.com/en/video/20261113-one-of-the-biggest-outages-ever-disruption-to-microsoft-services-enters-second-day",
-  "https://www.independent.co.uk/news/world/americas/us-politics/trump-scott-colom-interview-praise-b3084510.html",
   "https://www.nytimes.com/2026/11/13/us/politics/scott-colom-mississippi-democrat-defied-odds.html",
   "https://www.washingtonexaminer.com/premium/4503592/poll-democrats-wish-america-was-weak/",
   "https://www.politico.com/news/2026/11/13/poll-democrats-united-for-now-2028-01163438",
@@ -11703,7 +11701,9 @@
   "https://www.theguardian.com/uk-news/2026/nov/28/drones-us-army-base-raf-lakenheath-suffolk-november",
   "https://www.independent.co.uk/news/world/europe/albania-protest-student-government-violent-b3093212.html",
   "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government?traffic_source=rss",
-  "https://www.independent.co.uk/news/world/europe/edi-rama-clashes-albania-tirana-protesters-b3093207.html"
+  "https://www.independent.co.uk/news/world/europe/edi-rama-clashes-albania-tirana-protesters-b3093207.html",
+  "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+  "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss"
  ],
  "recent_topics": [
   [
@@ -14431,17 +14431,13 @@
    "15e493545b"
   ]
  ],
- "last_draft_at": "2026-11-28T17:16:16.971135+00:00",
+ "last_draft_at": "2026-11-28T17:30:42.757960+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-11-28T17:15:37.600113+00:00",
  "run_log": [
-  "11-28 15:01:36 run start",
-  "11-28 15:01:48 listening 11 min",
-  "11-28 15:13:06 listening done",
-  "11-28 15:13:06 run end after 689 s",
   "11-28 15:15:37 run start",
   "11-28 15:17:33 listening 10 min",
   "11-28 15:27:13 listening done",
@@ -14477,7 +14473,11 @@
   "11-28 17:15:37 run start",
   "11-28 17:16:26 listening 11 min",
   "11-28 17:27:21 listening done",
-  "11-28 17:27:21 run end after 703 s"
+  "11-28 17:27:21 run end after 703 s",
+  "11-28 17:30:42 run start",
+  "11-28 17:31:06 listening 11 min",
+  "11-28 17:42:24 listening done",
+  "11-28 17:42:24 run end after 702 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
