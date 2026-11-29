@@ -1,100 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "5e34a7a9f8": {
-   "id": "5e34a7a9f8",
-   "headline": "Yemeni government loses territory as Houthi militia advances",
-   "summary": "The Iran-backed Houthi militia is advancing against the Saudi-backed Yemeni government, securing strategic territory in an ongoing conflict. Residents and nongovernmental organizations near Aden are preparing to evacuate as the fighters approach the temporary capital.",
-   "label": "CONFLICT",
-   "hook": "",
-   "key_points": [
-    "Hussein fled his home six years ago after Houthi control",
-    "Aden serves as the temporary capital for the Yemeni government",
-    "Saudi Arabia and its allies fight the Houthi militia"
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#Yemen",
-    "#Houthis",
-    "#WorldNews"
-   ],
-   "sources": [
-    "New York Times",
-    "The Guardian"
-   ],
-   "link": "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
-   "links": [
-    [
-     "New York Times",
-     "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html"
-    ],
-    [
-     "The Guardian",
-     "https://www.theguardian.com/world/2026/nov/25/yemen-houthis-advance-aden"
-    ]
-   ],
-   "bg": {
-    "type": "photo",
-    "photos": [
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Yemeni_soldiers_from_the_1st_Armoured_Division.JPG/1920px-Yemeni_soldiers_from_the_1st_Armoured_Division.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Ibrahem Qasim / Wikimedia Commons (CC BY-SA 3.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "score": 9,
-      "shows": "Yemeni soldiers with flags"
-     }
-    ],
-    "file_photo": true
-   },
-   "img_post": {
-    "headline": "Yemeni government loses territory as Houthi militia advances",
-    "people": [],
-    "image_query": "Aden port city",
-    "image_queries": [
-     "port city Aden",
-     "Yemeni coastline",
-     "Middle East conflict",
-     "harbor waterfront"
-    ],
-    "image_style": "incident",
-    "location": "Aden, Yemen",
-    "nearby_city": "Sana'a, Yemen",
-    "event_query": "Yemeni government Houthi conflict",
-    "topic_photo": "coastal city",
-    "label": "CONFLICT",
-    "action_subject": "military conflict",
-    "news_time": "2026-11-25T05:00:06+00:00"
-   },
-   "created_at": "2026-11-25T10:16:35.050330+00:00",
-   "news_time": "2026-11-25T05:00:06+00:00",
-   "news_latest": "2026-11-25T10:04:06+00:00",
-   "importance": 8,
-   "caption": "Yemeni government loses territory as Houthi militia advances\n\nThe Iran-backed Houthi militia is advancing against the Saudi-backed Yemeni government, securing strategic territory in an ongoing conflict. Residents and nongovernmental organizations near Aden are preparing to evacuate as the fighters approach the temporary capital.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Yemen #Houthis #WorldNews #7SeasNews",
-   "photo_line": "📷 9/10 Yemeni soldiers with flags · FILE PHOTO",
-   "status": "posted",
-   "tg_message_id": 980,
-   "tg_file_id": "AgACAgUAAxkDAAID1GsGtYUZKrlRDka6aDHG7YIfv-l9AAIJEmsbr_wxVAPJi8Ipll7jAQADAgADdwADPQQ",
-   "queued_at": "2026-11-25T10:16:37.699886+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-11-25T10:16:37.699907+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122111553423548584",
-   "posted_at": "2026-11-25T10:16:38.091234+00:00",
-   "log_text": "✅ <b>Published</b> · Nov 25 · 5:16 AM New York · 3:46 PM Sri Lanka\n\n<b>Yemeni government loses territory as Houthi militia advances</b>\n<i>New York Times, The Guardian</i>\n🟢 <b>Latest:</b> 3:34 PM Sri Lanka (12 min ago) · first reported 10:30 AM\n📷 9/10 Yemeni soldiers with flags · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122111553423548584\">Open on Facebook</a>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 687,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122111553423548584_1573539395832435",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-11-28T10:15:34.909817+00:00"
-  },
   "ec1374253b": {
    "id": "ec1374253b",
    "headline": "Eisenkot issues warnings over potential new strikes on Iran",
@@ -13625,17 +13531,13 @@
    "261af1af09"
   ]
  ],
- "last_draft_at": "2026-11-29T10:00:47.712745+00:00",
+ "last_draft_at": "2026-11-29T10:15:41.686429+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-11-29T09:30:43.816498+00:00",
  "run_log": [
-  "11-29 07:45:37 run start",
-  "11-29 07:45:47 listening 11 min",
-  "11-29 07:57:05 listening done",
-  "11-29 07:57:05 run end after 687 s",
   "11-29 08:00:43 run start",
   "11-29 08:01:03 listening 11 min",
   "11-29 08:12:22 listening done",
@@ -13671,7 +13573,11 @@
   "11-29 10:00:47 run start",
   "11-29 10:00:57 listening 11 min",
   "11-29 10:12:17 listening done",
-  "11-29 10:12:17 run end after 690 s"
+  "11-29 10:12:17 run end after 690 s",
+  "11-29 10:15:41 run start",
+  "11-29 10:16:13 listening 11 min",
+  "11-29 10:27:08 listening done",
+  "11-29 10:27:08 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
