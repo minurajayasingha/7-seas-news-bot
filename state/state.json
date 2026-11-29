@@ -8926,8 +8926,6 @@
   }
  },
  "seen_links": [
-  "https://www.washingtonexaminer.com/news/house/4802890/hakeem-jeffries-panel-disrupted-progressive-protesters/",
-  "https://www.nbcnews.com/video/protesters-interrupt-rep-jeffries-at-democrats-what-s-next-conference-273458245517",
   "https://www.nytimes.com/2026/11/13/world/middleeast/eisenkot-accuses-netanyahu-of-inciting-hatred-against-arabs.html",
   "https://www.aljazeera.com/news/2026/11/13/eisenkot-slams-netanyahus-racist-campaign-against-palestinian-israelis?traffic_source=rss",
   "https://www.cbsnews.com/news/supreme-court-trump-asylum-u-s-mexico-border/",
@@ -10925,7 +10923,9 @@
   "https://www.independent.co.uk/news/world/americas/crime/somali-uber-driver-minneapolis-mohamed-yusuf-b3093404.html",
   "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss",
   "https://www.washingtonexaminer.com/news/supreme-court/4812195/supreme-court-thanksgiving-return-busy-schedule/",
-  "https://www.newsweek.com/supreme-court-to-decide-whether-ar-15-bans-violate-second-amendment-12763179"
+  "https://www.newsweek.com/supreme-court-to-decide-whether-ar-15-bans-violate-second-amendment-12763179",
+  "https://www.theguardian.com/us-news/2026/nov/29/american-ascent-maga-heritage-foundation",
+  "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html"
  ],
  "recent_topics": [
   [
@@ -13166,19 +13166,36 @@
     "whether"
    ],
    "552dde0731"
+  ],
+  [
+   "2026-11-29T12:20:01.833004+00:00",
+   [
+    "civil",
+    "cold",
+    "fac",
+    "figur",
+    "futur",
+    "group",
+    "lead",
+    "maga",
+    "midterm",
+    "movement",
+    "recruit",
+    "rightw",
+    "seek",
+    "war",
+    "wipeout"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-11-29T12:07:19.563732+00:00",
+ "last_draft_at": "2026-11-29T12:19:41.307085+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-11-29T11:30:41.199239+00:00",
  "run_log": [
-  "11-29 10:00:47 run start",
-  "11-29 10:00:57 listening 11 min",
-  "11-29 10:12:17 listening done",
-  "11-29 10:12:17 run end after 690 s",
   "11-29 10:15:41 run start",
   "11-29 10:16:13 listening 11 min",
   "11-29 10:27:08 listening done",
@@ -13214,7 +13231,11 @@
   "11-29 12:07:19 run start",
   "11-29 12:07:39 listening 11 min",
   "11-29 12:18:59 listening done",
-  "11-29 12:18:59 run end after 700 s"
+  "11-29 12:18:59 run end after 700 s",
+  "11-29 12:19:41 run start",
+  "11-29 12:20:01 listening 11 min",
+  "11-29 12:31:20 listening done",
+  "11-29 12:31:20 run end after 699 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
