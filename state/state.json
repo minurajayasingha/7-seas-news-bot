@@ -9023,8 +9023,6 @@
   }
  },
  "seen_links": [
-  "https://www.nbcnews.com/politics/supreme-court/supreme-court-takes-trumps-asylum-ban-case-rcna608564",
-  "https://www.washingtonexaminer.com/news/white-house/4801962/mike-pence-midterm-election-results-iran-war-tariffs-corruption/",
   "https://abcnews.com/Politics/wireStory/republicans-dazed-midterm-election-defeats-grapple-wrong-138104752",
   "https://www.npr.org/2026/11/13/g-s1-153578/whats-trumps-strategy-now-with-iran-to-keep-things-as-they-are",
   "https://www.nytimes.com/2026/11/13/us/politics/trump-iran-strategy.html",
@@ -11022,7 +11020,9 @@
   "https://www.france24.com/en/europe/20261129-neutral-swiss-vote-to-decide-whether-to-ease-restrictions-on-arms-exports",
   "https://abcnews.com/International/wireStory/voters-switzerland-easing-weapons-export-rules-test-countrys-138510913",
   "https://www.newsweek.com/nvidia-jensen-huang-senate-testimony-ai-investigation-12776264",
-  "https://www.washingtonpost.com/politics/2026/11/29/jensen-huang-has-hired-many-lobbyists-help-prep-congressional-testimony/"
+  "https://www.washingtonpost.com/politics/2026/11/29/jensen-huang-has-hired-many-lobbyists-help-prep-congressional-testimony/",
+  "https://thehill.com/homenews/state-watch/6246549-polis-signs-kids-trump-accounts/",
+  "https://www.foxnews.com/politics/dem-gov-urges-families-open-trump-accounts-very-good-idea"
  ],
  "recent_topics": [
   [
@@ -13216,19 +13216,35 @@
     "win"
    ],
    "skipped"
+  ],
+  [
+   "2026-11-29T15:45:56.911667+00:00",
+   [
+    "account",
+    "children",
+    "dem",
+    "democratic",
+    "family",
+    "good",
+    "gov",
+    "governor",
+    "idea",
+    "open",
+    "set",
+    "trump",
+    "urg",
+    "very"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-11-29T15:31:30.944275+00:00",
+ "last_draft_at": "2026-11-29T15:45:36.919324+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-11-29T15:30:49.399688+00:00",
  "run_log": [
-  "11-29 13:15:43 run start",
-  "11-29 13:16:16 listening 11 min",
-  "11-29 13:27:10 listening done",
-  "11-29 13:27:10 run end after 686 s",
   "11-29 13:30:51 run start",
   "11-29 13:31:37 listening 11 min",
   "11-29 13:42:31 listening done",
@@ -13264,7 +13280,11 @@
   "11-29 15:30:48 run start",
   "11-29 15:31:49 listening 10 min",
   "11-29 15:42:18 listening done",
-  "11-29 15:42:18 run end after 689 s"
+  "11-29 15:42:18 run end after 689 s",
+  "11-29 15:45:36 run start",
+  "11-29 15:45:56 listening 11 min",
+  "11-29 15:57:15 listening done",
+  "11-29 15:57:15 run end after 698 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
