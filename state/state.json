@@ -13284,17 +13284,13 @@
    "4408b6a6fa"
   ]
  ],
- "last_draft_at": "2026-11-29T12:45:35.087831+00:00",
+ "last_draft_at": "2026-11-29T13:00:51.608971+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-11-29T12:31:46.782008+00:00",
  "run_log": [
-  "11-29 10:45:44 run start",
-  "11-29 10:45:54 listening 11 min",
-  "11-29 10:57:14 listening done",
-  "11-29 10:57:14 run end after 689 s",
   "11-29 11:01:14 run start",
   "11-29 11:01:54 listening 11 min",
   "11-29 11:12:49 listening done",
@@ -13330,7 +13326,11 @@
   "11-29 12:45:34 run start",
   "11-29 12:45:54 listening 11 min",
   "11-29 12:57:12 listening done",
-  "11-29 12:57:12 run end after 698 s"
+  "11-29 12:57:12 run end after 698 s",
+  "11-29 13:00:50 run start",
+  "11-29 13:01:11 listening 11 min",
+  "11-29 13:12:30 listening done",
+  "11-29 13:12:30 run end after 700 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -20735,7 +20735,11 @@
     "Hundreds of migrants reach Greek islands of Crete and Gavdos",
     "Russian drone strikes kill one in Kyiv and hit Kharkiv",
     "Zelenskyy rejects Trump deal making Ukraine pay for war"
-   ]
+   ],
+   "done": {
+    "tt1": true,
+    "log1": true
+   }
   }
  },
  "run_once_done": [
