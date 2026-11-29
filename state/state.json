@@ -9392,8 +9392,6 @@
   }
  },
  "seen_links": [
-  "https://thehill.com/the-120/6218667-mary-peltola-alaska-senate-lead/",
-  "https://abcnews.com/International/wireStory/uk-police-launch-sex-offense-investigation-childrens-author-138113000",
   "https://www.upi.com/Top_News/World-News/2026/11/13/david-walliams-investigated/9051794589477/",
   "https://www.theguardian.com/uk-news/2026/nov/13/david-walliams-allegations-met-police-investigation",
   "https://www.france24.com/en/tv-shows/the-51/20261113-uk-rocked-by-comedians-sex-scandals",
@@ -11391,30 +11389,11 @@
   "https://www.independent.co.uk/news/world/middle-east/iran-war-starlink-attacks-us-forces-elon-musk-b3093360.html",
   "https://www.newsweek.com/iran-used-elon-musks-starlink-to-attack-us-forces-report-12776137",
   "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
-  "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss"
+  "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
+  "https://www.nbcnews.com/politics/donald-trump/trump-says-flooding-east-potomac-golf-course-push-courts-allow-renovat-rcna611736",
+  "https://thehill.com/homenews/administration/6246374-trump-pressures-judge-dc-golf/"
  ],
  "recent_topics": [
-  [
-   "2026-11-26T06:08:03.780496+00:00",
-   [
-    "build",
-    "deployment",
-    "ignor",
-    "jong",
-    "kim",
-    "korea",
-    "north",
-    "nuclear",
-    "nuk",
-    "overtur",
-    "tactical",
-    "trump",
-    "vow",
-    "weapon",
-    "widen"
-   ],
-   "c0ade1d381"
-  ],
   [
    "2026-11-26T06:42:48.815787+00:00",
    [
@@ -13717,19 +13696,38 @@
     "vot"
    ],
    "skipped"
+  ],
+  [
+   "2026-11-29T06:01:13.536026+00:00",
+   [
+    "act",
+    "allow",
+    "authoriz",
+    "continu",
+    "cours",
+    "court",
+    "east",
+    "federal",
+    "flood",
+    "god",
+    "golf",
+    "judg",
+    "potomac",
+    "pressur",
+    "push",
+    "renovation",
+    "trump"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-11-29T05:45:34.047262+00:00",
+ "last_draft_at": "2026-11-29T06:00:53.757453+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-11-29T05:30:44.181141+00:00",
  "run_log": [
-  "11-29 03:33:50 run start",
-  "11-29 03:34:42 listening 11 min",
-  "11-29 03:45:37 listening done",
-  "11-29 03:45:37 run end after 706 s",
   "11-29 03:45:59 run start",
   "11-29 03:46:41 listening 11 min",
   "11-29 03:57:34 listening done",
@@ -13765,7 +13763,11 @@
   "11-29 05:45:33 run start",
   "11-29 05:45:43 listening 11 min",
   "11-29 05:57:02 listening done",
-  "11-29 05:57:02 run end after 688 s"
+  "11-29 05:57:02 run end after 688 s",
+  "11-29 06:00:53 run start",
+  "11-29 06:01:13 listening 11 min",
+  "11-29 06:12:33 listening done",
+  "11-29 06:12:33 run end after 699 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
