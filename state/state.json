@@ -8927,12 +8927,6 @@
   }
  },
  "seen_links": [
-  "https://www.nytimes.com/2026/11/13/us/politics/trump-iran-strategy.html",
-  "https://www.washingtonpost.com/politics/2026/11/13/lauren-boebert-loses-colorado-4th-district-election-eileen-laubacher/",
-  "https://thehill.com/homenews/campaign/6175418-laubacher-defeats-boebert-colorado-house-race-2026/",
-  "https://www.independent.co.uk/news/world/americas/us-politics/dana-white-trump-press-secretary-b3084793.html",
-  "https://www.washingtonpost.com/politics/2026/11/13/trumps-cabinet-secretaries-get-some-bad-press/",
-  "https://www.washingtonexaminer.com/news/campaigns/congressional/4803266/boebert-lose-reelection-despite-move-district/",
   "https://www.theguardian.com/us-news/2026/nov/13/trump-maga-lauren-boebert-colorado",
   "https://www.nbcnews.com/politics/2026-election/rep-lauren-boebert-conservative-firebrand-colorado-loses-race-re-elect-rcna607652",
   "https://www.newsweek.com/mississippi-river-collision-cruise-ship-tanker-new-orleans-12713679",
@@ -10926,7 +10920,13 @@
   "https://thehill.com/homenews/state-watch/6246549-polis-signs-kids-trump-accounts/",
   "https://www.foxnews.com/politics/dem-gov-urges-families-open-trump-accounts-very-good-idea",
   "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
-  "https://www.euronews.com/2026/11/29/netanyahu-eisenkot-meeting-ends-without-deal-on-formation-of-new-government"
+  "https://www.euronews.com/2026/11/29/netanyahu-eisenkot-meeting-ends-without-deal-on-formation-of-new-government",
+  "https://www.cbsnews.com/news/denis-mcdonough-feeding-america-face-the-nation-transcript-11-29-2026/",
+  "https://www.cbsnews.com/news/brian-fitzpatrick-pennsylvania-republican-face-the-nation-transcript-11-29-2026/",
+  "https://www.cbsnews.com/news/kevin-hassett-national-economic-council-face-the-nation-transcript-11-29-2026/",
+  "https://www.cbsnews.com/news/mandy-cohen-former-cdc-director-face-the-nation-transcript-11-29-2026/",
+  "https://www.cbsnews.com/news/chris-van-hollen-maryland-democrat-face-the-nation-transcript-11-29-2026/",
+  "https://www.washingtonexaminer.com/news/white-house/4817088/kevin-hassett-defends-mixed-messaging-nvidia-scandal/"
  ],
  "recent_topics": [
   [
@@ -12974,19 +12974,54 @@
     "without"
    ],
    "8d756b5068"
+  ],
+  [
+   "2026-11-29T18:01:05.492116+00:00",
+   [
+    "29",
+    "administration",
+    "america",
+    "brennan",
+    "brian",
+    "cdc",
+    "ceo",
+    "chri",
+    "cohen",
+    "defend",
+    "deni",
+    "director",
+    "fac",
+    "feed",
+    "fitzpatrick",
+    "former",
+    "hassett",
+    "hollen",
+    "kevin",
+    "mandy",
+    "margaret",
+    "mcdonough",
+    "messag",
+    "mix",
+    "nation",
+    "nov",
+    "nvidia",
+    "rep",
+    "scandal",
+    "sen",
+    "transcript",
+    "trump",
+    "van"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-11-29T17:45:43.353882+00:00",
+ "last_draft_at": "2026-11-29T18:00:50.338642+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-11-29T17:30:42.027478+00:00",
  "run_log": [
-  "11-29 15:30:48 run start",
-  "11-29 15:31:49 listening 10 min",
-  "11-29 15:42:18 listening done",
-  "11-29 15:42:18 run end after 689 s",
   "11-29 15:45:36 run start",
   "11-29 15:45:56 listening 11 min",
   "11-29 15:57:15 listening done",
@@ -13022,7 +13057,11 @@
   "11-29 17:45:42 run start",
   "11-29 17:46:02 listening 11 min",
   "11-29 17:57:21 listening done",
-  "11-29 17:57:21 run end after 698 s"
+  "11-29 17:57:21 run end after 698 s",
+  "11-29 18:00:49 run start",
+  "11-29 18:01:05 listening 11 min",
+  "11-29 18:12:26 listening done",
+  "11-29 18:12:26 run end after 696 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
