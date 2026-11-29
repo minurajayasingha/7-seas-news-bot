@@ -11594,27 +11594,6 @@
  ],
  "recent_topics": [
   [
-   "2026-11-26T06:42:48.815787+00:00",
-   [
-    "airport",
-    "briefly",
-    "caus",
-    "delay",
-    "fedex",
-    "flight",
-    "ground",
-    "issu",
-    "miami",
-    "overshoot",
-    "plan",
-    "runway",
-    "skid",
-    "stop",
-    "suspend"
-   ],
-   "664d271787"
-  ],
-  [
    "2026-11-26T07:04:56.597842+00:00",
    [
     "agre",
@@ -13962,17 +13941,13 @@
    "261af1af09"
   ]
  ],
- "last_draft_at": "2026-11-29T06:31:10.087062+00:00",
+ "last_draft_at": "2026-11-29T06:45:44.676381+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-11-29T06:30:39.243485+00:00",
  "run_log": [
-  "11-29 04:15:35 run start",
-  "11-29 04:15:44 listening 11 min",
-  "11-29 04:27:03 listening done",
-  "11-29 04:27:03 run end after 688 s",
   "11-29 04:31:07 run start",
   "11-29 04:31:30 listening 11 min",
   "11-29 04:42:48 listening done",
@@ -14008,7 +13983,11 @@
   "11-29 06:30:38 run start",
   "11-29 06:33:27 listening 9 min",
   "11-29 06:42:17 listening done",
-  "11-29 06:42:17 run end after 698 s"
+  "11-29 06:42:17 run end after 698 s",
+  "11-29 06:45:44 run start",
+  "11-29 06:45:53 listening 11 min",
+  "11-29 06:57:11 listening done",
+  "11-29 06:57:11 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
