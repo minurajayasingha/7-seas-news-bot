@@ -11020,24 +11020,6 @@
  ],
  "recent_topics": [
   [
-   "2026-11-26T12:46:46.138037+00:00",
-   [
-    "center",
-    "constitution",
-    "court",
-    "ebola",
-    "govt",
-    "kenya",
-    "kenyan",
-    "quarantin",
-    "rul",
-    "sit",
-    "us-back",
-    "violat"
-   ],
-   "ab6e2293f4"
-  ],
-  [
    "2026-11-26T14:02:00.915735+00:00",
    [
     "conflict",
@@ -13302,17 +13284,13 @@
    "4408b6a6fa"
   ]
  ],
- "last_draft_at": "2026-11-29T12:32:12.993953+00:00",
+ "last_draft_at": "2026-11-29T12:45:35.087831+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-11-29T12:31:46.782008+00:00",
  "run_log": [
-  "11-29 10:30:39 run start",
-  "11-29 10:31:41 listening 10 min",
-  "11-29 10:42:10 listening done",
-  "11-29 10:42:10 run end after 690 s",
   "11-29 10:45:44 run start",
   "11-29 10:45:54 listening 11 min",
   "11-29 10:57:14 listening done",
@@ -13348,7 +13326,11 @@
   "11-29 12:31:46 run start",
   "11-29 12:33:24 listening 10 min",
   "11-29 12:43:27 listening done",
-  "11-29 12:43:27 run end after 701 s"
+  "11-29 12:43:27 run end after 701 s",
+  "11-29 12:45:34 run start",
+  "11-29 12:45:54 listening 11 min",
+  "11-29 12:57:12 listening done",
+  "11-29 12:57:12 run end after 698 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
