@@ -8830,8 +8830,6 @@
   }
  },
  "seen_links": [
-  "https://www.newsweek.com/mississippi-river-collision-cruise-ship-tanker-new-orleans-12713679",
-  "https://www.independent.co.uk/news/world/americas/new-orleans-river-boat-crash-129-passengers-b3084807.html",
   "https://thehill.com/policy/transportation/6219491-tanker-collides-with-riverboat-on-mississippi-river-at-port-of-new-orleans/",
   "https://www.nbcnews.com/now/video/microsoft-says-major-outage-was-due-to-a-network-capacity-upgrade-273461829847",
   "https://www.aljazeera.com/video/newsfeed/2026/11/13/no-emails-no-problem-workers-joke-about-microsoft-outage?traffic_source=rss",
@@ -10829,7 +10827,9 @@
   "https://www.cbsnews.com/news/chris-van-hollen-maryland-democrat-face-the-nation-transcript-11-29-2026/",
   "https://www.washingtonexaminer.com/news/white-house/4817088/kevin-hassett-defends-mixed-messaging-nvidia-scandal/",
   "https://www.independent.co.uk/news/world/americas/us-politics/desantis-texas-midterms-gop-governors-urge-relocation-b3093508.html",
-  "https://www.newsweek.com/desantis-tells-republicans-to-stay-put-in-texas-after-calls-to-leave-12776692"
+  "https://www.newsweek.com/desantis-tells-republicans-to-stay-put-in-texas-after-calls-to-leave-12776692",
+  "https://www.washingtonpost.com/politics/2026/11/29/us-should-tighten-access-ai-chips-if-theyre-bad-hands-trump-adviser-says/",
+  "https://thehill.com/homenews/administration/6246692-hassett-us-win-ai-race/"
  ],
  "recent_topics": [
   [
@@ -12901,19 +12901,43 @@
     "tough"
    ],
    "skipped"
+  ],
+  [
+   "2026-11-29T19:00:55.195039+00:00",
+   [
+    "access",
+    "administration",
+    "adviser",
+    "bad",
+    "can",
+    "chip",
+    "defend",
+    "despit",
+    "gett",
+    "hand",
+    "hassett",
+    "kevin",
+    "messag",
+    "mix",
+    "nvidia",
+    "rac",
+    "scandal",
+    "still",
+    "theyr",
+    "tighten",
+    "trump",
+    "win"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-11-29T18:45:34.577960+00:00",
+ "last_draft_at": "2026-11-29T19:00:44.613712+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-11-29T18:31:02.366362+00:00",
  "run_log": [
-  "11-29 16:30:46 run start",
-  "11-29 16:31:26 listening 11 min",
-  "11-29 16:42:21 listening done",
-  "11-29 16:42:21 run end after 695 s",
   "11-29 16:45:35 run start",
   "11-29 16:45:54 listening 11 min",
   "11-29 16:57:14 listening done",
@@ -12949,7 +12973,11 @@
   "11-29 18:45:34 run start",
   "11-29 18:46:07 listening 11 min",
   "11-29 18:57:01 listening done",
-  "11-29 18:57:01 run end after 687 s"
+  "11-29 18:57:01 run end after 687 s",
+  "11-29 19:00:44 run start",
+  "11-29 19:00:55 listening 11 min",
+  "11-29 19:12:16 listening done",
+  "11-29 19:12:16 run end after 692 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
