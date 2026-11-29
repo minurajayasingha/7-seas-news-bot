@@ -8830,8 +8830,6 @@
   }
  },
  "seen_links": [
-  "https://www.theguardian.com/us-news/2026/nov/13/trump-maga-lauren-boebert-colorado",
-  "https://www.nbcnews.com/politics/2026-election/rep-lauren-boebert-conservative-firebrand-colorado-loses-race-re-elect-rcna607652",
   "https://www.newsweek.com/mississippi-river-collision-cruise-ship-tanker-new-orleans-12713679",
   "https://www.independent.co.uk/news/world/americas/new-orleans-river-boat-crash-129-passengers-b3084807.html",
   "https://thehill.com/policy/transportation/6219491-tanker-collides-with-riverboat-on-mississippi-river-at-port-of-new-orleans/",
@@ -10829,30 +10827,11 @@
   "https://www.cbsnews.com/news/kevin-hassett-national-economic-council-face-the-nation-transcript-11-29-2026/",
   "https://www.cbsnews.com/news/mandy-cohen-former-cdc-director-face-the-nation-transcript-11-29-2026/",
   "https://www.cbsnews.com/news/chris-van-hollen-maryland-democrat-face-the-nation-transcript-11-29-2026/",
-  "https://www.washingtonexaminer.com/news/white-house/4817088/kevin-hassett-defends-mixed-messaging-nvidia-scandal/"
+  "https://www.washingtonexaminer.com/news/white-house/4817088/kevin-hassett-defends-mixed-messaging-nvidia-scandal/",
+  "https://www.independent.co.uk/news/world/americas/us-politics/desantis-texas-midterms-gop-governors-urge-relocation-b3093508.html",
+  "https://www.newsweek.com/desantis-tells-republicans-to-stay-put-in-texas-after-calls-to-leave-12776692"
  ],
  "recent_topics": [
-  [
-   "2026-11-26T18:48:00.225749+00:00",
-   [
-    "10",
-    "14",
-    "attempt",
-    "found",
-    "guilty",
-    "includ",
-    "london",
-    "london-bound",
-    "man",
-    "murder",
-    "passenger",
-    "peopl",
-    "schizophrenic",
-    "stabb",
-    "train"
-   ],
-   "d7835cf83d"
-  ],
   [
    "2026-11-26T19:17:15.777082+00:00",
    [
@@ -12899,19 +12878,38 @@
     "van"
    ],
    "skipped"
+  ],
+  [
+   "2026-11-29T18:46:07.507086+00:00",
+   [
+    "call",
+    "court",
+    "desanti",
+    "fle",
+    "governor",
+    "leav",
+    "look",
+    "midterm",
+    "other",
+    "put",
+    "republican",
+    "resident",
+    "stay",
+    "tell",
+    "texa",
+    "texan",
+    "tough"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-11-29T18:31:19.534704+00:00",
+ "last_draft_at": "2026-11-29T18:45:34.577960+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-11-29T18:31:02.366362+00:00",
  "run_log": [
-  "11-29 16:15:44 run start",
-  "11-29 16:16:17 listening 11 min",
-  "11-29 16:27:12 listening done",
-  "11-29 16:27:12 run end after 687 s",
   "11-29 16:30:46 run start",
   "11-29 16:31:26 listening 11 min",
   "11-29 16:42:21 listening done",
@@ -12947,7 +12945,11 @@
   "11-29 18:31:02 run start",
   "11-29 18:31:20 listening 11 min",
   "11-29 18:42:38 listening done",
-  "11-29 18:42:38 run end after 696 s"
+  "11-29 18:42:38 run end after 696 s",
+  "11-29 18:45:34 run start",
+  "11-29 18:46:07 listening 11 min",
+  "11-29 18:57:01 listening done",
+  "11-29 18:57:01 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
