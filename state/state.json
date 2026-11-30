@@ -7761,8 +7761,6 @@
   }
  },
  "seen_links": [
-  "https://www.upi.com/Top_News/US/2026/11/13/spacex-starship-booster-launch/5041794613462/",
-  "https://www.bbc.co.uk/news/articles/ckregdgnl0xpo?at_medium=RSS&at_campaign=rss",
   "https://www.nbcnews.com/politics/trump-administration/rubio-urges-conservatives-uplift-ideology-brushes-republicans-midterm-rcna609284",
   "https://www.washingtonexaminer.com/news/white-house/4803550/rubio-buoys-conservative-spirits-federalist-society-speech/",
   "https://www.washingtonexaminer.com/policy/healthcare/4803790/us-loses-measles-elimination-status/",
@@ -9760,7 +9758,9 @@
   "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
   "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html",
   "https://thehill.com/the-120/6247800-incoming-democratic-veterans-urge-end-to-iran-war/",
-  "https://www.independent.co.uk/news/world/americas/us-politics/house-democrats-impeach-hegseth-iran-war-midterms-b3093593.html"
+  "https://www.independent.co.uk/news/world/americas/us-politics/house-democrats-impeach-hegseth-iran-war-midterms-b3093593.html",
+  "https://www.nbcnews.com/sports/nfl/kyle-juszczyk-nick-emmanwori-comments-wife-49ers-seahawks-rcna611911",
+  "https://www.newsweek.com/49ers-kyle-juszczyk-fuming-over-what-seahawks-star-said-about-his-wife-12777528"
  ],
  "recent_topics": [
   [
@@ -11758,19 +11758,33 @@
     "war"
    ],
    "d7f455c713"
+  ],
+  [
+   "2026-11-30T04:01:09.686113+00:00",
+   [
+    "comment",
+    "cross",
+    "emmanwori",
+    "ers",
+    "fum",
+    "juszczyk",
+    "kyl",
+    "lin",
+    "nick",
+    "seahawk",
+    "star",
+    "wif"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-11-30T03:46:04.922342+00:00",
+ "last_draft_at": "2026-11-30T04:00:49.041605+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-11-30T03:30:43.581606+00:00",
  "run_log": [
-  "11-30 01:43:29 run start",
-  "11-30 01:43:31 listening 11 min",
-  "11-30 01:55:17 listening done",
-  "11-30 01:55:17 run end after 707 s",
   "11-30 01:55:39 run start",
   "11-30 01:55:49 listening 11 min",
   "11-30 02:07:08 listening done",
@@ -11806,7 +11820,11 @@
   "11-30 03:46:04 run start",
   "11-30 03:46:05 listening 11 min",
   "11-30 03:57:48 listening done",
-  "11-30 03:57:48 run end after 703 s"
+  "11-30 03:57:48 run end after 703 s",
+  "11-30 04:00:48 run start",
+  "11-30 04:01:09 listening 11 min",
+  "11-30 04:12:28 listening done",
+  "11-30 04:12:28 run end after 699 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
