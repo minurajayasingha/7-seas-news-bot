@@ -7768,11 +7768,97 @@
     "shares": 0
    },
    "stats_at": "2026-11-30T10:30:50.302502+00:00"
+  },
+  "1ef197385d": {
+   "id": "1ef197385d",
+   "headline": "Over one hundred aftershocks hit Southern California following earthquake",
+   "summary": "Southern California recorded more than 100 aftershocks following tremors on Saturday. Experts state the follow-up quakes could continue for a week or two while weakening over time.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "Tremors began on Saturday",
+    "Aftershocks are expected to last weeks",
+    "Activity is decreasing over time"
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Earthquake",
+    "#California",
+    "#Aftershocks"
+   ],
+   "sources": [
+    "BBC",
+    "The Independent"
+   ],
+   "link": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+   "links": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/americas/california-earthquake-aftershocks-manhattan-beach-b3093800.html"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Taylor-Dunn%2C_MERCY_AMBULANCE_San_Diego.jpg/1920px-Taylor-Dunn%2C_MERCY_AMBULANCE_San_Diego.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Issac I Navarro / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 7,
+      "shows": "emergency vehicle in California"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "Over one hundred aftershocks hit Southern California following earthquake",
+    "people": [],
+    "image_query": "Los Angeles skyline",
+    "image_queries": [
+     "Los Angeles City Hall",
+     "California highway",
+     "Southern California landscape",
+     " seismograph equipment"
+    ],
+    "image_style": "incident",
+    "location": "California, US",
+    "nearby_city": "Los Angeles, California",
+    "event_query": "Southern California earthquake",
+    "topic_photo": "seismograph",
+    "label": "WORLD",
+    "action_subject": "seismograph recording",
+    "news_time": "2026-11-30T10:27:12+00:00"
+   },
+   "created_at": "2026-11-30T11:08:24.546795+00:00",
+   "news_time": "2026-11-30T10:27:12+00:00",
+   "news_latest": "2026-11-30T10:37:42+00:00",
+   "importance": 7,
+   "caption": "Over one hundred aftershocks hit Southern California following earthquake\n\nSouthern California recorded more than 100 aftershocks following tremors on Saturday. Experts state the follow-up quakes could continue for a week or two while weakening over time.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Earthquake #California #Aftershocks #7SeasNews",
+   "photo_line": "📷 7/10 emergency vehicle in California · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1121,
+   "tg_file_id": "AgACAgUAAxkDAAIEYWsNWSp_nKDCqvy3ve-TcX-NkH2fAAKHFWsbtvZxVGcyyQ8GVIjcAQADAgADdwADPQQ",
+   "queued_at": "2026-11-30T11:08:26.507043+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-11-30T11:08:26.507067+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122114098653548584",
+   "posted_at": "2026-11-30T11:08:26.788300+00:00",
+   "log_text": "✅ <b>Published</b> · Nov 30 · 6:08 AM New York · 4:38 PM Sri Lanka\n\n<b>Over one hundred aftershocks hit Southern California following earthquake</b>\n<i>BBC, The Independent</i>\n🟢 <b>Latest:</b> 4:07 PM Sri Lanka (30 min ago) · first reported 3:57 PM\n📷 7/10 emergency vehicle in California · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122114098653548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “Earthquake strikes Los Angeles area in Southern California”. Tap 🗑 Delete if it's the same news.</i>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 831,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122114098653548584_1129589949957666"
   }
  },
  "seen_links": [
-  "https://www.cbsnews.com/live-updates/us-iran-war-trump-nuclear-material-no-deal/",
-  "https://www.independent.co.uk/news/world/middle-east/iran-strait-of-hormuz-oil-tanker-fire-b3084956.html",
   "https://www.euronews.com/2026/11/14/qatar-and-turkey-sign-defence-agreement-for-unified-position-facing-external-attacks",
   "https://www.aljazeera.com/news/2026/11/14/qatar-and-turkiye-sign-a-mutual-defence-pact-what-do-we-know?traffic_source=rss",
   "https://www.nbcnews.com/politics/white-house/democrats-say-trump-family-businesses-top-upcoming-investigations-rcna605987",
@@ -9770,35 +9856,11 @@
   "https://www.france24.com/en/tv-shows/business/20261130-spain-s-conservatives-inherit-fast-growing-economy-vow-to-fix-housing-crisis",
   "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo?at_medium=RSS&at_campaign=rss",
   "https://www.france24.com/en/video/20261130-spain-s-alberto-nunez-feijoo-the-moderate-technocrat-willing-to-do-deals-with-far-right",
-  "https://www.independent.co.uk/news/world/europe/spain-election-alberto-nunez-feijoo-pp-vox-b3093644.html"
+  "https://www.independent.co.uk/news/world/europe/spain-election-alberto-nunez-feijoo-pp-vox-b3093644.html",
+  "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+  "https://www.independent.co.uk/news/world/americas/california-earthquake-aftershocks-manhattan-beach-b3093800.html"
  ],
  "recent_topics": [
-  [
-   "2026-11-27T11:16:38.237641+00:00",
-   [
-    "19",
-    "affordability",
-    "all",
-    "best",
-    "black",
-    "deal",
-    "friday",
-    "holiday",
-    "real",
-    "sal",
-    "sav",
-    "season",
-    "shop",
-    "shopp",
-    "spot",
-    "squeez",
-    "target",
-    "walmart",
-    "weekend",
-    "worth"
-   ],
-   "skipped"
-  ],
   [
    "2026-11-27T12:01:15.452132+00:00",
    [
@@ -11774,19 +11836,36 @@
     "technocrat"
    ],
    "skipped"
+  ],
+  [
+   "2026-11-30T11:08:26.506921+00:00",
+   [
+    "100",
+    "aftershock",
+    "angel",
+    "batter",
+    "california",
+    "earthquak",
+    "expert",
+    "far",
+    "isnt",
+    "los",
+    "record",
+    "shak",
+    "southern",
+    "violent",
+    "warn"
+   ],
+   "1ef197385d"
   ]
  ],
- "last_draft_at": "2026-11-30T10:55:51.099978+00:00",
+ "last_draft_at": "2026-11-30T11:07:46.756384+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-11-30T10:30:50.302502+00:00",
  "run_log": [
-  "11-30 08:45:31 run start",
-  "11-30 08:48:33 listening 8 min",
-  "11-30 08:56:56 listening done",
-  "11-30 08:56:56 run end after 685 s",
   "11-30 09:00:48 run start",
   "11-30 09:00:57 listening 11 min",
   "11-30 09:12:18 listening done",
@@ -11822,12 +11901,15 @@
   "11-30 10:55:50 run start",
   "11-30 10:56:01 listening 11 min",
   "11-30 11:07:19 listening done",
-  "11-30 11:07:19 run end after 688 s"
+  "11-30 11:07:19 run end after 688 s",
+  "11-30 11:07:46 run start",
+  "11-30 11:08:42 listening 11 min",
+  "11-30 11:19:35 listening done",
+  "11-30 11:19:35 run end after 708 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Centre_Block%2C_Ottawa%2C_Southeast_view_20170422_1.jpg/1920px-Centre_Block%2C_Ottawa%2C_Southeast_view_20170422_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Speed_%28_Cargo_ship%29_MMSI_205332390.jpg/1920px-Speed_%28_Cargo_ship%29_MMSI_205332390.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://live.staticflickr.com/3640/3547624867_2601ab85a7_b.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Vote-case-9982.jpg/1920px-Vote-case-9982.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -11866,7 +11948,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Prabowo_Subianto_2024_official_portrait.jpg/1280px-Prabowo_Subianto_2024_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Queensland_Police_officers_on_the_beat%2C_Brisbane%2C_2025.jpg/1920px-Queensland_Police_officers_on_the_beat%2C_Brisbane%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Doors_Open_Milwaukee_2023_37_%28Federal_Building--courtroom_of_Hon._Lynn_Adelman%29.jpg/1920px-Doors_Open_Milwaukee_2023_37_%28Federal_Building--courtroom_of_Hon._Lynn_Adelman%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Nidal_Hasan%2C_2007.jpg/1280px-Nidal_Hasan%2C_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Nidal_Hasan%2C_2007.jpg/1280px-Nidal_Hasan%2C_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Taylor-Dunn%2C_MERCY_AMBULANCE_San_Diego.jpg/1920px-Taylor-Dunn%2C_MERCY_AMBULANCE_San_Diego.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "howard lutnick": {
@@ -15292,7 +15375,6 @@
    }
   },
   "recent_ideas": [
-   "search and rescue team",
    "courtroom",
    "court building",
    "ballot box",
@@ -15303,14 +15385,10 @@
    "police officers at work",
    "madrid street scene",
    "police officers at work",
-   "courtroom"
+   "courtroom",
+   "emergency services of that city"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/TOP_OF_THE_DIWANG_BUILDING_SEE_SHENZHEN_SKYLINE_%2819%29.jpg/1920px-TOP_OF_THE_DIWANG_BUILDING_SEE_SHENZHEN_SKYLINE_%2819%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|ca58932e": {
-    "s": 7,
-    "w": "Shenzhen city construction",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg/1920px-Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|b78204c5": {
     "s": 9,
     "w": "judge gavel",
@@ -17805,6 +17883,11 @@
     "s": 10,
     "w": "empty courtroom",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Taylor-Dunn%2C_MERCY_AMBULANCE_San_Diego.jpg/1920px-Taylor-Dunn%2C_MERCY_AMBULANCE_San_Diego.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|3831b87a": {
+    "s": 7,
+    "w": "emergency vehicle in California",
+    "p": ""
    }
   }
  },
@@ -17816,10 +17899,10 @@
   "2026-11-27": 24,
   "2026-11-28": 16,
   "2026-11-29": 15,
-  "2026-11-30": 6
+  "2026-11-30": 7
  },
- "last_auto_at": "2026-11-30T09:46:04.555045+00:00",
- "last_post_at": "2026-11-30T09:46:09.974156+00:00",
+ "last_auto_at": "2026-11-30T11:08:26.788300+00:00",
+ "last_post_at": "2026-11-30T11:08:30.794144+00:00",
  "reels_count": {
   "2026-11-24": 3,
   "2026-11-25": 3,
