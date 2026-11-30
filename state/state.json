@@ -8151,11 +8151,98 @@
     "shares": 0
    },
    "stats_at": "2026-11-29T23:30:42.157755+00:00"
+  },
+  "2eb75e0e38": {
+   "id": "2eb75e0e38",
+   "headline": "Nvidia CEO Jensen Huang faces Capitol Hill hearings in Washington",
+   "summary": "Nvidia CEO Jensen Huang travels to Washington for hearings on Capitol Hill this week amid a national security scandal. Lawmakers prepare to question Huang about an alleged affair, while the House Intelligence Committee outlines priorities for the upcoming sessions.",
+   "label": "US POLITICS",
+   "hook": "Should lawmakers focus on corporate leadership during national security hearings?",
+   "key_points": [
+    "Rep. Jim Himes discussed expectations for the hearings with CNN.",
+    "The hearings coincide with Nvidia's annual GTC event.",
+    "Huang planned to attend Nvidia's Washington conference."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USPolitics",
+    "#Nvidia",
+    "#Congress"
+   ],
+   "sources": [
+    "The Hill",
+    "Washington Examiner"
+   ],
+   "link": "https://www.washingtonexaminer.com/policy/finance-and-economy/4817196/himes-hints-priorities-huang-hearings/",
+   "links": [
+    [
+     "Washington Examiner",
+     "https://www.washingtonexaminer.com/policy/finance-and-economy/4817196/himes-hints-priorities-huang-hearings/"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/policy/technology/6243816-jensen-huang-congress-hearings-nvidia-conference/"
+    ]
+   ],
+   "bg": {
+    "type": "people",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Jensen_huang_stanford_2026-04-09_033.jpg/1280px-Jensen_huang_stanford_2026-04-09_033.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Anders Eidesvik / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "Jensen Huang sitting and speaking"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Nvidia CEO Jensen Huang faces Capitol Hill hearings in Washington",
+    "people": [
+     "Jensen Huang"
+    ],
+    "image_query": "US Capitol building",
+    "image_queries": [
+     "House of Representatives chamber",
+     "Senate chamber",
+     "Capitol Hill",
+     "Washington conference center"
+    ],
+    "image_style": "person",
+    "location": "Washington, US",
+    "nearby_city": "Washington, D.C.",
+    "event_query": "",
+    "topic_photo": "computer chip",
+    "label": "US POLITICS",
+    "action_subject": "",
+    "news_time": "2026-11-29T22:00:00+00:00"
+   },
+   "created_at": "2026-11-30T00:15:58.685429+00:00",
+   "news_time": "2026-11-29T22:00:00+00:00",
+   "news_latest": "2026-11-29T22:25:06+00:00",
+   "importance": 6,
+   "caption": "Nvidia CEO Jensen Huang faces Capitol Hill hearings in Washington\n\nNvidia CEO Jensen Huang travels to Washington for hearings on Capitol Hill this week amid a national security scandal. Lawmakers prepare to question Huang about an alleged affair, while the House Intelligence Committee outlines priorities for the upcoming sessions.\n\n💬 Should lawmakers focus on corporate leadership during national security hearings?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USPolitics #Nvidia #Congress #7SeasNews",
+   "photo_line": "📷 10/10 Jensen Huang sitting and speaking",
+   "status": "posted",
+   "tg_message_id": 1107,
+   "tg_file_id": "AgACAgUAAxkDAAIEU2sMwEBZ2XCYRawXDAq4xNx8jCQCAAKOE2sbtvZpVEBkaeVz7xIDAQADAgADdwADPQQ",
+   "queued_at": "2026-11-30T00:16:00.709200+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-11-30T00:16:00.709222+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122113923285548584",
+   "posted_at": "2026-11-30T00:16:01.018689+00:00",
+   "log_text": "✅ <b>Published</b> · Nov 29 · 7:16 PM New York · 5:46 AM Sri Lanka\n\n<b>Nvidia CEO Jensen Huang faces Capitol Hill hearings in Washington</b>\n<i>The Hill, Washington Examiner</i>\n🟡 <b>Latest:</b> 3:55 AM Sri Lanka (1h 51m ago) · first reported 3:30 AM\n📷 10/10 Jensen Huang sitting and speaking\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122113923285548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 818,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122113923285548584_1127188290075851"
   }
  },
  "seen_links": [
-  "https://www.theguardian.com/world/2026/nov/13/russia-ukraine-talks-kaja-kallas-eu-foreign-policy-dublin-summit",
-  "https://www.washingtonpost.com/world/2026/11/13/ukraine-critic-injured-moscow-car-bombing-russia-says/",
   "https://kyivindependent.com/ukraine-war-latest-ex-pm-press-secretary-reportedly-injured-in-moscow-car-explosion/",
   "https://www.nbcnews.com/politics/politics-news/trump-administration-delays-medicaid-work-requirements-six-months-rcna609256",
   "https://www.independent.co.uk/news/world/americas/medicaid-donald-trump-democrats-mehmet-oz-nebraska-b3084865.html",
@@ -10153,7 +10240,9 @@
   "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
   "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-swings-to-the-right-pushing-out-sanchez-who-stood-up-to-trump",
   "https://www.newsweek.com/los-angeles-earthquake-what-to-expect-after-more-than-100-aftershocks-12776972",
-  "https://www.independent.co.uk/news/world/americas/los-angeles-earthquake-aftershocks-b3093524.html"
+  "https://www.independent.co.uk/news/world/americas/los-angeles-earthquake-aftershocks-b3093524.html",
+  "https://www.washingtonexaminer.com/policy/finance-and-economy/4817196/himes-hints-priorities-huang-hearings/",
+  "https://thehill.com/policy/technology/6243816-jensen-huang-congress-hearings-nvidia-conference/"
  ],
  "recent_topics": [
   [
@@ -12177,19 +12266,32 @@
     "rock"
    ],
    "skipped"
+  ],
+  [
+   "2026-11-30T00:16:00.709065+00:00",
+   [
+    "conferenc",
+    "fac",
+    "hear",
+    "him",
+    "hint",
+    "huang",
+    "moment",
+    "nvidia",
+    "priority",
+    "split-screen",
+    "washington"
+   ],
+   "2eb75e0e38"
   ]
  ],
- "last_draft_at": "2026-11-30T00:00:45.946994+00:00",
+ "last_draft_at": "2026-11-30T00:15:33.707110+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-11-29T23:30:42.157755+00:00",
  "run_log": [
-  "11-29 21:45:35 run start",
-  "11-29 21:45:46 listening 11 min",
-  "11-29 21:57:05 listening done",
-  "11-29 21:57:05 run end after 689 s",
   "11-29 22:00:45 run start",
   "11-29 22:01:04 listening 11 min",
   "11-29 22:12:23 listening done",
@@ -12225,12 +12327,15 @@
   "11-30 00:00:45 run start",
   "11-30 00:01:05 listening 11 min",
   "11-30 00:12:24 listening done",
-  "11-30 00:12:24 run end after 698 s"
+  "11-30 00:12:24 run end after 698 s",
+  "11-30 00:15:33 run start",
+  "11-30 00:16:16 listening 11 min",
+  "11-30 00:27:10 listening done",
+  "11-30 00:27:10 run end after 696 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gogojo_iela_and_Riga_skyline_from_Latvian_Academy_of_Sciences_Observation_deck.jpg/1920px-Gogojo_iela_and_Riga_skyline_from_Latvian_Academy_of_Sciences_Observation_deck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/WikimediaServersOct07_2.JPG/1920px-WikimediaServersOct07_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Federal_courtroom_in_Supreme_Court_of_Canada_Building.jpg/1920px-Federal_courtroom_in_Supreme_Court_of_Canada_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Oslo_Skyline%2C_drone.jpg/1920px-Oslo_Skyline%2C_drone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -12269,7 +12374,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Benjamin_Netanyahu_%2851111961984%29_%28cropped%29.jpg/1280px-Benjamin_Netanyahu_%2851111961984%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Gadi_Eisenkot_%28R_H_3639%29.jpg/1280px-Gadi_Eisenkot_%28R_H_3639%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Virginia_voter_gets_election_materials_from_polling_station_worker_before_voting_in_US_presidential_election%2C_Nov._8%2C_2016.jpg/1920px-Virginia_voter_gets_election_materials_from_polling_station_worker_before_voting_in_US_presidential_election%2C_Nov._8%2C_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Madrid_regional_elections_in_2019_.jpg/1920px-Madrid_regional_elections_in_2019_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Madrid_regional_elections_in_2019_.jpg/1920px-Madrid_regional_elections_in_2019_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Jensen_huang_stanford_2026-04-09_033.jpg/1280px-Jensen_huang_stanford_2026-04-09_033.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "howard lutnick": {
@@ -12441,7 +12547,7 @@
     "v": 2
    },
    "jensen huang": {
-    "t": "2026-11-18T06:15:59.493527+00:00",
+    "t": "2026-11-30T00:15:56.570169+00:00",
     "photos": [
      {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/1280px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -12456,20 +12562,6 @@
       "only": true
      },
      {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Jensen_Huang_%28cropped%29_%282024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "credit": "Photographer: Peter Dasilva / Wikimedia Commons (CC BY 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Jensen_huang_stanford_2026-04-30_036.jpg/1280px-Jensen_huang_stanford_2026-04-30_036.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Anders Eidesvik / Wikimedia Commons (CC BY 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Jensen_Huang_20231109.jpg/1280px-Jensen_Huang_20231109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "總統府 / Wikimedia Commons (CC BY 2.0)",
       "short": "WIKIMEDIA COMMONS",
@@ -12477,7 +12569,7 @@
       "only": true
      },
      {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Jensen_huang_stanford_2026-04-09_034.jpg/1280px-Jensen_huang_stanford_2026-04-09_034.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Jensen_huang_stanford_2026-04-30_010.jpg/1280px-Jensen_huang_stanford_2026-04-30_010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Anders Eidesvik / Wikimedia Commons (CC BY 4.0)",
       "short": "WIKIMEDIA COMMONS",
       "portrait": true,
@@ -12491,14 +12583,21 @@
       "only": true
      },
      {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Jensen_huang_stanford_2026-04-09_033.jpg/1280px-Jensen_huang_stanford_2026-04-09_033.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Jensen_huang_stanford_2026-04-09_034.jpg/1280px-Jensen_huang_stanford_2026-04-09_034.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Anders Eidesvik / Wikimedia Commons (CC BY 4.0)",
       "short": "WIKIMEDIA COMMONS",
       "portrait": true,
       "only": true
      },
      {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Jensen_huang_stanford_2026-04-30_009_%28cropped%29.jpg/1280px-Jensen_huang_stanford_2026-04-30_009_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Jensen_Huang_%28cropped%29_%282024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Photographer: Peter Dasilva / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Jensen_huang_stanford_2026-04-09_033.jpg/1280px-Jensen_huang_stanford_2026-04-09_033.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Anders Eidesvik / Wikimedia Commons (CC BY 4.0)",
       "short": "WIKIMEDIA COMMONS",
       "portrait": true,
@@ -12512,7 +12611,7 @@
       "only": true
      },
      {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Jensen_huang_stanford_2026-04-30_006.jpg/1280px-Jensen_huang_stanford_2026-04-30_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Jensen_huang_stanford_2026-04-30_036.jpg/1280px-Jensen_huang_stanford_2026-04-30_036.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Anders Eidesvik / Wikimedia Commons (CC BY 4.0)",
       "short": "WIKIMEDIA COMMONS",
       "portrait": true,
@@ -12520,6 +12619,13 @@
      },
      {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Jensen_huang_stanford_2026-04-30_010_%28cropped%29.jpg/1280px-Jensen_huang_stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Anders Eidesvik / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Jensen_huang_stanford_2026-04-30_009_%28cropped%29.jpg/1280px-Jensen_huang_stanford_2026-04-30_009_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Anders Eidesvik / Wikimedia Commons (CC BY 4.0)",
       "short": "WIKIMEDIA COMMONS",
       "portrait": true,
@@ -15690,11 +15796,6 @@
    "voting booth"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Hippo_%28Hippopotamus_amphibius%29_head_in_water.jpg/1920px-Hippo_%28Hippopotamus_amphibius%29_head_in_water.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|058a4fe3": {
-    "s": 10,
-    "w": "hippopotamus in water",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/A_courtroom_at_the_Cherokee_County_Courthouse_in_North_Carolina%2C_United_States_01.jpg/1920px-A_courtroom_at_the_Cherokee_County_Courthouse_in_North_Carolina%2C_United_States_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|b2d1ef5a": {
     "s": 7,
     "w": "courtroom interior",
@@ -18189,6 +18290,11 @@
     "s": 8,
     "w": "voting booths",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Jensen_huang_stanford_2026-04-09_033.jpg/1280px-Jensen_huang_stanford_2026-04-09_033.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Jensen Huang": {
+    "s": 10,
+    "w": "Jensen Huang sitting and speaking",
+    "p": ""
    }
   }
  },
@@ -18200,10 +18306,10 @@
   "2026-11-26": 28,
   "2026-11-27": 24,
   "2026-11-28": 16,
-  "2026-11-29": 9
+  "2026-11-29": 10
  },
- "last_auto_at": "2026-11-29T22:46:16.968935+00:00",
- "last_post_at": "2026-11-29T22:46:39.886309+00:00",
+ "last_auto_at": "2026-11-30T00:16:01.018689+00:00",
+ "last_post_at": "2026-11-30T00:16:06.680650+00:00",
  "reels_count": {
   "2026-11-23": 1,
   "2026-11-24": 3,
