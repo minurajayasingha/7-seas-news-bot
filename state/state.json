@@ -1,97 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "87be1a7dc5": {
-   "id": "87be1a7dc5",
-   "headline": "Fighting in eastern Congo forces Ebola response workers to evacuate",
-   "summary": "Escalating fighting between rebels and the army in eastern Congo has forced Ebola response workers to evacuate affected areas. Health officials and humanitarian workers report that the violence is disrupting efforts to contain the deadly outbreak.",
-   "label": "CONFLICT",
-   "hook": "",
-   "key_points": [
-    "Congo's Ebola outbreak has infected over 11,700 people.",
-    "More than 5,700 people have died from the outbreak since May."
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#Congo",
-    "#Ebola",
-    "#WorldNews"
-   ],
-   "sources": [
-    "France 24",
-    "NPR"
-   ],
-   "link": "https://www.france24.com/en/video/20261126-fighting-in-eastern-congo-forces-ebola-workers-to-evacuate-disrupts-outbreak-response",
-   "links": [
-    [
-     "France 24",
-     "https://www.france24.com/en/video/20261126-fighting-in-eastern-congo-forces-ebola-workers-to-evacuate-disrupts-outbreak-response"
-    ],
-    [
-     "NPR",
-     "https://www.npr.org/2026/11/26/g-s1-155957/congo-ebola-responders"
-    ]
-   ],
-   "bg": {
-    "type": "map",
-    "photos": [],
-    "location": "Democratic Republic of the Congo",
-    "lat": -4.07,
-    "lon": 21.740000000000002,
-    "country": "Dem. Rep. Congo",
-    "state": "",
-    "pin": false,
-    "fit": true
-   },
-   "img_post": {
-    "headline": "Fighting in eastern Congo forces Ebola response workers to evacuate",
-    "people": [],
-    "image_query": "Democratic Republic of Congo landscape",
-    "image_queries": [
-     "health clinic in Congo",
-     "medical workers in Africa",
-     "village in eastern Congo",
-     "hospital building"
-    ],
-    "image_style": "incident",
-    "location": "Democratic Republic of the Congo",
-    "nearby_city": "Kinshasa, Democratic Republic of the Congo",
-    "event_query": "Congo Ebola outbreak response",
-    "topic_photo": "hospital corridor",
-    "label": "CONFLICT",
-    "action_subject": "medical workers",
-    "news_time": "2026-11-26T13:47:09+00:00"
-   },
-   "created_at": "2026-11-26T14:46:20.020817+00:00",
-   "news_time": "2026-11-26T13:47:09+00:00",
-   "news_latest": "2026-11-26T14:20:13+00:00",
-   "importance": 7,
-   "caption": "Fighting in eastern Congo forces Ebola response workers to evacuate\n\nEscalating fighting between rebels and the army in eastern Congo has forced Ebola response workers to evacuate affected areas. Health officials and humanitarian workers report that the violence is disrupting efforts to contain the deadly outbreak.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Congo #Ebola #WorldNews #7SeasNews",
-   "photo_line": "📷 news map (no fitting photo)",
-   "status": "posted",
-   "tg_message_id": 1022,
-   "tg_file_id": "AgACAgUAAxkDAAID_msIRj0KzBoruMnateRVJxtYAp8yAAKqEWsbiIVJVFr4D-zqcTpyAQADAgADdwADPQQ",
-   "queued_at": "2026-11-26T14:46:21.906492+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-11-26T14:46:21.906515+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122112242679548584",
-   "posted_at": "2026-11-26T14:46:22.233078+00:00",
-   "log_text": "✅ <b>Published</b> · Nov 26 · 9:46 AM New York · 8:16 PM Sri Lanka\n\n<b>Fighting in eastern Congo forces Ebola response workers to evacuate</b>\n<i>France 24, NPR</i>\n🟢 <b>Latest:</b> 7:50 PM Sri Lanka (26 min ago) · first reported 7:17 PM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122112242679548584\">Open on Facebook</a>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 731,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122112242679548584_1195198809679496",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-11-29T14:30:38.673819+00:00"
-  },
   "cabe3a95b4": {
    "id": "cabe3a95b4",
    "headline": "Poland creates border no-fly zone following drone incursions",
@@ -7956,14 +7865,103 @@
     "shares": 0
    },
    "stats_at": "2026-11-30T14:30:56.889231+00:00"
+  },
+  "ed17aa83d1": {
+   "id": "ed17aa83d1",
+   "headline": "Trump states Israel should form government before striking Iran",
+   "summary": "President Trump stated in an interview that Israel should not launch new strikes against Iran until a stable government is formed. The Israeli prime minister leads a caretaker government and has been pressing to resume strikes.",
+   "label": "DIPLOMACY",
+   "hook": "Should caretaker leaders be able to launch military strikes before a new government takes office?",
+   "key_points": [
+    "Trump shared his views in an interview with Axios.",
+    "Gadi Eisenkot is working to form a new coalition.",
+    "Netanyahu's government faces potential replacement."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Trump",
+    "#Israel",
+    "#Iran"
+   ],
+   "sources": [
+    "Axios",
+    "The Hill",
+    "Washington Examiner"
+   ],
+   "link": "https://thehill.com/policy/international/6248353-trump-warns-netanyahu-iran-strikes/",
+   "links": [
+    [
+     "The Hill",
+     "https://thehill.com/policy/international/6248353-trump-warns-netanyahu-iran-strikes/"
+    ],
+    [
+     "Washington Examiner",
+     "https://www.washingtonexaminer.com/op-eds/4816816/us-iran-war-stalemate-regional-coalition/"
+    ],
+    [
+     "Axios",
+     "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government"
+    ]
+   ],
+   "bg": {
+    "type": "people",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Donald_Trump_official_portrait.jpg/1280px-Donald_Trump_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Shealeah Craighead / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "portrait of Donald Trump"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Trump states Israel should form government before striking Iran",
+    "people": [
+     "Donald Trump"
+    ],
+    "image_query": "US Capitol dome",
+    "image_queries": [
+     "White House",
+     "government building",
+     "political office",
+     "news interview"
+    ],
+    "image_style": "person",
+    "location": "Washington, United States",
+    "nearby_city": "Washington, D.C.",
+    "event_query": "",
+    "topic_photo": "judge gavel",
+    "label": "DIPLOMACY",
+    "action_subject": "",
+    "news_time": "2026-11-30T11:58:55+00:00"
+   },
+   "created_at": "2026-11-30T14:46:31.528303+00:00",
+   "news_time": "2026-11-30T11:58:55+00:00",
+   "news_latest": "2026-11-30T14:44:55+00:00",
+   "importance": 7,
+   "caption": "Trump states Israel should form government before striking Iran\n\nPresident Trump stated in an interview that Israel should not launch new strikes against Iran until a stable government is formed. The Israeli prime minister leads a caretaker government and has been pressing to resume strikes.\n\n💬 Should caretaker leaders be able to launch military strikes before a new government takes office?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Trump #Israel #Iran #7SeasNews",
+   "photo_line": "📷 10/10 portrait of Donald Trump",
+   "status": "posted",
+   "tg_message_id": 1125,
+   "tg_file_id": "AgACAgUAAxkDAAIEZWsNjEnhoXubTROOTatQOn2A8SYRAAIlFmsbtvZxVICpY3G9s3S8AQADAgADdwADPQQ",
+   "queued_at": "2026-11-30T14:46:34.715077+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-11-30T14:46:34.715097+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122114182635548584",
+   "posted_at": "2026-11-30T14:46:36.369668+00:00",
+   "log_text": "✅ <b>Published</b> · Nov 30 · 9:46 AM New York · 8:16 PM Sri Lanka\n\n<b>Trump states Israel should form government before striking Iran</b>\n<i>Axios, The Hill, Washington Examiner</i>\n🟢 <b>Latest:</b> 8:14 PM Sri Lanka (1 min ago) · first reported 5:28 PM\n📷 10/10 portrait of Donald Trump\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122114182635548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 835,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122114182635548584_1560708719416008"
   }
  },
  "seen_links": [
-  "https://www.nytimes.com/2026/11/14/us/politics/congress-trump-investigations.html",
-  "https://www.independent.co.uk/news/world/americas/crime/peoria-bomb-threat-illinois-biourja-renewables-b3084992.html",
-  "https://www.washingtonexaminer.com/news/crime/4803880/illinois-plant-bomb-force-evacuation/",
-  "https://www.nbcnews.com/news/us-news/evacuation-order-ethanol-plant-peoria-illinois-suspicious-device-rcna609287",
-  "https://www.euronews.com/2026/11/14/canada-and-the-philippines-conclude-talks-on-free-trade-deal-mark-carney-says",
   "https://www.newsweek.com/carney-draws-red-line-us-trump-trade-deal-auto-jobs-12715092",
   "https://www.nbcnews.com/video/watch-live-transportation-secretary-sean-duffy-holds-faa-press-conference-273528901666",
   "https://thehill.com/homenews/administration/6220625-greene-criticizes-duffy-mullin/",
@@ -9958,24 +9956,14 @@
   "https://www.newsweek.com/how-baaja-reduce-household-energy-bills-12777842",
   "https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy",
   "https://www.newsweek.com/melania-trump-unveils-white-house-christmas-decorations-for-2026-12778534",
-  "https://www.foxnews.com/politics/melania-trump-decks-white-house-christmas-revealing-inspiration-years-display"
+  "https://www.foxnews.com/politics/melania-trump-decks-white-house-christmas-revealing-inspiration-years-display",
+  "https://thehill.com/policy/international/6248353-trump-warns-netanyahu-iran-strikes/",
+  "https://www.washingtonexaminer.com/op-eds/4816816/us-iran-war-stalemate-regional-coalition/",
+  "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government",
+  "https://www.cbsnews.com/news/hippo-kills-tourist-lodge-isimangaliso-wetland-park-south-africa/",
+  "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss"
  ],
  "recent_topics": [
-  [
-   "2026-11-27T14:46:14.983827+00:00",
-   [
-    "air",
-    "breach",
-    "break",
-    "cloud",
-    "comput",
-    "forc",
-    "hack",
-    "hacker",
-    "platform"
-   ],
-   "76fcf7baa6"
-  ],
   [
    "2026-11-27T15:17:06.409363+00:00",
    [
@@ -11913,19 +11901,51 @@
     "whit"
    ],
    "skipped"
+  ],
+  [
+   "2026-11-30T14:46:34.714924+00:00",
+   [
+    "achill",
+    "attack",
+    "axio",
+    "form",
+    "going",
+    "government",
+    "gut",
+    "heel",
+    "iran",
+    "israel",
+    "shouldn't",
+    "solo",
+    "strik",
+    "trump"
+   ],
+   "ed17aa83d1"
+  ],
+  [
+   "2026-11-30T14:46:36.369649+00:00",
+   [
+    "africa",
+    "attack",
+    "back",
+    "hippo",
+    "kill",
+    "lodg",
+    "russian",
+    "south",
+    "tourist",
+    "walk"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-11-30T14:31:22.411931+00:00",
+ "last_draft_at": "2026-11-30T14:46:20.242770+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-11-30T14:30:56.889231+00:00",
  "run_log": [
-  "11-30 12:15:41 run start",
-  "11-30 12:16:15 listening 11 min",
-  "11-30 12:27:08 listening done",
-  "11-30 12:27:08 run end after 687 s",
   "11-30 12:30:41 run start",
   "11-30 12:31:31 listening 11 min",
   "11-30 12:42:26 listening done",
@@ -11961,12 +11981,15 @@
   "11-30 14:30:56 run start",
   "11-30 14:31:31 listening 11 min",
   "11-30 14:42:24 listening done",
-  "11-30 14:42:24 run end after 688 s"
+  "11-30 14:42:24 run end after 688 s",
+  "11-30 14:46:19 run start",
+  "11-30 14:46:56 listening 11 min",
+  "11-30 14:57:51 listening done",
+  "11-30 14:57:51 run end after 692 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Vote-case-9982.jpg/1920px-Vote-case-9982.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/PNG_2012_Elections_%2810713747036%29.jpg/1920px-PNG_2012_Elections_%2810713747036%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/3/31/Jess_Wilson_0026_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Rainbow_Bridge_Canadian_Border_Crossing_%2837438587216%29.jpg/1920px-Rainbow_Bridge_Canadian_Border_Crossing_%2837438587216%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -12005,7 +12028,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Nidal_Hasan%2C_2007.jpg/1280px-Nidal_Hasan%2C_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Taylor-Dunn%2C_MERCY_AMBULANCE_San_Diego.jpg/1920px-Taylor-Dunn%2C_MERCY_AMBULANCE_San_Diego.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Internationaler_Strafgerichtshof_Den_Haag.jpg/1920px-Internationaler_Strafgerichtshof_Den_Haag.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://live.staticflickr.com/5092/5535613157_499f6d4863_b.jpg"
+   "https://live.staticflickr.com/5092/5535613157_499f6d4863_b.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Donald_Trump_official_portrait.jpg/1280px-Donald_Trump_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "howard lutnick": {
@@ -15445,11 +15469,6 @@
    "capitol hill"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Volksrepublik_China_Flagge-20101231-RM-132121.jpg/1920px-Volksrepublik_China_Flagge-20101231-RM-132121.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|e1309deb": {
-    "s": 0,
-    "w": "Chinese flag",
-    "p": "photo is just a flag, not the diplomatic meeting"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Shanghai_China_skyline_by_Don_Ramey_Logan.jpg/1920px-Shanghai_China_skyline_by_Don_Ramey_Logan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|e1309deb": {
     "s": 0,
     "w": "Shanghai night skyline",
@@ -17944,6 +17963,11 @@
     "s": 6,
     "w": "United States Capitol building",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Donald_Trump_official_portrait.jpg/1280px-Donald_Trump_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Donald Trump": {
+    "s": 10,
+    "w": "portrait of Donald Trump",
+    "p": ""
    }
   }
  },
@@ -17955,10 +17979,10 @@
   "2026-11-27": 24,
   "2026-11-28": 16,
   "2026-11-29": 15,
-  "2026-11-30": 9
+  "2026-11-30": 10
  },
- "last_auto_at": "2026-11-30T13:46:37.030718+00:00",
- "last_post_at": "2026-11-30T13:46:42.061681+00:00",
+ "last_auto_at": "2026-11-30T14:46:36.369668+00:00",
+ "last_post_at": "2026-11-30T14:46:42.374483+00:00",
  "reels_count": {
   "2026-11-24": 3,
   "2026-11-25": 3,
