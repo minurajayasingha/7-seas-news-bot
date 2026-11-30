@@ -8282,11 +8282,97 @@
     "shares": 0
    },
    "stats_at": "2026-11-30T22:30:47.118830+00:00"
+  },
+  "10bd0a3a31": {
+   "id": "10bd0a3a31",
+   "headline": "Iran Supreme Court upholds death sentence for Sevda Ebrahimi",
+   "summary": "Iran’s Supreme Court has upheld a death sentence against 32-year-old video blogger Sevda Ebrahimi. Rights groups report she was convicted of corruption on earth for sharing a missile-impact photograph with foreign-based media.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "Sevda Ebrahimi documented economic hardships in video blogs.",
+    "She was convicted in September."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Iran",
+    "#WorldNews",
+    "#HumanRights"
+   ],
+   "sources": [
+    "CBS News",
+    "France 24"
+   ],
+   "link": "https://www.france24.com/en/asia-pacific/20261130-iranian-woman-blogger-sentenced-death-photo",
+   "links": [
+    [
+     "France 24",
+     "https://www.france24.com/en/asia-pacific/20261130-iranian-woman-blogger-sentenced-death-photo"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/iran-woman-death-sentence-photo-missile-impact-site-rights-group/"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Gran_Mezquita_de_Isfah%C3%A1n%2C_Isfah%C3%A1n%2C_Ir%C3%A1n%2C_2016-09-20%2C_DD_26.jpg/1920px-Gran_Mezquita_de_Isfah%C3%A1n%2C_Isfah%C3%A1n%2C_Ir%C3%A1n%2C_2016-09-20%2C_DD_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Diego Delso / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 5,
+      "shows": "Isfahan mosque ceiling architecture"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Iran Supreme Court upholds death sentence for Sevda Ebrahimi",
+    "people": [
+     "Sevda Ebrahimi"
+    ],
+    "image_query": "Supreme Court building",
+    "image_queries": [
+     "courtroom",
+     "smartphone camera",
+     "video camera",
+     "city street"
+    ],
+    "image_style": "person",
+    "location": "Iran",
+    "nearby_city": "Tehran, Iran",
+    "event_query": "",
+    "topic_photo": "judge gavel",
+    "label": "WORLD",
+    "action_subject": "courtroom",
+    "news_time": "2026-11-30T17:31:44+00:00"
+   },
+   "created_at": "2026-11-30T23:01:29.607874+00:00",
+   "news_time": "2026-11-30T17:31:44+00:00",
+   "news_latest": "2026-11-30T22:47:11+00:00",
+   "importance": 7,
+   "caption": "Iran Supreme Court upholds death sentence for Sevda Ebrahimi\n\nIran’s Supreme Court has upheld a death sentence against 32-year-old video blogger Sevda Ebrahimi. Rights groups report she was convicted of corruption on earth for sharing a missile-impact photograph with foreign-based media.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Iran #WorldNews #HumanRights #7SeasNews",
+   "photo_line": "📷 5/10 Isfahan mosque ceiling architecture",
+   "status": "posted",
+   "tg_message_id": 1143,
+   "tg_file_id": "AgACAgUAAxkDAAIEd2sOAAFLotaOxjteRycPvixWTmGPQAACFhJrG9gYcVQkMN-buTvFpgEAAwIAA3cAAz0E",
+   "queued_at": "2026-11-30T23:01:32.015858+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-11-30T23:01:32.015883+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122114366391548584",
+   "posted_at": "2026-11-30T23:01:32.320829+00:00",
+   "log_text": "✅ <b>Published</b> · Nov 30 · 6:01 PM New York · 4:31 AM Sri Lanka\n\n<b>Iran Supreme Court upholds death sentence for Sevda Ebrahimi</b>\n<i>CBS News, France 24</i>\n🟢 <b>Latest:</b> 4:17 AM Sri Lanka (14 min ago) · first reported 11:01 PM\n📷 5/10 Isfahan mosque ceiling architecture\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122114366391548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 854,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122114366391548584_1663096538789061"
   }
  },
  "seen_links": [
-  "https://www.washingtonexaminer.com/news/campaigns/congressional/4804182/scott-colom-republicans-2028-wipeout-healthcare/",
-  "https://www.nbcnews.com/meet-the-press/video/scott-colom-i-m-not-here-to-look-out-for-the-billionaires-273548869932",
   "https://www.aljazeera.com/news/2026/11/15/prince-harry-in-ukraine-meeting-invictus-2027-hopefuls?traffic_source=rss",
   "https://kyivindependent.com/prince-harry-visits-lviv-to-support-ukrainian-veterans-at-invictus-games/",
   "https://www.france24.com/en/middle-east/20261115-yemen-houthis-advance-to-within-60-kilometres-of-aden-military-sources-say",
@@ -10284,7 +10370,9 @@
   "https://www.independent.co.uk/news/world/americas/lamont-ice-arrest-california-grocery-store-b3094176.html",
   "https://www.cbsnews.com/news/ice-arrest-california-grocery-store-witness/",
   "https://thehill.com/homenews/state-watch/6249667-john-wayne-airport-name-vote/",
-  "https://www.independent.co.uk/news/world/americas/us-politics/john-wayne-airport-alexis-wilkins-b3094063.html"
+  "https://www.independent.co.uk/news/world/americas/us-politics/john-wayne-airport-alexis-wilkins-b3094063.html",
+  "https://www.france24.com/en/asia-pacific/20261130-iranian-woman-blogger-sentenced-death-photo",
+  "https://www.cbsnews.com/news/iran-woman-death-sentence-photo-missile-impact-site-rights-group/"
  ],
  "recent_topics": [
   [
@@ -12480,19 +12568,32 @@
     "wayn"
    ],
    "skipped"
+  ],
+  [
+   "2026-11-30T23:01:32.015727+00:00",
+   [
+    "blogger",
+    "death",
+    "iranian",
+    "military",
+    "missil",
+    "photo",
+    "sentenc",
+    "shar",
+    "sit",
+    "strik",
+    "woman"
+   ],
+   "10bd0a3a31"
   ]
  ],
- "last_draft_at": "2026-11-30T22:45:37.138965+00:00",
+ "last_draft_at": "2026-11-30T23:00:53.319352+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-11-30T22:30:47.118830+00:00",
  "run_log": [
-  "11-30 20:30:42 run start",
-  "11-30 20:32:04 listening 10 min",
-  "11-30 20:42:08 listening done",
-  "11-30 20:42:08 run end after 685 s",
   "11-30 20:47:26 run start",
   "11-30 20:48:10 listening 11 min",
   "11-30 20:59:05 listening done",
@@ -12528,12 +12629,15 @@
   "11-30 22:45:36 run start",
   "11-30 22:45:45 listening 11 min",
   "11-30 22:57:04 listening done",
-  "11-30 22:57:04 run end after 687 s"
+  "11-30 22:57:04 run end after 687 s",
+  "11-30 23:00:52 run start",
+  "11-30 23:01:47 listening 11 min",
+  "11-30 23:12:41 listening done",
+  "11-30 23:12:41 run end after 708 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/%D9%85%DB%8C%D8%AF%D8%A7%D9%86_%D8%A2%D8%B2%D8%A7%D8%AF%DB%8C%D8%8C_%D9%85%DB%8C%D8%AF%D8%A7%D9%86_%D8%B4%D9%87%DB%8C%D8%A7%D8%AF%D8%8C_%D8%A8%D8%B1%D8%AC_%D8%A2%D8%B2%D8%A7%D8%AF%DB%8C%D8%8C_%D8%A8%D8%B1%D8%AC_%D8%B4%D9%87%DB%8C%D8%A7%D8%AF%D8%8C_%D8%AA%D9%87%D8%B1%D8%A7%D9%86_Azadi_Tower%2C_Azadi_Square%2C_Meydea-e_Azadi%2C_Meydan-e_Shahyad%2C_Tehran_province%2C_Iran_Flag_colors_-_panoramio.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/9/96/Dutch_courtroom_during_COVID-19_pandemic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Rodrigo_Duterte_in_Thailand_%28March_22%2C2017%29_06.jpg/1280px-Rodrigo_Duterte_in_Thailand_%28March_22%2C2017%29_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Mike_Love_2018.jpg/1280px-Mike_Love_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -12572,7 +12676,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Beirut_-_Downtown_-_Lebanese_parliament.JPG/1920px-Beirut_-_Downtown_-_Lebanese_parliament.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Tennessee_House_of_Representatives_chamber_-_back_view.jpg/1920px-Tennessee_House_of_Representatives_chamber_-_back_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg/1920px-Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/150524_Konzerthaus_Berlin_%28Nacht%29_-_clone.jpg/1920px-150524_Konzerthaus_Berlin_%28Nacht%29_-_clone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/150524_Konzerthaus_Berlin_%28Nacht%29_-_clone.jpg/1920px-150524_Konzerthaus_Berlin_%28Nacht%29_-_clone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Gran_Mezquita_de_Isfah%C3%A1n%2C_Isfah%C3%A1n%2C_Ir%C3%A1n%2C_2016-09-20%2C_DD_26.jpg/1920px-Gran_Mezquita_de_Isfah%C3%A1n%2C_Isfah%C3%A1n%2C_Ir%C3%A1n%2C_2016-09-20%2C_DD_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "howard lutnick": {
@@ -15998,7 +16103,6 @@
    }
   },
   "recent_ideas": [
-   "court building",
    "oil refinery",
    "oil refinery",
    "voters at polling station",
@@ -16009,29 +16113,10 @@
    "armored vehicles",
    "house of representatives chamber",
    "judge gavel",
-   "berlin, germany"
+   "berlin, germany",
+   "isfahan"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Belgian_Army%2C_BAS_24%2C_Brussels_%28P1170134-RR%29.jpg/1920px-Belgian_Army%2C_BAS_24%2C_Brussels_%28P1170134-RR%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|6d7336ca": {
-    "s": 8,
-    "w": "military recovery vehicle",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Mitsubishi_L200_in_Bruneian_military_police_service.jpg/1920px-Mitsubishi_L200_in_Bruneian_military_police_service.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|6d7336ca": {
-    "s": 8,
-    "w": "military police vehicle",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/National_Mall%2C_Washington%2C_D.C._%2820100325-DSC01342%29.jpg/1920px-National_Mall%2C_Washington%2C_D.C._%2820100325-DSC01342%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4ae9542c": {
-    "s": 0,
-    "w": "close-up of orchid flowers",
-    "p": "photo is a close-up of flowers, completely unrelated to US politics or Washingto"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Deer_District_after_rally_at_Fiserv_Forum_on_the_second_evening_of_the_2024_Democratic_National_Convention_IMG_5284.jpg/1920px-Deer_District_after_rally_at_Fiserv_Forum_on_the_second_evening_of_the_2024_Democratic_National_Convention_IMG_5284.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4ae9542c": {
-    "s": 0,
-    "w": "street scene with people",
-    "p": "shows a random street scene, not a White House news conference"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Door_to_Senate_Chamber_MN_State_Capitol.jpg/1920px-Door_to_Senate_Chamber_MN_State_Capitol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4ae9542c": {
     "s": 6,
     "w": "Senate chamber doors",
@@ -18511,6 +18596,26 @@
     "s": 4,
     "w": "Tallinn skyline",
     "p": "shows city skyline instead of border crossing"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Stained-glass_window_-_The_Courts%2C_Bristol_-_DSC_7655.jpg/1920px-Stained-glass_window_-_The_Courts%2C_Bristol_-_DSC_7655.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|b67c4483": {
+    "s": 0,
+    "w": "stained glass window",
+    "p": "The image is a stained glass window, not a courtroom or related news content."
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg/1920px-Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|b67c4483": {
+    "s": 6,
+    "w": "judge gavel on rainbow flag",
+    "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Supreme_Audit_Court_Building.jpg/1920px-Supreme_Audit_Court_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|b67c4483": {
+    "s": 6,
+    "w": "Iranian government building",
+    "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Gran_Mezquita_de_Isfah%C3%A1n%2C_Isfah%C3%A1n%2C_Ir%C3%A1n%2C_2016-09-20%2C_DD_26.jpg/1920px-Gran_Mezquita_de_Isfah%C3%A1n%2C_Isfah%C3%A1n%2C_Ir%C3%A1n%2C_2016-09-20%2C_DD_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|b67c4483": {
+    "s": 5,
+    "w": "Isfahan mosque ceiling architecture",
+    "p": ""
    }
   }
  },
@@ -18522,10 +18627,10 @@
   "2026-11-27": 24,
   "2026-11-28": 16,
   "2026-11-29": 15,
-  "2026-11-30": 26
+  "2026-11-30": 27
  },
- "last_auto_at": "2026-11-30T22:16:49.670573+00:00",
- "last_post_at": "2026-11-30T22:16:55.695088+00:00",
+ "last_auto_at": "2026-11-30T23:01:32.320829+00:00",
+ "last_post_at": "2026-11-30T23:01:38.567015+00:00",
  "reels_count": {
   "2026-11-24": 3,
   "2026-11-25": 3,
