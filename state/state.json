@@ -12086,17 +12086,13 @@
    "a6e67d4fa1"
   ]
  ],
- "last_draft_at": "2026-11-30T04:45:31.924823+00:00",
+ "last_draft_at": "2026-11-30T05:00:49.713404+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-11-30T04:30:45.149502+00:00",
  "run_log": [
-  "11-30 02:32:35 run start",
-  "11-30 02:33:09 listening 11 min",
-  "11-30 02:44:03 listening done",
-  "11-30 02:44:03 run end after 688 s",
   "11-30 02:45:45 run start",
   "11-30 02:46:37 listening 11 min",
   "11-30 02:57:32 listening done",
@@ -12132,7 +12128,11 @@
   "11-30 04:45:31 run start",
   "11-30 04:46:05 listening 11 min",
   "11-30 04:56:58 listening done",
-  "11-30 04:56:58 run end after 687 s"
+  "11-30 04:56:58 run end after 687 s",
+  "11-30 05:00:44 run start",
+  "11-30 05:00:59 listening 11 min",
+  "11-30 05:12:18 listening done",
+  "11-30 05:12:18 run end after 693 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -18121,169 +18121,6 @@
   "2026-11-29": 3
  },
  "roundup": {
-  "2026-11-21": {
-   "status": "built",
-   "plan": {
-    "parts": [
-     {
-      "name": "WAR & CONFLICT",
-      "tag": "#warnews",
-      "stories": [
-       1,
-       7,
-       9,
-       11,
-       15,
-       4,
-       5
-      ],
-      "hook": "Zelenskyy condemns Putin. Russian strikes kill two.",
-      "title": "Zelenskyy calls Putin killer; strikes hit Ukraine",
-      "question": "",
-      "hashtags": [
-       "#conflict",
-       "#ukraine"
-      ],
-      "tags": [
-       "conflict news",
-       "ukraine war",
-       "russia ukraine",
-       "middle east",
-       "gaza strike",
-       "military"
-      ],
-      "of": 3
-     },
-     {
-      "name": "US NEWS",
-      "tag": "#usnews",
-      "stories": [
-       10,
-       2,
-       8,
-       12,
-       16,
-       13
-      ],
-      "hook": "Democrats claim majorities. FBI investigates database.",
-      "title": "Democrats claim House and Senate; FBI investigates breach",
-      "question": "Will Democrats hold both chambers of Congress?",
-      "hashtags": [
-       "#uspolitics",
-       "#congress"
-      ],
-      "tags": [
-       "us politics",
-       "democrats",
-       "congress",
-       "fbi investigation",
-       "trump administration",
-       "us elections"
-      ],
-      "of": 3
-     },
-     {
-      "name": "WORLD NEWS",
-      "tag": "#worldnews",
-      "stories": [
-       6,
-       14,
-       3,
-       17
-      ],
-      "hook": "Riemann hypothesis solved. Protests erupt in Europe.",
-      "title": "Researcher claims Riemann proof; European protests",
-      "question": "Can AI truly solve complex mathematical problems?",
-      "hashtags": [
-       "#worldnews",
-       "#economy"
-      ],
-      "tags": [
-       "world news",
-       "riemann hypothesis",
-       "ai breakthrough",
-       "europe protests",
-       "ai killer robots",
-       "global news"
-      ],
-      "of": 3
-     }
-    ],
-    "dropped": [],
-    "ids": [
-     "ee53f844b2",
-     "45201d2fd3",
-     "6433155462",
-     "4992a5d3af",
-     "f8e93c8fec",
-     "97bfc49f3b",
-     "623ed4ea30",
-     "29f6300d91",
-     "bcfaabe6e2",
-     "15d681d80b",
-     "cf79c26c0f",
-     "ec112f9759",
-     "7c9e9f9934",
-     "c902a31706",
-     "6890e4ab5a",
-     "48bdf8571a",
-     "824c4487ef"
-    ]
-   },
-   "heads": [
-    "Zelenskyy calls Putin a killer after Trump comments",
-    "FBI investigates potential breach of criminal database",
-    "UN talks on AI killer robots extend until 2028",
-    "Mexican Army captures FBI most wanted fugitive Fausto Isidro Meza Flores",
-    "Lewis Pugh swims through Strait of Hormuz over three days",
-    "Anthropic researcher claims to solve Riemann hypothesis using Claude",
-    "Two drones strike Russian cargo ship in Gulf of Finland",
-    "Tom Cotton says Howard Lutnick ignored chip sale warnings",
-    "Israeli strike kills three in Gaza aid vehicle",
-    "Democrats claim majorities in US House and Senate during midterms",
-    "Russian strike kills two in Kryvyi Rih",
-    "Trump signs executive order regarding federal contractor communications with Congress",
-    "Voters oust sheriffs backing Trump immigration efforts",
-    "Thousands protest across Europe over living costs and housing",
-    "Iranian attack on Bahrain causes fire at industrial facility",
-    "Donald Trump says John Cornyn is blocking Dallas judicial nomination",
-    "Pentagon issues memo limiting social activities with Canadian military"
-   ],
-   "asked_at": "2026-11-22T05:00:43.188037+00:00",
-   "test": false,
-   "msg_id": 906,
-   "approved_by": "auto",
-   "approved_at": "2026-11-22T08:00:50.914134+00:00",
-   "dispatch_at": "2026-11-22T08:00:50.914139+00:00",
-   "dispatch_tries": 1,
-   "headlines": [
-    "Zelenskyy calls Putin a killer after Trump comments",
-    "Two drones strike Russian cargo ship in Gulf of Finland",
-    "Israeli strike kills three in Gaza aid vehicle",
-    "Russian strike kills two in Kryvyi Rih",
-    "Iranian attack on Bahrain causes fire at industrial facility",
-    "Mexican Army captures FBI most wanted fugitive Fausto Isidro Meza Flores",
-    "Lewis Pugh swims through Strait of Hormuz over three days",
-    "Democrats claim majorities in US House and Senate during midterms",
-    "FBI investigates potential breach of criminal database",
-    "Tom Cotton says Howard Lutnick ignored chip sale warnings",
-    "Trump signs executive order regarding federal contractor communications with Congress",
-    "Donald Trump says John Cornyn is blocking Dallas judicial nomination",
-    "Voters oust sheriffs backing Trump immigration efforts",
-    "Anthropic researcher claims to solve Riemann hypothesis using Claude",
-    "Thousands protest across Europe over living costs and housing",
-    "UN talks on AI killer robots extend until 2028",
-    "Pentagon issues memo limiting social activities with Canadian military"
-   ],
-   "done": {
-    "tt1": true,
-    "log1": true,
-    "tt2": true,
-    "log2": true,
-    "tt3": true,
-    "log3": true
-   }
-  },
   "2026-11-22": {
    "status": "built",
    "plan": {
@@ -19544,6 +19381,110 @@
     "tt2": true,
     "log2": true
    }
+  },
+  "2026-11-29": {
+   "status": "asked",
+   "plan": {
+    "parts": [
+     {
+      "name": "US NEWS",
+      "tag": "#usnews",
+      "stories": [
+       4,
+       7,
+       10,
+       12,
+       13,
+       1
+      ],
+      "hook": "Supreme Court sets cases. Nvidia CEO faces Hill.",
+      "title": "Supreme Court schedules cases and Nvidia CEO faces hearings",
+      "question": "Will Congress pass new tech regulations?",
+      "hashtags": [
+       "#supremecourt",
+       "#congress"
+      ],
+      "tags": [
+       "supreme court",
+       "senate leadership",
+       "nvidia hearings",
+       "us politics",
+       "iran war",
+       "congress"
+      ],
+      "of": 2
+     },
+     {
+      "name": "WORLD NEWS",
+      "tag": "#worldnews",
+      "stories": [
+       2,
+       3,
+       14,
+       9,
+       11,
+       5,
+       15,
+       6,
+       8
+      ],
+      "hook": "Duterte faces ICC trial. Mike Love dies at 85.",
+      "title": "Duterte faces ICC trial and Mike Love dies at 85",
+      "question": "",
+      "hashtags": [
+       "#worldnews",
+       "#breaking"
+      ],
+      "tags": [
+       "rodrigo duterte",
+       "mike love",
+       "alaska earthquake",
+       "spain election",
+       "kim jong un",
+       "world news"
+      ],
+      "of": 2
+     }
+    ],
+    "dropped": [],
+    "ids": [
+     "e42dd02d27",
+     "19d5c27e97",
+     "261af1af09",
+     "552dde0731",
+     "4408b6a6fa",
+     "8d756b5068",
+     "3daa73cd60",
+     "baa0e6f244",
+     "eef7045cce",
+     "2eb75e0e38",
+     "8a4c94fa0a",
+     "d7f455c713",
+     "c6cadb6d57",
+     "015443d7f9",
+     "a6e67d4fa1"
+    ]
+   },
+   "heads": [
+    "Iran uses Starlink terminals for attacks on US forces",
+    "Former Philippine President Rodrigo Duterte faces ICC trial in Netherlands",
+    "Beach Boys co-founder and singer Mike Love dies at 85",
+    "Supreme court schedules oral arguments in nine major cases",
+    "Swiss voters cast ballots in referendum on arms export restrictions",
+    "Benjamin Netanyahu and Gadi Eisenkot end talks without deal",
+    "Chris Van Hollen challenges Chuck Schumer for Senate leadership",
+    "Israel approves initial deployment of Gaza stabilisation force",
+    "Spain rightwing parties set to win majority",
+    "Nvidia CEO Jensen Huang faces Capitol Hill hearings in Washington",
+    "North Korean leader Kim Jong Un to visit China",
+    "Incoming Democratic veterans urge end to Iran war",
+    "US military strikes Iranian vessel in Strait of Hormuz",
+    "Earthquake strikes near Alaska triggering tsunami warning",
+    "Toronto police shut down event tied to designated terrorist group"
+   ],
+   "asked_at": "2026-11-30T05:00:49.380737+00:00",
+   "test": false,
+   "msg_id": 1113
   }
  },
  "run_once_done": [
