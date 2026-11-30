@@ -8373,8 +8373,6 @@
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/news/2026/11/15/prince-harry-in-ukraine-meeting-invictus-2027-hopefuls?traffic_source=rss",
-  "https://kyivindependent.com/prince-harry-visits-lviv-to-support-ukrainian-veterans-at-invictus-games/",
   "https://www.france24.com/en/middle-east/20261115-yemen-houthis-advance-to-within-60-kilometres-of-aden-military-sources-say",
   "https://www.aljazeera.com/news/2026/11/15/yemeni-government-forces-redeploy-from-bab-al-mandeb-to-defend-aden?traffic_source=rss",
   "https://www.nytimes.com/2026/11/15/world/middleeast/saudi-houthis-yemen-red-sea.html",
@@ -10372,29 +10370,11 @@
   "https://thehill.com/homenews/state-watch/6249667-john-wayne-airport-name-vote/",
   "https://www.independent.co.uk/news/world/americas/us-politics/john-wayne-airport-alexis-wilkins-b3094063.html",
   "https://www.france24.com/en/asia-pacific/20261130-iranian-woman-blogger-sentenced-death-photo",
-  "https://www.cbsnews.com/news/iran-woman-death-sentence-photo-missile-impact-site-rights-group/"
+  "https://www.cbsnews.com/news/iran-woman-death-sentence-photo-missile-impact-site-rights-group/",
+  "https://www.newsweek.com/former-trump-ally-alex-jones-predicts-republican-party-could-die-12780844",
+  "https://thehill.com/homenews/administration/6249669-alex-jones-maga-dead/"
  ],
  "recent_topics": [
-  [
-   "2026-11-27T23:16:43.441242+00:00",
-   [
-    "call",
-    "doug",
-    "ford",
-    "greater",
-    "hom",
-    "invasion",
-    "law",
-    "ontario",
-    "premier",
-    "right",
-    "self-defens",
-    "us-styl",
-    "violent",
-    "want"
-   ],
-   "skipped"
-  ],
   [
    "2026-11-27T23:55:08.504124+00:00",
    [
@@ -12585,19 +12565,36 @@
     "woman"
    ],
    "10bd0a3a31"
+  ],
+  [
+   "2026-11-30T23:16:00.743394+00:00",
+   [
+    "alex",
+    "ally",
+    "claim",
+    "dead",
+    "die",
+    "former",
+    "gop",
+    "jon",
+    "maga",
+    "party",
+    "predict",
+    "republican",
+    "trump",
+    "upset",
+    "wors"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-11-30T23:00:53.319352+00:00",
+ "last_draft_at": "2026-11-30T23:15:51.114965+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-11-30T22:30:47.118830+00:00",
  "run_log": [
-  "11-30 20:47:26 run start",
-  "11-30 20:48:10 listening 11 min",
-  "11-30 20:59:05 listening done",
-  "11-30 20:59:05 run end after 699 s",
   "11-30 21:00:45 run start",
   "11-30 21:01:05 listening 11 min",
   "11-30 21:12:24 listening done",
@@ -12633,7 +12630,11 @@
   "11-30 23:00:52 run start",
   "11-30 23:01:47 listening 11 min",
   "11-30 23:12:41 listening done",
-  "11-30 23:12:41 run end after 708 s"
+  "11-30 23:12:41 run end after 708 s",
+  "11-30 23:15:50 run start",
+  "11-30 23:16:00 listening 11 min",
+  "11-30 23:27:19 listening done",
+  "11-30 23:27:19 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
