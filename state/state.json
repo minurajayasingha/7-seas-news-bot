@@ -11738,17 +11738,13 @@
    "f63331c1bb"
   ]
  ],
- "last_draft_at": "2026-11-30T08:00:51.418466+00:00",
+ "last_draft_at": "2026-11-30T08:16:03.127969+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-11-30T07:30:47.412632+00:00",
  "run_log": [
-  "11-30 05:45:40 run start",
-  "11-30 05:45:49 listening 11 min",
-  "11-30 05:57:07 listening done",
-  "11-30 05:57:07 run end after 686 s",
   "11-30 06:00:45 run start",
   "11-30 06:00:56 listening 11 min",
   "11-30 06:12:14 listening done",
@@ -11784,7 +11780,11 @@
   "11-30 08:00:50 run start",
   "11-30 08:01:29 listening 11 min",
   "11-30 08:12:23 listening done",
-  "11-30 08:12:23 run end after 692 s"
+  "11-30 08:12:23 run end after 692 s",
+  "11-30 08:16:02 run start",
+  "11-30 08:16:04 listening 11 min",
+  "11-30 08:27:47 listening done",
+  "11-30 08:27:47 run end after 704 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
