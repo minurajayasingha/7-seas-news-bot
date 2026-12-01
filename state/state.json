@@ -8575,8 +8575,6 @@
   }
  },
  "seen_links": [
-  "https://www.washingtonexaminer.com/news/world/4804223/fifth-canadian-soldier-dies-military-base-fire/",
-  "https://thehill.com/homenews/senate/6221606-texas-prosecutor-warns-warren/",
   "https://www.newsweek.com/us-attorney-warns-elizabeth-warren-probes-donald-trump-allies-12717572",
   "https://www.aljazeera.com/news/2026/11/15/australia-canada-italy-and-the-uk-urge-israel-to-allow-aid-into-gaza?traffic_source=rss",
   "https://www.theguardian.com/australia-news/2026/nov/16/australia-uk-canada-italy-urge-israel-critical-aid-gaza-winter-ntwnfb",
@@ -10574,7 +10572,9 @@
   "https://kyivindependent.com/founding-articles-for-canada-led-global-defense-bank-signed-by-9-countries-including-ukraine/",
   "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss",
   "https://www.nbcnews.com/video/l-a-mayor-bass-gives-update-on-rain-and-flooding-preparations-274395205724",
-  "https://www.nytimes.com/2026/11/30/us/politics/los-angeles-mayor-karen-bass.html"
+  "https://www.nytimes.com/2026/11/30/us/politics/los-angeles-mayor-karen-bass.html",
+  "https://www.newsweek.com/nvidia-jensen-huang-senate-hearing-credibility-12780967",
+  "https://thehill.com/homenews/house/6249726-hakeem-jeffries-republicans-jensen-huang-nvidia-scandal/"
  ],
  "recent_topics": [
   [
@@ -12819,19 +12819,37 @@
     "updat"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-01T01:01:03.375867+00:00",
+   [
+    "accus",
+    "bury",
+    "ceo",
+    "credibility",
+    "gop",
+    "grill",
+    "huang",
+    "jeffry",
+    "jensen",
+    "nvidia",
+    "scandal",
+    "senator",
+    "set",
+    "spy",
+    "truth",
+    "try"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-01T00:45:37.984844+00:00",
+ "last_draft_at": "2026-12-01T01:00:43.386758+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-01T00:32:12.460517+00:00",
  "run_log": [
-  "11-30 22:45:36 run start",
-  "11-30 22:45:45 listening 11 min",
-  "11-30 22:57:04 listening done",
-  "11-30 22:57:04 run end after 687 s",
   "11-30 23:00:52 run start",
   "11-30 23:01:47 listening 11 min",
   "11-30 23:12:41 listening done",
@@ -12867,7 +12885,11 @@
   "12-01 00:45:37 run start",
   "12-01 00:45:59 listening 11 min",
   "12-01 00:57:18 listening done",
-  "12-01 00:57:18 run end after 701 s"
+  "12-01 00:57:18 run end after 701 s",
+  "12-01 01:00:43 run start",
+  "12-01 01:01:03 listening 11 min",
+  "12-01 01:13:00 listening done",
+  "12-01 01:13:00 run end after 737 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
