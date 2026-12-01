@@ -1,100 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "ca7308b64f": {
-   "id": "ca7308b64f",
-   "headline": "Ukraine submits Black Sea ceasefire offer to international allies",
-   "summary": "Ukraine submitted a Black Sea ceasefire proposal to international allies to enable food exports. Kyiv awaits a response from Moscow following an attack on two foreign grain carriers near Odesa.",
-   "label": "CONFLICT",
-   "hook": "",
-   "key_points": [
-    "Details passed to international allies",
-    "Two foreign grain carriers attacked near Odesa",
-    "President Zelenskyy criticises Trump's Putin friendship"
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#Ukraine",
-    "#BlackSea",
-    "#WorldNews"
-   ],
-   "sources": [
-    "Al Jazeera",
-    "France 24"
-   ],
-   "link": "https://www.france24.com/en/europe/20261127-ukraine-submits-black-sea-ceasefire-offer-awaits-russian-response",
-   "links": [
-    [
-     "France 24",
-     "https://www.france24.com/en/europe/20261127-ukraine-submits-black-sea-ceasefire-offer-awaits-russian-response"
-    ],
-    [
-     "Al Jazeera",
-     "https://www.aljazeera.com/news/2026/11/27/kyiv-offers-black-sea-ceasefire-as-putin-expands-russias-navy?traffic_source=rss"
-    ]
-   ],
-   "bg": {
-    "type": "photo",
-    "photos": [
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Speed_%28_Cargo_ship%29_MMSI_205332390.jpg/1920px-Speed_%28_Cargo_ship%29_MMSI_205332390.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Pierre André Leclercq / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "score": 7,
-      "shows": "cargo ship on river"
-     }
-    ],
-    "file_photo": true
-   },
-   "img_post": {
-    "headline": "Ukraine submits Black Sea ceasefire offer to international allies",
-    "people": [],
-    "image_query": "Odesa port",
-    "image_queries": [
-     "Kyiv city",
-     "cargo ship",
-     "port terminal",
-     "grain silo"
-    ],
-    "image_style": "scene",
-    "location": "Odesa, Ukraine",
-    "nearby_city": "Kyiv, Ukraine",
-    "event_query": "Black Sea port of Odesa",
-    "topic_photo": "cargo ship",
-    "label": "CONFLICT",
-    "action_subject": "cargo ship",
-    "news_time": "2026-11-27T17:44:33+00:00"
-   },
-   "created_at": "2026-11-27T21:17:08.763212+00:00",
-   "news_time": "2026-11-27T17:44:33+00:00",
-   "news_latest": "2026-11-27T21:09:12+00:00",
-   "importance": 7,
-   "caption": "Ukraine submits Black Sea ceasefire offer to international allies\n\nUkraine submitted a Black Sea ceasefire proposal to international allies to enable food exports. Kyiv awaits a response from Moscow following an attack on two foreign grain carriers near Odesa.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Ukraine #BlackSea #WorldNews #7SeasNews",
-   "photo_line": "📷 7/10 cargo ship on river · FILE PHOTO",
-   "status": "posted",
-   "tg_message_id": 1069,
-   "tg_file_id": "AgACAgUAAxkDAAIELWsJ81aof48Cii2YSSu2_--JwlrFAALIFmsbiIVRVApma8AYGqcFAQADAgADdwADPQQ",
-   "queued_at": "2026-11-27T21:17:10.977364+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-11-27T21:17:10.977400+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122112884889548584",
-   "posted_at": "2026-11-27T21:17:11.283684+00:00",
-   "log_text": "✅ <b>Published</b> · Nov 27 · 4:17 PM New York · 2:47 AM Sri Lanka\n\n<b>Ukraine submits Black Sea ceasefire offer to international allies</b>\n<i>Al Jazeera, France 24</i>\n🟢 <b>Latest:</b> 2:39 AM Sri Lanka (8 min ago) · first reported 11:14 PM\n📷 7/10 cargo ship on river · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122112884889548584\">Open on Facebook</a>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 778,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122112884889548584_1656976219214490",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-11-30T20:30:43.156576+00:00"
-  },
   "91dcc95368": {
    "id": "91dcc95368",
    "headline": "Hamas says chief son survives Israeli airstrike in Gaza",
@@ -9480,16 +9386,104 @@
     "shares": 0
    },
    "stats_at": "2026-12-01T20:51:15.734311+00:00"
+  },
+  "842d683719": {
+   "id": "842d683719",
+   "headline": "Paraguay arrests former first lady Leticia Ocampos in bank probe",
+   "summary": "Paraguayan authorities arrested former first lady Leticia Ocampos amid an investigation into a major bank collapse. The probe into Ueno Bank involves dozens of arrests following a financial and political crisis.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "Leticia Ocampos is the wife of former President Santiago Pena.",
+    "The Ueno Bank collapse sparked a political crisis.",
+    "Paraguayan police expanded the major investigation."
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#Paraguay",
+    "#WorldNews",
+    "#UenoBank"
+   ],
+   "sources": [
+    "ABC News",
+    "Al Jazeera",
+    "UPI"
+   ],
+   "link": "https://www.aljazeera.com/news/2026/12/1/paraguays-former-first-lady-arrested-over-ueno-bank-scandal?traffic_source=rss",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/1/paraguays-former-first-lady-arrested-over-ueno-bank-scandal?traffic_source=rss"
+    ],
+    [
+     "UPI",
+     "https://www.upi.com/Top_News/World-News/2026/12/01/latam-paraguay-ocampos-ueno-arrest/4571796153854/"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/International/wireStory/paraguay-bank-collapse-probe-widens-arrest-lady-leticia-138576333"
+    ]
+   ],
+   "bg": {
+    "type": "people",
+    "photos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Leticia_Ocampos_in_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "總統府 / Wikimedia Commons (CC BY 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "Leticia Ocampos portrait"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Paraguay arrests former first lady Leticia Ocampos in bank probe",
+    "people": [
+     "Leticia Ocampos"
+    ],
+    "image_query": "Asuncion skyline",
+    "image_queries": [
+     "Asuncion city",
+     "bank building",
+     "police station",
+     "courtroom"
+    ],
+    "image_style": "person",
+    "location": "Paraguay",
+    "nearby_city": "Asuncion, Paraguay",
+    "event_query": "Paraguay bank collapse investigation",
+    "topic_photo": "judge gavel",
+    "label": "WORLD",
+    "action_subject": "police officers at work",
+    "news_time": "2026-12-01T19:39:03+00:00"
+   },
+   "created_at": "2026-12-01T21:16:56.129435+00:00",
+   "news_time": "2026-12-01T19:39:03+00:00",
+   "news_latest": "2026-12-01T20:54:35+00:00",
+   "importance": 8,
+   "caption": "🚨 BREAKING: Paraguay arrests former first lady Leticia Ocampos in bank probe\n\nParaguayan authorities arrested former first lady Leticia Ocampos amid an investigation into a major bank collapse. The probe into Ueno Bank involves dozens of arrests following a financial and political crisis.\n\nWhat we know so far:\n• Leticia Ocampos is the wife of former President Santiago Pena.\n• The Ueno Bank collapse sparked a political crisis.\n• Paraguayan police expanded the major investigation.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Paraguay #WorldNews #UenoBank #7SeasNews",
+   "photo_line": "📷 10/10 Leticia Ocampos portrait",
+   "status": "posted",
+   "tg_message_id": 1185,
+   "tg_file_id": "AgACAgUAAxkDAAIEoWsPOUk5AAEPE0IGxGnrzyM2URLtKAAC2xBrG9gYeVTGLGvvTC0deAEAAwIAA3cAAz0E",
+   "queued_at": "2026-12-01T21:16:57.830461+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-01T21:16:57.830481+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122114827497548584",
+   "posted_at": "2026-12-01T21:16:58.106934+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 01 · 4:17 PM New York · 2:47 AM Sri Lanka\n\n<b>Paraguay arrests former first lady Leticia Ocampos in bank probe</b>\n<i>ABC News, Al Jazeera, UPI</i>\n🟢 <b>Latest:</b> 2:24 AM Sri Lanka (22 min ago) · first reported 1:09 AM\n📷 10/10 Leticia Ocampos portrait\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122114827497548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 898,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122114827497548584_1166211862424867",
+   "fb_story_id": "29992944257060523"
   }
  },
  "seen_links": [
-  "https://www.upi.com/Top_News/US/2026/11/16/bank-services-down-in-widespread-outage/4201794862167/",
-  "https://www.washingtonexaminer.com/policy/technology/4805123/us-banks-service-outages-technical-problems/",
-  "https://thehill.com/policy/technology/6223551-chase-wells-fargo-boa-access-problems/",
-  "https://www.newsweek.com/major-banks-down-america-everything-broken-microsoft-faa-outages-12723495",
-  "https://www.nbcnews.com/now/video/customers-report-difficulty-accessing-online-chase-accounts-273591877865",
-  "https://www.nbcnews.com/business/consumer/outages-chase-banking-online-branches-rcna609673",
-  "https://www.aljazeera.com/news/2026/11/16/thousands-report-difficulties-accessing-accounts-online-at-major-us-banks?traffic_source=rss",
   "https://www.aljazeera.com/news/2026/11/16/sudanese-army-air-attack-kills-13-in-western-sudan-rights-group?traffic_source=rss",
   "https://abcnews.com/International/wireStory/army-airstrike-kills-13-west-kordofan-rights-group-138185316",
   "https://www.washingtonexaminer.com/policy/finance-and-economy/4805052/white-house-thinks-passing-full-appropriations-bill-before-december-deadline-on-the-table/",
@@ -11482,7 +11476,14 @@
   "https://www.upi.com/Top_News/World-News/2026/12/01/lebanon-explosives-case-hezbollah/5431796155871/",
   "https://www.aljazeera.com/video/newsfeed/2026/12/1/protests-erupt-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
   "https://www.washingtonexaminer.com/policy/defense/4819172/investigation-suspicious-package-raf-molesworth-united-kingdom-allies-operations/",
-  "https://www.upi.com/Top_News/World-News/2026/12/01/us-suspicious-package-reported-at-RAF-Molesworth/2591796156604/"
+  "https://www.upi.com/Top_News/World-News/2026/12/01/us-suspicious-package-reported-at-RAF-Molesworth/2591796156604/",
+  "https://thehill.com/business/6252264-oil-prices-drive-fuel-drop/",
+  "https://www.nbcnews.com/business/energy/gas-prices-below-350-early-iran-war-rcna612233",
+  "https://www.nbcnews.com/video/vance-urges-republicans-to-stop-skulking-after-midterm-election-losses-274451525724",
+  "https://www.newsweek.com/trumps-approval-rating-changed-4-weeks-historic-midterm-loss-12783991",
+  "https://www.aljazeera.com/news/2026/12/1/paraguays-former-first-lady-arrested-over-ueno-bank-scandal?traffic_source=rss",
+  "https://www.upi.com/Top_News/World-News/2026/12/01/latam-paraguay-ocampos-ueno-arrest/4571796153854/",
+  "https://abcnews.com/International/wireStory/paraguay-bank-collapse-probe-widens-arrest-lady-leticia-138576333"
  ],
  "recent_topics": [
   [
@@ -14695,19 +14696,70 @@
     "used"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-01T21:16:22.204756+00:00",
+   [
+    "50",
+    "aaa",
+    "below",
+    "dip",
+    "early",
+    "fall",
+    "gas",
+    "iran",
+    "march",
+    "pric",
+    "sinc",
+    "tim",
+    "war"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-01T21:16:30.319384+00:00",
+   [
+    "approval",
+    "chang",
+    "election",
+    "historic",
+    "loss",
+    "midterm",
+    "rat",
+    "republican",
+    "skulk",
+    "stop",
+    "trump",
+    "urg",
+    "vanc"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-01T21:16:57.830343+00:00",
+   [
+    "arrest",
+    "bank",
+    "collaps",
+    "former",
+    "husband",
+    "lady",
+    "paraguay",
+    "prob",
+    "scandal",
+    "toppl",
+    "ueno"
+   ],
+   "842d683719"
   ]
  ],
- "last_draft_at": "2026-12-01T21:03:18.752530+00:00",
+ "last_draft_at": "2026-12-01T21:16:16.222816+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-01T20:51:15.734311+00:00",
  "run_log": [
-  "12-01 18:33:14 run start",
-  "12-01 18:34:18 listening 10 min",
-  "12-01 18:44:49 listening done",
-  "12-01 18:44:49 run end after 694 s",
   "12-01 18:50:26 run start",
   "12-01 18:51:28 listening 10 min",
   "12-01 19:01:56 listening done",
@@ -14743,12 +14795,15 @@
   "12-01 21:03:18 run start",
   "12-01 21:03:39 listening 11 min",
   "12-01 21:14:59 listening done",
-  "12-01 21:14:59 run end after 700 s"
+  "12-01 21:14:59 run end after 700 s",
+  "12-01 21:16:15 run start",
+  "12-01 21:17:15 listening 11 min",
+  "12-01 21:27:42 listening done",
+  "12-01 21:27:42 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/150524_Konzerthaus_Berlin_%28Nacht%29_-_clone.jpg/1920px-150524_Konzerthaus_Berlin_%28Nacht%29_-_clone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Gran_Mezquita_de_Isfah%C3%A1n%2C_Isfah%C3%A1n%2C_Ir%C3%A1n%2C_2016-09-20%2C_DD_26.jpg/1920px-Gran_Mezquita_de_Isfah%C3%A1n%2C_Isfah%C3%A1n%2C_Ir%C3%A1n%2C_2016-09-20%2C_DD_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/FEMA_-_34519_-_A_large_animal_rescue_group_attempt_to_heard_stranded_cattle_in_Missouri.jpg/1920px-FEMA_-_34519_-_A_large_animal_rescue_group_attempt_to_heard_stranded_cattle_in_Missouri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Speed_%28_Cargo_ship%29_MMSI_205332390.jpg/1920px-Speed_%28_Cargo_ship%29_MMSI_205332390.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -14787,7 +14842,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg/1280px-January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Gadi_Eisenkot_2_%28cropped%29_3x4.jpg/1280px-Gadi_Eisenkot_2_%28cropped%29_3x4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://images.rawpixel.com/image_1300/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA1L2ZsNTAwODI3MDQ2MDMtaW1hZ2Uta3VjY2cxMWouanBn.jpg",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/January_2025_Official_Vice_Presidential_Portrait_of_JD_Vance.jpg/1280px-January_2025_Official_Vice_Presidential_Portrait_of_JD_Vance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/January_2025_Official_Vice_Presidential_Portrait_of_JD_Vance.jpg/1280px-January_2025_Official_Vice_Presidential_Portrait_of_JD_Vance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://upload.wikimedia.org/wikipedia/commons/2/29/Leticia_Ocampos_in_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   ],
   "pools": {
    "howard lutnick": {
@@ -15479,45 +15535,6 @@
       "credit": "Xuthoria / Wikimedia Commons (CC BY-SA 4.0)",
       "short": "WIKIMEDIA COMMONS",
       "portrait": true,
-      "only": true
-     }
-    ],
-    "v": 2
-   },
-   "mary peltola": {
-    "t": "2026-11-18T10:09:56.645407+00:00",
-    "photos": [
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Mary_Peltola_Congressional_Member_Portrait_%282%29.jpeg/1280px-Mary_Peltola_Congressional_Member_Portrait_%282%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Leah Herman, House Creative Services / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS"
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Mary_Peltola_Congressional_Member_Portrait_%282%29_%28cropped%29.jpeg/1280px-Mary_Peltola_Congressional_Member_Portrait_%282%29_%28cropped%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Leah Herman, House Creative Services / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Rep._Mary_Peltola_headshot_%28cropped%29.jpg/1280px-Rep._Mary_Peltola_headshot_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "U.S. Rep. Mary Peltola / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Rep._Mary_Peltola_headshot_%28cropped%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "credit": "U.S. Rep. Mary Peltola / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Mary_Peltola_Town_Hall_2024.jpg/1280px-Mary_Peltola_Town_Hall_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Mary Peltola's Congressional Office / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
       "only": true
      }
     ],
@@ -18313,6 +18330,24 @@
      }
     ],
     "v": 2
+   },
+   "leticia ocampos": {
+    "t": "2026-12-01T21:16:54.924930+00:00",
+    "photos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Leticia_Ocampos_in_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "總統府 / Wikimedia Commons (CC BY 2.0)",
+      "short": "WIKIMEDIA COMMONS"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Leticia_Ocampos_in_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "總統府 / Wikimedia Commons (CC BY 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     }
+    ],
+    "v": 2
    }
   },
   "recent_ideas": [
@@ -18330,16 +18365,6 @@
    "white house north portico"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Bruneian_police_officer_in_Belait.jpg/1920px-Bruneian_police_officer_in_Belait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|ed561fd7": {
-    "s": 0,
-    "w": "police officer in uniform",
-    "p": "wrong location, person not related to German bomb threats"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/7m_Andrew_Satellite_Dish.jpg/1920px-7m_Andrew_Satellite_Dish.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|6fd69791": {
-    "s": 3,
-    "w": "satellite dish antenna",
-    "p": "shows a ground-based satellite dish rather than an orbital satellite"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Turbine_near_the_G%C3%B6sgen_Nuclear_Power_Plant%2C_D%C3%A4niken%2C_Solothurn.jpg/1920px-Turbine_near_the_G%C3%B6sgen_Nuclear_Power_Plant%2C_D%C3%A4niken%2C_Solothurn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|6fd69791": {
     "s": 0,
     "w": "turbine rotor on display",
@@ -20829,6 +20854,16 @@
     "s": 7,
     "w": "JD Vance portrait",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Bruneian_police_officer_in_Belait.jpg/1920px-Bruneian_police_officer_in_Belait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|828eae47": {
+    "s": 0,
+    "w": "police officer in uniform",
+    "p": "wrong country"
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/2/29/Leticia_Ocampos_in_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|person: Leticia Ocampos": {
+    "s": 10,
+    "w": "Leticia Ocampos portrait",
+    "p": ""
    }
   }
  },
@@ -20840,10 +20875,10 @@
   "2026-11-28": 16,
   "2026-11-29": 15,
   "2026-11-30": 33,
-  "2026-12-01": 30
+  "2026-12-01": 31
  },
- "last_auto_at": "2026-12-01T20:16:50.120744+00:00",
- "last_post_at": "2026-12-01T20:17:22.663565+00:00",
+ "last_auto_at": "2026-12-01T21:16:58.106934+00:00",
+ "last_post_at": "2026-12-01T21:17:03.062606+00:00",
  "reels_count": {
   "2026-11-25": 3,
   "2026-11-26": 3,
