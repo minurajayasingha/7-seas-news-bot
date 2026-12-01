@@ -8651,8 +8651,6 @@
   }
  },
  "seen_links": [
-  "https://www.washingtonpost.com/world/2026/11/15/southeast-asian-leaders-open-asean-summit-with-south-china-sea-energy-agenda/",
-  "https://www.euronews.com/2026/11/15/australia-and-philippines-sign-new-defence-pact-amid-south-china-sea-tensions",
   "https://abcnews.com/International/wireStory/southeast-asian-leaders-denounce-violence-myanmar-extend-ban-138155822",
   "https://www.upi.com/Top_News/World-News/2026/11/15/canada-alberta-armed-forces/8291794775501/",
   "https://www.washingtonexaminer.com/news/world/4804223/fifth-canadian-soldier-dies-military-base-fire/",
@@ -10650,7 +10648,9 @@
   "https://abcnews.com/International/wireStory/explosion-colombian-cargo-ship-injures-15-people-leaves-138547019",
   "https://www.euronews.com/2026/11/30/six-missing-and-15-injured-after-ship-carrying-gas-cylinders-explodes-in-colombia",
   "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss",
-  "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks"
+  "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
+  "https://kyivindependent.com/founding-articles-for-canada-led-global-defense-bank-signed-by-9-countries-including-ukraine/",
+  "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss"
  ],
  "recent_topics": [
   [
@@ -12903,19 +12903,36 @@
     "warn"
    ],
    "07affb4683"
+  ],
+  [
+   "2026-12-01T00:08:56.916516+00:00",
+   [
+    "articl",
+    "bank",
+    "canada-l",
+    "charter",
+    "country",
+    "defenc",
+    "defens",
+    "found",
+    "global",
+    "includ",
+    "nation",
+    "nin",
+    "sign",
+    "ukrain",
+    "world"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-11-30T23:56:12.752319+00:00",
+ "last_draft_at": "2026-12-01T00:08:22.124750+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-11-30T23:30:43.895523+00:00",
  "run_log": [
-  "11-30 21:45:38 run start",
-  "11-30 21:46:27 listening 11 min",
-  "11-30 21:57:21 listening done",
-  "11-30 21:57:21 run end after 702 s",
   "11-30 22:00:46 run start",
   "11-30 22:00:58 listening 11 min",
   "11-30 22:12:17 listening done",
@@ -12951,7 +12968,11 @@
   "11-30 23:56:12 run start",
   "11-30 23:56:21 listening 11 min",
   "12-01 00:07:40 listening done",
-  "12-01 00:07:40 run end after 687 s"
+  "12-01 00:07:40 run end after 687 s",
+  "12-01 00:08:21 run start",
+  "12-01 00:08:56 listening 11 min",
+  "12-01 00:19:52 listening done",
+  "12-01 00:19:52 run end after 690 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
