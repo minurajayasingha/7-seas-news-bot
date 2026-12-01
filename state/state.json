@@ -9303,9 +9303,6 @@
   }
  },
  "seen_links": [
-  "https://www.axios.com/2026/11/16/international-student-enrollment-decline-college-budgets",
-  "https://www.upi.com/Top_News/US/2026/11/16/report-internation-students-in-united-states-drop-further/3831794856236/",
-  "https://www.independent.co.uk/news/world/americas/crime/epstein-death-prison-forensic-expert-b3086005.html",
   "https://www.bbc.co.uk/news/articles/c5n4exg1kkmyo?at_medium=RSS&at_campaign=rss",
   "https://www.newsweek.com/biden-reveals-private-warning-to-putin-before-russias-ukraine-invasion-12723556",
   "https://www.foxnews.com/world/ukraine-hits-putins-prized-bridge-record-drone-blitz-kremlin-tells-lawmakers-prepare-victory",
@@ -11302,7 +11299,10 @@
   "https://www.washingtonexaminer.com/policy/technology/4819260/vance-political-bias-ai-models-free-speech/",
   "https://www.nbcnews.com/politics/jd-vance/vance-challenges-democrats-republicans-potential-2028-preview-rcna612235",
   "https://www.upi.com/Top_News/US/2026/12/01/yellowstone-bear-attack-montana/9881796161631/",
-  "https://www.nbcnews.com/news/us-news/montana-college-student-mauled-bear-suffers-extreme-facial-injuries-su-rcna612205"
+  "https://www.nbcnews.com/news/us-news/montana-college-student-mauled-bear-suffers-extreme-facial-injuries-su-rcna612205",
+  "https://thehill.com/homenews/state-watch/6252401-john-wayne-airport-name-orange-courty-california/",
+  "https://www.independent.co.uk/news/world/americas/john-wayne-airport-name-change-playboy-magazine-comments-b3094982.html",
+  "https://www.upi.com/Top_News/US/2026/12/01/orange-county-considers-removing-john-wayne-name/7341796153427/"
  ],
  "recent_topics": [
   [
@@ -14570,17 +14570,37 @@
     "yellowston"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-01T22:40:31.307755+00:00",
+   [
+    "airport",
+    "california",
+    "comment",
+    "consider",
+    "county",
+    "despit",
+    "john",
+    "maga",
+    "magazin",
+    "nam",
+    "outrag",
+    "playboy",
+    "remov",
+    "scrubb",
+    "stripp",
+    "wayn"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-01T22:15:45.080905+00:00",
+ "last_draft_at": "2026-12-01T22:40:28.929743+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-01T22:00:47.437197+00:00",
  "run_log": [
-  "12-01 20:02:48 listening done",
-  "12-01 20:02:48 run end after 703 s",
   "12-01 20:03:26 run start",
   "12-01 20:03:45 listening 11 min",
   "12-01 20:15:07 listening done",
@@ -14618,7 +14638,9 @@
   "12-01 22:15:44 run start",
   "12-01 22:16:25 listening 11 min",
   "12-01 22:27:21 listening done",
-  "12-01 22:27:21 run end after 697 s"
+  "12-01 22:27:21 run end after 697 s",
+  "12-01 22:40:28 run start",
+  "12-01 22:40:31 listening 11 min"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
