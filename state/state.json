@@ -8563,12 +8563,101 @@
     "shares": 0
    },
    "stats_at": "2026-12-01T05:31:02.521756+00:00"
+  },
+  "67f6eb23d4": {
+   "id": "67f6eb23d4",
+   "headline": "Contractor says incompatible routers caused nationwide US ground stop",
+   "summary": "L3Harris stated that an incompatibility between two network routers caused the nationwide ground stop earlier this month that halted US air travel. The Federal Aviation Administration administrator is scheduled to face questions from lawmakers on Capitol Hill regarding the technical problems.",
+   "label": "US POLITICS",
+   "hook": "Should government contractors face stricter penalties for major technical failures like this?",
+   "key_points": [
+    "Planes were grounded across the US for over four hours.",
+    "L3Harris revealed the router incompatibility on Monday evening.",
+    "The FAA administrator will testify before Congress."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#FAA",
+    "#Congress",
+    "#Aviation"
+   ],
+   "sources": [
+    "ABC News",
+    "Newsweek",
+    "Washington Examiner"
+   ],
+   "link": "https://abcnews.com/Politics/wireStory/faa-leader-face-congress-contractor-incompatible-routers-caused-138555152",
+   "links": [
+    [
+     "ABC News",
+     "https://abcnews.com/Politics/wireStory/faa-leader-face-congress-contractor-incompatible-routers-caused-138555152"
+    ],
+    [
+     "Newsweek",
+     "https://www.newsweek.com/new-ground-stop-details-emerge-ahead-of-duffy-faa-chief-grilling-12781402"
+    ],
+    [
+     "Washington Examiner",
+     "https://www.washingtonexaminer.com/policy/infrastructure/4818395/l3harris-router-incompatibility-nationwide-ground-stop/"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://live.staticflickr.com/8147/7417143460_09d54cea44_b.jpg",
+      "credit": "Grant Wickes / Flickr (CC BY 2.0)",
+      "short": "FLICKR",
+      "score": 6,
+      "shows": "airport terminal"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Contractor says incompatible routers caused nationwide US ground stop",
+    "people": [],
+    "image_query": "US Capitol building",
+    "image_queries": [
+     "Senate chamber",
+     "Capitol Hill",
+     "airplane on tarmac",
+     "airport terminal"
+    ],
+    "image_style": "person",
+    "location": "Washington, D.C., United States",
+    "nearby_city": "Washington, D.C.",
+    "event_query": "US Congress hearing Capitol Hill",
+    "topic_photo": "airport terminal",
+    "label": "US POLITICS",
+    "action_subject": "air traffic control tower",
+    "news_time": "2026-12-01T04:16:46+00:00"
+   },
+   "created_at": "2026-12-01T06:01:29.577202+00:00",
+   "news_time": "2026-12-01T04:16:46+00:00",
+   "news_latest": "2026-12-01T05:44:07+00:00",
+   "importance": 7,
+   "caption": "Contractor says incompatible routers caused nationwide US ground stop\n\nL3Harris stated that an incompatibility between two network routers caused the nationwide ground stop earlier this month that halted US air travel. The Federal Aviation Administration administrator is scheduled to face questions from lawmakers on Capitol Hill regarding the technical problems.\n\n💬 Should government contractors face stricter penalties for major technical failures like this?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#FAA #Congress #Aviation #7SeasNews",
+   "photo_line": "📷 6/10 airport terminal",
+   "status": "posted",
+   "tg_message_id": 1152,
+   "tg_file_id": "AgACAgUAAxkDAAIEgGsOYrvMvpyLfdTSCn45IFy8CH_zAAK2Emsb2BhxVLqiiZuI-WzJAQADAgADdwADPQQ",
+   "queued_at": "2026-12-01T06:01:31.533611+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-01T06:01:31.533631+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122114499267548584",
+   "posted_at": "2026-12-01T06:01:31.831982+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 01 · 1:01 AM New York · 11:31 AM Sri Lanka\n\n<b>Contractor says incompatible routers caused nationwide US ground stop</b>\n<i>ABC News, Newsweek, Washington Examiner</i>\n🟢 <b>Latest:</b> 11:14 AM Sri Lanka (17 min ago) · first reported 9:46 AM\n📷 6/10 airport terminal\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122114499267548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 863,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122114499267548584_976636691950604"
   }
  },
  "seen_links": [
-  "https://www.france24.com/en/middle-east/20261116-eisenkot-netanyahu-cannot-stay-in-office",
-  "https://www.aljazeera.com/news/2026/11/16/eisenkot-says-netanyahu-cant-remain-israel-pm-amid-alleged-vote-meddling?traffic_source=rss",
-  "https://www.bbc.co.uk/news/articles/cmdx1vpprk9vo?at_medium=RSS&at_campaign=rss",
   "https://www.theguardian.com/technology/2026/nov/16/megaspeed-company-breaks-slience-nvidia-jensen-huang-alice-huang",
   "https://www.washingtonexaminer.com/news/white-house/4804325/bessent-nvidia-go-outside-company-next-ceo/",
   "https://www.aljazeera.com/news/2026/11/16/widow-of-haitis-slain-leader-moise-to-contest-presidential-vote?traffic_source=rss",
@@ -10565,7 +10654,10 @@
   "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss",
   "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
   "https://www.bbc.co.uk/news/articles/c6wy07zjwkkro?at_medium=RSS&at_campaign=rss",
-  "https://www.theguardian.com/australia-news/2026/dec/01/greens-set-to-be-victorian-opposition-after-securing-more-seats-than-labor"
+  "https://www.theguardian.com/australia-news/2026/dec/01/greens-set-to-be-victorian-opposition-after-securing-more-seats-than-labor",
+  "https://abcnews.com/Politics/wireStory/faa-leader-face-congress-contractor-incompatible-routers-caused-138555152",
+  "https://www.newsweek.com/new-ground-stop-details-emerge-ahead-of-duffy-faa-chief-grilling-12781402",
+  "https://www.washingtonexaminer.com/policy/infrastructure/4818395/l3harris-router-incompatibility-nationwide-ground-stop/"
  ],
  "recent_topics": [
   [
@@ -12974,19 +13066,40 @@
     "victorian"
    ],
    "6ec3aa797d"
+  ],
+  [
+   "2026-12-01T06:01:31.533476+00:00",
+   [
+    "ahead",
+    "caus",
+    "chief",
+    "congress",
+    "contractor",
+    "detail",
+    "duffy",
+    "emerg",
+    "faa",
+    "fac",
+    "grill",
+    "ground",
+    "harri",
+    "incompatibility",
+    "incompatibl",
+    "leader",
+    "nationwid",
+    "router",
+    "stop"
+   ],
+   "67f6eb23d4"
   ]
  ],
- "last_draft_at": "2026-12-01T05:46:17.641099+00:00",
+ "last_draft_at": "2026-12-01T06:00:40.502834+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-01T05:31:02.521756+00:00",
  "run_log": [
-  "12-01 03:30:41 run start",
-  "12-01 03:31:13 listening 11 min",
-  "12-01 03:42:07 listening done",
-  "12-01 03:42:07 run end after 685 s",
   "12-01 03:45:33 run start",
   "12-01 03:45:53 listening 11 min",
   "12-01 03:57:13 listening done",
@@ -13022,12 +13135,15 @@
   "12-01 05:46:17 run start",
   "12-01 05:46:18 listening 11 min",
   "12-01 05:58:03 listening done",
-  "12-01 05:58:03 run end after 706 s"
+  "12-01 05:58:03 run end after 706 s",
+  "12-01 06:00:40 run start",
+  "12-01 06:01:47 listening 10 min",
+  "12-01 06:12:15 listening done",
+  "12-01 06:12:15 run end after 695 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Virginia_voter_gets_election_materials_from_polling_station_worker_before_voting_in_US_presidential_election%2C_Nov._8%2C_2016.jpg/1920px-Virginia_voter_gets_election_materials_from_polling_station_worker_before_voting_in_US_presidential_election%2C_Nov._8%2C_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Madrid_regional_elections_in_2019_.jpg/1920px-Madrid_regional_elections_in_2019_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Jensen_huang_stanford_2026-04-09_033.jpg/1280px-Jensen_huang_stanford_2026-04-09_033.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/9/92/Beijing_City_%284214640799%29.jpg",
@@ -13066,7 +13182,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Sara_Brenner.jpg/1280px-Sara_Brenner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/SSG_Desiree_Palacios_makes_final_settings_on_her_camera_before_a_sortie_in_a_F-16D_Fighting_Falcon.jpg/1920px-SSG_Desiree_Palacios_makes_final_settings_on_her_camera_before_a_sortie_in_a_F-16D_Fighting_Falcon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Ottawa_skyline_panorama1.jpg/1920px-Ottawa_skyline_panorama1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Exterior_of_Parliament_House%2C_Canberra%2C_2022%2C_03.jpg/1920px-Exterior_of_Parliament_House%2C_Canberra%2C_2022%2C_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Exterior_of_Parliament_House%2C_Canberra%2C_2022%2C_03.jpg/1920px-Exterior_of_Parliament_House%2C_Canberra%2C_2022%2C_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://live.staticflickr.com/8147/7417143460_09d54cea44_b.jpg"
   ],
   "pools": {
    "howard lutnick": {
@@ -16415,7 +16532,6 @@
    }
   },
   "recent_ideas": [
-   "house chamber, united states capitol",
    "azadi tower",
    "armored vehicles",
    "house of representatives chamber",
@@ -16426,24 +16542,10 @@
    "cargo ship",
    "corporate office building",
    "soldiers",
-   "parliament building exterior"
+   "parliament building exterior",
+   "airport terminal"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Peace_Monument_-_Across_from_Palais_des_Nations_-_Geneva_-_Switzerland.jpg/1920px-Peace_Monument_-_Across_from_Palais_des_Nations_-_Geneva_-_Switzerland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|0150f24d": {
-    "s": 10,
-    "w": "Broken Chair sculpture in Geneva",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Police_of_Mexico%2C_D._F._at_night.jpg/1920px-Police_of_Mexico%2C_D._F._at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|05c03620": {
-    "s": 7,
-    "w": "police officers standing",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Bruneian_police_officer_in_Belait.jpg/1920px-Bruneian_police_officer_in_Belait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|05c03620": {
-    "s": 0,
-    "w": "police officer in uniform",
-    "p": "Wrong country/person; shows a Bruneian police officer instead of the Mexican Arm"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Fausto_Isidro_Meza-Flores_Top_Ten_Wanted_Poster_%28cropped%29.svg/1280px-Fausto_Isidro_Meza-Flores_Top_Ten_Wanted_Poster_%28cropped%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Fausto Isidro Meza Flores": {
     "s": 10,
     "w": "Fausto Isidro Meza Flores",
@@ -18928,6 +19030,21 @@
     "s": 0,
     "w": "ballot box outdoors",
     "p": "ballot box is a small object"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Pope_Field_Air_Traffic_Control_Tower_%289206250330%29.jpg/1920px-Pope_Field_Air_Traffic_Control_Tower_%289206250330%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|b2748aba": {
+    "s": 0,
+    "w": "sign and air traffic tower",
+    "p": "photo contains a large text sign in the foreground"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/San_Francisco_International_Airport_-_April_2018_%280465%29.jpg/1920px-San_Francisco_International_Airport_-_April_2018_%280465%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|b2748aba": {
+    "s": 6,
+    "w": "air traffic control tower",
+    "p": ""
+   },
+   "https://live.staticflickr.com/8147/7417143460_09d54cea44_b.jpg|b2748aba": {
+    "s": 6,
+    "w": "airport terminal",
+    "p": ""
    }
   }
  },
@@ -18939,10 +19056,10 @@
   "2026-11-28": 16,
   "2026-11-29": 15,
   "2026-11-30": 33,
-  "2026-12-01": 1
+  "2026-12-01": 2
  },
- "last_auto_at": "2026-12-01T05:16:27.765439+00:00",
- "last_post_at": "2026-12-01T05:16:33.075795+00:00",
+ "last_auto_at": "2026-12-01T06:01:31.831982+00:00",
+ "last_post_at": "2026-12-01T06:01:36.126645+00:00",
  "reels_count": {
   "2026-11-24": 3,
   "2026-11-25": 3,
