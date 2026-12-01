@@ -8700,10 +8700,6 @@
   }
  },
  "seen_links": [
-  "https://thehill.com/homenews/administration/6219992-trump-xi-meeting-nvidia-scandals/",
-  "https://www.france24.com/en/video/20261116-russia-says-intercepted-over-1-300-ukrainian-drones-in-a-major-attack",
-  "https://kyivindependent.com/record-number-of-ukrainian-drones-launched-at-russia-moscow-oblast-among-main-targets/",
-  "https://www.nytimes.com/2026/11/16/us/international-student-college-enrollment-declines.html",
   "https://www.theguardian.com/us-news/2026/nov/16/us-international-student-enrollment-trump",
   "https://thehill.com/homenews/state-watch/6222110-zohran-mamdani-disbands-nypd-strategic-response-group/",
   "https://www.washingtonexaminer.com/news/crime/4804449/zohran-mamdani-plans-disband-nypd-unit-protests/",
@@ -10699,7 +10695,11 @@
   "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
   "https://www.france24.com/en/video/20261201-israeli-parliament-takes-first-step-to-overturn-netanyahu-s-judicial-reforms",
   "https://www.euronews.com/2026/12/01/israels-gadi-eisenkot-agrees-coalition-deal-with-key-partners-his-yashar-party-says",
-  "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid?traffic_source=rss"
+  "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid?traffic_source=rss",
+  "https://www.newsweek.com/vance-el-sayed-first-meeting-months-taunts-12781961",
+  "https://www.washingtonpost.com/politics/2026/12/01/after-months-trading-barbs-vance-el-sayed-meet-polite-talk/",
+  "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
+  "https://www.washingtonpost.com/politics/2026/12/01/lead-senate-majority-choice-without-much-difference/"
  ],
  "recent_topics": [
   [
@@ -13317,19 +13317,53 @@
     "yashar"
    ],
    "97aa989837"
+  ],
+  [
+   "2026-12-01T13:17:32.536862+00:00",
+   [
+    "barb",
+    "el-say",
+    "meet",
+    "month",
+    "polit",
+    "reveal",
+    "talk",
+    "taunt",
+    "trad",
+    "vanc",
+    "went"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-01T13:17:35.691628+00:00",
+   [
+    "cas",
+    "choic",
+    "dem",
+    "differenc",
+    "gun",
+    "law",
+    "lead",
+    "leader",
+    "majority",
+    "much",
+    "pick",
+    "scotu",
+    "senat",
+    "weigh",
+    "without"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-01T13:05:12.898721+00:00",
+ "last_draft_at": "2026-12-01T13:17:22.722307+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-01T12:28:22.128026+00:00",
  "run_log": [
-  "12-01 11:00:52 run start",
-  "12-01 11:01:01 listening 11 min",
-  "12-01 11:12:22 listening done",
-  "12-01 11:12:22 run end after 690 s",
   "12-01 11:15:35 run start",
   "12-01 11:16:35 listening 10 min",
   "12-01 11:27:03 listening done",
@@ -13365,7 +13399,11 @@
   "12-01 13:05:11 run start",
   "12-01 13:06:16 listening 10 min",
   "12-01 13:16:51 listening done",
-  "12-01 13:16:51 run end after 699 s"
+  "12-01 13:16:51 run end after 699 s",
+  "12-01 13:17:22 run start",
+  "12-01 13:17:35 listening 11 min",
+  "12-01 13:28:55 listening done",
+  "12-01 13:28:55 run end after 693 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
