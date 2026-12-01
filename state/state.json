@@ -9373,11 +9373,6 @@
   }
  },
  "seen_links": [
-  "https://www.nbcnews.com/politics/supreme-court/supreme-court-rejects-trump-academic-funding-cuts-dei-rcna608885",
-  "https://www.cbsnews.com/news/supreme-court-maryland-gun-laws-sensitive-places/",
-  "https://thehill.com/the-120/6223191-khanna-proposes-iran-war-refunds/",
-  "https://www.washingtonexaminer.com/news/house/4804811/ro-khanna-iran-war-refund-checks-congress/",
-  "https://www.aljazeera.com/news/2026/11/16/is-israels-opposition-less-right-wing-than-netanyahu?traffic_source=rss",
   "https://www.aljazeera.com/video/newsfeed/2026/11/16/jerusalem-daily-eisenkot-wants-netanyahu-out?traffic_source=rss",
   "https://www.france24.com/en/video/20261116-israel-s-netanyahu-accused-of-electoral-interference",
   "https://kyivindependent.com/cargo-ship-sinks-in-bulgarias-black-sea-after-reported-drone-attack-all-12-crew-rescued/",
@@ -11372,46 +11367,14 @@
   "https://www.washingtonexaminer.com/policy/immigration/4818611/us-population-shrink-1918/",
   "https://www.axios.com/2026/12/01/trump-immigration-population-brookings",
   "https://thehill.com/blogs/in-the-know/6251734-trump-rug-azerbaijan-president/",
-  "https://www.washingtonpost.com/politics/2026/12/01/trump-grumbles-about-nobel-prize-meeting-with-azerbaijani-president/"
+  "https://www.washingtonpost.com/politics/2026/12/01/trump-grumbles-about-nobel-prize-meeting-with-azerbaijani-president/",
+  "https://thehill.com/homenews/state-watch/6251474-us-population-set-shrink-migration-impact/",
+  "https://www.foxnews.com/politics/trumps-immigration-crackdown-puts-us-brink-historic-population-reversal-study",
+  "https://www.independent.co.uk/news/world/americas/crime/christa-pike-tennessee-lethal-injection-b3094471.html",
+  "https://thehill.com/regulation/court-battles/6251749-pike-solitary-confinement-lawsuit/",
+  "https://www.nbcnews.com/news/us-news/christa-pikes-attorneys-seek-end-isolation-recovers-failed-execution-rcna612165"
  ],
  "recent_topics": [
-  [
-   "2026-11-28T19:31:23.281775+00:00",
-   [
-    "bank",
-    "biggest",
-    "failur",
-    "fdic",
-    "fidelity",
-    "mark",
-    "occ",
-    "seiz",
-    "shutter",
-    "unit"
-   ],
-   "09fb6fd55d"
-  ],
-  [
-   "2026-11-28T19:46:13.947420+00:00",
-   [
-    "airport",
-    "albanes",
-    "bar",
-    "costa",
-    "country",
-    "deni",
-    "enter",
-    "entry",
-    "expert",
-    "leav",
-    "palestinian",
-    "rapporteur",
-    "rica",
-    "stuck",
-    "territory"
-   ],
-   "1714ba7229"
-  ],
   [
    "2026-11-28T21:46:19.533619+00:00",
    [
@@ -14468,17 +14431,57 @@
     "trump"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-01T19:40:56.075597+00:00",
+   [
+    "analysi",
+    "brink",
+    "crackdown",
+    "declin",
+    "fuel",
+    "historic",
+    "immigration",
+    "population",
+    "project",
+    "put",
+    "reversal",
+    "study",
+    "trump"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-01T19:41:04.463823+00:00",
+   [
+    "attorney",
+    "botch",
+    "caus",
+    "christa",
+    "claim",
+    "end",
+    "execution",
+    "fail",
+    "held",
+    "isolation",
+    "month",
+    "pik",
+    "prison",
+    "recover",
+    "seek",
+    "surviv",
+    "trauma"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-01T19:15:50.054378+00:00",
+ "last_draft_at": "2026-12-01T19:40:54.283450+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-01T18:50:26.769209+00:00",
  "run_log": [
-  "12-01 17:09:59 run start",
-  "12-01 17:10:19 listening 11 min",
   "12-01 17:21:37 listening done",
   "12-01 17:21:37 run end after 698 s",
   "12-01 17:22:20 run start",
@@ -14516,7 +14519,9 @@
   "12-01 19:15:49 run start",
   "12-01 19:15:59 listening 11 min",
   "12-01 19:27:19 listening done",
-  "12-01 19:27:19 run end after 689 s"
+  "12-01 19:27:19 run end after 689 s",
+  "12-01 19:40:53 run start",
+  "12-01 19:41:04 listening 11 min"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
