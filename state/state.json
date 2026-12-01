@@ -8468,11 +8468,97 @@
     "shares": 0
    },
    "stats_at": "2026-12-01T03:30:42.362923+00:00"
+  },
+  "04711686eb": {
+   "id": "04711686eb",
+   "headline": "Canada warns public websites may go offline after cyberattacks",
+   "summary": "The Canadian government detected unauthorized activity in its digital networks involving AI tools over the past several weeks. Officials warned that some public websites and services may temporarily go offline while security patches are installed.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "Intrusion into digital networks was found over recent weeks",
+    "Activity apparently involves artificial intelligence tools",
+    "Shutdowns are precautionary during security updates"
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#Canada",
+    "#CyberSecurity",
+    "#WorldNews"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "The Guardian"
+   ],
+   "link": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Ottawa_skyline_panorama1.jpg/1920px-Ottawa_skyline_panorama1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Óðinn / Wikimedia Commons (CC BY-SA 2.5 ca)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 6,
+      "shows": "Ottawa skyline, Canada"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Canada warns public websites may go offline after cyberattacks",
+    "people": [],
+    "image_query": "Ottawa skyline",
+    "image_queries": [
+     "server room",
+     "computer network cables",
+     "digital security monitoring",
+     "parliament hill ottawa"
+    ],
+    "image_style": "incident",
+    "location": "Canada",
+    "nearby_city": "Ottawa, Canada",
+    "event_query": "Canada cyber attack security",
+    "topic_photo": "computer servers",
+    "label": "WORLD",
+    "action_subject": "computer servers and digital networks",
+    "news_time": "2026-12-01T03:19:08+00:00"
+   },
+   "created_at": "2026-12-01T04:16:27.072421+00:00",
+   "news_time": "2026-12-01T03:19:08+00:00",
+   "news_latest": "2026-12-01T04:01:01+00:00",
+   "importance": 7,
+   "caption": "🚨 BREAKING: Canada warns public websites may go offline after cyberattacks\n\nThe Canadian government detected unauthorized activity in its digital networks involving AI tools over the past several weeks. Officials warned that some public websites and services may temporarily go offline while security patches are installed.\n\nWhat we know so far:\n• Intrusion into digital networks was found over recent weeks\n• Activity apparently involves artificial intelligence tools\n• Shutdowns are precautionary during security updates\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Canada #CyberSecurity #WorldNews #7SeasNews",
+   "photo_line": "📷 6/10 Ottawa skyline, Canada",
+   "status": "posted",
+   "tg_message_id": 1149,
+   "tg_file_id": "AgACAgUAAxkDAAIEfWsOShxM_3Lls-KNm-Eok7W_-ZHgAAKHEmsb2BhxVP_RG6fb2NfRAQADAgADdwADPQQ",
+   "queued_at": "2026-12-01T04:16:29.249680+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-01T04:16:29.249699+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122114462187548584",
+   "posted_at": "2026-12-01T04:16:29.555917+00:00",
+   "log_text": "✅ <b>Published</b> · Nov 30 · 11:16 PM New York · 9:46 AM Sri Lanka\n\n<b>Canada warns public websites may go offline after cyberattacks</b>\n<i>Al Jazeera, The Guardian</i>\n🟢 <b>Latest:</b> 9:31 AM Sri Lanka (15 min ago) · first reported 8:49 AM\n📷 6/10 Ottawa skyline, Canada\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122114462187548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 861,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122114462187548584_1153053887583122",
+   "fb_story_id": "1168494112345023"
   }
  },
  "seen_links": [
-  "https://www.upi.com/Top_News/World-News/2026/11/15/-czech-massive-Prague-protest-targets-changes-Czech-public-broadcasting/3861794784481/",
-  "https://www.bbc.co.uk/news/articles/cm8e0knr7604o?at_medium=RSS&at_campaign=rss",
   "https://www.newsweek.com/trump-heads-to-asia-for-historic-meeting-with-xi-and-putin-whats-at-stake-12718413",
   "https://www.nbcnews.com/politics/trump-administration/trump-plans-take-qatari-jet-asia-s-unclear-whether-s-maxed-rcna609487",
   "https://www.france24.com/en/middle-east/20261116-eisenkot-netanyahu-cannot-stay-in-office",
@@ -10470,7 +10556,9 @@
   "https://thehill.com/homenews/house/6250074-house-permitting-reform-bill-uncertainty/",
   "https://thehill.com/newsletters/energy-environment/6249859-permitting-rule-vote-emerges-as-latest-battleground/",
   "https://www.newsweek.com/donald-trump-jr-explains-gash-above-eyebrow-after-thanksgiving-incident-12781153",
-  "https://www.washingtonexaminer.com/news/white-house/4818284/white-house-thanksgiving-travel-black-friday-trump-economy/"
+  "https://www.washingtonexaminer.com/news/white-house/4818284/white-house-thanksgiving-travel-black-friday-trump-economy/",
+  "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss",
+  "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
  ],
  "recent_topics": [
   [
@@ -12843,19 +12931,33 @@
     "whit"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-01T04:16:29.249568+00:00",
+   [
+    "ai-enabl",
+    "attack",
+    "canada",
+    "cyber",
+    "cyberattack",
+    "detect",
+    "enabl",
+    "offlin",
+    "public",
+    "som",
+    "warn",
+    "websit"
+   ],
+   "04711686eb"
   ]
  ],
- "last_draft_at": "2026-12-01T04:00:57.540419+00:00",
+ "last_draft_at": "2026-12-01T04:15:35.683864+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-01T03:30:42.362923+00:00",
  "run_log": [
-  "12-01 01:45:36 run start",
-  "12-01 01:45:46 listening 11 min",
-  "12-01 01:57:07 listening done",
-  "12-01 01:57:07 run end after 690 s",
   "12-01 02:00:47 run start",
   "12-01 02:01:49 listening 10 min",
   "12-01 02:12:18 listening done",
@@ -12891,12 +12993,15 @@
   "12-01 04:00:57 run start",
   "12-01 04:01:05 listening 11 min",
   "12-01 04:12:25 listening done",
-  "12-01 04:12:25 run end after 688 s"
+  "12-01 04:12:25 run end after 688 s",
+  "12-01 04:15:35 run start",
+  "12-01 04:16:48 listening 10 min",
+  "12-01 04:27:16 listening done",
+  "12-01 04:27:16 run end after 701 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Benjamin_Netanyahu_%2851111961984%29_%28cropped%29.jpg/1280px-Benjamin_Netanyahu_%2851111961984%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Gadi_Eisenkot_%28R_H_3639%29.jpg/1280px-Gadi_Eisenkot_%28R_H_3639%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Virginia_voter_gets_election_materials_from_polling_station_worker_before_voting_in_US_presidential_election%2C_Nov._8%2C_2016.jpg/1920px-Virginia_voter_gets_election_materials_from_polling_station_worker_before_voting_in_US_presidential_election%2C_Nov._8%2C_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Madrid_regional_elections_in_2019_.jpg/1920px-Madrid_regional_elections_in_2019_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -12935,7 +13040,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Speed_%28_Cargo_ship%29_MMSI_205332390.jpg/1920px-Speed_%28_Cargo_ship%29_MMSI_205332390.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/f/fb/Cummins_Corporate_Office_Building_-_April_2008_-_Holly_Higgins_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Sara_Brenner.jpg/1280px-Sara_Brenner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/SSG_Desiree_Palacios_makes_final_settings_on_her_camera_before_a_sortie_in_a_F-16D_Fighting_Falcon.jpg/1920px-SSG_Desiree_Palacios_makes_final_settings_on_her_camera_before_a_sortie_in_a_F-16D_Fighting_Falcon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/SSG_Desiree_Palacios_makes_final_settings_on_her_camera_before_a_sortie_in_a_F-16D_Fighting_Falcon.jpg/1920px-SSG_Desiree_Palacios_makes_final_settings_on_her_camera_before_a_sortie_in_a_F-16D_Fighting_Falcon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Ottawa_skyline_panorama1.jpg/1920px-Ottawa_skyline_panorama1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "howard lutnick": {
@@ -16298,41 +16404,6 @@
    "soldiers"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Mount_Shasta_as_seen_from_Heart_Lake_in_September_2020.jpg/1920px-Mount_Shasta_as_seen_from_Heart_Lake_in_September_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|2c23fb32": {
-    "s": 0,
-    "w": "mountain landscape",
-    "p": "photo shows a landscape instead of a satellite"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/John_F._Kennedy_Space_Center.jpg/1920px-John_F._Kennedy_Space_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|2c23fb32": {
-    "s": 0,
-    "w": "satellite image",
-    "p": "satellite image is not a photo of SpaceX or the main thing of the story"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Iowa_Senate_chamber_05.jpg/1920px-Iowa_Senate_chamber_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|2c23fb32": {
-    "s": 6,
-    "w": "state senate chamber",
-    "p": "generic political setting"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Model_T_Fire_Engine%2C_Los_Angeles_Firefighters_Museum.JPG/1920px-Model_T_Fire_Engine%2C_Los_Angeles_Firefighters_Museum.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|97209023": {
-    "s": 0,
-    "w": "vintage fire truck in museum",
-    "p": "old/archive scan or museum exhibit of a historical vehicle"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Clay_County_Courthouse_courtroom_in_2007.jpg/1920px-The_Clay_County_Courthouse_courtroom_in_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|97209023": {
-    "s": 10,
-    "w": "empty courtroom",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/U.S._Service_members_pose_for_a_photo_after_ringing_the_closing_bell_at_the_New_York_Stock_Exchange_in_New_York_May_24%2C_2013_130524-O-ZZ999-002.jpg/1920px-U.S._Service_members_pose_for_a_photo_after_ringing_the_closing_bell_at_the_New_York_Stock_Exchange_in_New_York_May_24%2C_2013_130524-O-ZZ999-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|e2bde57d": {
-    "s": 8,
-    "w": "trading floor with stock screens",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Vilkha_MLRS_missile_launch%2C_2019%2C_01.jpg/1920px-Vilkha_MLRS_missile_launch%2C_2019%2C_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4b5a52ce": {
-    "s": 8,
-    "w": "missile launch",
-    "p": ""
-   },
    "https://upload.wikimedia.org/wikipedia/commons/4/42/Key-Value_%2848399677941%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|cad495e3": {
     "s": 0,
     "w": "vulva with key and paint",
@@ -18797,6 +18868,41 @@
     "s": 8,
     "w": "fighter pilot in cockpit",
     "p": ""
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/5/58/Bruxelles_Manitoba_Canada_Skyline_2012.jpg|1591dcd0": {
+    "s": 2,
+    "w": "rural landscape with church",
+    "p": "photo shows landscape instead of digital networks"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Canadian_Museum_for_Human_Rights_and_downtown_Winnipeg_skyline_at_night%2C_Manitoba%2C_Canada.jpg/1920px-Canadian_Museum_for_Human_Rights_and_downtown_Winnipeg_skyline_at_night%2C_Manitoba%2C_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|1591dcd0": {
+    "s": 3,
+    "w": "Winnipeg skyline at night",
+    "p": "shows a city skyline instead of computer networks or cyberattacks"
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/a/a9/Aurora_Ontario_-_Canada_-_Downtown_Commercial_Building_-_Yonge_Street_-_HWY_11_-_%2851269669636%29.jpg|1591dcd0": {
+    "s": 2,
+    "w": "Canadian downtown street",
+    "p": "photo shows a street scene instead of cyberattacks"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Hotel_Downtown%2C_Dawson_City%2C_Yuk%C3%B3n%2C_Canad%C3%A1%2C_2017-08-27%2C_DD_22.jpg/1920px-Hotel_Downtown%2C_Dawson_City%2C_Yuk%C3%B3n%2C_Canad%C3%A1%2C_2017-08-27%2C_DD_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|1591dcd0": {
+    "s": 0,
+    "w": "downtown hotel in Canada",
+    "p": "photo shows a building, not cyberattacks or computer servers"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Viewing_the_city_center_from_Canada_Place%2C_Vancouver_-_panoramio.jpg/1920px-Viewing_the_city_center_from_Canada_Place%2C_Vancouver_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|1591dcd0": {
+    "s": 3,
+    "w": "cityscape in Canada",
+    "p": "shows a general cityscape rather than computer servers or digital networks"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/1_Canada_Square_From_Cabot_Square.jpg/1920px-1_Canada_Square_From_Cabot_Square.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|1591dcd0": {
+    "s": 0,
+    "w": "London skyscraper",
+    "p": "Wrong country (photo is in London, UK, not Canada)"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Ottawa_skyline_panorama1.jpg/1920px-Ottawa_skyline_panorama1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|1591dcd0": {
+    "s": 6,
+    "w": "Ottawa skyline, Canada",
+    "p": "City skyline for cyberattack story"
    }
   }
  },
@@ -18808,10 +18914,10 @@
   "2026-11-27": 24,
   "2026-11-28": 16,
   "2026-11-29": 15,
-  "2026-11-30": 32
+  "2026-11-30": 33
  },
- "last_auto_at": "2026-12-01T02:16:32.239588+00:00",
- "last_post_at": "2026-12-01T02:16:36.381280+00:00",
+ "last_auto_at": "2026-12-01T04:16:29.555917+00:00",
+ "last_post_at": "2026-12-01T04:16:34.951270+00:00",
  "reels_count": {
   "2026-11-24": 3,
   "2026-11-25": 3,
