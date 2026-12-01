@@ -9563,8 +9563,6 @@
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/news/2026/11/16/british-actor-robert-pattinson-named-as-new-james-bond?traffic_source=rss",
-  "https://www.france24.com/en/video/20261116-robert-pattinson-british-actor-will-be-the-next-james-bond",
   "https://www.france24.com/en/video/20261116-robert-pattinson-named-as-new-james-bond",
   "https://thehill.com/blogs/in-the-know/6222851-robert-pattinson-james-bond/",
   "https://www.foxnews.com/politics/senate-dem-challenging-sen-chuck-schumer-leadership-post-backs-hakeem-jeffries-house-speaker",
@@ -11562,7 +11560,9 @@
   "https://www.washingtonexaminer.com/news/justice/4818614/steve-fahey-texas-judge-cornyn-candidate/",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-elliot-gaiser-nomination-withdrawn-john-cornyn-b3094685.html",
   "https://www.washingtonexaminer.com/news/campaigns/presidential/4818586/no-to-newsom-super-pac-2028/",
-  "https://thehill.com/homenews/campaign/6250858-anti-newsom-pac-launches-amid-2028-buzz/"
+  "https://thehill.com/homenews/campaign/6250858-anti-newsom-pac-launches-amid-2028-buzz/",
+  "https://www.newsweek.com/wesley-hunt-could-join-election-losers-hired-trump-12782890",
+  "https://www.independent.co.uk/news/world/americas/us-politics/alex-jones-trump-maga-dead-b3094788.html"
  ],
  "recent_topics": [
   [
@@ -14613,19 +14613,37 @@
     "super"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-01T16:56:29.961227+00:00",
+   [
+    "alex",
+    "bold",
+    "claim",
+    "denouncer",
+    "election",
+    "hir",
+    "hunt",
+    "join",
+    "jon",
+    "list",
+    "long",
+    "loser",
+    "maga",
+    "mak",
+    "trump",
+    "wesley"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-01T16:41:39.219472+00:00",
+ "last_draft_at": "2026-12-01T16:55:55.024310+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-01T16:41:01.553323+00:00",
  "run_log": [
-  "12-01 14:13:02 listening done",
-  "12-01 14:13:02 run end after 707 s",
-  "12-01 14:16:12 run start",
-  "12-01 14:17:19 listening 10 min",
   "12-01 14:27:46 listening done",
   "12-01 14:27:46 run end after 694 s",
   "12-01 14:30:56 run start",
@@ -14661,7 +14679,11 @@
   "12-01 16:27:16 listening done",
   "12-01 16:27:16 run end after 686 s",
   "12-01 16:41:01 run start",
-  "12-01 16:42:24 listening 10 min"
+  "12-01 16:42:24 listening 10 min",
+  "12-01 16:55:53 run start",
+  "12-01 16:56:29 listening 11 min",
+  "12-01 17:07:23 listening done",
+  "12-01 17:07:23 run end after 689 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -22148,7 +22170,9 @@
     "tt1": true,
     "log1": true,
     "tt2": true,
-    "log2": true
+    "log2": true,
+    "tt3": true,
+    "log3": true
    }
   }
  },
