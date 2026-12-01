@@ -9571,8 +9571,6 @@
   }
  },
  "seen_links": [
-  "https://www.cbsnews.com/news/supreme-court-trump-dei-research-grants/",
-  "https://www.nbcnews.com/politics/supreme-court/supreme-court-rejects-challenge-marylands-sensitive-places-gun-ban-rcna608565",
   "https://www.nbcnews.com/politics/supreme-court/supreme-court-rejects-trump-academic-funding-cuts-dei-rcna608885",
   "https://www.cbsnews.com/news/supreme-court-maryland-gun-laws-sensitive-places/",
   "https://thehill.com/the-120/6223191-khanna-proposes-iran-war-refunds/",
@@ -11570,7 +11568,9 @@
   "https://www.theguardian.com/us-news/2026/nov/20/what-to-know-permitting-bill-energy-passed",
   "https://www.cbsnews.com/news/baaja-bill-vote-permitting-reform-house/",
   "https://www.washingtonexaminer.com/policy/immigration/4818611/us-population-shrink-1918/",
-  "https://www.axios.com/2026/12/01/trump-immigration-population-brookings"
+  "https://www.axios.com/2026/12/01/trump-immigration-population-brookings",
+  "https://thehill.com/blogs/in-the-know/6251734-trump-rug-azerbaijan-president/",
+  "https://www.washingtonpost.com/politics/2026/12/01/trump-grumbles-about-nobel-prize-meeting-with-azerbaijani-president/"
  ],
  "recent_topics": [
   [
@@ -14649,19 +14649,32 @@
     "tim"
    ],
    "5eaea193aa"
+  ],
+  [
+   "2026-12-01T19:03:28.845818+00:00",
+   [
+    "azerbaijan",
+    "azerbaijani",
+    "fac",
+    "given",
+    "grumbl",
+    "meet",
+    "nobel",
+    "president",
+    "priz",
+    "rug",
+    "trump"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-01T18:50:56.999177+00:00",
+ "last_draft_at": "2026-12-01T19:02:52.253641+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-01T18:50:26.769209+00:00",
  "run_log": [
-  "12-01 16:27:16 listening done",
-  "12-01 16:27:16 run end after 686 s",
-  "12-01 16:41:01 run start",
-  "12-01 16:42:24 listening 10 min",
   "12-01 16:55:53 run start",
   "12-01 16:56:29 listening 11 min",
   "12-01 17:07:23 listening done",
@@ -14697,7 +14710,11 @@
   "12-01 18:50:26 run start",
   "12-01 18:51:28 listening 10 min",
   "12-01 19:01:56 listening done",
-  "12-01 19:01:56 run end after 690 s"
+  "12-01 19:01:56 run end after 690 s",
+  "12-01 19:02:51 run start",
+  "12-01 19:03:28 listening 11 min",
+  "12-01 19:14:23 listening done",
+  "12-01 19:14:23 run end after 692 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
