@@ -13171,17 +13171,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-01T07:45:34.656961+00:00",
+ "last_draft_at": "2026-12-01T08:01:31.360314+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-01T07:30:41.357212+00:00",
  "run_log": [
-  "12-01 05:31:02 run start",
-  "12-01 05:31:39 listening 11 min",
-  "12-01 05:42:32 listening done",
-  "12-01 05:42:32 run end after 690 s",
   "12-01 05:46:17 run start",
   "12-01 05:46:18 listening 11 min",
   "12-01 05:58:03 listening done",
@@ -13217,7 +13213,11 @@
   "12-01 07:45:34 run start",
   "12-01 07:45:45 listening 11 min",
   "12-01 07:57:04 listening done",
-  "12-01 07:57:04 run end after 689 s"
+  "12-01 07:57:04 run end after 689 s",
+  "12-01 08:01:30 run start",
+  "12-01 08:01:32 listening 11 min",
+  "12-01 08:13:18 listening done",
+  "12-01 08:13:18 run end after 707 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -20402,7 +20402,7 @@
    }
   },
   "2026-11-30": {
-   "status": "asked",
+   "status": "building",
    "plan": {
     "parts": [
      {
@@ -20595,7 +20595,41 @@
    ],
    "asked_at": "2026-12-01T05:01:12.762206+00:00",
    "test": false,
-   "msg_id": 1150
+   "msg_id": 1150,
+   "approved_by": "auto",
+   "approved_at": "2026-12-01T08:01:30.818749+00:00",
+   "dispatch_at": "2026-12-01T08:01:30.818756+00:00",
+   "dispatch_tries": 1,
+   "headlines": [
+    "Ukraine President Volodymyr Zelenskyy says he is ready for compromise",
+    "Ukrainian military repels Russian mechanized assault in Zaporizhzhia Oblast",
+    "Iran addresses seized Starlink internet gear in war",
+    "Lebanon arrests former Syrian general Bassam al-Hassan",
+    "Germany and Italy caution Ukraine against expanding war",
+    "El Salvador deploys armed robot dogs and troops to Haiti",
+    "US military boat strike in Caribbean kills six people",
+    "Supreme Court hears cases on gun laws and employment",
+    "Senate passes BAAJA permitting reform bill with little debate",
+    "RFK Jr. names Sara Brenner as acting FDA chief",
+    "House oversight report says CIA misled investigators about Lee Harvey Oswald",
+    "Fort Hood gunman Nidal Hasan seeks execution delay in court",
+    "Mississippi governor calls special session to redraw Supreme Court map",
+    "Nvidia tightens export controls before congressional hearings",
+    "US issues warning over China business investment climate risks",
+    "US oil and gas corporations report billions in profits",
+    "Sweden parliament approves Ulf Kristersson for another term as prime minister",
+    "Estonia prepares to close land border crossings with Russia",
+    "Estonia closes road and pedestrian border crossings with Russia",
+    "Paris court rules on Nicolas Sarkozy appeal over Libyan financing",
+    "Indonesian President Prabowo accuses former police chief of plot",
+    "Bus crash in Myanmar ravine kills twenty four people",
+    "Over one hundred aftershocks hit Southern California following earthquake",
+    "Powerful earthquake strikes southern Mexico after recent California activity",
+    "Los Angeles prepares for winter storm and flash floods",
+    "Cargo ship explosion in Colombia injures 15 and leaves six missing",
+    "Iran Supreme Court upholds death sentence for Sevda Ebrahimi",
+    "Canada warns public websites may go offline after cyberattacks"
+   ]
   }
  },
  "run_once_done": [
