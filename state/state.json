@@ -12864,17 +12864,13 @@
    "04711686eb"
   ]
  ],
- "last_draft_at": "2026-12-01T04:45:42.104804+00:00",
+ "last_draft_at": "2026-12-01T05:01:13.066321+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-01T04:30:45.256025+00:00",
  "run_log": [
-  "12-01 02:30:44 run start",
-  "12-01 02:31:46 listening 10 min",
-  "12-01 02:42:15 listening done",
-  "12-01 02:42:15 run end after 691 s",
   "12-01 02:45:33 run start",
   "12-01 02:45:45 listening 11 min",
   "12-01 02:57:04 listening done",
@@ -12910,7 +12906,11 @@
   "12-01 04:45:41 run start",
   "12-01 04:46:01 listening 11 min",
   "12-01 04:57:20 listening done",
-  "12-01 04:57:20 run end after 698 s"
+  "12-01 04:57:20 run end after 698 s",
+  "12-01 05:01:10 run start",
+  "12-01 05:01:13 listening 11 min",
+  "12-01 05:12:57 listening done",
+  "12-01 05:12:57 run end after 706 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -18841,145 +18841,6 @@
   "2026-11-30": 3
  },
  "roundup": {
-  "2026-11-22": {
-   "status": "built",
-   "plan": {
-    "parts": [
-     {
-      "name": "WAR & CONFLICT",
-      "tag": "#warnews",
-      "stories": [
-       11,
-       7,
-       4,
-       9
-      ],
-      "hook": "Russian warship capsizes. Poland accuses Russia.",
-      "title": "Russian warship capsizes off Libya",
-      "question": "",
-      "hashtags": [
-       "#russia",
-       "#conflict"
-      ],
-      "tags": [
-       "russian warship",
-       "ukraine strike",
-       "libya",
-       "poland",
-       "conflict news",
-       "middle east"
-      ],
-      "of": 3
-     },
-     {
-      "name": "US NEWS",
-      "tag": "#usnews",
-      "stories": [
-       8,
-       6,
-       2
-      ],
-      "hook": "New York releases 9/11 files. El-Sayed works with Trump.",
-      "title": "NYC releases 84,000 more 9/11 records",
-      "question": "Will New York's newly released records shed new light on 9/11?",
-      "hashtags": [
-       "#nyc",
-       "#politics"
-      ],
-      "tags": [
-       "911 records",
-       "new york city",
-       "abdul elsayed",
-       "trump administration",
-       "us politics",
-       "diplomacy"
-      ],
-      "of": 3
-     },
-     {
-      "name": "WORLD NEWS",
-      "tag": "#worldnews",
-      "stories": [
-       5,
-       3,
-       1,
-       10
-      ],
-      "hook": "UN climate talks fail. Indonesian fire kills three.",
-      "title": "UN climate talks end without agreement",
-      "question": "",
-      "hashtags": [
-       "#climate",
-       "#worldnews"
-      ],
-      "tags": [
-       "climate talks",
-       "un climate",
-       "indonesia fire",
-       "south korea",
-       "manchester arena",
-       "world news"
-      ],
-      "of": 3
-     }
-    ],
-    "dropped": [],
-    "ids": [
-     "3d97e0803e",
-     "51037c3d1d",
-     "6a13b82949",
-     "d4bb76db92",
-     "e3bce82e41",
-     "53abef20f1",
-     "37422c4f45",
-     "253835a25b",
-     "5ce05721ba",
-     "38e98f092c",
-     "72bdf50f2a"
-    ]
-   },
-   "heads": [
-    "South Korea Education Minister Choi Kyo Jin resigns over exam rules",
-    "President Trump shares goals for a permanent deal with Iran",
-    "Indonesian factory fire kills three people and leaves 36 missing",
-    "Israeli settlers set fire to West Bank vehicles and homes",
-    "UN climate talks end without agreement over fossil fuels",
-    "Sen.-elect Abdul El-Sayed expresses openness to working with Trump administration",
-    "Poland says Russia tried to kill Ukrainian American rapper",
-    "New York City releases 84,000 more 9/11 records",
-    "Trump reports high levels of Iranian drone and missile attacks",
-    "Police evacuate Manchester arena following substance incident at concert",
-    "Russian warship capsizes off Libya after suspected Ukrainian strike"
-   ],
-   "asked_at": "2026-11-23T05:00:46.061338+00:00",
-   "test": false,
-   "msg_id": 922,
-   "approved_by": "auto",
-   "approved_at": "2026-11-23T08:00:53.808041+00:00",
-   "dispatch_at": "2026-11-23T08:00:53.808047+00:00",
-   "dispatch_tries": 1,
-   "headlines": [
-    "Russian warship capsizes off Libya after suspected Ukrainian strike",
-    "Poland says Russia tried to kill Ukrainian American rapper",
-    "Israeli settlers set fire to West Bank vehicles and homes",
-    "Trump reports high levels of Iranian drone and missile attacks",
-    "New York City releases 84,000 more 9/11 records",
-    "Sen.-elect Abdul El-Sayed expresses openness to working with Trump administration",
-    "President Trump shares goals for a permanent deal with Iran",
-    "UN climate talks end without agreement over fossil fuels",
-    "Indonesian factory fire kills three people and leaves 36 missing",
-    "South Korea Education Minister Choi Kyo Jin resigns over exam rules",
-    "Police evacuate Manchester arena following substance incident at concert"
-   ],
-   "done": {
-    "tt1": true,
-    "log1": true,
-    "tt2": true,
-    "log2": true,
-    "tt3": true,
-    "log3": true
-   }
-  },
   "2026-11-23": {
    "status": "built",
    "plan": {
@@ -20232,6 +20093,202 @@
     "tt2": true,
     "log2": true
    }
+  },
+  "2026-11-30": {
+   "status": "asked",
+   "plan": {
+    "parts": [
+     {
+      "name": "WAR & CONFLICT",
+      "tag": "#warnews",
+      "stories": [
+       16,
+       20,
+       19,
+       21,
+       25,
+       22,
+       32
+      ],
+      "hook": "Zelenskyy ready for peace. Ukrainian forces repel attack.",
+      "title": "Ukraine ready for compromise as military repels assault",
+      "question": "Will Ukraine's compromise lead to peace negotiations?",
+      "hashtags": [
+       "#ukraine",
+       "#conflict"
+      ],
+      "tags": [
+       "ukraine war",
+       "zelenskyy",
+       "russia conflict",
+       "military strike",
+       "middle east",
+       "caribbean attack"
+      ],
+      "of": 3
+     },
+     {
+      "name": "US NEWS",
+      "tag": "#usnews",
+      "stories": [
+       11,
+       9,
+       31,
+       23,
+       6,
+       24,
+       18,
+       30,
+       12
+      ],
+      "hook": "Supreme Court hears cases. Senate passes reform bill.",
+      "title": "Supreme Court hears cases as Senate passes reform bill",
+      "question": "How will the new Supreme Court cases impact employment?",
+      "hashtags": [
+       "#supremecourt",
+       "#uspolitics"
+      ],
+      "tags": [
+       "supreme court",
+       "us senate",
+       "fda chief",
+       "cia report",
+       "us economy",
+       "congressional hearing"
+      ],
+      "of": 3
+     },
+     {
+      "name": "WORLD NEWS",
+      "tag": "#worldnews",
+      "stories": [
+       13,
+       15,
+       26,
+       1,
+       3,
+       4,
+       7,
+       17,
+       28,
+       29,
+       27,
+       33
+      ],
+      "hook": "Sweden approves premier. Estonia closes borders.",
+      "title": "Sweden approves prime minister and Estonia closes borders",
+      "question": "What led to Estonia closing its borders with Russia?",
+      "hashtags": [
+       "#sweden",
+       "#worldnews"
+      ],
+      "tags": [
+       "sweden politics",
+       "estonia russia",
+       "myanmar crash",
+       "california earthquake",
+       "colombia explosion",
+       "canada cyberattack"
+      ],
+      "of": 3
+     }
+    ],
+    "dropped": [
+     {
+      "n": 2,
+      "why": "regional election gains"
+     },
+     {
+      "n": 5,
+      "why": "local crime incident"
+     },
+     {
+      "n": 8,
+      "why": "annual diplomatic meeting"
+     },
+     {
+      "n": 10,
+      "why": "opinion and advice"
+     },
+     {
+      "n": 14,
+      "why": "court conviction"
+     }
+    ],
+    "ids": [
+     "0dd3290d4e",
+     "02bf4848e6",
+     "f63331c1bb",
+     "535c151ccd",
+     "afbd6e06e2",
+     "b22e9aaed6",
+     "1ef197385d",
+     "f053cad21f",
+     "964edf28e9",
+     "ed17aa83d1",
+     "be8ef554f9",
+     "6a192d7d9d",
+     "f94439f37e",
+     "23ba6c3a06",
+     "b13a817f61",
+     "31bfac31c9",
+     "03328189c9",
+     "7fc2c6b78e",
+     "65a0983813",
+     "f1359ff90d",
+     "5d106cb73d",
+     "bb44c33c69",
+     "93be081264",
+     "2a43bf0ebe",
+     "31fb8d81d1",
+     "a7d1589250",
+     "10bd0a3a31",
+     "9bb08a4a46",
+     "135d911516",
+     "07affb4683",
+     "7c5de772bc",
+     "1f855e896b",
+     "04711686eb"
+    ]
+   },
+   "heads": [
+    "Paris court rules on Nicolas Sarkozy appeal over Libyan financing",
+    "Spain Popular Party and Vox celebrate election gains in Madrid",
+    "Indonesian President Prabowo accuses former police chief of plot",
+    "Bus crash in Myanmar ravine kills twenty four people",
+    "Teenagers arrested after alleged attack on boy in Queensland",
+    "Fort Hood gunman Nidal Hasan seeks execution delay in court",
+    "Over one hundred aftershocks hit Southern California following earthquake",
+    "International Criminal Court holds annual meeting after relocation from Washington sanctions",
+    "Senate passes BAAJA permitting reform bill with little debate",
+    "Trump states Israel should form government before striking Iran",
+    "Supreme Court hears cases on gun laws and employment",
+    "US oil and gas corporations report billions in profits",
+    "Sweden parliament approves Ulf Kristersson for another term as prime minister",
+    "French politician convicted of glorifying terrorism in Paris court",
+    "Estonia prepares to close land border crossings with Russia",
+    "Ukraine President Volodymyr Zelenskyy says he is ready for compromise",
+    "Powerful earthquake strikes southern Mexico after recent California activity",
+    "Nvidia tightens export controls before congressional hearings",
+    "Iran addresses seized Starlink internet gear in war",
+    "Ukrainian military repels Russian mechanized assault in Zaporizhzhia Oblast",
+    "Lebanon arrests former Syrian general Bassam al-Hassan",
+    "El Salvador deploys armed robot dogs and troops to Haiti",
+    "House oversight report says CIA misled investigators about Lee Harvey Oswald",
+    "Mississippi governor calls special session to redraw Supreme Court map",
+    "Germany and Italy caution Ukraine against expanding war",
+    "Estonia closes road and pedestrian border crossings with Russia",
+    "Iran Supreme Court upholds death sentence for Sevda Ebrahimi",
+    "Los Angeles prepares for winter storm and flash floods",
+    "Cargo ship explosion in Colombia injures 15 and leaves six missing",
+    "US issues warning over China business investment climate risks",
+    "RFK Jr. names Sara Brenner as acting FDA chief",
+    "US military boat strike in Caribbean kills six people",
+    "Canada warns public websites may go offline after cyberattacks"
+   ],
+   "asked_at": "2026-12-01T05:01:12.762206+00:00",
+   "test": false,
+   "msg_id": 1150
   }
  },
  "run_once_done": [
