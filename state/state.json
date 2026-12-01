@@ -9483,8 +9483,6 @@
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/news/2026/11/16/saudi-arabia-dismisses-commander-of-coalition-forces-fighting-houthis?traffic_source=rss",
-  "https://www.theguardian.com/world/2026/nov/16/saudi-arabia-challenged-yemeni-allies-ceding-ground-houthis",
   "https://www.upi.com/Top_News/US/2026/11/16/bank-services-down-in-widespread-outage/4201794862167/",
   "https://www.washingtonexaminer.com/policy/technology/4805123/us-banks-service-outages-technical-problems/",
   "https://thehill.com/policy/technology/6223551-chase-wells-fargo-boa-access-problems/",
@@ -11482,7 +11480,9 @@
   "https://thehill.com/homenews/house/6252071-omar-calls-trump-projects-low-quality/",
   "https://www.newsweek.com/donald-trumps-dc-monuments-demolished-ilhan-omar-predicts-12783080",
   "https://www.upi.com/Top_News/World-News/2026/12/01/lebanon-explosives-case-hezbollah/5431796155871/",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/1/protests-erupt-in-beirut-over-hezbollah-explosives-case?traffic_source=rss"
+  "https://www.aljazeera.com/video/newsfeed/2026/12/1/protests-erupt-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
+  "https://www.washingtonexaminer.com/policy/defense/4819172/investigation-suspicious-package-raf-molesworth-united-kingdom-allies-operations/",
+  "https://www.upi.com/Top_News/World-News/2026/12/01/us-suspicious-package-reported-at-RAF-Molesworth/2591796156604/"
  ],
  "recent_topics": [
   [
@@ -14677,19 +14677,33 @@
     "refer"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-01T21:03:39.825157+00:00",
+   [
+    "air",
+    "bas",
+    "forc",
+    "incident",
+    "investigation",
+    "nato",
+    "packag",
+    "raf",
+    "sery",
+    "suspiciou",
+    "underway",
+    "used"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-01T20:42:50.666839+00:00",
+ "last_draft_at": "2026-12-01T21:03:18.752530+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-01T20:51:15.734311+00:00",
  "run_log": [
-  "12-01 18:20:56 run start",
-  "12-01 18:21:45 listening 11 min",
-  "12-01 18:32:39 listening done",
-  "12-01 18:32:39 run end after 702 s",
   "12-01 18:33:14 run start",
   "12-01 18:34:18 listening 10 min",
   "12-01 18:44:49 listening done",
@@ -14725,7 +14739,11 @@
   "12-01 20:51:15 run start",
   "12-01 20:51:54 listening 11 min",
   "12-01 21:02:48 listening done",
-  "12-01 21:02:48 run end after 693 s"
+  "12-01 21:02:48 run end after 693 s",
+  "12-01 21:03:18 run start",
+  "12-01 21:03:39 listening 11 min",
+  "12-01 21:14:59 listening done",
+  "12-01 21:14:59 run end after 700 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
