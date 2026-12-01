@@ -8671,8 +8671,6 @@
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/africa/south-africa-mass-shootings-jeffsville-pietermaritzburg-b3085492.html",
-  "https://abcnews.com/International/wireStory/17-people-killed-separate-shootings-south-africa-138171068",
   "https://www.dw.com/en/jordan-bans-telegram-app-over-radicalisation-claims/a-79956706?maca=en-rss-en-world-4025-rdf",
   "https://www.aljazeera.com/news/2026/11/16/jordan-bans-telegram-messing-app-over-national-security-concerns?traffic_source=rss",
   "https://www.cbsnews.com/news/us-universities-fewer-foreign-students-trump-administration-policies/",
@@ -10670,7 +10668,9 @@
   "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
   "https://www.theguardian.com/law/2026/dec/01/uk-business-leaders-diversity-initiatives-equality-act",
   "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-putin-zelensky-drones-eu-nato-b3094319.html",
-  "https://kyivindependent.com/fires-reported-at-warehouse-near-critical-infrastructure-in-kyiv-amid-russian-drone-attack/"
+  "https://kyivindependent.com/fires-reported-at-warehouse-near-critical-infrastructure-in-kyiv-amid-russian-drone-attack/",
+  "https://www.newsweek.com/stephen-miller-priorities-2026-rallying-cry-republicans-12781466",
+  "https://www.foxnews.com/politics/stephen-miller-calls-republicans-work-nights-weekends-advance-gop-priorities-end-year"
  ],
  "recent_topics": [
   [
@@ -13149,19 +13149,35 @@
     "zelensky"
    ],
    "1fdf028e10"
+  ],
+  [
+   "2026-12-01T07:45:45.472577+00:00",
+   [
+    "advanc",
+    "call",
+    "cry",
+    "end",
+    "gop",
+    "miller",
+    "night",
+    "priority",
+    "rally",
+    "republican",
+    "reveal",
+    "stephen",
+    "weekend",
+    "work"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-01T07:31:01.150553+00:00",
+ "last_draft_at": "2026-12-01T07:45:34.656961+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-01T07:30:41.357212+00:00",
  "run_log": [
-  "12-01 05:15:51 run start",
-  "12-01 05:16:41 listening 11 min",
-  "12-01 05:27:35 listening done",
-  "12-01 05:27:35 run end after 703 s",
   "12-01 05:31:02 run start",
   "12-01 05:31:39 listening 11 min",
   "12-01 05:42:32 listening done",
@@ -13197,7 +13213,11 @@
   "12-01 07:30:41 run start",
   "12-01 07:32:27 listening 10 min",
   "12-01 07:42:30 listening done",
-  "12-01 07:42:30 run end after 709 s"
+  "12-01 07:42:30 run end after 709 s",
+  "12-01 07:45:34 run start",
+  "12-01 07:45:45 listening 11 min",
+  "12-01 07:57:04 listening done",
+  "12-01 07:57:04 run end after 689 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
