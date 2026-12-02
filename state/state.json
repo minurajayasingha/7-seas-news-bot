@@ -10547,8 +10547,6 @@
   }
  },
  "seen_links": [
-  "https://www.upi.com/Top_News/World-News/2026/11/17/latam-ecuador-us-fishermen-lawsuit/5281794945951/",
-  "https://www.nytimes.com/2026/11/17/world/americas/trump-us-boat-strikes-lawsuit-ecuador-fishermen.html",
   "https://www.nytimes.com/2026/11/17/us/politics/ukraine-russia-europe-trump.html",
   "https://www.nbcnews.com/world/europe/europe-danger-vladimir-putin-ukraine-war-nato-security-architecture-rcna609558",
   "https://www.theguardian.com/world/2026/nov/17/palestinian-woman-shot-dead-israeli-settlers-near-jericho-witnesses-say",
@@ -12546,7 +12544,9 @@
   "https://www.nytimes.com/2026/12/02/us/politics/democrats-shutdown-fight-iran-war.html",
   "https://www.foxnews.com/politics/rubio-warns-democratic-effort-defund-iran-operations-puts-us-troops-danger",
   "https://www.nbcnews.com/world/haiti/haiti-opens-new-public-hospital-major-triumph-violent-gangs-rcna612479",
-  "https://abcnews.com/International/wireStory/haiti-opens-new-public-hospital-major-triumph-violent-138611776"
+  "https://abcnews.com/International/wireStory/haiti-opens-new-public-hospital-major-triumph-violent-138611776",
+  "https://www.washingtonexaminer.com/news/business/4820747/flock-guts-staff-slower-growth/",
+  "https://thehill.com/business/6254992-flock-safety-lays-off-staff/"
  ],
  "recent_topics": [
   [
@@ -16477,19 +16477,32 @@
     "violent"
    ],
    "1b2c1fc393"
+  ],
+  [
+   "2026-12-02T22:16:06.588221+00:00",
+   [
+    "28",
+    "camera",
+    "cit",
+    "flock",
+    "growth",
+    "gutt",
+    "lay",
+    "quarter",
+    "scrutiny",
+    "slower",
+    "staff"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-02T22:00:58.200528+00:00",
+ "last_draft_at": "2026-12-02T22:15:47.032079+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-02T21:30:51.045707+00:00",
  "run_log": [
-  "12-02 19:43:47 run start",
-  "12-02 19:45:18 listening 10 min",
-  "12-02 19:51:12 run start",
-  "12-02 19:51:12 listening 11 min",
   "12-02 20:02:57 listening done",
   "12-02 20:02:57 run end after 705 s",
   "12-02 20:03:35 run start",
@@ -16525,7 +16538,11 @@
   "12-02 22:00:57 run start",
   "12-02 22:01:07 listening 11 min",
   "12-02 22:12:27 listening done",
-  "12-02 22:12:27 run end after 690 s"
+  "12-02 22:12:27 run end after 690 s",
+  "12-02 22:15:46 run start",
+  "12-02 22:16:06 listening 11 min",
+  "12-02 22:27:24 listening done",
+  "12-02 22:27:24 run end after 698 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
