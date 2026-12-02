@@ -10465,11 +10465,96 @@
     "shares": 0
    },
    "stats_at": "2026-12-02T17:15:42.416756+00:00"
+  },
+  "bfc182180d": {
+   "id": "bfc182180d",
+   "headline": "Norway governing party removes chair of Nobel Peace Prize committee",
+   "summary": "Norway's governing party has ousted the chair of the Nobel Peace Prize committee. Reports indicate the rare upheaval threatens to embroil the committee in politics and tarnish its reputation.",
+   "label": "WORLD",
+   "hook": "Will this change affect the independence of the Nobel Peace Prize committee?",
+   "key_points": [
+    "The governing party in Norway made the decision.",
+    "The committee is normally staid.",
+    "The committee faces potential reputation damage."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Norway",
+    "#NobelPeacePrize",
+    "#WorldNews"
+   ],
+   "sources": [
+    "New York Times",
+    "Washington Examiner"
+   ],
+   "link": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html",
+   "links": [
+    [
+     "New York Times",
+     "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html"
+    ],
+    [
+     "Washington Examiner",
+     "https://www.washingtonexaminer.com/news/washington-secrets/4819125/rnc-chair-private-shrug-election-wipeout-reveals-party-divides/"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Oslo_R%C3%A5dhus_-_Oslo_City_Hall_-_Oslo%2C_Norway_2020-09-16.jpg/1920px-Oslo_R%C3%A5dhus_-_Oslo_City_Hall_-_Oslo%2C_Norway_2020-09-16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Ryan Hodnett / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 6,
+      "shows": "Oslo City Hall building"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Norway governing party removes chair of Nobel Peace Prize committee",
+    "people": [],
+    "image_query": "Oslo city",
+    "image_queries": [
+     "Oslo Parliament building",
+     "Nobel Institute building",
+     "Norwegian flag",
+     "Oslo streets"
+    ],
+    "image_style": "person",
+    "location": "Norway",
+    "nearby_city": "Oslo, Norway",
+    "event_query": "Norway Nobel committee chair ousted",
+    "topic_photo": "judge gavel",
+    "label": "WORLD",
+    "action_subject": "political meeting",
+    "news_time": "2026-12-02T16:57:44+00:00"
+   },
+   "created_at": "2026-12-02T17:46:12.234892+00:00",
+   "news_time": "2026-12-02T16:57:44+00:00",
+   "news_latest": "2026-12-02T17:30:29+00:00",
+   "importance": 7,
+   "caption": "Norway governing party removes chair of Nobel Peace Prize committee\n\nNorway's governing party has ousted the chair of the Nobel Peace Prize committee. Reports indicate the rare upheaval threatens to embroil the committee in politics and tarnish its reputation.\n\n💬 Will this change affect the independence of the Nobel Peace Prize committee?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Norway #NobelPeacePrize #WorldNews #7SeasNews",
+   "photo_line": "📷 6/10 Oslo City Hall building",
+   "status": "posted",
+   "tg_message_id": 1210,
+   "tg_file_id": "AgACAgUAAxkDAAIEumsQWWX7aGJMsZgaP05ldPZ6EzlrAAJbFWsbhlqAVNiyxL9HDvDUAQADAgADdwADPQQ",
+   "queued_at": "2026-12-02T17:46:14.344541+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-02T17:46:14.344567+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122115206919548584",
+   "posted_at": "2026-12-02T17:46:14.638080+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 02 · 12:46 PM New York · 11:16 PM Sri Lanka\n\n<b>Norway governing party removes chair of Nobel Peace Prize committee</b>\n<i>New York Times, Washington Examiner</i>\n🟢 <b>Latest:</b> 11:00 PM Sri Lanka (15 min ago) · first reported 10:27 PM\n📷 6/10 Oslo City Hall building\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122115206919548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 922,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122115206919548584_1711264003700645"
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/uk/politics/uk-ukraine-missiles-russia-winter-b3086602.html",
-  "https://kyivindependent.com/uk-pledges-over-1-000-short-range-missiles-for-ukraine-in-240-million-pound-air-defense-package-2/",
   "https://thehill.com/policy/defense/6225047-iran-bahrain-us-base-strikes/",
   "https://www.foxnews.com/world/bahrain-intercepts-iranian-drones-targeting-us-radar-after-2-month-lull-gulf-strikes",
   "https://www.cbsnews.com/news/craig-trainor-justice-department-civil-rights-division/",
@@ -12467,7 +12552,9 @@
   "https://www.aljazeera.com/video/newsfeed/2026/12/2/floods-in-gaza-leave-families-facing-harsh-tent-conditions?traffic_source=rss",
   "https://www.aljazeera.com/features/2026/12/2/displaced-families-seek-shelter-from-another-storm-as-flooding-hits-gaza?traffic_source=rss",
   "https://thehill.com/homenews/senate/6254226-thune-calls-lutnick-testimony/",
-  "https://www.cbsnews.com/news/howard-lutnick-testify-senate-banking-nvidia-jensen-huang/"
+  "https://www.cbsnews.com/news/howard-lutnick-testify-senate-banking-nvidia-jensen-huang/",
+  "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html",
+  "https://www.washingtonexaminer.com/news/washington-secrets/4819125/rnc-chair-private-shrug-election-wipeout-reveals-party-divides/"
  ],
  "recent_topics": [
   [
@@ -16215,19 +16302,39 @@
     "thun"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-02T17:46:14.344399+00:00",
+   [
+    "bad",
+    "chair",
+    "committe",
+    "divid",
+    "election",
+    "govern",
+    "night",
+    "nobel",
+    "norway",
+    "oust",
+    "party",
+    "peac",
+    "privat",
+    "priz",
+    "reveal",
+    "rnc",
+    "shrug",
+    "wipeout"
+   ],
+   "bfc182180d"
   ]
  ],
- "last_draft_at": "2026-12-02T17:30:38.889600+00:00",
+ "last_draft_at": "2026-12-02T17:45:36.890919+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-02T17:15:42.416756+00:00",
  "run_log": [
-  "12-02 15:17:14 run start",
-  "12-02 15:18:37 listening 10 min",
-  "12-02 15:28:40 listening done",
-  "12-02 15:28:40 run end after 685 s",
   "12-02 15:30:45 run start",
   "12-02 15:31:29 listening 11 min",
   "12-02 15:42:22 listening done",
@@ -16263,12 +16370,15 @@
   "12-02 17:30:38 run start",
   "12-02 17:30:48 listening 11 min",
   "12-02 17:42:07 listening done",
-  "12-02 17:42:07 run end after 688 s"
+  "12-02 17:42:07 run end after 688 s",
+  "12-02 17:45:36 run start",
+  "12-02 17:46:30 listening 11 min",
+  "12-02 17:57:23 listening done",
+  "12-02 17:57:23 run end after 707 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Jensen_huang_stanford_2026-04-30_010_%28cropped%29.jpg/1280px-Jensen_huang_stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/3/30/DTRA_Supports_Global_Health_Security_Conference%2C_Sydney_Australia_%288505286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Voters_check_in_at_a_polling_station_in_Washington_DC%2C_5_Nov._2024.jpg/1920px-Voters_check_in_at_a_polling_station_in_Washington_DC%2C_5_Nov._2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Evening_skyline_-_Cologne%2C_Germany_-_panoramio.jpg/1920px-Evening_skyline_-_Cologne%2C_Germany_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -16307,7 +16417,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Voters_receive_ballots_at_a_polling_station_in_Washington_DC%2C_5_Nov._2024.jpg/1920px-Voters_receive_ballots_at_a_polling_station_in_Washington_DC%2C_5_Nov._2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Smoke_from_the_August_Complex_Fires_as_seen_from_Willits.jpg/1920px-Smoke_from_the_August_Complex_Fires_as_seen_from_Willits.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Door_to_Senate_Chamber_MN_State_Capitol.jpg/1920px-Door_to_Senate_Chamber_MN_State_Capitol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Fairfax_Police_Ford_SUV_near_the_Ronald_V_Dellums_Federal_Building_in_Oakland%2C_California.jpg/1920px-Fairfax_Police_Ford_SUV_near_the_Ronald_V_Dellums_Federal_Building_in_Oakland%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Fairfax_Police_Ford_SUV_near_the_Ronald_V_Dellums_Federal_Building_in_Oakland%2C_California.jpg/1920px-Fairfax_Police_Ford_SUV_near_the_Ronald_V_Dellums_Federal_Building_in_Oakland%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Oslo_R%C3%A5dhus_-_Oslo_City_Hall_-_Oslo%2C_Norway_2020-09-16.jpg/1920px-Oslo_R%C3%A5dhus_-_Oslo_City_Hall_-_Oslo%2C_Norway_2020-09-16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -19717,7 +19828,6 @@
    }
   },
   "recent_ideas": [
-   "protest crowd with flags",
    "uk parliament building",
    "troops on patrol",
    "nato flags",
@@ -19728,24 +19838,10 @@
    "voters at polling station",
    "building fire smoke",
    "senate chamber, united states capitol",
-   "ford suv"
+   "ford suv",
+   "oslo city"
   ],
   "checked": {
-   "https://upload.wikimedia.org/wikipedia/commons/8/8f/Warsaw_skyline_%288510344469%29.jpg|71f53bce": {
-    "s": 5,
-    "w": "Warsaw skyline",
-    "p": "calm city skyline for a military deployment story"
-   },
-   "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHg2NDE0NTAtaW1hZ2Uta3d2eGtmbXEuanBn.jpg|bbe2834f": {
-    "s": 5,
-    "w": "Kuala Lumpur cityscape at dusk",
-    "p": "Cityscape illustrating a government policy story"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Pete_Hegseth_%2852941918363%29.jpg/1280px-Pete_Hegseth_%2852941918363%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Pete Hegseth": {
-    "s": 0,
-    "w": "man speaking into microphone",
-    "p": "Photo shows Joe Kasper, not Pete Hegseth"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Pete_Hegseth_%2852941843030%29.jpg/1280px-Pete_Hegseth_%2852941843030%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Pete Hegseth": {
     "s": 10,
     "w": "Pete Hegseth speaking on stage",
@@ -22230,6 +22326,21 @@
     "s": 0,
     "w": "Ford Explorer EV",
     "p": "This is a European Ford Explorer EV, unrelated to the recalled US SUVs (Explorer"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Kristkirken_minneplate_Bergenhus_Festning_5003_Bergen_Norway.jpg/1920px-Kristkirken_minneplate_Bergenhus_Festning_5003_Bergen_Norway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|9a84cc4c": {
+    "s": 0,
+    "w": "text sign on plaque",
+    "p": "the photo shows a text sign instead of a political meeting"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Norwegian_flag_in_Mellomstraen%2C_Gamle_Stavanger%2C_Norway_julesvernex2.jpg/1920px-Norwegian_flag_in_Mellomstraen%2C_Gamle_Stavanger%2C_Norway_julesvernex2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|9a84cc4c": {
+    "s": 3,
+    "w": "cobblestone street in Norway",
+    "p": "shows a generic street instead of the political event"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Oslo_R%C3%A5dhus_-_Oslo_City_Hall_-_Oslo%2C_Norway_2020-09-16.jpg/1920px-Oslo_R%C3%A5dhus_-_Oslo_City_Hall_-_Oslo%2C_Norway_2020-09-16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|9a84cc4c": {
+    "s": 6,
+    "w": "Oslo City Hall building",
+    "p": "Generic building for a political story"
    }
   }
  },
@@ -22241,10 +22352,10 @@
   "2026-11-29": 15,
   "2026-11-30": 33,
   "2026-12-01": 34,
-  "2026-12-02": 16
+  "2026-12-02": 17
  },
- "last_auto_at": "2026-12-02T16:32:05.466005+00:00",
- "last_post_at": "2026-12-02T16:32:10.492909+00:00",
+ "last_auto_at": "2026-12-02T17:46:14.638080+00:00",
+ "last_post_at": "2026-12-02T17:46:19.999743+00:00",
  "reels_count": {
   "2026-11-26": 3,
   "2026-11-27": 3,
