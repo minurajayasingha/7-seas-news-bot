@@ -10451,8 +10451,6 @@
   }
  },
  "seen_links": [
-  "https://www.foxnews.com/politics/warren-grills-trump-navy-secretary-cost-iran-war-you-dont-have-any-idea",
-  "https://www.washingtonexaminer.com/pentagon-posture/4803077/navy-hung-cao-confirmation-hearing-public-access-senate-lawmakers-iran-war/",
   "https://www.independent.co.uk/news/world/americas/outages-apple-nsa-faa-banks-microsoft-united-b3086680.html",
   "https://www.nbcnews.com/now/video/outages-reported-at-the-nsa-and-apple-273663557942",
   "https://www.newsweek.com/nsa-down-outage-network-security-communications-systems-12729263",
@@ -12450,7 +12448,9 @@
   "https://www.france24.com/en/middle-east/20261202-last-ditch-attempt-political-tensions-soar-in-israel-with-eisenkot-poised-to-oust-netanyahu",
   "https://www.france24.com/en/video/20261202-israel-s-eisenkot-courts-ultra-orthodox-parties-before-new-govt-announcement",
   "https://www.aljazeera.com/video/newsfeed/2026/12/2/kyiv-mayor-warns-russia-is-turning-its-attacks-on-ukraines-cities?traffic_source=rss",
-  "https://www.france24.com/en/video/20261202-france-24-s-20th-anniversary-reporting-on-ukraine-s-turning-points-with-gulliver-cragg"
+  "https://www.france24.com/en/video/20261202-france-24-s-20th-anniversary-reporting-on-ukraine-s-turning-points-with-gulliver-cragg",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/2/jensen-huang-jokes-on-stage-as-he-surprises-nvidia-conference?traffic_source=rss",
+  "https://www.independent.co.uk/news/world/americas/us-politics/jensen-huang-testimony-congress-nvidia-trump-ballroom-b3095549.html"
  ],
  "recent_topics": [
   [
@@ -16318,19 +16318,34 @@
     "warn"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-02T21:16:18.753328+00:00",
+   [
+    "ballroom",
+    "conferenc",
+    "congress",
+    "detail",
+    "glar",
+    "huang",
+    "jensen",
+    "jok",
+    "nvidia",
+    "reveal",
+    "stag",
+    "surpris",
+    "trump"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-02T21:01:16.080351+00:00",
+ "last_draft_at": "2026-12-02T21:15:46.511261+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-02T20:27:21.619217+00:00",
  "run_log": [
-  "12-02 18:31:10 run start",
-  "12-02 18:31:21 listening 11 min",
-  "12-02 18:42:41 listening done",
-  "12-02 18:42:41 run end after 690 s",
   "12-02 18:45:38 run start",
   "12-02 18:46:40 listening 10 min",
   "12-02 18:57:09 listening done",
@@ -16366,7 +16381,11 @@
   "12-02 21:01:15 run start",
   "12-02 21:01:47 listening 11 min",
   "12-02 21:12:42 listening done",
-  "12-02 21:12:42 run end after 686 s"
+  "12-02 21:12:42 run end after 686 s",
+  "12-02 21:15:46 run start",
+  "12-02 21:16:18 listening 11 min",
+  "12-02 21:27:11 listening done",
+  "12-02 21:27:11 run end after 685 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
