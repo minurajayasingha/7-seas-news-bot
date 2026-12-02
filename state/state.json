@@ -9618,11 +9618,100 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122115009483548584_1623454259071855"
+  },
+  "19aeb24638": {
+   "id": "19aeb24638",
+   "headline": "Drone attack kills three people in Bryansk region",
+   "summary": "Authorities report that a Ukrainian drone attack killed at least three people in the Russian border region of Bryansk. This follows a ballistic missile attack on Kyiv that killed at least five people and wounded dozens.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "A drone hit a civilian vehicle in Bryansk.",
+    "Azerbaijan expands cooperation with Kyiv while maintaining close ties with Moscow."
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#Ukraine",
+    "#Russia",
+    "#WorldNews"
+   ],
+   "sources": [
+    "DW",
+    "France 24"
+   ],
+   "link": "https://www.dw.com/en/azerbaijan-between-ukraine-and-russia-a-risky-balancing-act/a-80106056?maca=en-rss-en-world-4025-rdf",
+   "links": [
+    [
+     "DW",
+     "https://www.dw.com/en/azerbaijan-between-ukraine-and-russia-a-risky-balancing-act/a-80106056?maca=en-rss-en-world-4025-rdf"
+    ],
+    [
+     "France 24",
+     "https://www.france24.com/en/europe/20261202-massive-ukraine-drone-attack-kills-at-least-three-people-in-russia-authorities-say"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/2018_Moscow_Victory_Day_Parade_55.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "The Presidential Press and Information Office / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 8,
+      "shows": "soldiers on military vehicles"
+     }
+    ],
+    "file_photo": true,
+    "_loaded": 1
+   },
+   "img_post": {
+    "headline": "Drone attack kills three people in Bryansk region",
+    "people": [],
+    "image_query": "Bryansk city",
+    "image_queries": [
+     "Kyiv cityscape",
+     "border region",
+     "civilian vehicle",
+     "missile site"
+    ],
+    "image_style": "incident",
+    "location": "Bryansk, Russia",
+    "nearby_city": "Moscow, Russia",
+    "event_query": "Bryansk drone attack",
+    "topic_photo": "drone",
+    "label": "CONFLICT",
+    "action_subject": "military drone",
+    "news_time": "2026-12-02T08:19:26+00:00"
+   },
+   "created_at": "2026-12-02T08:46:49.596543+00:00",
+   "news_time": "2026-12-02T08:19:26+00:00",
+   "news_latest": "2026-12-02T08:23:00+00:00",
+   "importance": 9,
+   "caption": "🚨 BREAKING: Drone attack kills three people in Bryansk region\n\nAuthorities report that a Ukrainian drone attack killed at least three people in the Russian border region of Bryansk. This follows a ballistic missile attack on Kyiv that killed at least five people and wounded dozens.\n\nWhat we know so far:\n• A drone hit a civilian vehicle in Bryansk.\n• Azerbaijan expands cooperation with Kyiv while maintaining close ties with Moscow.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Ukraine #Russia #WorldNews #7SeasNews",
+   "photo_line": "📷 8/10 soldiers on military vehicles · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1192,
+   "tg_file_id": "AgACAgUAAxkDAAIEqGsP2vs67Ryt-xUIdyPxIDM4yn8rAAI4Emsb2Bh5VG82EoGCf4aaAQADAgADdwADPQQ",
+   "queued_at": "2026-12-02T08:46:52.089047+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-02T08:46:52.089078+00:00",
+   "post_label": "🤖 Auto-posting + Reel",
+   "fb_post_id": "1413030521900096_122115021009548584",
+   "posted_at": "2026-12-02T08:46:52.453738+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 02 · 3:46 AM New York · 2:16 PM Sri Lanka\n\n<b>Drone attack kills three people in Bryansk region</b>\n<i>DW, France 24</i>\n🟢 <b>Latest:</b> 1:53 PM Sri Lanka (23 min ago) · first reported 1:49 PM\n📷 8/10 soldiers on military vehicles · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122115021009548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 903,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122115021009548584_2100108653978716",
+   "fb_story_id": "1466213532362307",
+   "fb_reel_id": "1627683538463159",
+   "reel_status": "live"
   }
  },
  "seen_links": [
-  "https://www.euronews.com/2026/11/17/melbourne-cup-runner-so-you-are-found-dumped-in-sydney-rubbish-bin",
-  "https://www.bbc.co.uk/news/articles/ck1ewl2zjqgzo?at_medium=RSS&at_campaign=rss",
   "https://www.theguardian.com/australia-news/2026/nov/17/disgusted-by-it-body-of-melbourne-cup-horse-found-dumped-in-sydney-skip-bin-ntwnfb",
   "https://www.independent.co.uk/news/world/americas/us-politics/iran-dirty-bomb-plot-washington-trump-b3086216.html",
   "https://www.newsweek.com/white-house-says-no-credible-threat-after-iran-dirty-bomb-report-12725155",
@@ -11620,7 +11709,9 @@
   "https://www.euronews.com/2026/12/02/can-you-walk-on-it-trump-gifted-carpet-with-his-face-on-it-by-azerbaijans-aliyev",
   "https://www.aljazeera.com/video/newsfeed/2026/12/2/2-12-clip-trump-praises-portrait-rug-from-azerbaijan?traffic_source=rss",
   "https://www.independent.co.uk/news/uk/politics/russia-rassvet-starlink-uk-sanctions-b3095153.html",
-  "https://kyivindependent.com/new-uk-sanctions-follow-russia-into-outer-space-in-bid-to-thwart-moscows-answer-to-starlink/"
+  "https://kyivindependent.com/new-uk-sanctions-follow-russia-into-outer-space-in-bid-to-thwart-moscows-answer-to-starlink/",
+  "https://www.dw.com/en/azerbaijan-between-ukraine-and-russia-a-risky-balancing-act/a-80106056?maca=en-rss-en-world-4025-rdf",
+  "https://www.france24.com/en/europe/20261202-massive-ukraine-drone-attack-kills-at-least-three-people-in-russia-authorities-say"
  ],
  "recent_topics": [
   [
@@ -15008,19 +15099,34 @@
     "thwart"
    ],
    "adc067131d"
+  ],
+  [
+   "2026-12-02T08:46:52.088922+00:00",
+   [
+    "act",
+    "attack",
+    "authority",
+    "azerbaijan",
+    "balanc",
+    "dron",
+    "kill",
+    "least",
+    "massiv",
+    "peopl",
+    "risky",
+    "russia",
+    "ukrain"
+   ],
+   "19aeb24638"
   ]
  ],
- "last_draft_at": "2026-12-02T08:30:43.692238+00:00",
+ "last_draft_at": "2026-12-02T08:45:59.220065+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-02T08:00:52.263607+00:00",
  "run_log": [
-  "12-02 06:15:43 run start",
-  "12-02 06:16:16 listening 11 min",
-  "12-02 06:27:10 listening done",
-  "12-02 06:27:10 run end after 687 s",
   "12-02 06:30:52 run start",
   "12-02 06:31:12 listening 11 min",
   "12-02 06:42:32 listening done",
@@ -15056,12 +15162,15 @@
   "12-02 08:30:42 run start",
   "12-02 08:31:16 listening 11 min",
   "12-02 08:42:10 listening done",
-  "12-02 08:42:10 run end after 687 s"
+  "12-02 08:42:10 run end after 687 s",
+  "12-02 08:45:58 run start",
+  "12-02 08:47:40 listening 10 min",
+  "12-02 08:57:45 listening done",
+  "12-02 08:57:45 run end after 706 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Exterior_of_Parliament_House%2C_Canberra%2C_2022%2C_03.jpg/1920px-Exterior_of_Parliament_House%2C_Canberra%2C_2022%2C_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://live.staticflickr.com/8147/7417143460_09d54cea44_b.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Antelope_Air_Defense_System_Display_at_Tainan_Air_Froce_Base_Apron_20130810.jpg/1920px-Antelope_Air_Defense_System_Display_at_Tainan_Air_Froce_Base_Apron_20130810.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Volodymyr_Zelensky_2019_presidential_inauguration_20.jpg/1280px-Volodymyr_Zelensky_2019_presidential_inauguration_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -15100,7 +15209,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Donald_Trump_official_portrait.jpg/1280px-Donald_Trump_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/c/c7/Protesters_carrying_Venezuelan_flags_during_the_12_February_2014_march_in_Porlamar%2C_Venezuela.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://upload.wikimedia.org/wikipedia/commons/7/7f/Delcy_Rodr%C3%ADguez_-_02_%2819-01-2026%29_%28cropped_2%29_%28b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Stained_Glass_in_Westminster_hall_%28UK_parliament_building%29_with_crest_visible.jpg/1920px-Stained_Glass_in_Westminster_hall_%28UK_parliament_building%29_with_crest_visible.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Stained_Glass_in_Westminster_hall_%28UK_parliament_building%29_with_crest_visible.jpg/1920px-Stained_Glass_in_Westminster_hall_%28UK_parliament_building%29_with_crest_visible.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://upload.wikimedia.org/wikipedia/commons/0/0b/2018_Moscow_Victory_Day_Parade_55.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   ],
   "pools": {
    "donald trump": {
@@ -18511,7 +18621,6 @@
   },
   "recent_ideas": [
    "storm clouds",
-   "storm clouds",
    "soldiers",
    "court building",
    "voting booth",
@@ -18521,19 +18630,10 @@
    "stock market ticker",
    "eisenhower executive office building",
    "protest crowd with flags",
-   "uk parliament building"
+   "uk parliament building",
+   "troops on patrol"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Dmitry_Medvedev_govru_official_photo_13.jpg/1280px-Dmitry_Medvedev_govru_official_photo_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Dmitry Medvedev": {
-    "s": 10,
-    "w": "Dmitry Medvedev portrait",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Clearing_debris_of_a_residential_building_in_Kyiv%2C_2022-04-20_%28962896%29.jpg/1920px-Clearing_debris_of_a_residential_building_in_Kyiv%2C_2022-04-20_%28962896%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|125898e0": {
-    "s": 10,
-    "w": "rescue workers clearing rubble",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Voters_in_queue_%283005537596%29.jpg/1920px-Voters_in_queue_%283005537596%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|f22b985e": {
     "s": 7,
     "w": "voters standing in line",
@@ -21023,6 +21123,16 @@
     "s": 5,
     "w": "stained glass windows",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%2C_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%92%D0%9C%D0%B5%D0%B4%D0%90_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%D0%B7%D0%B8%D0%BC%D0%BE%D0%B9.jpg/1920px-%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%2C_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%92%D0%9C%D0%B5%D0%B4%D0%90_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%D0%B7%D0%B8%D0%BC%D0%BE%D0%B9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4852ade4": {
+    "s": 0,
+    "w": "snowy city aerial view",
+    "p": "aerial view of a city, does not show a military drone"
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/0/0b/2018_Moscow_Victory_Day_Parade_55.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|4852ade4": {
+    "s": 8,
+    "w": "soldiers on military vehicles",
+    "p": ""
    }
   }
  },
@@ -21034,18 +21144,18 @@
   "2026-11-29": 15,
   "2026-11-30": 33,
   "2026-12-01": 34,
-  "2026-12-02": 1
+  "2026-12-02": 2
  },
- "last_auto_at": "2026-12-02T08:16:33.395894+00:00",
- "last_post_at": "2026-12-02T08:16:38.265201+00:00",
+ "last_auto_at": "2026-12-02T08:46:52.453738+00:00",
+ "last_post_at": "2026-12-02T08:46:57.979292+00:00",
  "reels_count": {
-  "2026-11-25": 3,
   "2026-11-26": 3,
   "2026-11-27": 3,
   "2026-11-28": 3,
   "2026-11-29": 3,
   "2026-11-30": 3,
-  "2026-12-01": 3
+  "2026-12-01": 3,
+  "2026-12-02": 1
  },
  "roundup": {
   "2026-11-24": {
