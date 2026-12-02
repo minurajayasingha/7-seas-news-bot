@@ -1,100 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "a9419de7c0": {
-   "id": "a9419de7c0",
-   "headline": "US repels drone incursion at British air base",
-   "summary": "Personnel took cover at RAF Lakenheath in Suffolk after unauthorized drone activity. Officials report that U.S. electronic jamming mechanisms and other defenses deflected the drones.",
-   "label": "WORLD",
-   "hook": "",
-   "key_points": [
-    "Six drones were involved in the mid-November incident",
-    "Personnel were told to take cover on November 13",
-    "Iran is suspected of being involved in the activity"
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#WorldNews",
-    "#RAFLakenheath",
-    "#UKNews"
-   ],
-   "sources": [
-    "The Guardian",
-    "Washington Post"
-   ],
-   "link": "https://www.washingtonpost.com/world/2026/11/28/us-military-repelled-drone-incursion-british-air-base/",
-   "links": [
-    [
-     "Washington Post",
-     "https://www.washingtonpost.com/world/2026/11/28/us-military-repelled-drone-incursion-british-air-base/"
-    ],
-    [
-     "The Guardian",
-     "https://www.theguardian.com/uk-news/2026/nov/28/drones-us-army-base-raf-lakenheath-suffolk-november"
-    ]
-   ],
-   "bg": {
-    "type": "photo",
-    "photos": [
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/20180512_B-1B_Lancer_Dyess_AFB_Air_Show_2018_3.jpg/1920px-20180512_B-1B_Lancer_Dyess_AFB_Air_Show_2018_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Balon Greyjoy / Wikimedia Commons (CC0)",
-      "short": "WIKIMEDIA COMMONS",
-      "score": 8,
-      "shows": "military bomber aircraft on runway"
-     }
-    ],
-    "file_photo": true
-   },
-   "img_post": {
-    "headline": "US repels drone incursion at British air base",
-    "people": [],
-    "image_query": "RAF Lakenheath air base",
-    "image_queries": [
-     "military air base",
-     "surveillance radar",
-     "control tower",
-     "security fence"
-    ],
-    "image_style": "incident",
-    "location": "Suffolk, United Kingdom",
-    "nearby_city": "London, United Kingdom",
-    "event_query": "RAF Lakenheath drone incursion",
-    "topic_photo": "radar station",
-    "label": "WORLD",
-    "action_subject": "military air base",
-    "news_time": "2026-11-28T11:53:57+00:00"
-   },
-   "created_at": "2026-11-28T14:49:59.029951+00:00",
-   "news_time": "2026-11-28T11:53:57+00:00",
-   "news_latest": "2026-11-28T14:38:49+00:00",
-   "importance": 7,
-   "caption": "US repels drone incursion at British air base\n\nPersonnel took cover at RAF Lakenheath in Suffolk after unauthorized drone activity. Officials report that U.S. electronic jamming mechanisms and other defenses deflected the drones.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#WorldNews #RAFLakenheath #UKNews #7SeasNews",
-   "photo_line": "📷 8/10 military bomber aircraft on runway · FILE PHOTO",
-   "status": "posted",
-   "tg_message_id": 1080,
-   "tg_file_id": "AgACAgUAAxkDAAIEOGsK6hmy4y62ZrTQSzsatY4DaLTOAALuE2sbcIdYVDlNwwIEIqF3AQADAgADdwADPQQ",
-   "queued_at": "2026-11-28T14:50:01.443902+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-11-28T14:50:01.443929+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122113233357548584",
-   "posted_at": "2026-11-28T14:50:01.802118+00:00",
-   "log_text": "✅ <b>Published</b> · Nov 28 · 9:50 AM New York · 8:20 PM Sri Lanka\n\n<b>US repels drone incursion at British air base</b>\n<i>The Guardian, Washington Post</i>\n🟢 <b>Latest:</b> 8:08 PM Sri Lanka (11 min ago) · first reported 5:23 PM\n📷 8/10 military bomber aircraft on runway · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122113233357548584\">Open on Facebook</a>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 788,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122113233357548584_1951303699613509",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-01T14:30:57.030537+00:00"
-  },
   "15e493545b": {
    "id": "15e493545b",
    "headline": "Thousands of protesters clash with police in Albania",
@@ -10187,13 +10093,180 @@
     "shares": 0
    },
    "stats_at": "2026-12-02T14:13:38.385933+00:00"
+  },
+  "94e4f154e2": {
+   "id": "94e4f154e2",
+   "headline": "Attacks on churches in the Holy Land threaten Christian survival",
+   "summary": "Attacks on churches in the Holy Land by Israeli settlers threaten the survival of Christians, according to reports. Meanwhile, Israel relies increasingly on American evangelical Christians as goodwill diminishes elsewhere.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Reports highlight Israeli settler attacks on churches.",
+    "Israel relies heavily on America's evangelical Christian constituency.",
+    "Concerns are raised regarding Christian survival in the region."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#HolyLand",
+    "#MiddleEast",
+    "#WorldNews"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "Newsweek"
+   ],
+   "link": "https://www.newsweek.com/burned-nativity-scene-threatens-israel-christian-alliance-12786012",
+   "links": [
+    [
+     "Newsweek",
+     "https://www.newsweek.com/burned-nativity-scene-threatens-israel-christian-alliance-12786012"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/opinions/2026/12/2/israels-religious-war-threatens-christian-survival-in-the-holy-land?traffic_source=rss"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Tel Aviv, Israel",
+    "lat": 32.08,
+    "lon": 34.78,
+    "country": "Israel",
+    "state": ""
+   },
+   "img_post": {
+    "headline": "Attacks on churches in the Holy Land threaten Christian survival",
+    "people": [],
+    "image_query": "Holy Land church building",
+    "image_queries": [
+     "Jerusalem church exterior",
+     "Christian shrine Jerusalem",
+     "historic church building",
+     "Holy Land landscape"
+    ],
+    "image_style": "incident",
+    "location": "Jerusalem, Israel",
+    "nearby_city": "Tel Aviv, Israel",
+    "event_query": "Holy Land church attack",
+    "topic_photo": "historic church",
+    "label": "CONFLICT",
+    "action_subject": "damaged church building",
+    "news_time": "2026-12-02T11:49:45+00:00"
+   },
+   "created_at": "2026-12-02T14:50:16.624863+00:00",
+   "news_time": "2026-12-02T11:49:45+00:00",
+   "news_latest": "2026-12-02T14:35:22+00:00",
+   "importance": 7,
+   "caption": "Attacks on churches in the Holy Land threaten Christian survival\n\nAttacks on churches in the Holy Land by Israeli settlers threaten the survival of Christians, according to reports. Meanwhile, Israel relies increasingly on American evangelical Christians as goodwill diminishes elsewhere.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#HolyLand #MiddleEast #WorldNews #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1203,
+   "tg_file_id": "AgACAgUAAxkDAAIEs2sQMCoh0fAfykWwrT05GLFzlebgAAIHFWsbhlqAVA3SLkBjM0NjAQADAgADdwADPQQ",
+   "queued_at": "2026-12-02T14:50:18.729096+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-02T14:50:18.729129+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122115140139548584",
+   "posted_at": "2026-12-02T14:50:29.445567+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 02 · 9:50 AM New York · 8:20 PM Sri Lanka\n\n<b>Attacks on churches in the Holy Land threaten Christian survival</b>\n<i>Al Jazeera, Newsweek</i>\n🟢 <b>Latest:</b> 8:05 PM Sri Lanka (15 min ago) · first reported 5:19 PM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122115140139548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 915,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122115140139548584_1305422535107595"
+  },
+  "333a6fa63d": {
+   "id": "333a6fa63d",
+   "headline": "Several injured in building fire housing US-deported migrants",
+   "summary": "A fire broke out in a Central African Republic facility housing migrants deported from the US. Several inmates sustained injuries in the incident.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "Facility houses migrants deported from the US",
+    "Hundreds deported to third-party African countries"
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#WorldNews",
+    "#Migration",
+    "#CentralAfricanRepublic"
+   ],
+   "sources": [
+    "ABC News",
+    "BBC"
+   ],
+   "link": "https://abcnews.com/International/wireStory/7-migrants-deported-us-injured-central-african-republic-138593900",
+   "links": [
+    [
+     "ABC News",
+     "https://abcnews.com/International/wireStory/7-migrants-deported-us-injured-central-african-republic-138593900"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Smoke_from_the_August_Complex_Fires_as_seen_from_Willits.jpg/1920px-Smoke_from_the_August_Complex_Fires_as_seen_from_Willits.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "CAL FIRE Mendocino / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 8,
+      "shows": "firefighters and trucks in smoke"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "Several injured in building fire housing US-deported migrants",
+    "people": [],
+    "image_query": "Central African Republic building",
+    "image_queries": [
+     "Bangui city street",
+     "migrant detention center",
+     "rescue workers at fire",
+     "Central African Republic capital"
+    ],
+    "image_style": "incident",
+    "location": "Central African Republic",
+    "nearby_city": "Bangui, Central African Republic",
+    "event_query": "migrant facility building fire",
+    "topic_photo": "building fire",
+    "label": "WORLD",
+    "action_subject": "building fire smoke",
+    "news_time": "2026-12-02T11:26:40+00:00"
+   },
+   "created_at": "2026-12-02T14:50:26.911075+00:00",
+   "news_time": "2026-12-02T11:26:40+00:00",
+   "news_latest": "2026-12-02T14:02:20+00:00",
+   "importance": 7,
+   "caption": "Several injured in building fire housing US-deported migrants\n\nA fire broke out in a Central African Republic facility housing migrants deported from the US. Several inmates sustained injuries in the incident.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#WorldNews #Migration #CentralAfricanRepublic #7SeasNews",
+   "photo_line": "📷 8/10 firefighters and trucks in smoke · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1204,
+   "tg_file_id": "AgACAgUAAxkDAAIEtGsQMDQ-TLIlLSWWpPBA8m9eUl2fAAIIFWsbhlqAVA2HREMzyd2OAQADAgADdwADPQQ",
+   "queued_at": "2026-12-02T14:50:29.109713+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-02T14:50:29.109757+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122115140277548584",
+   "posted_at": "2026-12-02T14:50:29.445567+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 02 · 9:50 AM New York · 8:20 PM Sri Lanka\n\n<b>Several injured in building fire housing US-deported migrants</b>\n<i>ABC News, BBC</i>\n🟢 <b>Latest:</b> 7:32 PM Sri Lanka (48 min ago) · first reported 4:56 PM\n📷 8/10 firefighters and trucks in smoke · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122115140277548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 916,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122115140277548584_4522231688019697"
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/sports/2026/11/17/infantinos-fifa-challenger-diallo-claims-to-have-support-beyond-europe?traffic_source=rss",
-  "https://www.france24.com/en/video/20261117-uefa-backs-bid-by-france-s-diallo-to-take-on-infantino-as-fifa-chief",
-  "https://www.independent.co.uk/news/world/americas/us-politics/trump-philippines-president-asia-trip-b3086428.html",
-  "https://www.cbsnews.com/video/trump-arrives-in-the-philippines-amid-protests/",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-iran-gas-prices-fall-b3086375.html",
   "https://www.washingtonexaminer.com/opinion/4805660/trump-right-gas-prices-drop-2026-elections/",
   "https://www.foxnews.com/politics/speak-up-what-message-should-trump-give-china",
@@ -12189,7 +12262,11 @@
   "https://www.washingtonpost.com/politics/2026/12/02/what-permitting-reform-says-about-this-moment-politics/",
   "https://www.today.com/video/relentless-rain-pummels-southern-california-more-on-the-way-274489925677",
   "https://www.aljazeera.com/video/newsfeed/2026/12/2/deadly-floods-across-southern-california-and-northern-mexico?traffic_source=rss",
-  "https://www.euronews.com/video/2026/12/02/el-nino-fuelled-storm-floods-streets-in-northern-mexico"
+  "https://www.euronews.com/video/2026/12/02/el-nino-fuelled-storm-floods-streets-in-northern-mexico",
+  "https://www.newsweek.com/burned-nativity-scene-threatens-israel-christian-alliance-12786012",
+  "https://www.aljazeera.com/opinions/2026/12/2/israels-religious-war-threatens-christian-survival-in-the-holy-land?traffic_source=rss",
+  "https://abcnews.com/International/wireStory/7-migrants-deported-us-injured-central-african-republic-138593900",
+  "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss"
  ],
  "recent_topics": [
   [
@@ -15804,19 +15881,52 @@
     "street"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-02T14:50:18.728954+00:00",
+   [
+    "allianc",
+    "burn",
+    "christian",
+    "holy",
+    "israel",
+    "land",
+    "nativity",
+    "religiou",
+    "scen",
+    "survival",
+    "threaten",
+    "war"
+   ],
+   "94e4f154e2"
+  ],
+  [
+   "2026-12-02T14:50:29.109551+00:00",
+   [
+    "african",
+    "build",
+    "central",
+    "deport",
+    "facility",
+    "fir",
+    "hous",
+    "injur",
+    "least",
+    "migrant",
+    "republic",
+    "several",
+    "us-deport"
+   ],
+   "333a6fa63d"
   ]
  ],
- "last_draft_at": "2026-12-02T14:36:52.684958+00:00",
+ "last_draft_at": "2026-12-02T14:49:37.311824+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-02T14:13:38.385933+00:00",
  "run_log": [
-  "12-02 12:12:40 listening done",
-  "12-02 12:12:40 run end after 686 s",
-  "12-02 12:16:08 run start",
-  "12-02 12:16:43 listening 11 min",
   "12-02 12:27:36 listening done",
   "12-02 12:27:36 run end after 687 s",
   "12-02 12:30:48 run start",
@@ -15852,12 +15962,15 @@
   "12-02 14:36:52 run start",
   "12-02 14:36:53 listening 11 min",
   "12-02 14:48:36 listening done",
-  "12-02 14:48:36 run end after 704 s"
+  "12-02 14:48:36 run end after 704 s",
+  "12-02 14:49:36 run start",
+  "12-02 14:50:55 listening 10 min",
+  "12-02 15:01:24 listening done",
+  "12-02 15:01:24 run end after 707 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://upload.wikimedia.org/wikipedia/commons/0/0b/Gadi_Eisenkot_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg/1280px-Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Jensen_huang_stanford_2026-04-30_010_%28cropped%29.jpg/1280px-Jensen_huang_stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/3/30/DTRA_Supports_Global_Health_Security_Conference%2C_Sydney_Australia_%288505286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -15896,7 +16009,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Judge_seat_in_3rd_floor_courtroom_of_the_Conway_County_Courthouse_in_Morrilton%2C_AR.jpg/1920px-Judge_seat_in_3rd_floor_courtroom_of_the_Conway_County_Courthouse_in_Morrilton%2C_AR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/North_of_tehran.jpg/1920px-North_of_tehran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Lebanese_Demonstrators_on_14_February.jpg/1920px-Lebanese_Demonstrators_on_14_February.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Voters_receive_ballots_at_a_polling_station_in_Washington_DC%2C_5_Nov._2024.jpg/1920px-Voters_receive_ballots_at_a_polling_station_in_Washington_DC%2C_5_Nov._2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Voters_receive_ballots_at_a_polling_station_in_Washington_DC%2C_5_Nov._2024.jpg/1920px-Voters_receive_ballots_at_a_polling_station_in_Washington_DC%2C_5_Nov._2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Smoke_from_the_August_Complex_Fires_as_seen_from_Willits.jpg/1920px-Smoke_from_the_August_Complex_Fires_as_seen_from_Willits.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -19306,7 +19420,6 @@
    }
   },
   "recent_ideas": [
-   "white house north portico",
    "stock market ticker",
    "eisenhower executive office building",
    "protest crowd with flags",
@@ -19317,29 +19430,10 @@
    "courtroom",
    "tehran, iran",
    "demonstrators with flags",
-   "voters at polling station"
+   "voters at polling station",
+   "building fire smoke"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/A_female_prisoner_faces_an_official_Wellcome_V0041444.jpg/1920px-A_female_prisoner_faces_an_official_Wellcome_V0041444.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|54124286": {
-    "s": 0,
-    "w": "Historical painting of a courtroom",
-    "p": "The photo is an illustration or painting, not a real file photo."
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Stained-glass_window_-_The_Courts%2C_Bristol_-_DSC_7655.jpg/1920px-Stained-glass_window_-_The_Courts%2C_Bristol_-_DSC_7655.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|54124286": {
-    "s": 0,
-    "w": "stained glass window",
-    "p": "photo is a stained glass window, not a courtroom or espionage story"
-   },
-   "https://upload.wikimedia.org/wikipedia/commons/9/92/Beijing_City_%284214640799%29.jpg|54124286": {
-    "s": 2,
-    "w": "Beijing city skyline",
-    "p": "city skyline instead of courtroom"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Beijing_city_subway_passage.jpg/1920px-Beijing_city_subway_passage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|54124286": {
-    "s": 5,
-    "w": "curved subway corridor in Beijing",
-    "p": "photo shows a subway corridor instead of a courtroom or espionage trial"
-   },
    "https://upload.wikimedia.org/wikipedia/commons/6/61/Parliament_House_Canberra_Dusk_Panorama.jpg|276096dd": {
     "s": 10,
     "w": "Parliament House Canberra",
@@ -21819,6 +21913,26 @@
     "s": 9,
     "w": "voters at polling station",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Egged_bus_route_13_in_downtown_Jerusalem.jpg/1920px-Egged_bus_route_13_in_downtown_Jerusalem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|8460aabe": {
+    "s": 4,
+    "w": "street view in Jerusalem",
+    "p": "shows a street scene rather than a church attack"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Jerusalem-Davidka-Square-44.jpg/1920px-Jerusalem-Davidka-Square-44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|8460aabe": {
+    "s": 0,
+    "w": "Davidka mortar monument in Jerusalem",
+    "p": "shows a military monument instead of a church or attack damage"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Tel_Aviv_Skyline_02.jpg/1920px-Tel_Aviv_Skyline_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|8460aabe": {
+    "s": 0,
+    "w": "Tel Aviv skyline",
+    "p": "wrong city (Tel Aviv instead of Jerusalem)"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Smoke_from_the_August_Complex_Fires_as_seen_from_Willits.jpg/1920px-Smoke_from_the_August_Complex_Fires_as_seen_from_Willits.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|5cef0ea9": {
+    "s": 8,
+    "w": "firefighters and trucks in smoke",
+    "p": ""
    }
   }
  },
@@ -21830,10 +21944,10 @@
   "2026-11-29": 15,
   "2026-11-30": 33,
   "2026-12-01": 34,
-  "2026-12-02": 11
+  "2026-12-02": 13
  },
- "last_auto_at": "2026-12-02T13:31:15.182263+00:00",
- "last_post_at": "2026-12-02T13:31:20.044369+00:00",
+ "last_auto_at": "2026-12-02T14:50:29.445567+00:00",
+ "last_post_at": "2026-12-02T14:50:47.125905+00:00",
  "reels_count": {
   "2026-11-26": 3,
   "2026-11-27": 3,
