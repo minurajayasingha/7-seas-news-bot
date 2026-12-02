@@ -10462,8 +10462,6 @@
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/news/2026/11/17/us-senators-demand-faa-pause-upgrades-linked-to-nationwide-ground-stop?traffic_source=rss",
-  "https://www.independent.co.uk/news/world/americas/us-politics/faa-flight-ground-stop-reason-why-trump-b3086471.html",
   "https://www.independent.co.uk/news/uk/politics/uk-ukraine-missiles-russia-winter-b3086602.html",
   "https://kyivindependent.com/uk-pledges-over-1-000-short-range-missiles-for-ukraine-in-240-million-pound-air-defense-package-2/",
   "https://thehill.com/policy/defense/6225047-iran-bahrain-us-base-strikes/",
@@ -12461,7 +12459,9 @@
   "https://news.sky.com/story/more-than-560-alleged-gang-leaders-face-mass-trial-in-el-salvador-13619104",
   "https://www.euronews.com/video/2026/12/02/heavy-rain-floods-tents-of-displaced-palestinian-families-in-gaza-strip",
   "https://www.aljazeera.com/video/newsfeed/2026/12/2/floods-in-gaza-leave-families-facing-harsh-tent-conditions?traffic_source=rss",
-  "https://www.aljazeera.com/features/2026/12/2/displaced-families-seek-shelter-from-another-storm-as-flooding-hits-gaza?traffic_source=rss"
+  "https://www.aljazeera.com/features/2026/12/2/displaced-families-seek-shelter-from-another-storm-as-flooding-hits-gaza?traffic_source=rss",
+  "https://thehill.com/homenews/senate/6254226-thune-calls-lutnick-testimony/",
+  "https://www.cbsnews.com/news/howard-lutnick-testify-senate-banking-nvidia-jensen-huang/"
  ],
  "recent_topics": [
   [
@@ -16212,19 +16212,29 @@
     "tent"
    ],
    "2686df4392"
+  ],
+  [
+   "2026-12-02T16:45:48.896976+00:00",
+   [
+    "bank",
+    "lutnick",
+    "nvidia",
+    "official",
+    "panel",
+    "senat",
+    "testify",
+    "thun"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-02T16:31:00.685760+00:00",
+ "last_draft_at": "2026-12-02T16:45:38.133997+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-02T16:15:51.254914+00:00",
  "run_log": [
-  "12-02 14:24:03 run start",
-  "12-02 14:24:03 listening 11 min",
-  "12-02 14:35:47 listening done",
-  "12-02 14:35:47 run end after 703 s",
   "12-02 14:36:52 run start",
   "12-02 14:36:53 listening 11 min",
   "12-02 14:48:36 listening done",
@@ -16260,7 +16270,11 @@
   "12-02 16:31:00 run start",
   "12-02 16:32:19 listening 10 min",
   "12-02 16:42:47 listening done",
-  "12-02 16:42:47 run end after 706 s"
+  "12-02 16:42:47 run end after 706 s",
+  "12-02 16:45:35 run start",
+  "12-02 16:45:48 listening 11 min",
+  "12-02 16:57:08 listening done",
+  "12-02 16:57:08 run end after 692 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
