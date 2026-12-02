@@ -10267,8 +10267,6 @@
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/americas/us-politics/trump-iran-gas-prices-fall-b3086375.html",
-  "https://www.washingtonexaminer.com/opinion/4805660/trump-right-gas-prices-drop-2026-elections/",
   "https://www.foxnews.com/politics/speak-up-what-message-should-trump-give-china",
   "https://kyivindependent.com/trump-says-he-is-willing-to-hold-separate-talks-with-putin-in-china/",
   "https://thehill.com/homenews/administration/6224521-trump-thailand-trade-deal/",
@@ -12266,7 +12264,9 @@
   "https://www.newsweek.com/burned-nativity-scene-threatens-israel-christian-alliance-12786012",
   "https://www.aljazeera.com/opinions/2026/12/2/israels-religious-war-threatens-christian-survival-in-the-holy-land?traffic_source=rss",
   "https://abcnews.com/International/wireStory/7-migrants-deported-us-injured-central-african-republic-138593900",
-  "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
+  "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-gun-control.html",
+  "https://www.washingtonexaminer.com/policy/finance/4819880/kalshi-bans-sports-bettors-under-21-new-york/"
  ],
  "recent_topics": [
   [
@@ -15918,19 +15918,35 @@
     "us-deport"
    ],
    "333a6fa63d"
+  ],
+  [
+   "2026-12-02T15:02:15.529939+00:00",
+   [
+    "21",
+    "ban",
+    "bettor",
+    "control",
+    "court",
+    "gun",
+    "kalshi",
+    "next",
+    "old",
+    "pressur",
+    "reject",
+    "sport",
+    "suprem",
+    "york"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-02T14:49:37.311824+00:00",
+ "last_draft_at": "2026-12-02T15:01:55.555279+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-02T14:13:38.385933+00:00",
  "run_log": [
-  "12-02 12:27:36 listening done",
-  "12-02 12:27:36 run end after 687 s",
-  "12-02 12:30:48 run start",
-  "12-02 12:30:57 listening 11 min",
   "12-02 12:42:16 listening done",
   "12-02 12:42:16 run end after 688 s",
   "12-02 12:46:07 run start",
@@ -15966,7 +15982,11 @@
   "12-02 14:49:36 run start",
   "12-02 14:50:55 listening 10 min",
   "12-02 15:01:24 listening done",
-  "12-02 15:01:24 run end after 707 s"
+  "12-02 15:01:24 run end after 707 s",
+  "12-02 15:01:54 run start",
+  "12-02 15:02:15 listening 11 min",
+  "12-02 15:13:34 listening done",
+  "12-02 15:13:34 run end after 699 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -23502,7 +23522,9 @@
    ],
    "done": {
     "tt1": true,
-    "log1": true
+    "log1": true,
+    "tt2": true,
+    "log2": true
    }
   }
  },
