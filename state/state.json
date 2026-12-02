@@ -1,100 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "495ebf060c": {
-   "id": "495ebf060c",
-   "headline": "UK work and pensions department hit by cyberattack",
-   "summary": "The Department for Work and Pensions confirmed it experienced an unauthorized access attempt after benefits and pension services were taken offline. Officials stated they are working with cybersecurity centers to determine the cause of the incident.",
-   "label": "WORLD",
-   "hook": "",
-   "key_points": [
-    "Benefits and pension services were taken offline on Friday.",
-    "The department confirmed the attack on Saturday afternoon.",
-    "The National Cyber Security Centre is involved in the response."
-   ],
-   "breaking": true,
-   "hashtags": [
-    "#CyberAttack",
-    "#UKNews",
-    "#WorldNews"
-   ],
-   "sources": [
-    "CBS News",
-    "The Guardian"
-   ],
-   "link": "https://www.cbsnews.com/news/cyberattack-hits-uk-work-and-pensions-department/",
-   "links": [
-    [
-     "CBS News",
-     "https://www.cbsnews.com/news/cyberattack-hits-uk-work-and-pensions-department/"
-    ],
-    [
-     "The Guardian",
-     "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services"
-    ]
-   ],
-   "bg": {
-    "type": "map",
-    "photos": [],
-    "location": "London, United Kingdom",
-    "lat": 51.50722222,
-    "lon": -0.1275,
-    "country": "United Kingdom",
-    "state": "",
-    "_loaded": 0
-   },
-   "img_post": {
-    "headline": "UK work and pensions department hit by cyberattack",
-    "people": [],
-    "image_query": "London government building",
-    "image_queries": [
-     "UK government office",
-     "cyber security center",
-     "computers offline",
-     "London cityscape"
-    ],
-    "image_style": "incident",
-    "location": "London, United Kingdom",
-    "nearby_city": "London, United Kingdom",
-    "event_query": "Department for Work and Pensions cyberattack",
-    "topic_photo": "computer servers",
-    "label": "WORLD",
-    "action_subject": "cybersecurity command center",
-    "news_time": "2026-11-28T16:46:36+00:00"
-   },
-   "created_at": "2026-11-28T18:46:11.232018+00:00",
-   "news_time": "2026-11-28T16:46:36+00:00",
-   "news_latest": "2026-11-28T18:40:16+00:00",
-   "importance": 7,
-   "caption": "🚨 BREAKING: UK work and pensions department hit by cyberattack\n\nThe Department for Work and Pensions confirmed it experienced an unauthorized access attempt after benefits and pension services were taken offline. Officials stated they are working with cybersecurity centers to determine the cause of the incident.\n\nWhat we know so far:\n• Benefits and pension services were taken offline on Friday.\n• The department confirmed the attack on Saturday afternoon.\n• The National Cyber Security Centre is involved in the response.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#CyberAttack #UKNews #WorldNews #7SeasNews",
-   "photo_line": "📷 news map (no fitting photo)",
-   "status": "posted",
-   "tg_message_id": 1087,
-   "tg_file_id": "AgACAgUAAxkDAAIEP2sLIXVA0KfweJtAoCKqwRlmdjTdAAIuFGsbcIdYVEXOXCCCyBUWAQADAgADdwADPQQ",
-   "queued_at": "2026-11-28T18:46:13.346605+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-11-28T18:46:13.346635+00:00",
-   "post_label": "🤖 Auto-posting + Reel",
-   "fb_post_id": "1413030521900096_122113324719548584",
-   "posted_at": "2026-11-28T18:46:13.721068+00:00",
-   "log_text": "✅ <b>Published</b> · Nov 28 · 1:46 PM New York · 12:16 AM Sri Lanka\n\n<b>UK work and pensions department hit by cyberattack</b>\n<i>CBS News, The Guardian</i>\n🟢 <b>Latest:</b> 12:10 AM Sri Lanka (6 min ago) · first reported 10:16 PM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122113324719548584\">Open on Facebook</a>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 796,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122113324719548584_1123515434011766",
-   "fb_story_id": "1130600189736876",
-   "fb_reel_id": "1140424838766493",
-   "reel_status": "live",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-01T17:46:45.180815+00:00"
-  },
   "09fb6fd55d": {
    "id": "09fb6fd55d",
    "headline": "Regulators seize Indiana bank in largest failure in two years",
@@ -10353,13 +10259,98 @@
     "shares": 0
    },
    "stats_at": "2026-12-02T18:15:38.420352+00:00"
+  },
+  "7effd9d746": {
+   "id": "7effd9d746",
+   "headline": "Transportation Secretary Sean Duffy testifies before Senate panel on FAA outage",
+   "summary": "Transportation Secretary Sean Duffy testified before a Senate panel on Wednesday regarding last month's national FAA outage. Duffy stated that a lack of federal oversight contributed to the nationwide ground stop, which followed a contractor's failed router installation in Arkansas.",
+   "label": "US POLITICS",
+   "hook": "Should federal agencies bear more responsibility for contractor errors?",
+   "key_points": [
+    "Sen. Tammy Duckworth pressed Duffy during the Senate hearing.",
+    "The failed router installation occurred at a remote facility in Arkansas.",
+    "The incident happened on Nov. 13."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#TransportationSecretary",
+    "#FAA",
+    "#SenateHearing"
+   ],
+   "sources": [
+    "The Hill",
+    "UPI"
+   ],
+   "link": "https://thehill.com/homenews/administration/6254606-duffy-admits-faa-oversight-failure/",
+   "links": [
+    [
+     "The Hill",
+     "https://thehill.com/homenews/administration/6254606-duffy-admits-faa-oversight-failure/"
+    ],
+    [
+     "UPI",
+     "https://www.upi.com/Top_News/US/2026/12/02/transportation-secretary-sean-duffy-senate-testimony/8141796223581/"
+    ]
+   ],
+   "bg": {
+    "type": "people",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Secretary_Sean_Duffy_signs_memorandum_to_reduce_restrictive_fuel_standards%2C_2025.jpg/1280px-Secretary_Sean_Duffy_signs_memorandum_to_reduce_restrictive_fuel_standards%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "U.S. Department of Transportation / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 7,
+      "shows": "Sean Duffy signing document"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Transportation Secretary Sean Duffy testifies before Senate panel on FAA outage",
+    "people": [
+     "Sean Duffy"
+    ],
+    "image_query": "US Capitol building",
+    "image_queries": [
+     "Senate chamber",
+     "Capitol Hill",
+     "FAA headquarters",
+     "Washington DC streets"
+    ],
+    "image_style": "person",
+    "location": "Washington, DC",
+    "nearby_city": "Washington, DC",
+    "event_query": "Senate hearing Capitol Hill",
+    "topic_photo": "airport terminal",
+    "label": "US POLITICS",
+    "action_subject": "",
+    "news_time": "2026-12-02T15:05:10+00:00"
+   },
+   "created_at": "2026-12-02T18:46:19.220273+00:00",
+   "news_time": "2026-12-02T15:05:10+00:00",
+   "news_latest": "2026-12-02T18:35:36+00:00",
+   "importance": 6,
+   "caption": "Transportation Secretary Sean Duffy testifies before Senate panel on FAA outage\n\nTransportation Secretary Sean Duffy testified before a Senate panel on Wednesday regarding last month's national FAA outage. Duffy stated that a lack of federal oversight contributed to the nationwide ground stop, which followed a contractor's failed router installation in Arkansas.\n\n💬 Should federal agencies bear more responsibility for contractor errors?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#TransportationSecretary #FAA #SenateHearing #7SeasNews",
+   "photo_line": "📷 7/10 Sean Duffy signing document",
+   "status": "posted",
+   "tg_message_id": 1212,
+   "tg_file_id": "AgACAgUAAxkDAAIEvGsQZ33a7uzqdMxFsZVJiBB4j2y4AAJhFWsbhlqAVG4Ykd0pP9dJAQADAgADdwADPQQ",
+   "queued_at": "2026-12-02T18:46:21.705363+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-02T18:46:21.705408+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122115231669548584",
+   "posted_at": "2026-12-02T18:46:22.040580+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 02 · 1:46 PM New York · 12:16 AM Sri Lanka\n\n<b>Transportation Secretary Sean Duffy testifies before Senate panel on FAA outage</b>\n<i>The Hill, UPI</i>\n🟢 <b>Latest:</b> 12:05 AM Sri Lanka (10 min ago) · first reported 8:35 PM\n📷 7/10 Sean Duffy signing document\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122115231669548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 924,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122115231669548584_1134436472555961"
   }
  },
  "seen_links": [
-  "https://www.nbcnews.com/news/us-news/gavin-newsom-sued-prosecutors-victim-rights-group-stop-mass-death-row-rcna609801",
-  "https://www.foxnews.com/politics/mamdani-takes-swipe-trump-administrations-response-tech-outages-far-from-what-many-wanted-hear",
-  "https://thehill.com/homenews/administration/6225277-labor-proposes-perm-rule-changes/",
-  "https://www.foxnews.com/world/ex-hostage-recounts-captivity-iran-backed-militia-stronghold-now-targeted-iraqi-prime-minister",
   "https://abcnews.com/International/wireStory/iran-backed-group-warns-iraqi-forces-entering-stronghold-138213451",
   "https://www.washingtonexaminer.com/news/white-house/4805941/mullin-flew-private-to-football-game-as-millions-were-affected-by-faa-ground-stop-we-still-gotta-live-our-life/",
   "https://www.independent.co.uk/news/world/americas/us-politics/markwayne-mullin-flight-college-football-b3086604.html",
@@ -12355,32 +12346,13 @@
   "https://thehill.com/homenews/house/6254450-gop-stock-trading-ban-vote/",
   "https://www.axios.com/2026/12/02/house-republicans-rule-breakers-change-freedom-caucus",
   "https://www.foxnews.com/politics/trump-vance-step-up-unlikely-courtship-democrats-rising-left-wing-stars-after-brutal-midterms",
-  "https://www.independent.co.uk/news/world/americas/us-politics/jd-vance-trump-dance-alabama-b3095367.html"
+  "https://www.independent.co.uk/news/world/americas/us-politics/jd-vance-trump-dance-alabama-b3095367.html",
+  "https://kyivindependent.com/russian-oligarch-who-funded-trump-jr-s-wedding-helped-annex-crimea-aids-russias-war-in-ukraine-journalists-say/",
+  "https://thehill.com/opinion/lindseys-lens/6254533-don-jrs-russian-oligarch-friend-exposed-by-propublica/",
+  "https://thehill.com/homenews/administration/6254606-duffy-admits-faa-oversight-failure/",
+  "https://www.upi.com/Top_News/US/2026/12/02/transportation-secretary-sean-duffy-senate-testimony/8141796223581/"
  ],
  "recent_topics": [
-  [
-   "2026-11-29T18:46:07.507086+00:00",
-   [
-    "call",
-    "court",
-    "desanti",
-    "fle",
-    "governor",
-    "leav",
-    "look",
-    "midterm",
-    "other",
-    "put",
-    "republican",
-    "resident",
-    "stay",
-    "tell",
-    "texa",
-    "texan",
-    "tough"
-   ],
-   "skipped"
-  ],
   [
    "2026-11-29T19:00:55.195039+00:00",
    [
@@ -16199,19 +16171,57 @@
     "vanc"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-02T18:46:02.748413+00:00",
+   [
+    "aid",
+    "annex",
+    "crimea",
+    "don",
+    "expos",
+    "friend",
+    "fund",
+    "help",
+    "journalist",
+    "oligarch",
+    "propublica",
+    "russia",
+    "russian",
+    "trump",
+    "ukrain",
+    "war",
+    "wedd"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-02T18:46:21.705189+00:00",
+   [
+    "admit",
+    "duckworth",
+    "duffy",
+    "faa",
+    "lack",
+    "outag",
+    "oversight",
+    "sean",
+    "secretary",
+    "senat",
+    "testify",
+    "transportation",
+    "tussl"
+   ],
+   "7effd9d746"
   ]
  ],
- "last_draft_at": "2026-12-02T18:31:11.309273+00:00",
+ "last_draft_at": "2026-12-02T18:45:38.979206+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-02T18:15:38.420352+00:00",
  "run_log": [
-  "12-02 16:15:50 run start",
-  "12-02 16:16:53 listening 10 min",
-  "12-02 16:27:21 listening done",
-  "12-02 16:27:21 run end after 690 s",
   "12-02 16:31:00 run start",
   "12-02 16:32:19 listening 10 min",
   "12-02 16:42:47 listening done",
@@ -16247,12 +16257,15 @@
   "12-02 18:31:10 run start",
   "12-02 18:31:21 listening 11 min",
   "12-02 18:42:41 listening done",
-  "12-02 18:42:41 run end after 690 s"
+  "12-02 18:42:41 run end after 690 s",
+  "12-02 18:45:38 run start",
+  "12-02 18:46:40 listening 10 min",
+  "12-02 18:57:09 listening done",
+  "12-02 18:57:09 run end after 690 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Voters_check_in_at_a_polling_station_in_Washington_DC%2C_5_Nov._2024.jpg/1920px-Voters_check_in_at_a_polling_station_in_Washington_DC%2C_5_Nov._2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Evening_skyline_-_Cologne%2C_Germany_-_panoramio.jpg/1920px-Evening_skyline_-_Cologne%2C_Germany_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Downtown_Lubumbashi%2C_Democratic_Republic_of_the_Congo_-_20061130.jpg/1920px-Downtown_Lubumbashi%2C_Democratic_Republic_of_the_Congo_-_20061130.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Doha_Skyline_10.jpg/1920px-Doha_Skyline_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -16291,7 +16304,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Door_to_Senate_Chamber_MN_State_Capitol.jpg/1920px-Door_to_Senate_Chamber_MN_State_Capitol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Fairfax_Police_Ford_SUV_near_the_Ronald_V_Dellums_Federal_Building_in_Oakland%2C_California.jpg/1920px-Fairfax_Police_Ford_SUV_near_the_Ronald_V_Dellums_Federal_Building_in_Oakland%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Oslo_R%C3%A5dhus_-_Oslo_City_Hall_-_Oslo%2C_Norway_2020-09-16.jpg/1920px-Oslo_R%C3%A5dhus_-_Oslo_City_Hall_-_Oslo%2C_Norway_2020-09-16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ballot_Box%2C_North_Lyme_CT.jpg/1920px-Ballot_Box%2C_North_Lyme_CT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ballot_Box%2C_North_Lyme_CT.jpg/1920px-Ballot_Box%2C_North_Lyme_CT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Secretary_Sean_Duffy_signs_memorandum_to_reduce_restrictive_fuel_standards%2C_2025.jpg/1280px-Secretary_Sean_Duffy_signs_memorandum_to_reduce_restrictive_fuel_standards%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -16533,94 +16547,6 @@
       "short": "WIKIMEDIA COMMONS",
       "portrait": false,
       "only": true
-     }
-    ],
-    "v": 2
-   },
-   "marco rubio": {
-    "t": "2026-11-18T17:54:17.623568+00:00",
-    "photos": [
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Official_portrait_of_Secretary_Marco_Rubio_%28cropped%29%282%29.jpg/1280px-Official_portrait_of_Secretary_Marco_Rubio_%28cropped%29%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "U.S. Department of State / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS"
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Official_portrait_of_the_United_States_Secretary_of_State_Marco_Rubio%2C_January_2025_%28cropped%29.jpg/1280px-Official_portrait_of_the_United_States_Secretary_of_State_Marco_Rubio%2C_January_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "U.S. Department of State / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Marco_Rubio_portrait.jpg/1280px-Marco_Rubio_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Matt Johnson (see here ) / Wikimedia Commons (CC BY 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Marco_Rubio_by_Gage_Skidmore_9.jpg/1280px-Marco_Rubio_by_Gage_Skidmore_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Official_portrait_of_Secretary_Marco_Rubio.jpg/1280px-Official_portrait_of_Secretary_Marco_Rubio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "U.S. Department of State / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Marco_Rubio_by_Gage_Skidmore_7.jpg/1280px-Marco_Rubio_by_Gage_Skidmore_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Gage Skidmore / Wikimedia Commons (CC BY-SA 3.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Marco_Rubio_%2824556513751%29.jpg/1280px-Marco_Rubio_%2824556513751%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Marco_Rubio_by_Gage_Skidmore_2.jpg/1280px-Marco_Rubio_by_Gage_Skidmore_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Gage Skidmore / Wikimedia Commons (CC BY-SA 3.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Marco_Rubio_%2822085817183%29.jpg/1280px-Marco_Rubio_%2822085817183%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Marco_Rubio_%2812992616033%29.jpg/1280px-Marco_Rubio_%2812992616033%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Marco_Rubio_%2822086263123%29.jpg/1280px-Marco_Rubio_%2822086263123%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Marco_Rubio_town_hall_Belknap_Mill_25_Beacon_Street_East_Laconia_NH_February_2016.jpg/1280px-Marco_Rubio_town_hall_Belknap_Mill_25_Beacon_Street_East_Laconia_NH_February_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Artaxerxes / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": false
      }
     ],
     "v": 2
@@ -19698,6 +19624,80 @@
      }
     ],
     "v": 2
+   },
+   "sean duffy": {
+    "t": "2026-12-02T18:46:13.444551+00:00",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Secretary_of_Transportation_Sean_Duffy_Official_Portrait.jpg/1280px-Secretary_of_Transportation_Sean_Duffy_Official_Portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "U.S. Department of Transportation / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Sean_Duffy_Official_Portrait_115th_Congress.jpg/1280px-Sean_Duffy_Official_Portrait_115th_Congress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Kristie Boyd, U.S. House Office of Photography/House Creativ / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/AmericaFest_2025_-_Sean_Duffy%2C_Rachel_Campos-Duffy_07_%28cropped%29.jpg/1280px-AmericaFest_2025_-_Sean_Duffy%2C_Rachel_Campos-Duffy_07_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Xuthoria / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Sean_Duffy_%2854818049070%29.jpg/1280px-Sean_Duffy_%2854818049070%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Gage Skidmore / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Acting_Administrator_Sean_Duffy_Tours_Orion_Facility_%28NHQ202507300009%29.jpg/1280px-Acting_Administrator_Sean_Duffy_Tours_Orion_Facility_%28NHQ202507300009%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "NASA Headquarters / NASA/Aubrey Gemignani / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": false
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Acting_Administrator_Sean_Duffy_Tours_Orion_Facility_%28NHQ202507300011%29.jpg/1280px-Acting_Administrator_Sean_Duffy_Tours_Orion_Facility_%28NHQ202507300011%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "NASA Headquarters / NASA/Aubrey Gemignani / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": false
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Day_2_Congressional_Breakfast_Rep_Sean_Duffy_%2816488073657%29.jpg/1280px-Day_2_Congressional_Breakfast_Rep_Sean_Duffy_%2816488073657%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "HOW Coalition from USA / Wikimedia Commons (CC BY 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": false
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Acting_NASA_Admin_Sean_Duffy_at_Crew-11_Briefing_%28NHQ202507310029%29.jpg/1280px-Acting_NASA_Admin_Sean_Duffy_at_Crew-11_Briefing_%28NHQ202507310029%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "NASA Headquarters / NASA/Aubrey Gemignani / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": false
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Acting_Administrator_Sean_Duffy_Tours_Orion_Facility_%28NHQ202507300008%29.jpg/1280px-Acting_Administrator_Sean_Duffy_Tours_Orion_Facility_%28NHQ202507300008%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "NASA Headquarters / NASA/Aubrey Gemignani / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": false
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Secretary_Sean_Duffy_signs_memorandum_to_reduce_restrictive_fuel_standards%2C_2025.jpg/1280px-Secretary_Sean_Duffy_signs_memorandum_to_reduce_restrictive_fuel_standards%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "U.S. Department of Transportation / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": false
+     }
+    ],
+    "v": 2
    }
   },
   "recent_ideas": [
@@ -19715,16 +19715,6 @@
    "ballot box"
   ],
   "checked": {
-   "https://upload.wikimedia.org/wikipedia/commons/c/cf/Cartagena_skyline%2C_Colombia.jpg|9c41fcfd": {
-    "s": 3,
-    "w": "Cartagena skyline over water",
-    "p": "shows calm city skyline instead of the hostage event"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Colombia%2C_Cartagena%2C_Castillogrande_Lighthouse_and_Bocagrande%27s_Skyline.jpg/1920px-Colombia%2C_Cartagena%2C_Castillogrande_Lighthouse_and_Bocagrande%27s_Skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|9c41fcfd": {
-    "s": 4,
-    "w": "Cartagena skyline and harbor",
-    "p": "Shows the city skyline instead of the armed conflict or hostage situation"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Getsemani_Street_Scene%2C_Cartagena%2C_Colombia_%2823957410274%29.jpg/1920px-Getsemani_Street_Scene%2C_Cartagena%2C_Colombia_%2823957410274%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|9c41fcfd": {
     "s": 4,
     "w": "street scene in Cartagena",
@@ -22214,6 +22204,16 @@
     "s": 10,
     "w": "ballot drop box",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Acting_Administrator_Sean_Duffy_Tours_Orion_Facility_%28NHQ202507300008%29.jpg/1280px-Acting_Administrator_Sean_Duffy_Tours_Orion_Facility_%28NHQ202507300008%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Sean Duffy": {
+    "s": 0,
+    "w": "tour group viewing spacecraft model",
+    "p": "Sean Duffy is not in the photo"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Secretary_Sean_Duffy_signs_memorandum_to_reduce_restrictive_fuel_standards%2C_2025.jpg/1280px-Secretary_Sean_Duffy_signs_memorandum_to_reduce_restrictive_fuel_standards%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Sean Duffy": {
+    "s": 7,
+    "w": "Sean Duffy signing document",
+    "p": ""
    }
   }
  },
@@ -22225,10 +22225,10 @@
   "2026-11-29": 15,
   "2026-11-30": 33,
   "2026-12-01": 34,
-  "2026-12-02": 18
+  "2026-12-02": 19
  },
- "last_auto_at": "2026-12-02T18:01:59.590451+00:00",
- "last_post_at": "2026-12-02T18:02:05.613417+00:00",
+ "last_auto_at": "2026-12-02T18:46:22.040580+00:00",
+ "last_post_at": "2026-12-02T18:46:27.150387+00:00",
  "reels_count": {
   "2026-11-26": 3,
   "2026-11-27": 3,
