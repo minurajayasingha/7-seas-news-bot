@@ -9531,11 +9531,96 @@
     "shares": 0
    },
    "stats_at": "2026-12-02T08:00:52.263607+00:00"
+  },
+  "adc067131d": {
+   "id": "adc067131d",
+   "headline": "UK targets Russian satellite system with new sanctions",
+   "summary": "The UK implemented new sanctions targeting Russia's low Earth orbit satellite system, known as Rassvet. Officials state the system could make Russian drones harder to jam and increase strike effectiveness against Ukraine.",
+   "label": "CONFLICT",
+   "hook": "Will these new UK sanctions impact Russia's military satellite development?",
+   "key_points": [
+    "Rassvet is Russia's answer to Starlink.",
+    "Moscow continues efforts to develop the satellite system for military use.",
+    "The system could increase the effectiveness of strikes on Ukraine."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#UKSanctions",
+    "#Russia",
+    "#WorldNews"
+   ],
+   "sources": [
+    "Kyiv Independent",
+    "The Independent"
+   ],
+   "link": "https://www.independent.co.uk/news/uk/politics/russia-rassvet-starlink-uk-sanctions-b3095153.html",
+   "links": [
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/uk/politics/russia-rassvet-starlink-uk-sanctions-b3095153.html"
+    ],
+    [
+     "Kyiv Independent",
+     "https://kyivindependent.com/new-uk-sanctions-follow-russia-into-outer-space-in-bid-to-thwart-moscows-answer-to-starlink/"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Stained_Glass_in_Westminster_hall_%28UK_parliament_building%29_with_crest_visible.jpg/1920px-Stained_Glass_in_Westminster_hall_%28UK_parliament_building%29_with_crest_visible.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "User:Equivalent-Text2598 / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 5,
+      "shows": "stained glass windows"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "UK targets Russian satellite system with new sanctions",
+    "people": [],
+    "image_query": "UK Parliament building",
+    "image_queries": [
+     "satellite in orbit",
+     "outer space",
+     "military drone",
+     "space technology"
+    ],
+    "image_style": "scene",
+    "location": "London, United Kingdom",
+    "nearby_city": "London, United Kingdom",
+    "event_query": "",
+    "topic_photo": "satellite",
+    "label": "CONFLICT",
+    "action_subject": "satellite",
+    "news_time": "2026-12-02T07:04:57+00:00"
+   },
+   "created_at": "2026-12-02T08:16:26.748366+00:00",
+   "news_time": "2026-12-02T07:04:57+00:00",
+   "news_latest": "2026-12-02T07:53:58+00:00",
+   "importance": 7,
+   "caption": "UK targets Russian satellite system with new sanctions\n\nThe UK implemented new sanctions targeting Russia's low Earth orbit satellite system, known as Rassvet. Officials state the system could make Russian drones harder to jam and increase strike effectiveness against Ukraine.\n\n💬 Will these new UK sanctions impact Russia's military satellite development?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#UKSanctions #Russia #WorldNews #7SeasNews",
+   "photo_line": "📷 5/10 stained glass windows",
+   "status": "posted",
+   "tg_message_id": 1190,
+   "tg_file_id": "AgACAgUAAxkDAAIEpmsP0-BTtfSfDy6l9GKkHPqW-xAJAAIvEmsb2Bh5VN1TRYoSEt9JAQADAgADdwADPQQ",
+   "queued_at": "2026-12-02T08:16:33.062520+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-02T08:16:33.062554+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122115009483548584",
+   "posted_at": "2026-12-02T08:16:33.395894+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 02 · 3:16 AM New York · 1:46 PM Sri Lanka\n\n<b>UK targets Russian satellite system with new sanctions</b>\n<i>Kyiv Independent, The Independent</i>\n🟢 <b>Latest:</b> 1:23 PM Sri Lanka (22 min ago) · first reported 12:34 PM\n📷 5/10 stained glass windows\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122115009483548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 902,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122115009483548584_1623454259071855"
   }
  },
  "seen_links": [
-  "https://www.bbc.co.uk/news/articles/c60evw20qe47o?at_medium=RSS&at_campaign=rss",
-  "https://abcnews.com/International/wireStory/tokyo-protests-after-suspected-russian-aircraft-violate-japanese-138201049",
   "https://www.euronews.com/2026/11/17/melbourne-cup-runner-so-you-are-found-dumped-in-sydney-rubbish-bin",
   "https://www.bbc.co.uk/news/articles/ck1ewl2zjqgzo?at_medium=RSS&at_campaign=rss",
   "https://www.theguardian.com/australia-news/2026/nov/17/disgusted-by-it-body-of-melbourne-cup-horse-found-dumped-in-sydney-skip-bin-ntwnfb",
@@ -11533,7 +11618,9 @@
   "https://www.axios.com/2026/12/02/vance-huang-nvidia-congress-interview-khanna",
   "https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/",
   "https://www.euronews.com/2026/12/02/can-you-walk-on-it-trump-gifted-carpet-with-his-face-on-it-by-azerbaijans-aliyev",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/2/2-12-clip-trump-praises-portrait-rug-from-azerbaijan?traffic_source=rss"
+  "https://www.aljazeera.com/video/newsfeed/2026/12/2/2-12-clip-trump-praises-portrait-rug-from-azerbaijan?traffic_source=rss",
+  "https://www.independent.co.uk/news/uk/politics/russia-rassvet-starlink-uk-sanctions-b3095153.html",
+  "https://kyivindependent.com/new-uk-sanctions-follow-russia-into-outer-space-in-bid-to-thwart-moscows-answer-to-starlink/"
  ],
  "recent_topics": [
   [
@@ -14902,19 +14989,34 @@
     "walk"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-02T08:16:33.062357+00:00",
+   [
+    "answer",
+    "bid",
+    "follow",
+    "moscow",
+    "outer",
+    "russia",
+    "sanction",
+    "satellit",
+    "spac",
+    "starlink",
+    "system",
+    "target",
+    "thwart"
+   ],
+   "adc067131d"
   ]
  ],
- "last_draft_at": "2026-12-02T08:01:22.103883+00:00",
+ "last_draft_at": "2026-12-02T08:15:37.386258+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-02T08:00:52.263607+00:00",
  "run_log": [
-  "12-02 05:45:40 run start",
-  "12-02 05:46:13 listening 11 min",
-  "12-02 05:57:06 listening done",
-  "12-02 05:57:06 run end after 685 s",
   "12-02 06:00:45 run start",
   "12-02 06:01:48 listening 10 min",
   "12-02 06:12:17 listening done",
@@ -14950,12 +15052,15 @@
   "12-02 08:00:51 run start",
   "12-02 08:02:00 listening 10 min",
   "12-02 08:12:29 listening done",
-  "12-02 08:12:29 run end after 698 s"
+  "12-02 08:12:29 run end after 698 s",
+  "12-02 08:15:36 run start",
+  "12-02 08:16:47 listening 10 min",
+  "12-02 08:27:16 listening done",
+  "12-02 08:27:16 run end after 699 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Ottawa_skyline_panorama1.jpg/1920px-Ottawa_skyline_panorama1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Exterior_of_Parliament_House%2C_Canberra%2C_2022%2C_03.jpg/1920px-Exterior_of_Parliament_House%2C_Canberra%2C_2022%2C_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://live.staticflickr.com/8147/7417143460_09d54cea44_b.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Antelope_Air_Defense_System_Display_at_Tainan_Air_Froce_Base_Apron_20130810.jpg/1920px-Antelope_Air_Defense_System_Display_at_Tainan_Air_Froce_Base_Apron_20130810.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -14994,7 +15099,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Eisenhower_Executive_Office_Building_exterior_from_the_southeast.jpg/1920px-Eisenhower_Executive_Office_Building_exterior_from_the_southeast.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Donald_Trump_official_portrait.jpg/1280px-Donald_Trump_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/c/c7/Protesters_carrying_Venezuelan_flags_during_the_12_February_2014_march_in_Porlamar%2C_Venezuela.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "https://upload.wikimedia.org/wikipedia/commons/7/7f/Delcy_Rodr%C3%ADguez_-_02_%2819-01-2026%29_%28cropped_2%29_%28b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "https://upload.wikimedia.org/wikipedia/commons/7/7f/Delcy_Rodr%C3%ADguez_-_02_%2819-01-2026%29_%28cropped_2%29_%28b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Stained_Glass_in_Westminster_hall_%28UK_parliament_building%29_with_crest_visible.jpg/1920px-Stained_Glass_in_Westminster_hall_%28UK_parliament_building%29_with_crest_visible.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -18404,7 +18510,6 @@
    }
   },
   "recent_ideas": [
-   "ballot box",
    "storm clouds",
    "storm clouds",
    "soldiers",
@@ -18415,19 +18520,10 @@
    "white house north portico",
    "stock market ticker",
    "eisenhower executive office building",
-   "protest crowd with flags"
+   "protest crowd with flags",
+   "uk parliament building"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Mitsubishi_L200_in_Bruneian_military_police_service.jpg/1920px-Mitsubishi_L200_in_Bruneian_military_police_service.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|e0c1a820": {
-    "s": 4,
-    "w": "military police pickup truck",
-    "p": "photo shows a military vehicle instead of direct conflict action"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Turbine_near_the_G%C3%B6sgen_Nuclear_Power_Plant%2C_D%C3%A4niken%2C_Solothurn.jpg/1920px-Turbine_near_the_G%C3%B6sgen_Nuclear_Power_Plant%2C_D%C3%A4niken%2C_Solothurn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|e0c1a820": {
-    "s": 7,
-    "w": "turbine rotor of nuclear plant",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Dmitry_Medvedev_govru_official_photo_13.jpg/1280px-Dmitry_Medvedev_govru_official_photo_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Dmitry Medvedev": {
     "s": 10,
     "w": "Dmitry Medvedev portrait",
@@ -20917,21 +21013,31 @@
     "s": 10,
     "w": "Delcy Rodriguez speaking",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Sediment_Sloshes_in_Solway_Firth.jpg/1920px-Sediment_Sloshes_in_Solway_Firth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|a19ece2d": {
+    "s": 0,
+    "w": "satellite image of river estuary",
+    "p": "not a satellite; shows an earthly river mouth/estuary from space"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Stained_Glass_in_Westminster_hall_%28UK_parliament_building%29_with_crest_visible.jpg/1920px-Stained_Glass_in_Westminster_hall_%28UK_parliament_building%29_with_crest_visible.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|a19ece2d": {
+    "s": 5,
+    "w": "stained glass windows",
+    "p": ""
    }
   }
  },
  "comment_perm_told": true,
  "auto_count": {
-  "2026-11-25": 29,
   "2026-11-26": 28,
   "2026-11-27": 24,
   "2026-11-28": 16,
   "2026-11-29": 15,
   "2026-11-30": 33,
-  "2026-12-01": 34
+  "2026-12-01": 34,
+  "2026-12-02": 1
  },
- "last_auto_at": "2026-12-02T01:16:09.020228+00:00",
- "last_post_at": "2026-12-02T01:16:13.342927+00:00",
+ "last_auto_at": "2026-12-02T08:16:33.395894+00:00",
+ "last_post_at": "2026-12-02T08:16:38.265201+00:00",
  "reels_count": {
   "2026-11-25": 3,
   "2026-11-26": 3,
