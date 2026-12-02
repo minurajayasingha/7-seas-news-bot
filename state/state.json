@@ -9622,10 +9622,6 @@
   }
  },
  "seen_links": [
-  "https://www.theguardian.com/us-news/live/2026/nov/16/donald-trump-asia-visit-democrats-republicans-elizabeth-warren-faa-air-disruption-latest-news-updates",
-  "https://www.bbc.co.uk/news/articles/cry49plv8v3go?at_medium=RSS&at_campaign=rss",
-  "https://thehill.com/homenews/administration/6224034-vance-mocks-china-softness-accusations/",
-  "https://www.nytimes.com/2026/11/16/us/politics/trump-china-ai-chip-policy.html",
   "https://www.nytimes.com/2026/11/16/us/politics/trump-china-ai-chip-loophole.html",
   "https://www.washingtonexaminer.com/news/white-house/4805587/jd-vance-abdul-el-sayed-work-together/",
   "https://www.nbcnews.com/politics/jd-vance/vance-says-no-daylight-trump-iran-war-rcna609681",
@@ -11621,7 +11617,11 @@
   "https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html",
   "https://www.euronews.com/2026/12/01/trump-and-aliyev-sign-strategic-charter-as-us-ends-34-year-restrictions-on-azerbaijan",
   "https://www.aljazeera.com/news/2026/12/2/venezuelas-interim-president-announces-pardons-for-jailed-protesters?traffic_source=rss",
-  "https://abcnews.com/International/wireStory/delcy-rodrguez-venezuela-issue-pardons-december-protest-participants-138580877"
+  "https://abcnews.com/International/wireStory/delcy-rodrguez-venezuela-issue-pardons-december-protest-participants-138580877",
+  "https://www.cbsnews.com/news/marco-rubio-jensen-huang-nvidia-ceo/",
+  "https://www.independent.co.uk/news/world/americas/us-politics/trump-nvidia-jensen-huang-stock-market-b3095013.html",
+  "https://thehill.com/homenews/administration/6252576-americans-oppose-trump-huang-role/",
+  "https://www.foxnews.com/politics/trump-should-center-huang-probe-house-dem-insists-party-prepares-strategy-majority"
  ],
  "recent_topics": [
   [
@@ -14948,19 +14948,56 @@
     "venezuela"
    ],
    "a01afeab03"
+  ],
+  [
+   "2026-12-02T01:45:45.586605+00:00",
+   [
+    "back",
+    "claim",
+    "gett",
+    "huang",
+    "involvement",
+    "jensen",
+    "market",
+    "nvidia",
+    "return",
+    "rubio",
+    "sav",
+    "stock",
+    "trump"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-02T01:45:54.286100+00:00",
+   [
+    "american",
+    "center",
+    "dem",
+    "hous",
+    "huang",
+    "insist",
+    "majority",
+    "most",
+    "party",
+    "poll",
+    "prepar",
+    "prob",
+    "reinstatement",
+    "rol",
+    "strategy",
+    "trump"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-02T01:30:43.706452+00:00",
+ "last_draft_at": "2026-12-02T01:45:34.733767+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-02T01:00:50.542060+00:00",
  "run_log": [
-  "12-01 23:15:38 run start",
-  "12-01 23:16:11 listening 11 min",
-  "12-01 23:27:05 listening done",
-  "12-01 23:27:05 run end after 687 s",
   "12-01 23:31:40 run start",
   "12-01 23:33:02 listening 10 min",
   "12-01 23:43:30 listening done",
@@ -14996,7 +15033,11 @@
   "12-02 01:30:43 run start",
   "12-02 01:31:17 listening 11 min",
   "12-02 01:42:11 listening done",
-  "12-02 01:42:11 run end after 688 s"
+  "12-02 01:42:11 run end after 688 s",
+  "12-02 01:45:34 run start",
+  "12-02 01:45:54 listening 11 min",
+  "12-02 01:57:12 listening done",
+  "12-02 01:57:12 run end after 698 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
