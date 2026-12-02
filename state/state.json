@@ -10362,10 +10362,6 @@
   }
  },
  "seen_links": [
-  "https://www.bbc.co.uk/news/articles/cqrlg377638yo?at_medium=RSS&at_campaign=rss",
-  "https://thehill.com/policy/technology/6224649-us-investigates-megaspeed-nvidia-chips/",
-  "https://www.bbc.co.uk/news/articles/cmn504nq5033o?at_medium=RSS&at_campaign=rss",
-  "https://www.upi.com/Top_News/World-News/2026/11/17/government-sanctions-israeli-west-bank-developers/9441794928072/",
   "https://www.bbc.co.uk/news/articles/cvglr977x3z0o?at_medium=RSS&at_campaign=rss",
   "https://thehill.com/homenews/education/6224779-foreign-student-visas-trump-dhs/",
   "https://www.washingtonexaminer.com/policy/immigration/4805745/judge-throws-out-dhs-rule-student-visa/",
@@ -12361,7 +12357,11 @@
   "https://www.newsweek.com/ayanna-pressley-suffered-episode-of-acute-severe-hypertension-team-says-12786174",
   "https://www.cbsnews.com/news/rep-ayanna-pressley-transported-to-hospital-debilitating-head-pain/",
   "https://www.washingtonexaminer.com/news/4819890/ford-recalls-suv-models-carbon-monoxide-deaths/",
-  "https://www.independent.co.uk/news/world/americas/ford-recall-carbon-monoxide-exhaust-leak-suvs-b3095488.html"
+  "https://www.independent.co.uk/news/world/americas/ford-recall-carbon-monoxide-exhaust-leak-suvs-b3095488.html",
+  "https://www.bbc.co.uk/news/articles/c8qlqkpr4n0wo?at_medium=RSS&at_campaign=rss",
+  "https://news.sky.com/story/two-children-and-police-officer-shot-dead-in-new-jersey-before-gunman-killed-13619107",
+  "https://abcnews.com/International/wireStory/unesco-recognizes-palestinian-bread-intangible-world-heritage-138599708",
+  "https://www.aljazeera.com/news/2026/12/2/unesco-recognises-jerusalem-bagel-as-palestinian-cultural-heritage?traffic_source=rss"
  ],
  "recent_topics": [
   [
@@ -16071,19 +16071,32 @@
     "vehicl"
    ],
    "651f3d9cd0"
+  ],
+  [
+   "2026-12-02T16:01:17.634567+00:00",
+   [
+    "bagel",
+    "bread",
+    "cultural",
+    "heritag",
+    "intangibl",
+    "jerusalem",
+    "palestinian",
+    "recognis",
+    "recogniz",
+    "unesco",
+    "world"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-02T15:45:34.210498+00:00",
+ "last_draft_at": "2026-12-02T16:00:50.901393+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-02T15:17:15.363039+00:00",
  "run_log": [
-  "12-02 13:27:52 listening done",
-  "12-02 13:27:52 run end after 707 s",
-  "12-02 13:30:45 run start",
-  "12-02 13:31:30 listening 11 min",
   "12-02 13:42:24 listening done",
   "12-02 13:42:24 run end after 699 s",
   "12-02 13:51:21 run start",
@@ -16119,7 +16132,11 @@
   "12-02 15:45:33 run start",
   "12-02 15:46:06 listening 11 min",
   "12-02 15:56:59 listening done",
-  "12-02 15:56:59 run end after 686 s"
+  "12-02 15:56:59 run end after 686 s",
+  "12-02 16:00:50 run start",
+  "12-02 16:01:17 listening 11 min",
+  "12-02 16:12:38 listening done",
+  "12-02 16:12:38 run end after 707 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
