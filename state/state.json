@@ -15010,17 +15010,13 @@
    "adc067131d"
   ]
  ],
- "last_draft_at": "2026-12-02T08:15:37.386258+00:00",
+ "last_draft_at": "2026-12-02T08:30:43.692238+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-02T08:00:52.263607+00:00",
  "run_log": [
-  "12-02 06:00:45 run start",
-  "12-02 06:01:48 listening 10 min",
-  "12-02 06:12:17 listening done",
-  "12-02 06:12:17 run end after 692 s",
   "12-02 06:15:43 run start",
   "12-02 06:16:16 listening 11 min",
   "12-02 06:27:10 listening done",
@@ -15056,7 +15052,11 @@
   "12-02 08:15:36 run start",
   "12-02 08:16:47 listening 10 min",
   "12-02 08:27:16 listening done",
-  "12-02 08:27:16 run end after 699 s"
+  "12-02 08:27:16 run end after 699 s",
+  "12-02 08:30:42 run start",
+  "12-02 08:31:16 listening 11 min",
+  "12-02 08:42:10 listening done",
+  "12-02 08:42:10 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -22360,7 +22360,7 @@
    }
   },
   "2026-12-01": {
-   "status": "building",
+   "status": "built",
    "plan": {
     "parts": [
      {
@@ -22602,5 +22602,5 @@
   "roundup_preview:2026-11-16b",
   "roundup_real:2026-11-16b"
  ],
- "report_done": "2026-11-30"
+ "report_done": "2026-12-01"
 }
