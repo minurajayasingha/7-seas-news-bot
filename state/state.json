@@ -10371,15 +10371,97 @@
     "shares": 0
    },
    "stats_at": "2026-12-02T16:15:51.254914+00:00"
+  },
+  "2686df4392": {
+   "id": "2686df4392",
+   "headline": "Heavy rain floods tents of displaced Palestinian families in Gaza",
+   "summary": "Severe rainstorms caused deep flooding among tents sheltering displaced Palestinian families in Gaza. The weather left children cold and belongings soaked as residents struggled to clear the water.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Storms exposed the dangers of life in Gaza",
+    "Residents tried clearing floodwater from their tents",
+    "Families fear another night of flooding"
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Gaza",
+    "#WorldNews",
+    "#Weather"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "Euronews"
+   ],
+   "link": "https://www.euronews.com/video/2026/12/02/heavy-rain-floods-tents-of-displaced-palestinian-families-in-gaza-strip",
+   "links": [
+    [
+     "Euronews",
+     "https://www.euronews.com/video/2026/12/02/heavy-rain-floods-tents-of-displaced-palestinian-families-in-gaza-strip"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/video/newsfeed/2026/12/2/floods-in-gaza-leave-families-facing-harsh-tent-conditions?traffic_source=rss"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/features/2026/12/2/displaced-families-seek-shelter-from-another-storm-as-flooding-hits-gaza?traffic_source=rss"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Gaza Strip",
+    "lat": 31.5,
+    "lon": 34.45,
+    "country": "Palestine",
+    "state": ""
+   },
+   "img_post": {
+    "headline": "Heavy rain floods tents of displaced Palestinian families in Gaza",
+    "people": [],
+    "image_query": "Gaza Strip landscape",
+    "image_queries": [
+     "refugee tents",
+     "flooded street",
+     "storm clouds",
+     "humanitarian aid"
+    ],
+    "image_style": "incident",
+    "location": "Gaza Strip",
+    "nearby_city": "Gaza City",
+    "event_query": "Gaza tent flooding",
+    "topic_photo": "heavy rain",
+    "label": "CONFLICT",
+    "action_subject": "flooded refugee tents",
+    "news_time": "2026-12-02T12:47:28+00:00"
+   },
+   "created_at": "2026-12-02T16:32:03.446142+00:00",
+   "news_time": "2026-12-02T12:47:28+00:00",
+   "news_latest": "2026-12-02T16:19:25+00:00",
+   "importance": 7,
+   "caption": "Heavy rain floods tents of displaced Palestinian families in Gaza\n\nSevere rainstorms caused deep flooding among tents sheltering displaced Palestinian families in Gaza. The weather left children cold and belongings soaked as residents struggled to clear the water.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Gaza #WorldNews #Weather #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1208,
+   "tg_file_id": "AgACAgUAAxkDAAIEuGsQSASvAk6zdBIzNEi1NmTepm7mAAIpFWsbhlqAVP60u5toZEv-AQADAgADdwADPQQ",
+   "queued_at": "2026-12-02T16:32:05.173254+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-02T16:32:05.173279+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122115176373548584",
+   "posted_at": "2026-12-02T16:32:05.466005+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 02 · 11:32 AM New York · 10:02 PM Sri Lanka\n\n<b>Heavy rain floods tents of displaced Palestinian families in Gaza</b>\n<i>Al Jazeera, Euronews</i>\n🟢 <b>Latest:</b> 9:49 PM Sri Lanka (12 min ago) · first reported 6:17 PM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122115176373548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 920,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122115176373548584_1675867823944606"
   }
  },
  "seen_links": [
-  "https://www.washingtonexaminer.com/policy/immigration/4805745/judge-throws-out-dhs-rule-student-visa/",
-  "https://www.bbc.co.uk/news/articles/c977p71jx0xxo?at_medium=RSS&at_campaign=rss",
-  "https://thehill.com/policy/healthcare/6225090-us-loses-measles-elimination-status/",
-  "https://www.upi.com/Top_News/US/2026/11/17/lisa-cook-federal-reserve-governor-white-house-hearing/7471794930518/",
-  "https://www.independent.co.uk/news/world/americas/federal-reserve-lisa-cook-white-house-hearing-b3086543.html",
-  "https://www.newsweek.com/faa-ground-stop-has-exposed-just-how-vulnerable-us-is-to-sabotage-12728637",
   "https://www.aljazeera.com/news/2026/11/17/us-senators-demand-faa-pause-upgrades-linked-to-nationwide-ground-stop?traffic_source=rss",
   "https://www.independent.co.uk/news/world/americas/us-politics/faa-flight-ground-stop-reason-why-trump-b3086471.html",
   "https://www.independent.co.uk/news/uk/politics/uk-ukraine-missiles-russia-winter-b3086602.html",
@@ -12373,7 +12455,13 @@
   "https://abcnews.com/International/wireStory/unesco-recognizes-palestinian-bread-intangible-world-heritage-138599708",
   "https://www.aljazeera.com/news/2026/12/2/unesco-recognises-jerusalem-bagel-as-palestinian-cultural-heritage?traffic_source=rss",
   "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest?traffic_source=rss",
-  "https://abcnews.com/International/wireStory/violent-clashes-indonesias-papua-region-after-independence-anniversary-138597074"
+  "https://abcnews.com/International/wireStory/violent-clashes-indonesias-papua-region-after-independence-anniversary-138597074",
+  "https://www.france24.com/en/video/20261202-el-salvador-mass-trial-of-more-than-500-alleged-gang-members",
+  "https://www.euronews.com/video/2026/12/02/el-salvador-puts-over-500-suspected-barrio-18-gang-members-on-trial",
+  "https://news.sky.com/story/more-than-560-alleged-gang-leaders-face-mass-trial-in-el-salvador-13619104",
+  "https://www.euronews.com/video/2026/12/02/heavy-rain-floods-tents-of-displaced-palestinian-families-in-gaza-strip",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/2/floods-in-gaza-leave-families-facing-harsh-tent-conditions?traffic_source=rss",
+  "https://www.aljazeera.com/features/2026/12/2/displaced-families-seek-shelter-from-another-storm-as-flooding-hits-gaza?traffic_source=rss"
  ],
  "recent_topics": [
   [
@@ -16100,19 +16188,39 @@
     "world"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-02T16:32:05.173112+00:00",
+   [
+    "another",
+    "condition",
+    "displac",
+    "fac",
+    "family",
+    "flood",
+    "gaza",
+    "harsh",
+    "heavy",
+    "hit",
+    "leav",
+    "palestinian",
+    "rain",
+    "seek",
+    "shelter",
+    "storm",
+    "strip",
+    "tent"
+   ],
+   "2686df4392"
   ]
  ],
- "last_draft_at": "2026-12-02T16:16:34.526431+00:00",
+ "last_draft_at": "2026-12-02T16:31:00.685760+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-02T16:15:51.254914+00:00",
  "run_log": [
-  "12-02 14:03:08 listening done",
-  "12-02 14:03:08 run end after 707 s",
-  "12-02 14:13:37 run start",
-  "12-02 14:14:22 listening 11 min",
   "12-02 14:24:03 run start",
   "12-02 14:24:03 listening 11 min",
   "12-02 14:35:47 listening done",
@@ -16148,7 +16256,11 @@
   "12-02 16:15:50 run start",
   "12-02 16:16:53 listening 10 min",
   "12-02 16:27:21 listening done",
-  "12-02 16:27:21 run end after 690 s"
+  "12-02 16:27:21 run end after 690 s",
+  "12-02 16:31:00 run start",
+  "12-02 16:32:19 listening 10 min",
+  "12-02 16:42:47 listening done",
+  "12-02 16:42:47 run end after 706 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -22126,10 +22238,10 @@
   "2026-11-29": 15,
   "2026-11-30": 33,
   "2026-12-01": 34,
-  "2026-12-02": 15
+  "2026-12-02": 16
  },
- "last_auto_at": "2026-12-02T15:31:15.703858+00:00",
- "last_post_at": "2026-12-02T15:31:20.317297+00:00",
+ "last_auto_at": "2026-12-02T16:32:05.466005+00:00",
+ "last_post_at": "2026-12-02T16:32:10.492909+00:00",
  "reels_count": {
   "2026-11-26": 3,
   "2026-11-27": 3,
