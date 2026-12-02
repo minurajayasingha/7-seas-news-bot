@@ -9815,15 +9815,95 @@
     "shares": 0
    },
    "stats_at": "2026-12-02T12:01:14.370994+00:00"
+  },
+  "6d4c8e3ad6": {
+   "id": "6d4c8e3ad6",
+   "headline": "Iran plans to cap bread purchases amid economic pressure",
+   "summary": "Iran plans to cap bread purchases according to the Associated Press. This follows the agriculture minister's statement that essential food reserves exceeded prewar levels.",
+   "label": "ECONOMY",
+   "hook": "Can Iran maintain its subsidized bread policy during economic pressure?",
+   "key_points": [
+    "The agriculture minister reported food reserves exceeded prewar levels.",
+    "Iran advertises its ability to withstand American pressure."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Iran",
+    "#Economy",
+    "#WorldNews"
+   ],
+   "sources": [
+    "The Hill",
+    "Washington Examiner"
+   ],
+   "link": "https://thehill.com/opinion/technology/6252437-bipartisan-tech-policy-opportunities/",
+   "links": [
+    [
+     "The Hill",
+     "https://thehill.com/opinion/technology/6252437-bipartisan-tech-policy-opportunities/"
+    ],
+    [
+     "Washington Examiner",
+     "https://www.washingtonexaminer.com/op-eds/4818684/iran-bread-controls-us-pressure-campaign/"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/North_of_tehran.jpg/1920px-North_of_tehran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Amir Pashaei / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 5,
+      "shows": "Tehran skyline and mountains"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Iran plans to cap bread purchases amid economic pressure",
+    "people": [],
+    "image_query": "Tehran cityscape",
+    "image_queries": [
+     "Tehran street",
+     "Iranian flag",
+     "bread bakery",
+     "government building Tehran"
+    ],
+    "image_style": "scene",
+    "location": "Tehran, Iran",
+    "nearby_city": "Tehran, Iran",
+    "event_query": "",
+    "topic_photo": "bread loaf",
+    "label": "ECONOMY",
+    "action_subject": "bakery storefront",
+    "news_time": "2026-12-02T12:00:00+00:00"
+   },
+   "created_at": "2026-12-02T12:46:35.396592+00:00",
+   "news_time": "2026-12-02T12:00:00+00:00",
+   "news_latest": "2026-12-02T12:30:00+00:00",
+   "importance": 6,
+   "caption": "Iran plans to cap bread purchases amid economic pressure\n\nIran plans to cap bread purchases according to the Associated Press. This follows the agriculture minister's statement that essential food reserves exceeded prewar levels.\n\n💬 Can Iran maintain its subsidized bread policy during economic pressure?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Iran #Economy #WorldNews #7SeasNews",
+   "photo_line": "📷 5/10 Tehran skyline and mountains",
+   "status": "posted",
+   "tg_message_id": 1198,
+   "tg_file_id": "AgACAgUAAxkDAAIErmsQEy09P6FsKBPAPOimUkJmwcZsAALQFGsbhlqAVCQd-mIEC3vKAQADAgADdwADPQQ",
+   "queued_at": "2026-12-02T12:46:38.168121+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-02T12:46:38.168150+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122115101379548584",
+   "posted_at": "2026-12-02T12:46:47.466069+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 02 · 7:46 AM New York · 6:16 PM Sri Lanka\n\n<b>Iran plans to cap bread purchases amid economic pressure</b>\n<i>The Hill, Washington Examiner</i>\n🟢 <b>Latest:</b> 6:00 PM Sri Lanka (16 min ago) · first reported 5:30 PM\n📷 5/10 Tehran skyline and mountains\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122115101379548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 910,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122115101379548584_2432154080856414"
   }
  },
  "seen_links": [
-  "https://www.newsweek.com/everything-donald-trump-has-said-about-robert-pattinson-12725516",
-  "https://www.france24.com/en/tv-shows/press-review/20261117-weirdo-specialist-is-the-new-bond-papers-react-to-robert-pattinson-as-007",
-  "https://www.theguardian.com/australia-news/2026/nov/17/voldemort-gotham-city-greens-liberal-labor-one-nation-victorian-election-leaders-debate-ntwnfb",
-  "https://www.bbc.co.uk/news/articles/crq5vl1l6z2po?at_medium=RSS&at_campaign=rss",
-  "https://www.bbc.co.uk/news/articles/c6ly7g5lx7gyo?at_medium=RSS&at_campaign=rss",
-  "https://www.cbsnews.com/news/journalist-killed-costa-rica-camilo-rodriguez-reported-death-threats/",
   "https://www.aljazeera.com/video/newsfeed/2026/11/17/journalist-who-exposed-alleged-drug-links-shot-dead-in-costa-rica?traffic_source=rss",
   "https://thehill.com/opinion/campaign/6224078-idaho-republicans-withstand-blue-wave/",
   "https://www.axios.com/local/miami/2026/11/17/florida-2026-hispanic-voters-blue-shift-angie-nixon",
@@ -11817,7 +11897,13 @@
   "https://www.washingtonexaminer.com/opinion/beltway-confidential/4818897/what-jd-vance-misunderstands-about-ukraine-war/",
   "https://www.france24.com/en/video/20261202-rubio-heads-to-nato-amid-growing-frustration-over-us-handling-of-ukraine-war",
   "https://www.france24.com/en/video/20261202-chinese-cuisine-gains-landmark-unesco-recognition",
-  "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
+  "https://thehill.com/opinion/technology/6252437-bipartisan-tech-policy-opportunities/",
+  "https://www.washingtonexaminer.com/op-eds/4818684/iran-bread-controls-us-pressure-campaign/",
+  "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
+  "https://www.newsweek.com/john-wayne-airport-name-change-angers-republicans-woke-is-back-12785481",
+  "https://www.today.com/video/fans-strike-out-after-mlb-officially-announces-lockout-274489413757",
+  "https://www.bbc.co.uk/sport/baseball/articles/cwp9dk7eyxkjo?at_medium=RSS&at_campaign=rss"
  ],
  "recent_topics": [
   [
@@ -15316,19 +15402,53 @@
     "unesco"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-02T12:46:38.167966+00:00",
+   [
+    "another",
+    "bipartisan",
+    "bread",
+    "can",
+    "midterm",
+    "outlast",
+    "policy",
+    "story",
+    "tech",
+    "tehran",
+    "tell",
+    "trump",
+    "win"
+   ],
+   "6d4c8e3ad6"
+  ],
+  [
+   "2026-12-02T12:46:43.741545+00:00",
+   [
+    "airport",
+    "anger",
+    "back",
+    "california",
+    "chang",
+    "john",
+    "nam",
+    "official",
+    "republican",
+    "strip",
+    "vot",
+    "wayn",
+    "wok"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-02T12:30:48.578017+00:00",
+ "last_draft_at": "2026-12-02T12:46:07.624753+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-02T12:01:14.370994+00:00",
  "run_log": [
-  "12-02 10:12:13 listening done",
-  "12-02 10:12:13 run end after 685 s",
-  "12-02 10:16:06 run start",
-  "12-02 10:16:07 listening 11 min",
   "12-02 10:27:50 listening done",
   "12-02 10:27:50 run end after 704 s",
   "12-02 10:30:42 run start",
@@ -15364,12 +15484,15 @@
   "12-02 12:30:48 run start",
   "12-02 12:30:57 listening 11 min",
   "12-02 12:42:16 listening done",
-  "12-02 12:42:16 run end after 688 s"
+  "12-02 12:42:16 run end after 688 s",
+  "12-02 12:46:07 run start",
+  "12-02 12:47:04 listening 11 min",
+  "12-02 12:57:35 listening done",
+  "12-02 12:57:35 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Former_Magirus-Deutz_170D11_fire_engine_in_Bavaria.JPG/1920px-Former_Magirus-Deutz_170D11_fire_engine_in_Bavaria.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Kyiv_skyline_%2815688086793%29.jpg/1920px-Kyiv_skyline_%2815688086793%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/0/0a/Courtroom_at_the_United_States_Courthouse_in_Augusta%2C_GA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://upload.wikimedia.org/wikipedia/commons/0/0b/Gadi_Eisenkot_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -15408,7 +15531,8 @@
    "https://upload.wikimedia.org/wikipedia/commons/e/e1/White_House_Washington.JPG",
    "https://upload.wikimedia.org/wikipedia/commons/b/b4/Kuwait_city_skyline.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Jensen_huang_stanford_2026-04-09_033.jpg/1280px-Jensen_huang_stanford_2026-04-09_033.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Judge_seat_in_3rd_floor_courtroom_of_the_Conway_County_Courthouse_in_Morrilton%2C_AR.jpg/1920px-Judge_seat_in_3rd_floor_courtroom_of_the_Conway_County_Courthouse_in_Morrilton%2C_AR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Judge_seat_in_3rd_floor_courtroom_of_the_Conway_County_Courthouse_in_Morrilton%2C_AR.jpg/1920px-Judge_seat_in_3rd_floor_courtroom_of_the_Conway_County_Courthouse_in_Morrilton%2C_AR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/North_of_tehran.jpg/1920px-North_of_tehran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -18818,7 +18942,6 @@
    }
   },
   "recent_ideas": [
-   "voting booth",
    "senate chamber, united states capitol",
    "marriner s. eccles federal reserve board building",
    "white house north portico",
@@ -18829,19 +18952,10 @@
    "troops on patrol",
    "nato flags",
    "white house",
-   "courtroom"
+   "courtroom",
+   "tehran, iran"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/NYSE_Advanced_Trading_Floor.jpg/1920px-NYSE_Advanced_Trading_Floor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|3f24f208": {
-    "s": 0,
-    "w": "blue abstract art installation",
-    "p": "photo is artwork, not a trading floor or microchips"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg/1920px-Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|3f24f208": {
-    "s": 7,
-    "w": "Federal Reserve building in Washington",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/A_courtroom_at_the_Cherokee_County_Courthouse_in_North_Carolina%2C_United_States_01.jpg/1920px-A_courtroom_at_the_Cherokee_County_Courthouse_in_North_Carolina%2C_United_States_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|44576eca": {
     "s": 10,
     "w": "empty courtroom",
@@ -21331,6 +21445,16 @@
     "s": 8,
     "w": "courtroom interior",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Inside_bakery.jpg/1920px-Inside_bakery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|413d3ca1": {
+    "s": 0,
+    "w": "snacks on a display rack",
+    "p": "close-up of a small grocery display instead of a bakery storefront"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/North_of_tehran.jpg/1920px-North_of_tehran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|413d3ca1": {
+    "s": 5,
+    "w": "Tehran skyline and mountains",
+    "p": "Cityscape is too broad for a bread purchase story"
    }
   }
  },
@@ -21342,10 +21466,10 @@
   "2026-11-29": 15,
   "2026-11-30": 33,
   "2026-12-01": 34,
-  "2026-12-02": 7
+  "2026-12-02": 8
  },
- "last_auto_at": "2026-12-02T11:49:23.624544+00:00",
- "last_post_at": "2026-12-02T11:49:28.854917+00:00",
+ "last_auto_at": "2026-12-02T12:46:47.466069+00:00",
+ "last_post_at": "2026-12-02T12:46:53.795070+00:00",
  "reels_count": {
   "2026-11-26": 3,
   "2026-11-27": 3,
