@@ -10451,11 +10451,6 @@
   }
  },
  "seen_links": [
-  "https://www.nbcnews.com/politics/justice-department/judge-order-release-records-federal-search-ilhan-omars-home-rcna609841",
-  "https://thehill.com/homenews/house/6225752-jeffries-calls-trump-briefings/",
-  "https://www.washingtonexaminer.com/news/house/4806118/jeffries-congressional-briefings-outages/",
-  "https://www.theguardian.com/us-news/live/2026/nov/17/donald-trump-alaska-senate-race-midterms-democrats-republicans-latest-news-updates",
-  "https://www.independent.co.uk/news/world/americas/donald-trump-faa-democrats-congress-senate-b3086622.html",
   "https://www.foxnews.com/politics/warren-grills-trump-navy-secretary-cost-iran-war-you-dont-have-any-idea",
   "https://www.washingtonexaminer.com/pentagon-posture/4803077/navy-hung-cao-confirmation-hearing-public-access-senate-lawmakers-iran-war/",
   "https://www.independent.co.uk/news/world/americas/outages-apple-nsa-faa-banks-microsoft-united-b3086680.html",
@@ -12450,7 +12445,12 @@
   "https://www.independent.co.uk/news/world/americas/crime/new-jersey-shooting-cop-two-children-killed-b3095673.html",
   "https://www.nbcnews.com/news/us-news/new-jersey-man-kills-2-children-police-officer-dies-gunfight-authoriti-rcna612370",
   "https://www.washingtonexaminer.com/news/house/4820404/house-republicans-reject-harsher-measures-punish-gop-rebels/",
-  "https://thehill.com/homenews/house/6254733-house-gop-steering-committee-discipline-amendment/"
+  "https://thehill.com/homenews/house/6254733-house-gop-steering-committee-discipline-amendment/",
+  "https://www.nytimes.com/2026/12/02/world/middleeast/two-elderly-israeli-rabbis-may-decide-if-netanyahu-is-ousted.html",
+  "https://www.france24.com/en/middle-east/20261202-last-ditch-attempt-political-tensions-soar-in-israel-with-eisenkot-poised-to-oust-netanyahu",
+  "https://www.france24.com/en/video/20261202-israel-s-eisenkot-courts-ultra-orthodox-parties-before-new-govt-announcement",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/2/kyiv-mayor-warns-russia-is-turning-its-attacks-on-ukraines-cities?traffic_source=rss",
+  "https://www.france24.com/en/video/20261202-france-24-s-20th-anniversary-reporting-on-ukraine-s-turning-points-with-gulliver-cragg"
  ],
  "recent_topics": [
   [
@@ -16274,19 +16274,59 @@
     "steer"
    ],
    "e75d1fafb8"
+  ],
+  [
+   "2026-12-02T21:01:35.238297+00:00",
+   [
+    "ability",
+    "announcement",
+    "attempt",
+    "court",
+    "eisenkot",
+    "govt",
+    "israel",
+    "last-ditch",
+    "netanyahu",
+    "oust",
+    "party",
+    "pois",
+    "political",
+    "rabbi",
+    "rely",
+    "soar",
+    "tension",
+    "ultra-orthodox"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-02T21:01:47.629125+00:00",
+   [
+    "24",
+    "anniversary",
+    "attack",
+    "city",
+    "cragg",
+    "franc",
+    "gulliver",
+    "kyiv",
+    "mayor",
+    "point",
+    "russia",
+    "turn",
+    "ukrain",
+    "warn"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-02T20:49:07.501995+00:00",
+ "last_draft_at": "2026-12-02T21:01:16.080351+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-02T20:27:21.619217+00:00",
  "run_log": [
-  "12-02 18:15:37 run start",
-  "12-02 18:17:21 listening 10 min",
-  "12-02 18:27:27 listening done",
-  "12-02 18:27:27 run end after 709 s",
   "12-02 18:31:10 run start",
   "12-02 18:31:21 listening 11 min",
   "12-02 18:42:41 listening done",
@@ -16322,7 +16362,11 @@
   "12-02 20:49:07 run start",
   "12-02 20:49:27 listening 11 min",
   "12-02 21:00:46 listening done",
-  "12-02 21:00:46 run end after 698 s"
+  "12-02 21:00:46 run end after 698 s",
+  "12-02 21:01:15 run start",
+  "12-02 21:01:47 listening 11 min",
+  "12-02 21:12:42 listening done",
+  "12-02 21:12:42 run end after 686 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
