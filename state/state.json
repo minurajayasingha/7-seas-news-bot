@@ -9534,10 +9534,6 @@
   }
  },
  "seen_links": [
-  "https://www.theguardian.com/world/2026/nov/17/hundreds-arrested-manila-anti-trump-protests-philippines",
-  "https://www.cbsnews.com/news/protests-philippines-trump-visit-ai-hub/",
-  "https://www.euronews.com/2026/11/17/japan-scrambles-jets-after-suspected-russian-planes-enter-airspace-tokyo-says",
-  "https://kyivindependent.com/south-korea-scrambles-fighter-jets-after-russian-military-aircraft-enter-air-defense-zone/",
   "https://www.nytimes.com/2026/11/17/world/asia/trump-manila-asean-late.html",
   "https://www.independent.co.uk/news/world/americas/taiwan-donald-trump-china-xi-jinping-beijing-b3086149.html",
   "https://www.bbc.co.uk/news/articles/c60evw20qe47o?at_medium=RSS&at_campaign=rss",
@@ -11533,7 +11529,11 @@
   "https://thehill.com/homenews/administration/6252637-vance-blames-midterm-loss-health-care/",
   "https://www.newsweek.com/jd-vance-challenges-gop-on-healthcare-as-abdul-el-sayed-teases-trumpcare-12784267",
   "https://www.newsweek.com/mlb-locking-out-players-over-salary-cap-whats-at-stake-12784675",
-  "https://www.nbcnews.com/sports/mlb/mlb-owners-lock-players-move-threaten-2027-season-rcna611906"
+  "https://www.nbcnews.com/sports/mlb/mlb-owners-lock-players-move-threaten-2027-season-rcna611906",
+  "https://www.washingtonpost.com/politics/2026/12/01/rep-ayanna-pressley-taken-hospital-debilitating-head-pain/",
+  "https://www.foxnews.com/politics/rep-ayanna-pressley-hospitalized-suffering-debilitating-head-pain-capitol",
+  "https://www.axios.com/2026/12/02/vance-huang-nvidia-congress-interview-khanna",
+  "https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/"
  ],
  "recent_topics": [
   [
@@ -14950,19 +14950,71 @@
     "threaten"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-02T03:15:44.103280+00:00",
+   [
+    "ayanna",
+    "capitol",
+    "debilitat",
+    "head",
+    "hospital",
+    "hospitaliz",
+    "pain",
+    "pressley",
+    "rep",
+    "suffer",
+    "taken"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-02T03:15:47.638127+00:00",
+   [
+    "back",
+    "blindness",
+    "board",
+    "center",
+    "claim",
+    "dem",
+    "gett",
+    "him",
+    "hous",
+    "huang",
+    "insist",
+    "jensen",
+    "khanna",
+    "lawmaker",
+    "majority",
+    "market",
+    "national",
+    "nvidia",
+    "party",
+    "prepar",
+    "prob",
+    "reinstat",
+    "risk",
+    "sav",
+    "security",
+    "show",
+    "stock",
+    "strategy",
+    "told",
+    "trump",
+    "urg",
+    "vanc",
+    "willful"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-02T03:01:51.311482+00:00",
+ "last_draft_at": "2026-12-02T03:15:33.706050+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-02T03:00:59.275823+00:00",
  "run_log": [
-  "12-02 00:45:42 run start",
-  "12-02 00:46:15 listening 11 min",
-  "12-02 00:57:09 listening done",
-  "12-02 00:57:09 run end after 687 s",
   "12-02 01:00:50 run start",
   "12-02 01:01:41 listening 11 min",
   "12-02 01:12:35 listening done",
@@ -14998,7 +15050,11 @@
   "12-02 03:00:58 run start",
   "12-02 03:02:23 listening 10 min",
   "12-02 03:12:27 listening done",
-  "12-02 03:12:27 run end after 688 s"
+  "12-02 03:12:27 run end after 688 s",
+  "12-02 03:15:33 run start",
+  "12-02 03:15:47 listening 11 min",
+  "12-02 03:27:05 listening done",
+  "12-02 03:27:05 run end after 692 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
