@@ -17070,17 +17070,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-03T04:45:37.301771+00:00",
+ "last_draft_at": "2026-12-03T05:00:52.518021+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-03T04:31:09.620224+00:00",
  "run_log": [
-  "12-03 02:30:47 run start",
-  "12-03 02:33:14 listening 9 min",
-  "12-03 02:42:28 listening done",
-  "12-03 02:42:28 run end after 700 s",
   "12-03 02:45:35 run start",
   "12-03 02:45:45 listening 11 min",
   "12-03 02:57:03 listening done",
@@ -17116,7 +17112,11 @@
   "12-03 04:45:36 run start",
   "12-03 04:45:46 listening 11 min",
   "12-03 04:57:05 listening done",
-  "12-03 04:57:05 run end after 688 s"
+  "12-03 04:57:05 run end after 688 s",
+  "12-03 05:00:49 run start",
+  "12-03 05:01:12 listening 11 min",
+  "12-03 05:12:32 listening done",
+  "12-03 05:12:32 run end after 702 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -23171,200 +23171,6 @@
   "2026-12-02": 1
  },
  "roundup": {
-  "2026-11-24": {
-   "status": "built",
-   "plan": {
-    "parts": [
-     {
-      "name": "WAR & CONFLICT",
-      "tag": "#warnews",
-      "stories": [
-       12,
-       18,
-       17,
-       11,
-       13,
-       5
-      ],
-      "hook": "Strikes kill Hamas chief. Trump eyes Iran leaders.",
-      "title": "Israeli strikes kill Hamas chief as Trump considers Iran strategy",
-      "question": "How will new strategies impact regional stability?",
-      "hashtags": [
-       "#conflict",
-       "#middleeast"
-      ],
-      "tags": [
-       "middle east conflict",
-       "israeli strikes",
-       "hamas",
-       "trump iran strategy",
-       "dr congo rebels",
-       "colombia bomb"
-      ],
-      "of": 3
-     },
-     {
-      "name": "US NEWS",
-      "tag": "#usnews",
-      "stories": [
-       8,
-       7,
-       9,
-       14,
-       16,
-       19,
-       15,
-       22
-      ],
-      "hook": "Donalds takes office. Kasper urges resignation.",
-      "title": "Byron Donalds prepares to take office as Florida governor",
-      "question": "What priorities will define the new administration?",
-      "hashtags": [
-       "#uspolitics",
-       "#government"
-      ],
-      "tags": [
-       "us politics",
-       "byron donalds",
-       "joe kasper",
-       "pete hegseth",
-       "rudy giuliani",
-       "huawei trade secrets"
-      ],
-      "of": 3
-     },
-     {
-      "name": "WORLD NEWS",
-      "tag": "#worldnews",
-      "stories": [
-       23,
-       1,
-       2,
-       4,
-       20,
-       6,
-       10,
-       21
-      ],
-      "hook": "Australia signs treaty. Chinese official sentenced.",
-      "title": "Solomon Islands and Australia sign new security treaty",
-      "question": "What impact will the new security treaty have?",
-      "hashtags": [
-       "#worldnews",
-       "#diplomacy"
-      ],
-      "tags": [
-       "world news",
-       "solomon islands",
-       "australia security",
-       "china espionage",
-       "online safety laws",
-       "united nations"
-      ],
-      "of": 3
-     }
-    ],
-    "dropped": [
-     {
-      "n": 3,
-      "why": "Minor diplomatic friction"
-     },
-     {
-      "n": 22,
-      "why": "Duplicate from yesterday list"
-     }
-    ],
-    "ids": [
-     "ce67c4c0f3",
-     "e0dfb34915",
-     "33748771cf",
-     "197eb37be8",
-     "1f2a8fcdf2",
-     "034750cc4a",
-     "fc2db0d6c8",
-     "fe5f4fe4ed",
-     "f77b05fad3",
-     "64a11bad88",
-     "0ec8be5621",
-     "5bd532c15c",
-     "11edec9e49",
-     "7bddd59f3b",
-     "2fb1450087",
-     "9bb180198b",
-     "ffd99e9319",
-     "fa5c76011c",
-     "7d1b5203fe",
-     "a5d555f155",
-     "f6259fd41d",
-     "3323d654f6",
-     "1b53b687e7"
-    ]
-   },
-   "heads": [
-    "Chinese official sentenced to death for espionage",
-    "Australia passes new online safety laws targeting tech firms",
-    "Pentagon accuses Canada of failing as a credible defence partner",
-    "North Korea reviews Switzerland relations after youth camp sanctions",
-    "NATO authorizes early-warning aircraft deployment to Poland",
-    "Malaysia announces plans to repatriate 6,803 Myanmar nationals",
-    "Former Pentagon Chief of Staff Joe Kasper Urges Pete Hegseth to Resign",
-    "Rep Byron Donalds prepares to take office as Florida governor",
-    "Trump to present Rudy Giuliani with Medal of Freedom",
-    "French police officer faces murder trial after appeal ruling",
-    "Armed men seize supermarket and take hostages in Cartagena",
-    "Israeli strikes kill Hamas internal security chief in Gaza",
-    "Car bomb detonates in central Colombian city of Villavicencio",
-    "US spy agencies suffer breach of unclassified information",
-    "Newborn hepatitis B vaccination rates drop in the US",
-    "New York jury convicts Huawei of stealing trade secrets",
-    "Rebel group halts advance in DR Congo after talks",
-    "Trump administration considers targeting Iranian leaders to end war",
-    "Army shooter Nidal Hasan plans petition to delay execution",
-    "United Nations condemns Iran for flogging singer Parastoo Ahmadi",
-    "Coast Guard searches for six people after plane crash",
-    "US army schedules controlled explosion of lead azide barrels in Iowa",
-    "Solomon Islands and Australia sign new security treaty in Canberra"
-   ],
-   "asked_at": "2026-11-25T05:00:51.890482+00:00",
-   "test": false,
-   "msg_id": 975,
-   "approved_by": "auto",
-   "approved_at": "2026-11-25T08:15:48.234054+00:00",
-   "dispatch_at": "2026-11-25T08:15:48.234063+00:00",
-   "dispatch_tries": 1,
-   "headlines": [
-    "Israeli strikes kill Hamas internal security chief in Gaza",
-    "Trump administration considers targeting Iranian leaders to end war",
-    "Rebel group halts advance in DR Congo after talks",
-    "Armed men seize supermarket and take hostages in Cartagena",
-    "Car bomb detonates in central Colombian city of Villavicencio",
-    "NATO authorizes early-warning aircraft deployment to Poland",
-    "Rep Byron Donalds prepares to take office as Florida governor",
-    "Former Pentagon Chief of Staff Joe Kasper Urges Pete Hegseth to Resign",
-    "Trump to present Rudy Giuliani with Medal of Freedom",
-    "US spy agencies suffer breach of unclassified information",
-    "New York jury convicts Huawei of stealing trade secrets",
-    "Army shooter Nidal Hasan plans petition to delay execution",
-    "Newborn hepatitis B vaccination rates drop in the US",
-    "US army schedules controlled explosion of lead azide barrels in Iowa",
-    "Solomon Islands and Australia sign new security treaty in Canberra",
-    "Chinese official sentenced to death for espionage",
-    "Australia passes new online safety laws targeting tech firms",
-    "North Korea reviews Switzerland relations after youth camp sanctions",
-    "United Nations condemns Iran for flogging singer Parastoo Ahmadi",
-    "Malaysia announces plans to repatriate 6,803 Myanmar nationals",
-    "French police officer faces murder trial after appeal ruling",
-    "Coast Guard searches for six people after plane crash"
-   ],
-   "done": {
-    "tt1": true,
-    "log1": true,
-    "tt2": true,
-    "log2": true,
-    "tt3": true,
-    "log3": true
-   }
-  },
   "2026-11-25": {
    "status": "built",
    "plan": {
@@ -24721,6 +24527,187 @@
     "tt3": true,
     "log3": true
    }
+  },
+  "2026-12-02": {
+   "status": "asked",
+   "plan": {
+    "parts": [
+     {
+      "name": "WAR & CONFLICT",
+      "tag": "#warnews",
+      "stories": [
+       32,
+       2,
+       1,
+       10,
+       5,
+       12,
+       16,
+       31,
+       4,
+       9
+      ],
+      "hook": "Russian strikes kill ten. Attacks hit churches.",
+      "title": "Russian strikes kill ten in Kyiv as conflicts escalate globally",
+      "question": "",
+      "hashtags": [
+       "#conflict",
+       "#ukraine"
+      ],
+      "tags": [
+       "ukraine war",
+       "russia strikes",
+       "middle east",
+       "pentagon",
+       "defense",
+       "world news"
+      ],
+      "of": 3
+     },
+     {
+      "name": "US NEWS",
+      "tag": "#usnews",
+      "stories": [
+       11,
+       7,
+       23,
+       20,
+       19,
+       26,
+       18,
+       22,
+       30,
+       27,
+       29
+      ],
+      "hook": "House passes new bill. Supreme Court hears case.",
+      "title": "House passes Affordability Act and Supreme Court hears AR-15 ban argum",
+      "question": "Will the Supreme Court uphold bans on AR-15 rifles?",
+      "hashtags": [
+       "#uspolitics",
+       "#congress"
+      ],
+      "tags": [
+       "us politics",
+       "supreme court",
+       "congress",
+       "us news",
+       "legislation",
+       "government"
+      ],
+      "of": 3
+     },
+     {
+      "name": "WORLD NEWS",
+      "tag": "#worldnews",
+      "stories": [
+       6,
+       14,
+       15,
+       8,
+       17,
+       21,
+       25,
+       28,
+       13,
+       3
+      ],
+      "hook": "Nvidia CEO testifies. Ford recalls SUVs.",
+      "title": "Nvidia CEO testifies before US lawmakers and Ford recalls 700,000 SUVs",
+      "question": "How will Nvidia respond to lawmakers over chip sales?",
+      "hashtags": [
+       "#economy",
+       "#worldnews"
+      ],
+      "tags": [
+       "nvidia",
+       "economy",
+       "ford recall",
+       "business",
+       "nato",
+       "international"
+      ],
+      "of": 3
+     }
+    ],
+    "dropped": [
+     {
+      "n": 24,
+      "why": "Minor political disagreement"
+     }
+    ],
+    "ids": [
+     "adc067131d",
+     "19aeb24638",
+     "ca87987f41",
+     "e745a7747b",
+     "908d2854ba",
+     "11c5749e6a",
+     "e084a359d1",
+     "6d4c8e3ad6",
+     "6351f2bf03",
+     "c4a513d19d",
+     "8061ff3b3c",
+     "94e4f154e2",
+     "333a6fa63d",
+     "f6ec15b8b4",
+     "651f3d9cd0",
+     "2686df4392",
+     "bfc182180d",
+     "8f679227c8",
+     "7effd9d746",
+     "007cdd337c",
+     "3b7673d0c7",
+     "e75d1fafb8",
+     "128718969f",
+     "750abd957d",
+     "1b2c1fc393",
+     "f59474fe8b",
+     "0cc25325ce",
+     "49a65b2b4c",
+     "9a2e990c3b",
+     "b57f701122",
+     "21dfd3fb31",
+     "97c42aedb7"
+    ]
+   },
+   "heads": [
+    "UK targets Russian satellite system with new sanctions",
+    "Drone attack kills three people in Bryansk region",
+    "NATO foreign ministers meet in Brussels amid growing tensions",
+    "Trump states US does not need deal with Iran",
+    "Army inquiry says Iranian drone evaded US defenses in Kuwait",
+    "Nvidia CEO Jensen Huang testifies before lawmakers in US",
+    "US Supreme Court hears arguments on AR-15 rifle bans",
+    "Iran plans to cap bread purchases amid economic pressure",
+    "Lebanon cabinet refers Hezbollah explosives case to judicial body",
+    "Pentagon accuses China of testing a space weapon",
+    "House passes American Affordability and Jobs Act of 2026",
+    "Attacks on churches in the Holy Land threaten Christian survival",
+    "Several injured in building fire housing US-deported migrants",
+    "US lawmakers question Nvidia chief over chip sales to China",
+    "Ford recalls over 700000 SUVs following carbon monoxide deaths",
+    "Heavy rain floods tents of displaced Palestinian families in Gaza",
+    "Norway governing party removes chair of Nobel Peace Prize committee",
+    "House Republicans face division over proposed stock trading ban vote",
+    "Transportation Secretary Sean Duffy testifies before Senate panel on FAA outage",
+    "Bernie Sanders declares AI national emergency in US Senate",
+    "New Jersey man kills two children and police officer",
+    "House Republicans adopt rule changes for member discipline",
+    "US Congress passes legislation to release more Epstein documents",
+    "Marco Rubio warns Democratic war funding amendment puts US troops in danger",
+    "Haiti opens new public hospital in Port-au-Prince",
+    "Military judge orders release of Air Force officer Maj Jason Watson",
+    "Trump administration proposes definition of ultraprocessed food and school meal changes",
+    "Democrat David Fournier wins Ohio state House seat after uncounted ballots found",
+    "Trump contacts Schumer following majority leader election",
+    "ICE arrests nearly 139000 immigrants with DUI charges",
+    "Trump decides Syria is eligible for US military assistance",
+    "Russian strikes kill ten people and injure dozens in Kyiv"
+   ],
+   "asked_at": "2026-12-03T05:00:52.155890+00:00",
+   "test": false,
+   "msg_id": 1226
   }
  },
  "run_once_done": [
