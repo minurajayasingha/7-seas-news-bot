@@ -11807,8 +11807,6 @@
   }
  },
  "seen_links": [
-  "https://kyivindependent.com/new-video-shows-damage-to-crimean-bridge-as-train-traffic-resumes/",
-  "https://www.euronews.com/2026/11/18/israeli-military-launches-new-operation-on-central-gaza-despite-ceasefire",
   "https://www.aljazeera.com/news/2026/11/18/palestinians-flee-refugee-camp-as-israel-begins-operation-in-central-gaza?traffic_source=rss",
   "https://thehill.com/policy/transportation/6227655-waymo-freeway-rides-safety-hazards-suspension/",
   "https://www.washingtonexaminer.com/policy/technology/4807170/waymo-removes-driverless-vehicles-freeways-nationwide-public-safety/",
@@ -13806,24 +13804,11 @@
   "https://www.independent.co.uk/news/world/americas/texas-plane-crash-dallas-two-dead-b3096313.html",
   "https://www.upi.com/Top_News/World-News/2026/12/03/vatican-report-friars-nuns-abuse/3091796316079/",
   "https://www.cbsnews.com/news/vatican-commission-abuse-victims-nuns-friars/",
-  "https://abcnews.com/International/wireStory/vatican-report-finds-worlds-nuns-friars-religious-orders-138626762"
+  "https://abcnews.com/International/wireStory/vatican-report-finds-worlds-nuns-friars-religious-orders-138626762",
+  "https://www.theguardian.com/uk-news/2026/dec/03/three-men-charged-mod-steelworks",
+  "https://abcnews.com/International/wireStory/3-men-charged-enter-uk-steel-plant-forges-138637384"
  ],
  "recent_topics": [
-  [
-   "2026-11-30T18:16:25.622867+00:00",
-   [
-    "appeasement",
-    "compromis",
-    "escalat",
-    "europ",
-    "putin",
-    "ready",
-    "reject",
-    "russia",
-    "ukrain"
-   ],
-   "31bfac31c9"
-  ],
   [
    "2026-11-30T18:32:09.594915+00:00",
    [
@@ -17824,15 +17809,13 @@
    "c874a00a76"
   ]
  ],
- "last_draft_at": "2026-12-03T17:45:40.379553+00:00",
+ "last_draft_at": "2026-12-03T18:15:12.888622+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-03T17:30:43.139561+00:00",
  "run_log": [
-  "12-03 15:31:04 run start",
-  "12-03 15:32:25 listening 10 min",
   "12-03 15:42:53 listening done",
   "12-03 15:42:53 run end after 709 s",
   "12-03 15:45:39 run start",
@@ -17870,7 +17853,9 @@
   "12-03 17:45:40 run start",
   "12-03 17:47:20 listening 10 min",
   "12-03 17:57:24 listening done",
-  "12-03 17:57:24 run end after 704 s"
+  "12-03 17:57:24 run end after 704 s",
+  "12-03 18:15:12 run start",
+  "12-03 18:15:34 listening 11 min"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
