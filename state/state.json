@@ -10851,8 +10851,6 @@
   }
  },
  "seen_links": [
-  "https://www.nytimes.com/2026/11/17/world/asia/trump-marcos-meeting-philippines.html",
-  "https://www.nytimes.com/2026/11/17/world/asia/17trump-summit-manila-asean-marcos.html",
   "https://www.theguardian.com/world/2026/nov/17/israeli-parliament-elects-new-knesset-speaker-backed-netanyahus-opponents",
   "https://www.nytimes.com/2026/11/17/world/middleeast/israel-opposition-selects-parliamentary-speaker.html",
   "https://www.france24.com/en/middle-east/20261117-%F0%9F%94%B4-israeli-parliament-elects-eisenkot-ally-matan-kahana-as-speaker",
@@ -12850,7 +12848,9 @@
   "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning",
   "https://www.newsweek.com/tech-giants-unite-behind-us-warning-over-quantum-encryption-threat-12788672",
   "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss",
-  "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas"
+  "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
+  "https://www.newsweek.com/mike-johnson-condemns-iran-war-hecklers-at-capitol-christmas-tree-ceremony-12788879",
+  "https://www.foxnews.com/politics/mike-johnson-takes-jab-protesters-heckled-us-capitol-christmas-tree-lighting"
  ],
  "recent_topics": [
   [
@@ -16838,19 +16838,37 @@
     "vulgar"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-03T08:16:08.926856+00:00",
+   [
+    "capitol",
+    "ceremony",
+    "christma",
+    "condemn",
+    "heckl",
+    "heckler",
+    "him",
+    "iran",
+    "jab",
+    "johnson",
+    "light",
+    "mik",
+    "protester",
+    "tak",
+    "tre",
+    "war"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-03T08:01:04.688170+00:00",
+ "last_draft_at": "2026-12-03T08:15:36.576576+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-03T07:33:26.167094+00:00",
  "run_log": [
-  "12-03 05:42:17 listening done",
-  "12-03 05:42:17 run end after 696 s",
-  "12-03 05:45:45 run start",
-  "12-03 05:45:54 listening 11 min",
   "12-03 05:57:14 listening done",
   "12-03 05:57:14 run end after 689 s",
   "12-03 06:00:47 run start",
@@ -16886,7 +16904,11 @@
   "12-03 08:01:03 run start",
   "12-03 08:01:23 listening 11 min",
   "12-03 08:12:42 listening done",
-  "12-03 08:12:42 run end after 698 s"
+  "12-03 08:12:42 run end after 698 s",
+  "12-03 08:15:36 run start",
+  "12-03 08:16:08 listening 11 min",
+  "12-03 08:27:02 listening done",
+  "12-03 08:27:02 run end after 686 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
