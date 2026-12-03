@@ -11047,11 +11047,97 @@
     "shares": 0
    },
    "stats_at": "2026-12-03T11:30:49.417902+00:00"
+  },
+  "effb525135": {
+   "id": "effb525135",
+   "headline": "Six Israeli MPs leave Naftali Bennett party to join Gadi Eisenkot talks",
+   "summary": "Six lawmakers from Naftali Bennett’s Together party broke with the former prime minister to support Gadi Eisenkot's bid to form a government. The MPs will continue talks with Eisenkot independently after Bennett threatened to veto a new minority government.",
+   "label": "ELECTIONS",
+   "hook": "Will these lawmakers help Gadi Eisenkot successfully form a new government?",
+   "key_points": [
+    "Six lawmakers broke with Naftali Bennett",
+    "MPs entered talks independently with Eisenkot",
+    "Bennett threatened a minority government veto"
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Israel",
+    "#WorldNews",
+    "#MiddleEast"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "Washington Post"
+   ],
+   "link": "https://www.washingtonpost.com/world/2026/12/03/eisenkot-closer-forming-israeli-government-despite-bennett-curveball/",
+   "links": [
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/world/2026/12/03/eisenkot-closer-forming-israeli-government-despite-bennett-curveball/"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot?traffic_source=rss"
+    ]
+   ],
+   "bg": {
+    "type": "people",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Gadi_Eisenkot_2_%28cropped1%29.jpg/1280px-Gadi_Eisenkot_2_%28cropped1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏) / Wikimedia Commons (CC BY-SA 3.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": null
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Six Israeli MPs leave Naftali Bennett party to join Gadi Eisenkot talks",
+    "people": [
+     "Gadi Eisenkot"
+    ],
+    "image_query": "Knesset building Jerusalem",
+    "image_queries": [
+     "Knesset building Jerusalem",
+     "Israeli parliament",
+     "government offices Jerusalem",
+     "political meeting"
+    ],
+    "image_style": "person",
+    "location": "Israel",
+    "nearby_city": "Jerusalem, Israel",
+    "event_query": "Israeli parliament building",
+    "topic_photo": "parliament building",
+    "label": "ELECTIONS",
+    "action_subject": "politicians meeting",
+    "news_time": "2026-12-03T08:23:55+00:00"
+   },
+   "created_at": "2026-12-03T11:46:41.230719+00:00",
+   "news_time": "2026-12-03T08:23:55+00:00",
+   "news_latest": "2026-12-03T11:03:36+00:00",
+   "importance": 7,
+   "caption": "Six Israeli MPs leave Naftali Bennett party to join Gadi Eisenkot talks\n\nSix lawmakers from Naftali Bennett’s Together party broke with the former prime minister to support Gadi Eisenkot's bid to form a government. The MPs will continue talks with Eisenkot independently after Bennett threatened to veto a new minority government.\n\n💬 Will these lawmakers help Gadi Eisenkot successfully form a new government?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Israel #WorldNews #MiddleEast #7SeasNews",
+   "photo_line": "📷 photo not checked",
+   "status": "posted",
+   "tg_message_id": 1232,
+   "tg_file_id": "AgACAgUAAxkDAAIE0GsRVqOSUIdOcCKZLCxmHyuSIAnsAAI-E2sbhlqIVP3Urrj9RNXEAQADAgADdwADPQQ",
+   "queued_at": "2026-12-03T11:46:43.847092+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-03T11:46:43.847138+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122115516381548584",
+   "posted_at": "2026-12-03T11:46:44.201123+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 03 · 6:46 AM New York · 5:16 PM Sri Lanka\n\n<b>Six Israeli MPs leave Naftali Bennett party to join Gadi Eisenkot talks</b>\n<i>Al Jazeera, Washington Post</i>\n🟢 <b>Latest:</b> 4:33 PM Sri Lanka (43 min ago) · first reported 1:53 PM\n📷 photo not checked\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122115516381548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “Gadi Eisenkot reaches coalition deal with Israeli party leaders”. Tap 🗑 Delete if it's the same news.</i>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 942,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122115516381548584_2603640980140192"
   }
  },
  "seen_links": [
-  "https://www.nbcnews.com/video/rubio-says-tech-outages-are-not-connected-or-cyber-criminal-linked-273700933587",
-  "https://www.aljazeera.com/video/newsfeed/2026/11/18/rubio-rules-out-cyberattacks-or-links-between-tech-outages?traffic_source=rss",
   "https://thehill.com/homenews/senate/6227038-jensen-huang-senate-testify/",
   "https://www.cbsnews.com/news/house-republicans-nvidia-jensen-huang-testimony/",
   "https://www.foxnews.com/politics/house-dems-target-trump-family-jd-vance-sweeping-new-investigation-push",
@@ -13049,29 +13135,11 @@
   "https://thehill.com/homenews/senate/6255404-howard-lutnick-senate-republicans-nvidia-scandal/",
   "https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html",
   "https://www.washingtonpost.com/world/2026/12/03/iran-is-testing-limits-trumps-blockade-struggling-break-through/",
-  "https://www.aljazeera.com/news/2026/12/3/can-iran-break-the-us-economic-blockade-using-the-regional-eco-group?traffic_source=rss"
+  "https://www.aljazeera.com/news/2026/12/3/can-iran-break-the-us-economic-blockade-using-the-regional-eco-group?traffic_source=rss",
+  "https://www.washingtonpost.com/world/2026/12/03/eisenkot-closer-forming-israeli-government-despite-bennett-curveball/",
+  "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot?traffic_source=rss"
  ],
  "recent_topics": [
-  [
-   "2026-11-30T11:46:17.567452+00:00",
-   [
-    "annual",
-    "court",
-    "criminal",
-    "eve",
-    "hold",
-    "international",
-    "meet",
-    "outcom",
-    "plan",
-    "possibl",
-    "project",
-    "sanction",
-    "trump",
-    "washington"
-   ],
-   "f053cad21f"
-  ],
   [
    "2026-11-30T13:46:36.696395+00:00",
    [
@@ -17087,19 +17155,37 @@
     "war"
    ],
    "8ff66eddf5"
+  ],
+  [
+   "2026-12-03T11:46:43.846937+00:00",
+   [
+    "bennett",
+    "clock",
+    "closer",
+    "defect",
+    "down",
+    "eisenkot",
+    "enter",
+    "form",
+    "government",
+    "israeli",
+    "mps",
+    "party",
+    "run",
+    "six",
+    "step",
+    "talk"
+   ],
+   "effb525135"
   ]
  ],
- "last_draft_at": "2026-12-03T11:31:42.041534+00:00",
+ "last_draft_at": "2026-12-03T11:45:40.229604+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-03T11:30:49.417902+00:00",
  "run_log": [
-  "12-03 09:16:35 run start",
-  "12-03 09:16:37 listening 11 min",
-  "12-03 09:28:23 listening done",
-  "12-03 09:28:23 run end after 707 s",
   "12-03 09:30:59 run start",
   "12-03 09:32:19 listening 10 min",
   "12-03 09:42:49 listening done",
@@ -17135,12 +17221,15 @@
   "12-03 11:30:48 run start",
   "12-03 11:31:51 listening 10 min",
   "12-03 11:42:20 listening done",
-  "12-03 11:42:20 run end after 691 s"
+  "12-03 11:42:20 run end after 691 s",
+  "12-03 11:45:39 run start",
+  "12-03 11:46:59 listening 10 min",
+  "12-03 11:57:28 listening done",
+  "12-03 11:57:28 run end after 708 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://upload.wikimedia.org/wikipedia/commons/2/29/Leticia_Ocampos_in_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Thomas_Edison_stock_ticker_NMAH-JN2014-3625.jpg/1920px-Thomas_Edison_stock_ticker_NMAH-JN2014-3625.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Eisenhower_Executive_Office_Building_exterior_from_the_southeast.jpg/1920px-Eisenhower_Executive_Office_Building_exterior_from_the_southeast.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -17179,7 +17268,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/WikimediaServersOct07_2.JPG/1920px-WikimediaServersOct07_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Clay_County_Courthouse_courtroom_in_2007.jpg/1920px-The_Clay_County_Courthouse_courtroom_in_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/At_London_2025_487_-_Statue_of_Winston_Churchill%2C_Parliament_Square.jpg/1920px-At_London_2025_487_-_Statue_of_Winston_Churchill%2C_Parliament_Square.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Naqsh-e_Jahan_Square_from_the_gheisariye_Vault.jpg/1920px-Naqsh-e_Jahan_Square_from_the_gheisariye_Vault.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Naqsh-e_Jahan_Square_from_the_gheisariye_Vault.jpg/1920px-Naqsh-e_Jahan_Square_from_the_gheisariye_Vault.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Gadi_Eisenkot_2_%28cropped1%29.jpg/1280px-Gadi_Eisenkot_2_%28cropped1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -20666,11 +20756,6 @@
    "naqsh-e jahan square"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Common_pigeon_at_Waterlow_Park%2C_London%2C_United_Kingdom_02.jpg/1920px-Common_pigeon_at_Waterlow_Park%2C_London%2C_United_Kingdom_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|c548d49b": {
-    "s": 0,
-    "w": "pigeon",
-    "p": "photo shows pigeons instead of the person in the story"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/City_of_London_skyline_from_London_City_Hall_-_Oct_2008.jpg/1920px-City_of_London_skyline_from_London_City_Hall_-_Oct_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|c548d49b": {
     "s": 0,
     "w": "London skyline",
@@ -23165,6 +23250,11 @@
     "s": 10,
     "w": "Naqsh-e Jahan Square in Iran",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Parliament_building_of_Eswatini%2C_Lobamba.jpg/1920px-Parliament_building_of_Eswatini%2C_Lobamba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|58724778": {
+    "s": 6,
+    "w": "a parliament building",
+    "p": "generic parliament building"
    }
   }
  },
@@ -23176,10 +23266,10 @@
   "2026-11-30": 33,
   "2026-12-01": 34,
   "2026-12-02": 32,
-  "2026-12-03": 4
+  "2026-12-03": 5
  },
- "last_auto_at": "2026-12-03T11:16:54.361200+00:00",
- "last_post_at": "2026-12-03T11:17:00.300856+00:00",
+ "last_auto_at": "2026-12-03T11:46:44.201123+00:00",
+ "last_post_at": "2026-12-03T11:46:50.150803+00:00",
  "reels_count": {
   "2026-11-26": 3,
   "2026-11-27": 3,
