@@ -11055,10 +11055,6 @@
   }
  },
  "seen_links": [
-  "https://www.cbsnews.com/news/korean-war-us-soldiers-remains-identified/",
-  "https://abcnews.com/Politics/wireStory/house-democrats-prepare-elect-leaders-new-congress-party-138228920",
-  "https://www.nbcnews.com/politics/politics-news/democrats-2028-prove-win-white-house-politics-desk-rcna609894",
-  "https://www.bbc.co.uk/news/articles/crq5vlxxx32no?at_medium=RSS&at_campaign=rss",
   "https://www.washingtonpost.com/world/2026/11/17/trump-arrives-manila-southeast-asia-navigates-us-china-rivalry/",
   "https://www.newsweek.com/tucker-carlson-trump-iran-war-exit-strategy-12730517",
   "https://www.independent.co.uk/news/world/middle-east/us-strike-iran-war-trump-midterms-b3086708.html",
@@ -13054,7 +13050,11 @@
   "https://www.theguardian.com/us-news/2026/dec/02/nolan-wells-death-mississippi",
   "https://www.nbcnews.com/news/us-news/nolan-wells-parents-push-federal-investigation-sons-death-rcna612472",
   "https://www.nbcnews.com/nightly-news/video/jensen-huang-makes-surprise-appearances-274547269697",
-  "https://thehill.com/homenews/house/6255500-crawford-requests-huang-intelligence-briefing/"
+  "https://thehill.com/homenews/house/6255500-crawford-requests-huang-intelligence-briefing/",
+  "https://www.theguardian.com/us-news/2026/dec/02/ice-watchdog-training-hiring",
+  "https://www.newsweek.com/trumps-push-to-hire-12000-ice-officers-weakened-readiness-watchdog-12788567",
+  "https://www.newsweek.com/john-wayne-list-names-airport-change-landmarks-12786777",
+  "https://www.independent.co.uk/news/world/americas/us-politics/trump-john-wayne-airport-name-removed-1971-comments-b3095712.html"
  ],
  "recent_topics": [
   [
@@ -17127,19 +17127,70 @@
     "surpris"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-03T01:01:11.129113+00:00",
+   [
+    "12000",
+    "139000",
+    "act",
+    "administration",
+    "arrest",
+    "charg",
+    "conviction",
+    "cut",
+    "director",
+    "dui",
+    "exclusiv",
+    "find",
+    "former",
+    "hir",
+    "ice",
+    "illegal",
+    "immigrant",
+    "ineffectiv",
+    "nearly",
+    "officer",
+    "president",
+    "push",
+    "readiness",
+    "rush",
+    "sharp",
+    "spre",
+    "train",
+    "trump",
+    "watchdog",
+    "weaken"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-03T01:01:19.002794+00:00",
+   [
+    "airport",
+    "block",
+    "chang",
+    "john",
+    "list",
+    "nam",
+    "plac",
+    "react",
+    "son",
+    "threaten",
+    "trump",
+    "unfair",
+    "wayn"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-03T00:45:41.682690+00:00",
+ "last_draft_at": "2026-12-03T01:00:46.148209+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-03T00:30:39.982156+00:00",
  "run_log": [
-  "12-02 22:30:46 run start",
-  "12-02 22:33:30 listening 9 min",
-  "12-02 22:42:19 listening done",
-  "12-02 22:42:19 run end after 692 s",
   "12-02 22:45:37 run start",
   "12-02 22:46:23 listening 11 min",
   "12-02 22:57:16 listening done",
@@ -17175,7 +17226,11 @@
   "12-03 00:45:41 run start",
   "12-03 00:46:15 listening 11 min",
   "12-03 00:57:08 listening done",
-  "12-03 00:57:08 run end after 687 s"
+  "12-03 00:57:08 run end after 687 s",
+  "12-03 01:00:45 run start",
+  "12-03 01:01:19 listening 11 min",
+  "12-03 01:12:57 listening done",
+  "12-03 01:12:57 run end after 731 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
