@@ -11055,8 +11055,6 @@
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/americas/us-politics/ukraine-deep-strikes-us-germany-britain-b3086767.html",
-  "https://www.foxnews.com/politics/pows-teens-among-6-us-soldiers-korean-war-identified-seven-decades-later",
   "https://www.cbsnews.com/news/korean-war-us-soldiers-remains-identified/",
   "https://abcnews.com/Politics/wireStory/house-democrats-prepare-elect-leaders-new-congress-party-138228920",
   "https://www.nbcnews.com/politics/politics-news/democrats-2028-prove-win-white-house-politics-desk-rcna609894",
@@ -13054,7 +13052,9 @@
   "https://thehill.com/newsletters/defense-national-security/6255529-trump-deems-syria-eligible-for-us-military-assistance/",
   "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance?traffic_source=rss",
   "https://www.theguardian.com/us-news/2026/dec/02/nolan-wells-death-mississippi",
-  "https://www.nbcnews.com/news/us-news/nolan-wells-parents-push-federal-investigation-sons-death-rcna612472"
+  "https://www.nbcnews.com/news/us-news/nolan-wells-parents-push-federal-investigation-sons-death-rcna612472",
+  "https://www.nbcnews.com/nightly-news/video/jensen-huang-makes-surprise-appearances-274547269697",
+  "https://thehill.com/homenews/house/6255500-crawford-requests-huang-intelligence-briefing/"
  ],
  "recent_topics": [
   [
@@ -17110,19 +17110,32 @@
     "well"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-03T00:46:15.931663+00:00",
+   [
+    "appearanc",
+    "brief",
+    "chair",
+    "classifi",
+    "gop",
+    "huang",
+    "intelligenc",
+    "jensen",
+    "mak",
+    "request",
+    "surpris"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-03T00:31:19.108844+00:00",
+ "last_draft_at": "2026-12-03T00:45:41.682690+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-03T00:30:39.982156+00:00",
  "run_log": [
-  "12-02 22:15:46 run start",
-  "12-02 22:16:06 listening 11 min",
-  "12-02 22:27:24 listening done",
-  "12-02 22:27:24 run end after 698 s",
   "12-02 22:30:46 run start",
   "12-02 22:33:30 listening 9 min",
   "12-02 22:42:19 listening done",
@@ -17158,7 +17171,11 @@
   "12-03 00:30:39 run start",
   "12-03 00:31:28 listening 11 min",
   "12-03 00:42:22 listening done",
-  "12-03 00:42:22 run end after 702 s"
+  "12-03 00:42:22 run end after 702 s",
+  "12-03 00:45:41 run start",
+  "12-03 00:46:15 listening 11 min",
+  "12-03 00:57:08 listening done",
+  "12-03 00:57:08 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
