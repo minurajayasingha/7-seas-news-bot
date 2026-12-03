@@ -12788,8 +12788,6 @@
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/americas/us-politics/trump-putin-xi-meeting-cyberattacks-analysis-b3087424.html",
-  "https://www.cbsnews.com/news/china-humanoid-robot-development-global-edge/",
   "https://www.cbsnews.com/video/a-look-inside-chinas-robot-revolution/",
   "https://www.euronews.com/video/2026/11/18/robots-serve-ice-cream-and-coffee-in-chinas-tech-hub",
   "https://thehill.com/policy/international/6228281-trump-carney-relationship-u-s-canada/",
@@ -14787,30 +14785,11 @@
   "https://www.axios.com/2026/12/03/jobless-claims-unemployment-benefits-ism",
   "https://www.independent.co.uk/news/world/americas/us-politics/us-unemployment-claims-layoffs-b3096278.html",
   "https://kyivindependent.com/germany-to-expedite-missile-deliveries-to-ukraine-after-russian-drones-damage-embassy/",
-  "https://www.upi.com/Top_News/World-News/2026/12/03/europe-ukraine-russia-germany-united-kingdom-drone-strikes/4341796324146/"
+  "https://www.upi.com/Top_News/World-News/2026/12/03/europe-ukraine-russia-germany-united-kingdom-drone-strikes/4341796324146/",
+  "https://www.nytimes.com/2026/12/03/us/politics/trump-nvidia-jensen-huang.html",
+  "https://thehill.com/homenews/administration/6258294-donald-trump-huang-senate-investigation/"
  ],
  "recent_topics": [
-  [
-   "2026-11-30T23:16:00.743394+00:00",
-   [
-    "alex",
-    "ally",
-    "claim",
-    "dead",
-    "die",
-    "former",
-    "gop",
-    "jon",
-    "maga",
-    "party",
-    "predict",
-    "republican",
-    "trump",
-    "upset",
-    "wors"
-   ],
-   "skipped"
-  ],
   [
    "2026-11-30T23:31:56.051158+00:00",
    [
@@ -18704,19 +18683,33 @@
     "ukrain"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-03T23:08:53.520200+00:00",
+   [
+    "comfortabl",
+    "feel",
+    "huang",
+    "investigation",
+    "jensen",
+    "limit",
+    "nvidia",
+    "republican",
+    "signal",
+    "support",
+    "trump",
+    "want"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-03T22:56:20.141498+00:00",
+ "last_draft_at": "2026-12-03T23:08:16.984664+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-03T22:44:42.293452+00:00",
  "run_log": [
-  "12-03 20:16:16 run start",
-  "12-03 20:17:31 listening 10 min",
-  "12-03 20:27:59 listening done",
-  "12-03 20:27:59 run end after 702 s",
   "12-03 20:30:49 run start",
   "12-03 20:32:24 listening 10 min",
   "12-03 20:42:28 listening done",
@@ -18752,7 +18745,11 @@
   "12-03 22:56:19 run start",
   "12-03 22:56:29 listening 11 min",
   "12-03 23:07:48 listening done",
-  "12-03 23:07:48 run end after 688 s"
+  "12-03 23:07:48 run end after 688 s",
+  "12-03 23:08:16 run start",
+  "12-03 23:08:53 listening 11 min",
+  "12-03 23:19:48 listening done",
+  "12-03 23:19:48 run end after 692 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
