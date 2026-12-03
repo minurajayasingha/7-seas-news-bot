@@ -10848,17 +10848,111 @@
     "shares": 0
    },
    "stats_at": "2026-12-03T09:31:00.222225+00:00"
+  },
+  "a5193eccd0": {
+   "id": "a5193eccd0",
+   "headline": "US military reschedules Fort Hood shooter execution for Saturday",
+   "summary": "The US military announced that the execution of Fort Hood shooter Nidal Hasan is scheduled for Saturday. An appeals court cleared the way for the execution by firing squad, while his lawyers appealed to the Supreme Court to halt it.",
+   "label": "US POLITICS",
+   "hook": "",
+   "key_points": [
+    "The execution would be the first by the US military since 1961.",
+    "The shooter was convicted of killing 13 people in 2009.",
+    "Lawyers filed an emergency request to stay the execution."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USMilitary",
+    "#FortHood",
+    "#SupremeCourt"
+   ],
+   "sources": [
+    "CBS News",
+    "New York Times",
+    "Sky News",
+    "The Guardian",
+    "UPI",
+    "Washington Post"
+   ],
+   "link": "https://www.upi.com/Top_News/US/2026/12/03/Nidal-Hasan-execution-Saturday/7811796279599/",
+   "links": [
+    [
+     "UPI",
+     "https://www.upi.com/Top_News/US/2026/12/03/Nidal-Hasan-execution-Saturday/7811796279599/"
+    ],
+    [
+     "New York Times",
+     "https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/us-news/2026/dec/02/fort-hood-shooter-execution-appeals-court-decision"
+    ],
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/politics/2026/12/02/appeals-court-clears-way-fort-hood-shooters-execution-by-firing-squad/"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Clay_County_Courthouse_courtroom_in_2007.jpg/1920px-The_Clay_County_Courthouse_courtroom_in_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Harrison Keely / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 9,
+      "shows": "courtroom"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "US military reschedules Fort Hood shooter execution for Saturday",
+    "people": [
+     "Nidal Hasan"
+    ],
+    "image_query": "Supreme Court building",
+    "image_queries": [
+     "Pentagon building",
+     "US Capitol building",
+     "courtroom gavel",
+     "military barracks"
+    ],
+    "image_style": "incident",
+    "location": "Fort Hood, US",
+    "nearby_city": "Killeen, Texas",
+    "event_query": "Fort Hood military base",
+    "topic_photo": "judge gavel",
+    "label": "US POLITICS",
+    "action_subject": "courtroom",
+    "news_time": "2026-12-03T04:14:00+00:00"
+   },
+   "created_at": "2026-12-03T10:01:28.516390+00:00",
+   "news_time": "2026-12-03T04:14:00+00:00",
+   "news_latest": "2026-12-03T07:06:18+00:00",
+   "importance": 8,
+   "caption": "US military reschedules Fort Hood shooter execution for Saturday\n\nThe US military announced that the execution of Fort Hood shooter Nidal Hasan is scheduled for Saturday. An appeals court cleared the way for the execution by firing squad, while his lawyers appealed to the Supreme Court to halt it.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USMilitary #FortHood #SupremeCourt #7SeasNews",
+   "photo_line": "📷 9/10 courtroom · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1229,
+   "tg_file_id": "AgACAgUAAxkDAAIEzWsRPfqSL6bGm-KqIDbn0uc_srzYAAK5EmsbhlqIVFYaPMOkxwABagEAAwIAA3cAAz0E",
+   "queued_at": "2026-12-03T10:01:30.573789+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-03T10:01:30.573816+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122115481629548584",
+   "posted_at": "2026-12-03T10:01:30.956387+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 03 · 5:01 AM New York · 3:31 PM Sri Lanka\n\n<b>US military reschedules Fort Hood shooter execution for Saturday</b>\n<i>CBS News, New York Times, Sky News, The Guardian, UPI, Washington Post</i>\n🟡 <b>Latest:</b> 12:36 PM Sri Lanka (2h 55m ago) · first reported 9:44 AM\n📷 9/10 courtroom · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122115481629548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 939,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122115481629548584_2261389891111958"
   }
  },
  "seen_links": [
-  "https://www.nbcnews.com/politics/congress/jeffries-endorses-lowering-medicare-age-adding-benefits-universal-cove-rcna609843",
-  "https://thehill.com/policy/national-security/6226816-dni-dismisses-outage-cyberattack-theory/",
-  "https://www.cbsnews.com/video/tech-outage-us-spy-agency-hampered-ability-communicate-internally/",
-  "https://www.washingtonpost.com/health/2026/11/17/white-house-pulls-fda-nominee-amid-bipartisan-pushback/",
-  "https://www.nbcnews.com/health/health-care/white-house-drops-dr-heidi-overton-fda-nomination-commissioner-rcna609883",
-  "https://www.newsweek.com/california-bans-waymo-on-freeways-amid-imminent-hazard-warning-12730346",
-  "https://www.nbcnews.com/news/us-news/waymo-robotaxis-banned-california-freeways-rcna609917",
-  "https://www.france24.com/en/americas/20261118-haitians-rally-behind-bukele-as-salvadoran-troops-battle-gangs",
   "https://www.aljazeera.com/news/2026/11/17/haitians-protest-in-support-of-el-salvadors-anti-gang-troop-deployment?traffic_source=rss",
   "https://www.newsweek.com/fbi-arrests-one-in-illinois-ethanol-plant-bomb-12731164",
   "https://www.washingtonexaminer.com/news/justice/4806438/arrest-peoria-illinois-ethanol-plant-bomb-threat/",
@@ -12850,7 +12944,15 @@
   "https://www.euronews.com/2026/12/03/irans-supreme-court-upholds-death-sentence-for-22-year-old-rapper-mehnam-navab-safavi",
   "https://abcnews.com/International/wireStory/court-upholds-5-year-prison-sentence-former-south-138623104",
   "https://news.sky.com/story/kim-jong-un-visits-tianjins-historic-shopping-district-and-takes-night-cruise-as-china-trip-ends-13619446",
-  "https://abcnews.com/International/wireStory/kim-jong-gets-chinas-urban-development-wraps-rare-138623011"
+  "https://abcnews.com/International/wireStory/kim-jong-gets-chinas-urban-development-wraps-rare-138623011",
+  "https://thehill.com/homenews/house/6255467-lawmakers-probe-ice-training/",
+  "https://www.nbcnews.com/politics/immigration/democrats-seek-details-deaths-immigration-detention-trump-rcna612445",
+  "https://www.upi.com/Top_News/US/2026/12/03/Nidal-Hasan-execution-Saturday/7811796279599/",
+  "https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html",
+  "https://www.theguardian.com/us-news/2026/dec/02/fort-hood-shooter-execution-appeals-court-decision",
+  "https://www.washingtonpost.com/politics/2026/12/02/appeals-court-clears-way-fort-hood-shooters-execution-by-firing-squad/",
+  "https://www.cbsnews.com/news/fort-hood-shooter-nidal-hasan-execution-firing-squad-appeals-court/",
+  "https://news.sky.com/story/fort-hood-shooter-nidal-hasan-set-to-be-executed-by-firing-squad-on-saturday-13619420"
  ],
  "recent_topics": [
   [
@@ -16815,19 +16917,70 @@
     "trump"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-03T10:01:01.625255+00:00",
+   [
+    "death",
+    "democrat",
+    "detail",
+    "detention",
+    "ice",
+    "immigration",
+    "oversight",
+    "preview",
+    "query",
+    "raskin",
+    "seek",
+    "trump"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-03T10:01:30.573643+00:00",
+   [
+    "appeal",
+    "army",
+    "ask",
+    "clear",
+    "court",
+    "decision",
+    "delay",
+    "execut",
+    "execution",
+    "fir",
+    "firing-squad",
+    "fort",
+    "halt",
+    "hasan",
+    "hood",
+    "killer",
+    "mass",
+    "method",
+    "nidal",
+    "overturn",
+    "saturday",
+    "schedul",
+    "second",
+    "shooter",
+    "sinc",
+    "squad",
+    "suprem",
+    "used",
+    "war",
+    "way",
+    "world"
+   ],
+   "a5193eccd0"
   ]
  ],
- "last_draft_at": "2026-12-03T09:45:36.352208+00:00",
+ "last_draft_at": "2026-12-03T10:00:52.004582+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-03T09:31:00.222225+00:00",
  "run_log": [
-  "12-03 07:33:25 run start",
-  "12-03 07:34:46 listening 10 min",
-  "12-03 07:45:14 listening done",
-  "12-03 07:45:14 run end after 708 s",
   "12-03 07:46:10 run start",
   "12-03 07:46:11 listening 11 min",
   "12-03 07:57:56 listening done",
@@ -16863,12 +17016,15 @@
   "12-03 09:45:36 run start",
   "12-03 09:45:44 listening 11 min",
   "12-03 09:57:03 listening done",
-  "12-03 09:57:03 run end after 687 s"
+  "12-03 09:57:03 run end after 687 s",
+  "12-03 10:00:51 run start",
+  "12-03 10:01:45 listening 11 min",
+  "12-03 10:12:38 listening done",
+  "12-03 10:12:38 run end after 707 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Gadi_Eisenkot_2_%28cropped%29_3x4.jpg/1280px-Gadi_Eisenkot_2_%28cropped%29_3x4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://images.rawpixel.com/image_1300/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA1L2ZsNTAwODI3MDQ2MDMtaW1hZ2Uta3VjY2cxMWouanBn.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/January_2025_Official_Vice_Presidential_Portrait_of_JD_Vance.jpg/1280px-January_2025_Official_Vice_Presidential_Portrait_of_JD_Vance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/2/29/Leticia_Ocampos_in_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -16907,7 +17063,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Donald_Trump_official_portrait_%28cropped%29.jpg/1280px-Donald_Trump_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Medical_support_equipment_for_Operation_United_Assistance_141004-A-ZZ999-002.jpg/1920px-Medical_support_equipment_for_Operation_United_Assistance_141004-A-ZZ999-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/WikimediaServersOct07_2.JPG/1920px-WikimediaServersOct07_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/WikimediaServersOct07_2.JPG/1920px-WikimediaServersOct07_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Clay_County_Courthouse_courtroom_in_2007.jpg/1920px-The_Clay_County_Courthouse_courtroom_in_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -20380,7 +20537,6 @@
    }
   },
   "recent_ideas": [
-   "oslo city",
    "ballot box",
    "russell senate office building",
    "house of representatives chamber",
@@ -20391,14 +20547,10 @@
    "voting ballots",
    "voters at polling station",
    "military assistance equipment",
-   "computer servers"
+   "computer servers",
+   "courtroom"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/New_York_Stock_Exchange_building%2C_20231002_171816.jpg/1920px-New_York_Stock_Exchange_building%2C_20231002_171816.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|6df59128": {
-    "s": 6,
-    "w": "New York Stock Exchange street",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/US_Navy_041102-N-5134H-001_Master_Chief_Aviation_Electronics_Mate_Edward_Betz_departs_a_voters_polling_place_at_Oak_Harbor_School_District_Administration_Building_201.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|9e28687c": {
     "s": 6,
     "w": "man at polling place",
@@ -22893,6 +23045,11 @@
     "s": 9,
     "w": "computer servers in racks",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Clay_County_Courthouse_courtroom_in_2007.jpg/1920px-The_Clay_County_Courthouse_courtroom_in_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|7d74bfef": {
+    "s": 9,
+    "w": "courtroom",
+    "p": ""
    }
   }
  },
@@ -22904,10 +23061,10 @@
   "2026-11-30": 33,
   "2026-12-01": 34,
   "2026-12-02": 32,
-  "2026-12-03": 1
+  "2026-12-03": 2
  },
- "last_auto_at": "2026-12-03T07:16:46.852305+00:00",
- "last_post_at": "2026-12-03T07:16:52.270123+00:00",
+ "last_auto_at": "2026-12-03T10:01:30.956387+00:00",
+ "last_post_at": "2026-12-03T10:01:36.401512+00:00",
  "reels_count": {
   "2026-11-26": 3,
   "2026-11-27": 3,
