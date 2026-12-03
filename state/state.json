@@ -10749,12 +10749,102 @@
     "shares": 0
    },
    "stats_at": "2026-12-03T06:31:13.781815+00:00"
+  },
+  "47d6e907d6": {
+   "id": "47d6e907d6",
+   "headline": "Tech companies urge immediate encryption upgrades after US warning",
+   "summary": "Amazon, Apple, Google, Microsoft, and several other technology companies issued a joint call to upgrade encryption immediately. The statement follows a warning from the National Security Agency regarding security standards.",
+   "label": "ECONOMY",
+   "hook": "Will these immediate encryption upgrades secure foundational internet security?",
+   "key_points": [
+    "Eight technology and AI companies participated in the joint call.",
+    "Federal agencies briefed organizations on AI-driven mathematical discoveries.",
+    "The NSA pushed for an accelerated transition to quantum-resistant cryptography."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#TechNews",
+    "#Cybersecurity",
+    "#Encryption"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "Axios",
+    "Newsweek"
+   ],
+   "link": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning?traffic_source=rss",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning?traffic_source=rss"
+    ],
+    [
+     "Axios",
+     "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning"
+    ],
+    [
+     "Newsweek",
+     "https://www.newsweek.com/tech-giants-unite-behind-us-warning-over-quantum-encryption-threat-12788672"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/WikimediaServersOct07_2.JPG/1920px-WikimediaServersOct07_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Florence Devouard / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 9,
+      "shows": "computer servers in racks"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "Tech companies urge immediate encryption upgrades after US warning",
+    "people": [],
+    "image_query": "US Capitol building",
+    "image_queries": [
+     "server room",
+     "computer code screen",
+     "technology headquarters",
+     "cybersecurity center"
+    ],
+    "image_style": "person",
+    "location": "United States",
+    "nearby_city": "Washington, DC",
+    "event_query": "",
+    "topic_photo": "computer servers",
+    "label": "ECONOMY",
+    "action_subject": "computer servers",
+    "news_time": "2026-12-03T05:02:28+00:00"
+   },
+   "created_at": "2026-12-03T07:16:44.078993+00:00",
+   "news_time": "2026-12-03T05:02:28+00:00",
+   "news_latest": "2026-12-03T07:04:45+00:00",
+   "importance": 7,
+   "caption": "Tech companies urge immediate encryption upgrades after US warning\n\nAmazon, Apple, Google, Microsoft, and several other technology companies issued a joint call to upgrade encryption immediately. The statement follows a warning from the National Security Agency regarding security standards.\n\n💬 Will these immediate encryption upgrades secure foundational internet security?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#TechNews #Cybersecurity #Encryption #7SeasNews",
+   "photo_line": "📷 9/10 computer servers in racks · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1227,
+   "tg_file_id": "AgACAgUAAxkDAAIEy2sRF15Esy_-YirmfvacUq1Hm32lAAInEmsbhlqIVAynCw_x8rerAQADAgADdwADPQQ",
+   "queued_at": "2026-12-03T07:16:46.532313+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-03T07:16:46.532337+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122115432393548584",
+   "posted_at": "2026-12-03T07:16:46.852305+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 03 · 2:16 AM New York · 12:46 PM Sri Lanka\n\n<b>Tech companies urge immediate encryption upgrades after US warning</b>\n<i>Al Jazeera, Axios, Newsweek</i>\n🟢 <b>Latest:</b> 12:34 PM Sri Lanka (12 min ago) · first reported 10:32 AM\n📷 9/10 computer servers in racks · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122115432393548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 938,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122115432393548584_2683942035468400"
   }
  },
  "seen_links": [
-  "https://www.washingtonexaminer.com/policy/technology/4806560/fbi-warning-cybercriminals-exploiting-artex/",
-  "https://www.nytimes.com/2026/11/17/us/politics/iran-trump-midterms.html",
-  "https://www.foxnews.com/politics/senior-us-official-undercuts-cnns-alarming-iran-dirty-bomb-report-its-not-new",
   "https://www.axios.com/2026/11/17/dirty-bomb-radioactive-trump-washington-weapon",
   "https://www.washingtonpost.com/world/2026/11/17/manila-trump-praises-marcos-family-40-years-after-dictator-was-deposed/",
   "https://www.nytimes.com/2026/11/17/world/asia/trump-marcos-meeting-philippines.html",
@@ -12751,7 +12841,10 @@
   "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
   "https://www.newsweek.com/entertainment/prince-harry-faces-difficult-choice-after-uk-police-protection-blow-12788681",
   "https://www.nbcnews.com/world/united-kingdom/prince-harry-meghan-are-denied-special-police-protection-rcna612511",
-  "https://www.theguardian.com/uk-news/2026/dec/02/prince-harry-denied-taxpayer-funded-uk-police-protection-duke-sussex"
+  "https://www.theguardian.com/uk-news/2026/dec/02/prince-harry-denied-taxpayer-funded-uk-police-protection-duke-sussex",
+  "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning?traffic_source=rss",
+  "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning",
+  "https://www.newsweek.com/tech-giants-unite-behind-us-warning-over-quantum-encryption-threat-12788672"
  ],
  "recent_topics": [
   [
@@ -16739,17 +16832,37 @@
     "taxpayer-fund"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-03T07:16:46.532128+00:00",
+   [
+    "behind",
+    "encryption",
+    "giant",
+    "govt",
+    "ignor",
+    "issu",
+    "post-quantum",
+    "quantum",
+    "shift",
+    "tech",
+    "threat",
+    "underestimat",
+    "unit",
+    "urg",
+    "urgent",
+    "warn"
+   ],
+   "47d6e907d6"
   ]
  ],
- "last_draft_at": "2026-12-03T06:45:42.743503+00:00",
+ "last_draft_at": "2026-12-03T07:16:19.480141+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-03T06:31:13.781815+00:00",
  "run_log": [
-  "12-03 04:31:09 run start",
-  "12-03 04:31:46 listening 11 min",
   "12-03 04:42:38 listening done",
   "12-03 04:42:38 run end after 689 s",
   "12-03 04:45:36 run start",
@@ -16787,12 +16900,13 @@
   "12-03 06:45:42 run start",
   "12-03 06:46:01 listening 11 min",
   "12-03 06:57:20 listening done",
-  "12-03 06:57:20 run end after 698 s"
+  "12-03 06:57:20 run end after 698 s",
+  "12-03 07:16:19 run start",
+  "12-03 07:17:01 listening 11 min"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg/1280px-January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Gadi_Eisenkot_2_%28cropped%29_3x4.jpg/1280px-Gadi_Eisenkot_2_%28cropped%29_3x4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://images.rawpixel.com/image_1300/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA1L2ZsNTAwODI3MDQ2MDMtaW1hZ2Uta3VjY2cxMWouanBn.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/January_2025_Official_Vice_Presidential_Portrait_of_JD_Vance.jpg/1280px-January_2025_Official_Vice_Presidential_Portrait_of_JD_Vance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -16831,7 +16945,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Virginia_voter_gets_election_materials_from_polling_station_worker_before_voting_in_US_presidential_election%2C_Nov._8%2C_2016.jpg/1920px-Virginia_voter_gets_election_materials_from_polling_station_worker_before_voting_in_US_presidential_election%2C_Nov._8%2C_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Donald_Trump_official_portrait_%28cropped%29.jpg/1280px-Donald_Trump_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Medical_support_equipment_for_Operation_United_Assistance_141004-A-ZZ999-002.jpg/1920px-Medical_support_equipment_for_Operation_United_Assistance_141004-A-ZZ999-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/WikimediaServersOct07_2.JPG/1920px-WikimediaServersOct07_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -20304,7 +20419,6 @@
    }
   },
   "recent_ideas": [
-   "ford suv",
    "oslo city",
    "ballot box",
    "russell senate office building",
@@ -20315,14 +20429,10 @@
    "federal building",
    "voting ballots",
    "voters at polling station",
-   "military assistance equipment"
+   "military assistance equipment",
+   "computer servers"
   ],
   "checked": {
-   "https://live.staticflickr.com/2372/2144520859_fe9f84104b_b.jpg|6df59128": {
-    "s": 0,
-    "w": "New York Stock Exchange",
-    "p": "Photo does not show SpaceX satellites or space data centers."
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/New_York_Stock_Exchange_building%2C_20231002_171816.jpg/1920px-New_York_Stock_Exchange_building%2C_20231002_171816.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|6df59128": {
     "s": 6,
     "w": "New York Stock Exchange street",
@@ -22817,21 +22927,26 @@
     "s": 0,
     "w": "street fire and barricades",
     "p": "shows general unrest or protest fire rather than missile strike damage in Kyiv"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/WikimediaServersOct07_2.JPG/1920px-WikimediaServersOct07_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|cedec99e": {
+    "s": 9,
+    "w": "computer servers in racks",
+    "p": ""
    }
   }
  },
  "comment_perm_told": true,
  "auto_count": {
-  "2026-11-26": 28,
   "2026-11-27": 24,
   "2026-11-28": 16,
   "2026-11-29": 15,
   "2026-11-30": 33,
   "2026-12-01": 34,
-  "2026-12-02": 32
+  "2026-12-02": 32,
+  "2026-12-03": 1
  },
- "last_auto_at": "2026-12-03T02:32:58.978129+00:00",
- "last_post_at": "2026-12-03T02:33:04.264915+00:00",
+ "last_auto_at": "2026-12-03T07:16:46.852305+00:00",
+ "last_post_at": "2026-12-03T07:16:52.270123+00:00",
  "reels_count": {
   "2026-11-26": 3,
   "2026-11-27": 3,
