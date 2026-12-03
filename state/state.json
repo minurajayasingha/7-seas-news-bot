@@ -12788,8 +12788,6 @@
   }
  },
  "seen_links": [
-  "https://www.npr.org/2026/11/18/nx-s1-6044209/drug-deaths-overdose-drop-trump-biden-fentanyl",
-  "https://thehill.com/homenews/campaign/6227832-trump-voters-expectations-2028/",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-putin-xi-meeting-cyberattacks-analysis-b3087424.html",
   "https://www.cbsnews.com/news/china-humanoid-robot-development-global-edge/",
   "https://www.cbsnews.com/video/a-look-inside-chinas-robot-revolution/",
@@ -14787,26 +14785,11 @@
   "https://www.washingtonpost.com/politics/2026/12/03/trump-issues-posthumous-pardon-joe-louis/",
   "https://www.upi.com/Top_News/US/2026/12/03/labor-numbers-unemployment/8071796330680/",
   "https://www.axios.com/2026/12/03/jobless-claims-unemployment-benefits-ism",
-  "https://www.independent.co.uk/news/world/americas/us-politics/us-unemployment-claims-layoffs-b3096278.html"
+  "https://www.independent.co.uk/news/world/americas/us-politics/us-unemployment-claims-layoffs-b3096278.html",
+  "https://kyivindependent.com/germany-to-expedite-missile-deliveries-to-ukraine-after-russian-drones-damage-embassy/",
+  "https://www.upi.com/Top_News/World-News/2026/12/03/europe-ukraine-russia-germany-united-kingdom-drone-strikes/4341796324146/"
  ],
  "recent_topics": [
-  [
-   "2026-11-30T23:01:32.015727+00:00",
-   [
-    "blogger",
-    "death",
-    "iranian",
-    "military",
-    "missil",
-    "photo",
-    "sentenc",
-    "shar",
-    "sit",
-    "strik",
-    "woman"
-   ],
-   "10bd0a3a31"
-  ],
   [
    "2026-11-30T23:16:00.743394+00:00",
    [
@@ -18700,19 +18683,36 @@
     "unexpectedly"
    ],
    "29c0410424"
+  ],
+  [
+   "2026-12-03T22:56:29.938297+00:00",
+   [
+    "53",
+    "damag",
+    "dead",
+    "delivery",
+    "dron",
+    "embassy",
+    "expedit",
+    "follow",
+    "germany",
+    "injur",
+    "least",
+    "missil",
+    "russian",
+    "strik",
+    "ukrain"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-03T22:45:19.033311+00:00",
+ "last_draft_at": "2026-12-03T22:56:20.141498+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-03T22:44:42.293452+00:00",
  "run_log": [
-  "12-03 20:03:47 run start",
-  "12-03 20:05:19 listening 10 min",
-  "12-03 20:15:23 listening done",
-  "12-03 20:15:23 run end after 696 s",
   "12-03 20:16:16 run start",
   "12-03 20:17:31 listening 10 min",
   "12-03 20:27:59 listening done",
@@ -18748,7 +18748,11 @@
   "12-03 22:28:27 run start",
   "12-03 22:28:37 listening 11 min",
   "12-03 22:44:41 run start",
-  "12-03 22:45:28 listening 11 min"
+  "12-03 22:45:28 listening 11 min",
+  "12-03 22:56:19 run start",
+  "12-03 22:56:29 listening 11 min",
+  "12-03 23:07:48 listening done",
+  "12-03 23:07:48 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
