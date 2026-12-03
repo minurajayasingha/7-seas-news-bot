@@ -11629,13 +11629,95 @@
    "fb_story_id": "29363482973313269",
    "fb_reel_id": "2716202452146756",
    "reel_status": "live"
+  },
+  "178e248ef8": {
+   "id": "178e248ef8",
+   "headline": "Moscow summons British and French ambassadors over fake phone call",
+   "summary": "Moscow summoned the British and French ambassadors over a supposed phone conversation between Emmanuel Macron and Andy Burnham. The Kremlin claims the transcript shows both nations want to prolong the war in Ukraine. London and Paris rejected the document as fake.",
+   "label": "DIPLOMACY",
+   "hook": "Should diplomatic disputes over fabricated recordings be handled directly between nations?",
+   "key_points": [
+    "The Kremlin says the recording is genuine",
+    "London and Paris rejected the document as fake"
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Russia",
+    "#UK",
+    "#France"
+   ],
+   "sources": [
+    "France 24",
+    "Kyiv Independent"
+   ],
+   "link": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine",
+   "links": [
+    [
+     "France 24",
+     "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine"
+    ],
+    [
+     "Kyiv Independent",
+     "https://kyivindependent.com/fact-check-russia-turns-fake-macron-burnham-call-into-kaliningrad-war-scare/"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Moscow_River_near_the_Kremlin_walls.jpg",
+      "credit": "Bgelo777 / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "Kremlin walls and buildings"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Moscow summons British and French ambassadors over fake phone call",
+    "people": [],
+    "image_query": "Moscow Kremlin building",
+    "image_queries": [
+     "British embassy",
+     "French embassy",
+     "Kremlin walls",
+     "Moscow city"
+    ],
+    "image_style": "person",
+    "location": "Moscow, Russia",
+    "nearby_city": "Moscow, Russia",
+    "event_query": "",
+    "topic_photo": "diplomatic meeting",
+    "label": "DIPLOMACY",
+    "action_subject": "",
+    "news_time": "2026-12-03T15:42:15+00:00"
+   },
+   "created_at": "2026-12-03T17:19:01.903632+00:00",
+   "news_time": "2026-12-03T15:42:15+00:00",
+   "news_latest": "2026-12-03T17:13:53+00:00",
+   "importance": 6,
+   "caption": "Moscow summons British and French ambassadors over fake phone call\n\nMoscow summoned the British and French ambassadors over a supposed phone conversation between Emmanuel Macron and Andy Burnham. The Kremlin claims the transcript shows both nations want to prolong the war in Ukraine. London and Paris rejected the document as fake.\n\n💬 Should diplomatic disputes over fabricated recordings be handled directly between nations?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Russia #UK #France #7SeasNews",
+   "photo_line": "📷 10/10 Kremlin walls and buildings",
+   "status": "posted",
+   "tg_message_id": 1242,
+   "tg_file_id": "AgACAgUAAxkDAAIE2msRpIgXaMCm8t9BlGxujosypoMdAAKsE2sbhlqIVDt5nGUqXAm9AQADAgADdwADPQQ",
+   "queued_at": "2026-12-03T17:19:04.426870+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-03T17:19:04.426904+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122115655995548584",
+   "posted_at": "2026-12-03T17:19:04.714861+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 03 · 12:19 PM New York · 10:49 PM Sri Lanka\n\n<b>Moscow summons British and French ambassadors over fake phone call</b>\n<i>France 24, Kyiv Independent</i>\n🟢 <b>Latest:</b> 10:43 PM Sri Lanka (5 min ago) · first reported 9:12 PM\n📷 10/10 Kremlin walls and buildings\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122115655995548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 953,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122115655995548584_1891419518512069"
   }
  },
  "seen_links": [
-  "https://thehill.com/opinion/technology/6225538-airport-perimeter-vulnerabilities-drones/",
-  "https://www.washingtonexaminer.com/pentagon-posture/4805605/dhs-tests-counter-drone-weapons-choctaw-nation-reservation/",
-  "https://www.upi.com/Top_News/US/2026/11/18/house-democrats-letters-investigations/1061795013341/",
-  "https://thehill.com/homenews/house/6227378-ted-lieu-house-democrat-caucus-chair/",
   "https://www.aljazeera.com/news/2026/11/18/how-the-us-house-of-representatives-chooses-its-leaders-a-visual-guide?traffic_source=rss",
   "https://thehill.com/homenews/media/6227543-vance-nyt-dealbook-summit-tech-outages/",
   "https://www.washingtonexaminer.com/news/white-house/4807195/vance-skip-new-york-times-event/",
@@ -13631,70 +13713,13 @@
   "https://www.nytimes.com/2026/12/03/us/politics/top-state-department-lawyer-resigns.html",
   "https://www.nbcnews.com/politics/trump-administration/trump-state-department-departures-democrats-congress-investigations-rcna612586",
   "https://www.washingtonexaminer.com/news/washington-secrets/4820444/donald-trump-losing-grip-republican-party/",
-  "https://www.independent.co.uk/news/world/americas/us-politics/trump-ai-super-intelligence-republicans-b3096161.html"
+  "https://www.independent.co.uk/news/world/americas/us-politics/trump-ai-super-intelligence-republicans-b3096161.html",
+  "https://www.washingtonexaminer.com/policy/defense/4821622/elbridge-colby-pushes-back-europe-criticism-ukraine-strikes/",
+  "https://www.newsweek.com/russia-allies-want-their-soldiers-back-12789272",
+  "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine",
+  "https://kyivindependent.com/fact-check-russia-turns-fake-macron-burnham-call-into-kaliningrad-war-scare/"
  ],
  "recent_topics": [
-  [
-   "2026-11-30T17:15:52.501928+00:00",
-   [
-    "anthropic",
-    "call",
-    "ceo",
-    "delay",
-    "democrat",
-    "essay",
-    "eye",
-    "guardrail",
-    "nam",
-    "oversight",
-    "principl",
-    "reveal",
-    "rul",
-    "train"
-   ],
-   "skipped"
-  ],
-  [
-   "2026-11-30T17:15:56.726483+00:00",
-   [
-    "crypto",
-    "family",
-    "half",
-    "los",
-    "main",
-    "pressur",
-    "token",
-    "trump",
-    "trump-back",
-    "tumbl",
-    "valu",
-    "ventur",
-    "weekend"
-   ],
-   "skipped"
-  ],
-  [
-   "2026-11-30T17:16:16.212386+00:00",
-   [
-    "26",
-    "celebrat",
-    "convict",
-    "found",
-    "french",
-    "glorify",
-    "guilty",
-    "israeli",
-    "kill",
-    "lawmaker",
-    "media",
-    "politician",
-    "post",
-    "social",
-    "terrorism",
-    "terrorist"
-   ],
-   "23ba6c3a06"
-  ],
   [
    "2026-11-30T17:46:00.900703+00:00",
    [
@@ -17681,19 +17706,55 @@
     "want"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-03T17:18:41.082552+00:00",
+   [
+    "ally",
+    "back",
+    "colby",
+    "criticism",
+    "elbridg",
+    "europ",
+    "fight",
+    "push",
+    "russia",
+    "shouldnt",
+    "soldier",
+    "tell",
+    "ukrain",
+    "want"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-03T17:19:04.426696+00:00",
+   [
+    "ambassador",
+    "call",
+    "check",
+    "fact",
+    "fak",
+    "french",
+    "kaliningrad",
+    "macron-burnham",
+    "russia",
+    "scar",
+    "summon",
+    "turn",
+    "ukrain",
+    "war"
+   ],
+   "178e248ef8"
   ]
  ],
- "last_draft_at": "2026-12-03T17:01:20.576651+00:00",
+ "last_draft_at": "2026-12-03T17:18:12.096798+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-03T16:30:48.546291+00:00",
  "run_log": [
-  "12-03 14:52:52 run start",
-  "12-03 14:53:12 listening 11 min",
-  "12-03 15:04:30 listening done",
-  "12-03 15:04:30 run end after 698 s",
   "12-03 15:05:03 run start",
   "12-03 15:06:58 listening 10 min",
   "12-03 15:16:38 listening done",
@@ -17729,12 +17790,15 @@
   "12-03 17:01:19 run start",
   "12-03 17:01:28 listening 11 min",
   "12-03 17:12:47 listening done",
-  "12-03 17:12:47 run end after 688 s"
+  "12-03 17:12:47 run end after 688 s",
+  "12-03 17:18:11 run start",
+  "12-03 17:19:20 listening 10 min",
+  "12-03 17:29:48 listening done",
+  "12-03 17:29:48 run end after 697 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://upload.wikimedia.org/wikipedia/commons/7/7f/Delcy_Rodr%C3%ADguez_-_02_%2819-01-2026%29_%28cropped_2%29_%28b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://upload.wikimedia.org/wikipedia/commons/0/0b/2018_Moscow_Victory_Day_Parade_55.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Big_NATO_flag_hanging_under_Cinquantenaire_arch.jpg/1920px-Big_NATO_flag_hanging_under_Cinquantenaire_arch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/e/e1/White_House_Washington.JPG",
@@ -17773,7 +17837,8 @@
    "https://upload.wikimedia.org/wikipedia/commons/5/51/Kim_Jong-un_%282019-04-25%29_03_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg/1280px-Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Downtown_Street_Scene_-_Geneva_-_Switzerland_%285872974989%29.jpg/1920px-Downtown_Street_Scene_-_Geneva_-_Switzerland_%285872974989%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://live.staticflickr.com/5225/5596155149_f862c5461f_b.jpg"
+   "https://live.staticflickr.com/5225/5596155149_f862c5461f_b.jpg",
+   "https://upload.wikimedia.org/wikipedia/commons/7/71/Moscow_River_near_the_Kremlin_walls.jpg"
   ],
   "pools": {
    "donald trump": {
@@ -21253,7 +21318,6 @@
    }
   },
   "recent_ideas": [
-   "military vehicles",
    "judge gavel",
    "federal building",
    "voting ballots",
@@ -21264,14 +21328,10 @@
    "naqsh-e jahan square",
    "uk parliament building",
    "tianjin port city",
-   "capitol hill"
+   "capitol hill",
+   "kremlin walls"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Joshua_Tree_Search_and_Rescue_team_members_training_technical_rescue_%2851193911765%29.jpg/1920px-Joshua_Tree_Search_and_Rescue_team_members_training_technical_rescue_%2851193911765%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|d971cb9b": {
-    "s": 0,
-    "w": "rock climber holding rope",
-    "p": "photo shows a rock climber, unrelated to pier collapse in California"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Early_MiG_jets_at_Monino_%2810027023165%29.jpg/1920px-Early_MiG_jets_at_Monino_%2810027023165%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|015b5e95": {
     "s": 8,
     "w": "fighter jets on display",
@@ -23766,6 +23826,11 @@
     "s": 6,
     "w": "United States Capitol building",
     "p": "Generic Washington DC establishment shot, not about the specific State Departmen"
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/7/71/Moscow_River_near_the_Kremlin_walls.jpg|7224c4e7": {
+    "s": 10,
+    "w": "Kremlin walls and buildings",
+    "p": ""
    }
   }
  },
@@ -23777,10 +23842,10 @@
   "2026-11-30": 33,
   "2026-12-01": 34,
   "2026-12-02": 32,
-  "2026-12-03": 11
+  "2026-12-03": 12
  },
- "last_auto_at": "2026-12-03T16:48:23.291605+00:00",
- "last_post_at": "2026-12-03T16:48:29.102454+00:00",
+ "last_auto_at": "2026-12-03T17:19:04.714861+00:00",
+ "last_post_at": "2026-12-03T17:19:10.790223+00:00",
  "reels_count": {
   "2026-11-27": 3,
   "2026-11-28": 3,
