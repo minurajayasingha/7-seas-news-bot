@@ -12867,12 +12867,101 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122115731085548584_1178585451521100"
+  },
+  "29c0410424": {
+   "id": "29c0410424",
+   "headline": "US jobless claims drop to lowest level since 1969",
+   "summary": "Applications for unemployment benefits fell to 181,000 last week, according to the Department of Labor. Officials reported the decline reached the lowest level in more than 57 years.",
+   "label": "ECONOMY",
+   "hook": "Will these historic lows in unemployment claims continue into next year?",
+   "key_points": [
+    "Layoffs reached unusually low levels heading into the final weeks.",
+    "Services sector surveys indicated continued expansion in November."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USEconomy",
+    "#Unemployment",
+    "#LaborDepartment"
+   ],
+   "sources": [
+    "Axios",
+    "The Independent",
+    "UPI"
+   ],
+   "link": "https://www.upi.com/Top_News/US/2026/12/03/labor-numbers-unemployment/8071796330680/",
+   "links": [
+    [
+     "UPI",
+     "https://www.upi.com/Top_News/US/2026/12/03/labor-numbers-unemployment/8071796330680/"
+    ],
+    [
+     "Axios",
+     "https://www.axios.com/2026/12/03/jobless-claims-unemployment-benefits-ism"
+    ],
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/americas/us-politics/us-unemployment-claims-layoffs-b3096278.html"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Texas_Workforce_Commission_Office_-_Austin_%2847967374396%29.jpg/1920px-Texas_Workforce_Commission_Office_-_Austin_%2847967374396%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Tony Webster from Minneapolis, Minnesota, United States / Wikimedia Commons (CC BY 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "Texas Workforce Commission building"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "US jobless claims drop to lowest level since 1969",
+    "people": [],
+    "image_query": "US Department of Labor building",
+    "image_queries": [
+     "US Capitol dome",
+     "Wall Street New York",
+     "employment office building",
+     "business district skyline"
+    ],
+    "image_style": "scene",
+    "location": "Washington, United States",
+    "nearby_city": null,
+    "event_query": "",
+    "topic_photo": "job application forms",
+    "label": "ECONOMY",
+    "action_subject": "unemployment office building",
+    "news_time": "2026-12-03T15:40:50+00:00"
+   },
+   "created_at": "2026-12-03T21:16:18.814179+00:00",
+   "news_time": "2026-12-03T15:40:50+00:00",
+   "news_latest": "2026-12-03T21:13:48+00:00",
+   "importance": 7,
+   "caption": "US jobless claims drop to lowest level since 1969\n\nApplications for unemployment benefits fell to 181,000 last week, according to the Department of Labor. Officials reported the decline reached the lowest level in more than 57 years.\n\n💬 Will these historic lows in unemployment claims continue into next year?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USEconomy #Unemployment #LaborDepartment #7SeasNews",
+   "photo_line": "📷 10/10 Texas Workforce Commission building · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1257,
+   "tg_file_id": "AgACAgUAAxkDAAIE6WsR3CXIfXg74NCH9FXUbJDO0M70AALpEWsbhlqQVMFNtrd4lhn3AQADAgADdwADPQQ",
+   "queued_at": "2026-12-03T21:16:21.992702+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-03T21:16:21.992747+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122115734211548584",
+   "posted_at": "2026-12-03T21:16:22.337443+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 03 · 4:16 PM New York · 2:46 AM Sri Lanka\n\n<b>US jobless claims drop to lowest level since 1969</b>\n<i>Axios, The Independent, UPI</i>\n🟢 <b>Latest:</b> 2:43 AM Sri Lanka (2 min ago) · first reported 9:10 PM\n📷 10/10 Texas Workforce Commission building · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122115734211548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 970,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122115734211548584_1684345829863668"
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/americas/nicolas-maduro-venezuela-donald-trump-caracas-marco-rubio-b3087409.html",
-  "https://thehill.com/homenews/senate/6228225-ron-johnson-social-security-ponzi/",
-  "https://www.foxnews.com/politics/americans-misled-social-security-decades-clock-counts-benefits-explosive-report-reveals",
   "https://www.npr.org/2026/11/18/nx-s1-6044209/drug-deaths-overdose-drop-trump-biden-fentanyl",
   "https://thehill.com/homenews/campaign/6227832-trump-voters-expectations-2028/",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-putin-xi-meeting-cyberattacks-analysis-b3087424.html",
@@ -14869,27 +14958,12 @@
   "https://www.theguardian.com/us-news/2026/dec/03/russia-channel-one-journalist-ice-detainment",
   "https://kyivindependent.com/russia-threatens-response-after-us-detains-state-tv-reporter/",
   "https://www.cbsnews.com/news/trump-to-announce-new-pardons/",
-  "https://www.washingtonpost.com/politics/2026/12/03/trump-issues-posthumous-pardon-joe-louis/"
+  "https://www.washingtonpost.com/politics/2026/12/03/trump-issues-posthumous-pardon-joe-louis/",
+  "https://www.upi.com/Top_News/US/2026/12/03/labor-numbers-unemployment/8071796330680/",
+  "https://www.axios.com/2026/12/03/jobless-claims-unemployment-benefits-ism",
+  "https://www.independent.co.uk/news/world/americas/us-politics/us-unemployment-claims-layoffs-b3096278.html"
  ],
  "recent_topics": [
-  [
-   "2026-11-30T21:16:14.604530+00:00",
-   [
-    "call",
-    "court",
-    "district",
-    "governor",
-    "lawmaker",
-    "mississippi",
-    "redistrict",
-    "redraw",
-    "session",
-    "special",
-    "stat",
-    "suprem"
-   ],
-   "2a43bf0ebe"
-  ],
   [
    "2026-11-30T21:45:50.892158+00:00",
    [
@@ -18966,19 +19040,32 @@
     "trump"
    ],
    "9822f5b6e1"
+  ],
+  [
+   "2026-12-03T21:16:21.992521+00:00",
+   [
+    "claim",
+    "drop",
+    "fall",
+    "jobless",
+    "level",
+    "low",
+    "lowest",
+    "multidecad",
+    "sinc",
+    "unemployment",
+    "unexpectedly"
+   ],
+   "29c0410424"
   ]
  ],
- "last_draft_at": "2026-12-03T21:00:54.138186+00:00",
+ "last_draft_at": "2026-12-03T21:15:45.509582+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-03T20:46:28.260214+00:00",
  "run_log": [
-  "12-03 18:41:30 run start",
-  "12-03 18:41:30 listening 11 min",
-  "12-03 18:53:14 listening done",
-  "12-03 18:53:14 run end after 703 s",
   "12-03 18:53:42 run start",
   "12-03 18:55:28 listening 10 min",
   "12-03 19:05:09 listening done",
@@ -19014,12 +19101,15 @@
   "12-03 21:00:53 run start",
   "12-03 21:01:40 listening 11 min",
   "12-03 21:12:34 listening done",
-  "12-03 21:12:34 run end after 700 s"
+  "12-03 21:12:34 run end after 700 s",
+  "12-03 21:15:45 run start",
+  "12-03 21:16:37 listening 11 min",
+  "12-03 21:27:32 listening done",
+  "12-03 21:27:32 run end after 707 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Secretary_Sean_Duffy_signs_memorandum_to_reduce_restrictive_fuel_standards%2C_2025.jpg/1280px-Secretary_Sean_Duffy_signs_memorandum_to_reduce_restrictive_fuel_standards%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/2/2b/Russell_Senate_Office_Building_and_Dirksen_Senate_Office_Building_-_Washington_D.C..jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/2014-05-12_12_17_52_View_of_the_%22Falls_of_the_Delaware%22_and_downtown_Trenton%2C_New_Jersey_from_Morrisville%2C_Pennsylvania.JPG/1920px-2014-05-12_12_17_52_View_of_the_%22Falls_of_the_Delaware%22_and_downtown_Trenton%2C_New_Jersey_from_Morrisville%2C_Pennsylvania.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/USA_State_House_1_MA.jpg/1920px-USA_State_House_1_MA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -19058,7 +19148,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg/1920px-Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Firefighters_fighting_fire_action.jpg/1920px-Firefighters_fighting_fire_action.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Amman_skyline_under_clouds%2C_Jordan%2C_2023.jpg/1920px-Amman_skyline_under_clouds%2C_Jordan%2C_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://upload.wikimedia.org/wikipedia/commons/3/3b/U.S._Department_of_Justice_headquarters%2C_August_12%2C_2006.jpg"
+   "https://upload.wikimedia.org/wikipedia/commons/3/3b/U.S._Department_of_Justice_headquarters%2C_August_12%2C_2006.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Texas_Workforce_Commission_Office_-_Austin_%2847967374396%29.jpg/1920px-Texas_Workforce_Commission_Office_-_Austin_%2847967374396%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -22594,7 +22685,6 @@
    }
   },
   "recent_ideas": [
-   "kremlin walls",
    "st peters basilica",
    "house chamber, united states capitol",
    "capitol reflecting pool",
@@ -22605,19 +22695,10 @@
    "judge gavel",
    "firefighters fighting fire",
    "firefighters fighting fire",
-   "department of justice"
+   "department of justice",
+   "unemployment office building"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg/1920px-Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|7a8dd818": {
-    "s": 6,
-    "w": "judge gavel on rainbow flag",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Hyrax_in_Kenya.jpg/1920px-Hyrax_in_Kenya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|7a8dd818": {
-    "s": 0,
-    "w": "rock hyrax on the ground",
-    "p": "shows an animal instead of a courtroom or legal context"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Buffalo_Nairobi_Skyline_Savannah_Kenya_May19_R1600769.jpg/1920px-Buffalo_Nairobi_Skyline_Savannah_Kenya_May19_R1600769.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|7a8dd818": {
     "s": 5,
     "w": "Nairobi skyline and African buffalo",
@@ -25107,6 +25188,16 @@
     "s": 7,
     "w": "Department of Justice building",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/P121710CK-0399_%285385056817%29.jpg/1920px-P121710CK-0399_%285385056817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|db7c62a8": {
+    "s": 0,
+    "w": "politicians signing a bill",
+    "p": "photo is of politicians signing a bill, not an unemployment office building"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Texas_Workforce_Commission_Office_-_Austin_%2847967374396%29.jpg/1920px-Texas_Workforce_Commission_Office_-_Austin_%2847967374396%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|db7c62a8": {
+    "s": 10,
+    "w": "Texas Workforce Commission building",
+    "p": ""
    }
   }
  },
@@ -25118,10 +25209,10 @@
   "2026-11-30": 33,
   "2026-12-01": 34,
   "2026-12-02": 32,
-  "2026-12-03": 26
+  "2026-12-03": 27
  },
- "last_auto_at": "2026-12-03T21:01:25.820372+00:00",
- "last_post_at": "2026-12-03T21:01:31.007590+00:00",
+ "last_auto_at": "2026-12-03T21:16:22.337443+00:00",
+ "last_post_at": "2026-12-03T21:16:28.348526+00:00",
  "reels_count": {
   "2026-11-27": 3,
   "2026-11-28": 3,
