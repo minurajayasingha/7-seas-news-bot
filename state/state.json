@@ -11228,8 +11228,6 @@
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/features/2026/11/18/we-want-to-go-back-rohingya-refugees-pin-hopes-on-icj-genocide-verdict?traffic_source=rss",
-  "https://www.aljazeera.com/sports/2026/11/18/venezuelan-boxer-linares-detained-in-us-and-faces-deportation-ice-confirms?traffic_source=rss",
   "https://www.bbc.co.uk/sport/boxing/articles/cknv4q197dymo?at_medium=RSS&at_campaign=rss",
   "https://www.theguardian.com/us-news/live/2026/nov/18/donald-trump-mary-peltola-alaska-hakeem-jeffries-democrats-republicans-congress-house-senate-midterms-latest-news-updates",
   "https://www.newsweek.com/alaska-map-areas-flip-red-blue-peltola-win-12732368",
@@ -13227,7 +13225,9 @@
   "https://www.theguardian.com/politics/live/2026/dec/03/uk-politics-latest-news-updates-labour-andy-burnham-bbc-licence-fee",
   "https://news.sky.com/story/british-charity-runner-in-critical-condition-after-traffic-accident-in-colombia-13619533",
   "https://www.theguardian.com/uk-news/2026/dec/03/british-charity-runner-critical-condition-colombia-road-incident-mike-humphreys",
-  "https://www.independent.co.uk/news/world/americas/british-runner-mike-humphreys-colombia-crash-b3095928.html"
+  "https://www.independent.co.uk/news/world/americas/british-runner-mike-humphreys-colombia-crash-b3095928.html",
+  "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+  "https://www.nbcnews.com/world/ukraine/russia-attacks-kyiv-daylight-strikes-ukraine-war-putin-zelenskyy-drone-rcna612572"
  ],
  "recent_topics": [
   [
@@ -17330,19 +17330,38 @@
     "traffic"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-03T13:01:11.641912+00:00",
+   [
+    "aftermath",
+    "attack",
+    "blast",
+    "caus",
+    "centr",
+    "central",
+    "chao",
+    "daylight",
+    "deadly",
+    "every",
+    "hammer",
+    "kyiv",
+    "lottery",
+    "russia",
+    "shopp",
+    "strik",
+    "wav"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-03T12:45:39.411519+00:00",
+ "last_draft_at": "2026-12-03T13:00:55.152241+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-03T12:31:10.329774+00:00",
  "run_log": [
-  "12-03 10:30:47 run start",
-  "12-03 10:32:45 listening 10 min",
-  "12-03 10:42:22 listening done",
-  "12-03 10:42:22 run end after 695 s",
   "12-03 10:45:40 run start",
   "12-03 10:45:50 listening 11 min",
   "12-03 10:57:09 listening done",
@@ -17378,7 +17397,11 @@
   "12-03 12:45:39 run start",
   "12-03 12:45:47 listening 11 min",
   "12-03 12:57:06 listening done",
-  "12-03 12:57:06 run end after 687 s"
+  "12-03 12:57:06 run end after 687 s",
+  "12-03 13:00:53 run start",
+  "12-03 13:01:11 listening 11 min",
+  "12-03 13:12:32 listening done",
+  "12-03 13:12:32 run end after 698 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -25006,7 +25029,11 @@
     "Democrat David Fournier wins Ohio state House seat after uncounted ballots found",
     "Several injured in building fire housing US-deported migrants",
     "NATO foreign ministers meet in Brussels amid growing tensions"
-   ]
+   ],
+   "done": {
+    "tt1": true,
+    "log1": true
+   }
   }
  },
  "run_once_done": [
