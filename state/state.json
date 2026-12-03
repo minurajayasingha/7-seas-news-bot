@@ -12779,11 +12779,97 @@
     "shares": 0
    },
    "stats_at": "2026-12-03T20:46:28.260214+00:00"
+  },
+  "9822f5b6e1": {
+   "id": "9822f5b6e1",
+   "headline": "Trump issues more than 60 pardons and commutations",
+   "summary": "President Trump issued more than 60 pardons and commutations. Sources said a pardon czar prepared phone calls to families of those receiving acts of clemency, and a posthumous pardon was granted to Joe Louis.",
+   "label": "US POLITICS",
+   "hook": "Should posthumous pardons be issued for historical figures?",
+   "key_points": [
+    "Alice Johnson prepared phone calls for families",
+    "Joe Louis held the heavyweight title from 1937 to 1949"
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USPolitics",
+    "#Trump",
+    "#Clemency"
+   ],
+   "sources": [
+    "CBS News",
+    "Washington Post"
+   ],
+   "link": "https://www.cbsnews.com/news/trump-to-announce-new-pardons/",
+   "links": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/trump-to-announce-new-pardons/"
+    ],
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/politics/2026/12/03/trump-issues-posthumous-pardon-joe-louis/"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/U.S._Department_of_Justice_headquarters%2C_August_12%2C_2006.jpg",
+      "credit": "Unknown / Wikimedia Commons (CC BY-SA 3.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 7,
+      "shows": "Department of Justice building"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Trump issues more than 60 pardons and commutations",
+    "people": [
+     "Donald Trump"
+    ],
+    "image_query": "White House",
+    "image_queries": [
+     "US Capitol building",
+     "Department of Justice",
+     "Supreme Court building",
+     "Oval Office"
+    ],
+    "image_style": "person",
+    "location": "Washington, US",
+    "nearby_city": "Washington, D.C.",
+    "event_query": "White House press briefing",
+    "topic_photo": "judge gavel",
+    "label": "US POLITICS",
+    "action_subject": "presidential document signing",
+    "news_time": "2026-12-03T16:03:27+00:00"
+   },
+   "created_at": "2026-12-03T21:01:22.969821+00:00",
+   "news_time": "2026-12-03T16:03:27+00:00",
+   "news_latest": "2026-12-03T21:00:27+00:00",
+   "importance": 7,
+   "caption": "Trump issues more than 60 pardons and commutations\n\nPresident Trump issued more than 60 pardons and commutations. Sources said a pardon czar prepared phone calls to families of those receiving acts of clemency, and a posthumous pardon was granted to Joe Louis.\n\n💬 Should posthumous pardons be issued for historical figures?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USPolitics #Trump #Clemency #7SeasNews",
+   "photo_line": "📷 7/10 Department of Justice building",
+   "status": "posted",
+   "tg_message_id": 1256,
+   "tg_file_id": "AgACAgUAAxkDAAIE6GsR2KWb840dlBeXEuqPp0q1jvaCAALoEWsbhlqQVGzBilEhd2rhAQADAgADdwADPQQ",
+   "queued_at": "2026-12-03T21:01:25.477688+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-03T21:01:25.477747+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122115731085548584",
+   "posted_at": "2026-12-03T21:01:25.820372+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 03 · 4:01 PM New York · 2:31 AM Sri Lanka\n\n<b>Trump issues more than 60 pardons and commutations</b>\n<i>CBS News, Washington Post</i>\n🟢 <b>Latest:</b> 2:30 AM Sri Lanka (1 min ago) · first reported 9:33 PM\n📷 7/10 Department of Justice building\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122115731085548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 969,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122115731085548584_1178585451521100"
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/americas/us-politics/democrats-trump-investigations-robert-garcia-b3087256.html",
-  "https://www.aljazeera.com/news/2026/11/18/donald-trump-meets-longtime-friend-imelda-marcos-during-philippines-visit?traffic_source=rss",
   "https://www.independent.co.uk/news/world/americas/nicolas-maduro-venezuela-donald-trump-caracas-marco-rubio-b3087409.html",
   "https://thehill.com/homenews/senate/6228225-ron-johnson-social-security-ponzi/",
   "https://www.foxnews.com/politics/americans-misled-social-security-decades-clock-counts-benefits-explosive-report-reveals",
@@ -14781,7 +14867,9 @@
   "https://www.washingtonpost.com/politics/2026/12/03/trump-foes-question-administration-honesty-over-plan-dc-park/",
   "https://thehill.com/homenews/state-watch/6257906-russia-journalist-detained-dhs/",
   "https://www.theguardian.com/us-news/2026/dec/03/russia-channel-one-journalist-ice-detainment",
-  "https://kyivindependent.com/russia-threatens-response-after-us-detains-state-tv-reporter/"
+  "https://kyivindependent.com/russia-threatens-response-after-us-detains-state-tv-reporter/",
+  "https://www.cbsnews.com/news/trump-to-announce-new-pardons/",
+  "https://www.washingtonpost.com/politics/2026/12/03/trump-issues-posthumous-pardon-joe-louis/"
  ],
  "recent_topics": [
   [
@@ -18864,19 +18952,29 @@
     "threaten"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-03T21:01:25.477493+00:00",
+   [
+    "60",
+    "commutation",
+    "issu",
+    "joe",
+    "loui",
+    "pardon",
+    "posthumou",
+    "trump"
+   ],
+   "9822f5b6e1"
   ]
  ],
- "last_draft_at": "2026-12-03T20:47:13.812516+00:00",
+ "last_draft_at": "2026-12-03T21:00:54.138186+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-03T20:46:28.260214+00:00",
  "run_log": [
-  "12-03 18:15:12 run start",
-  "12-03 18:15:34 listening 11 min",
-  "12-03 18:32:58 run start",
-  "12-03 18:36:29 listening 8 min",
   "12-03 18:41:30 run start",
   "12-03 18:41:30 listening 11 min",
   "12-03 18:53:14 listening done",
@@ -18912,12 +19010,15 @@
   "12-03 20:46:27 run start",
   "12-03 20:47:20 listening 11 min",
   "12-03 20:58:14 listening done",
-  "12-03 20:58:14 run end after 707 s"
+  "12-03 20:58:14 run end after 707 s",
+  "12-03 21:00:53 run start",
+  "12-03 21:01:40 listening 11 min",
+  "12-03 21:12:34 listening done",
+  "12-03 21:12:34 run end after 700 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ballot_Box%2C_North_Lyme_CT.jpg/1920px-Ballot_Box%2C_North_Lyme_CT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Secretary_Sean_Duffy_signs_memorandum_to_reduce_restrictive_fuel_standards%2C_2025.jpg/1280px-Secretary_Sean_Duffy_signs_memorandum_to_reduce_restrictive_fuel_standards%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/2/2b/Russell_Senate_Office_Building_and_Dirksen_Senate_Office_Building_-_Washington_D.C..jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/2014-05-12_12_17_52_View_of_the_%22Falls_of_the_Delaware%22_and_downtown_Trenton%2C_New_Jersey_from_Morrisville%2C_Pennsylvania.JPG/1920px-2014-05-12_12_17_52_View_of_the_%22Falls_of_the_Delaware%22_and_downtown_Trenton%2C_New_Jersey_from_Morrisville%2C_Pennsylvania.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -18956,7 +19057,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg/1280px-January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg/1920px-Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Firefighters_fighting_fire_action.jpg/1920px-Firefighters_fighting_fire_action.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Amman_skyline_under_clouds%2C_Jordan%2C_2023.jpg/1920px-Amman_skyline_under_clouds%2C_Jordan%2C_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Amman_skyline_under_clouds%2C_Jordan%2C_2023.jpg/1920px-Amman_skyline_under_clouds%2C_Jordan%2C_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://upload.wikimedia.org/wikipedia/commons/3/3b/U.S._Department_of_Justice_headquarters%2C_August_12%2C_2006.jpg"
   ],
   "pools": {
    "donald trump": {
@@ -22492,7 +22594,6 @@
    }
   },
   "recent_ideas": [
-   "capitol hill",
    "kremlin walls",
    "st peters basilica",
    "house chamber, united states capitol",
@@ -22503,14 +22604,10 @@
    "senate chamber",
    "judge gavel",
    "firefighters fighting fire",
-   "firefighters fighting fire"
+   "firefighters fighting fire",
+   "department of justice"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Legal_Mansion_%2B_Court_Chambers%2C_2025_%2801%29.jpg/1920px-Legal_Mansion_%2B_Court_Chambers%2C_2025_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|7a8dd818": {
-    "s": 5,
-    "w": "street view of building",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg/1920px-Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|7a8dd818": {
     "s": 6,
     "w": "judge gavel on rainbow flag",
@@ -25005,6 +25102,11 @@
     "s": 5,
     "w": "Jordan city skyline",
     "p": "shows calm cityscape instead of the military vehicle accident"
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/3/3b/U.S._Department_of_Justice_headquarters%2C_August_12%2C_2006.jpg|fd787685": {
+    "s": 7,
+    "w": "Department of Justice building",
+    "p": ""
    }
   }
  },
@@ -25016,10 +25118,10 @@
   "2026-11-30": 33,
   "2026-12-01": 34,
   "2026-12-02": 32,
-  "2026-12-03": 25
+  "2026-12-03": 26
  },
- "last_auto_at": "2026-12-03T20:31:50.518458+00:00",
- "last_post_at": "2026-12-03T20:32:14.902839+00:00",
+ "last_auto_at": "2026-12-03T21:01:25.820372+00:00",
+ "last_post_at": "2026-12-03T21:01:31.007590+00:00",
  "reels_count": {
   "2026-11-27": 3,
   "2026-11-28": 3,
