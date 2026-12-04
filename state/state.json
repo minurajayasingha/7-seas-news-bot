@@ -13089,9 +13089,6 @@
   }
  },
  "seen_links": [
-  "https://www.nytimes.com/2026/11/19/climate/metals-company-seafloor-mining-auction.html",
-  "https://www.france24.com/en/americas/20261119-major-anti-gang-offensive-in-haiti-kills-34-suspected-gang-members",
-  "https://www.aljazeera.com/news/2026/11/19/haiti-police-say-at-least-34-suspected-gang-members-killed-in-raid?traffic_source=rss",
   "https://www.bbc.co.uk/news/articles/cqn70vxp5p4no?at_medium=RSS&at_campaign=rss",
   "https://www.theguardian.com/us-news/live/2026/nov/19/hakeem-jeffries-us-politics-demicrats-republicans-latest-news-updates",
   "https://www.independent.co.uk/news/world/americas/crime/thomas-markle-fit-for-trial-mentally-competen-b3088332.html",
@@ -15088,27 +15085,12 @@
   "https://www.newsweek.com/where-alice-huang-jensen-nvidia-china-affair-12795170",
   "https://www.nbcnews.com/meet-the-press/video/energy-sec-wright-says-jensen-huang-lost-his-security-clearance-unlikely-to-get-it-back-274683461696",
   "https://www.nbcnews.com/meet-the-press/video/democrats-clinch-historic-260-seat-majority-after-minnesota-recount-274683973656",
-  "https://www.aljazeera.com/news/2026/12/4/democrats-secure-260-seats-in-us-house-the-most-in-more-than-30-years?traffic_source=rss"
+  "https://www.aljazeera.com/news/2026/12/4/democrats-secure-260-seats-in-us-house-the-most-in-more-than-30-years?traffic_source=rss",
+  "https://abcnews.com/Politics/wireStory/former-homeland-security-secretary-kristi-noems-divorce-husband-138678859",
+  "https://www.independent.co.uk/news/world/americas/kristi-noem-donald-trump-sioux-falls-corey-lewandowski-associated-press-b3097179.html",
+  "https://thehill.com/homenews/administration/6260339-kristi-noem-divorce-settlement-maiden-name/"
  ],
  "recent_topics": [
-  [
-   "2026-12-01T22:51:22.279102+00:00",
-   [
-    "back",
-    "chip",
-    "expect",
-    "export",
-    "howard",
-    "longer",
-    "lutnick",
-    "nvidia",
-    "reportedly",
-    "senat",
-    "testify",
-    "testimony"
-   ],
-   "skipped"
-  ],
   [
    "2026-12-01T23:32:39.480964+00:00",
    [
@@ -18727,19 +18709,36 @@
     "secur"
    ],
    "4984cbcea5"
+  ],
+  [
+   "2026-12-04T22:46:17.083118+00:00",
+   [
+    "34",
+    "chang",
+    "dhs",
+    "divorc",
+    "finaliz",
+    "former",
+    "homeland",
+    "husband",
+    "kristi",
+    "nam",
+    "noem",
+    "secretary",
+    "security",
+    "seek",
+    "settlement"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-04T22:30:38.942429+00:00",
+ "last_draft_at": "2026-12-04T22:45:36.416555+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-04T22:00:53.978425+00:00",
  "run_log": [
-  "12-04 20:15:42 run start",
-  "12-04 20:17:58 listening 9 min",
-  "12-04 20:27:11 listening done",
-  "12-04 20:27:11 run end after 689 s",
   "12-04 20:30:38 run start",
   "12-04 20:36:24 listening 6 min",
   "12-04 20:42:16 listening done",
@@ -18775,7 +18774,11 @@
   "12-04 22:30:38 run start",
   "12-04 22:31:11 listening 11 min",
   "12-04 22:42:05 listening done",
-  "12-04 22:42:05 run end after 686 s"
+  "12-04 22:42:05 run end after 686 s",
+  "12-04 22:45:35 run start",
+  "12-04 22:46:17 listening 11 min",
+  "12-04 22:57:12 listening done",
+  "12-04 22:57:12 run end after 696 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
