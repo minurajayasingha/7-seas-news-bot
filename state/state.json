@@ -12787,8 +12787,6 @@
   }
  },
  "seen_links": [
-  "https://www.nytimes.com/2026/11/18/world/canada/trump-carney-meeting-asia-us-canada-trade.html",
-  "https://www.newsweek.com/pete-hegseth-venezuela-visit-resources-delcy-rodriguez-12735771",
   "https://thehill.com/policy/defense/6228102-hegseth-meets-venezuela-rodriquez/",
   "https://www.washingtonexaminer.com/policy/healthcare/4807680/sanders-vows-floor-vote-on-medicare-for-all-regardless-of-majority-leader/",
   "https://www.independent.co.uk/news/world/americas/us-politics/bernie-sanders-medicare-for-all-plan-trump-b3087451.html",
@@ -14786,31 +14784,11 @@
   "https://www.newsweek.com/chuck-schumer-reveals-senate-democratic-leadership-team-whos-doing-what-12792286",
   "https://www.washingtonpost.com/politics/2026/12/03/first-time-black-women-will-serve-us-senate-leadership/",
   "https://www.newsweek.com/trump-pardons-drug-offender-kim-kardashian-helped-save-from-life-sentence-12792389",
-  "https://www.nytimes.com/2026/12/03/us/politics/trump-pardons-clean-air-act-violators-drug-offenders.html"
+  "https://www.nytimes.com/2026/12/03/us/politics/trump-pardons-clean-air-act-violators-drug-offenders.html",
+  "https://www.nbcnews.com/news/us-news/north-carolina-father-sons-accused-luring-illegally-killing-dozens-bla-rcna612735",
+  "https://www.independent.co.uk/news/world/americas/crime/north-carolina-family-indicted-torturing-black-bears-b3096498.html"
  ],
  "recent_topics": [
-  [
-   "2026-12-01T01:01:03.375867+00:00",
-   [
-    "accus",
-    "bury",
-    "ceo",
-    "credibility",
-    "gop",
-    "grill",
-    "huang",
-    "jeffry",
-    "jensen",
-    "nvidia",
-    "scandal",
-    "senator",
-    "set",
-    "spy",
-    "truth",
-    "try"
-   ],
-   "skipped"
-  ],
   [
    "2026-12-01T01:16:00.503839+00:00",
    [
@@ -18640,19 +18618,33 @@
     "violator"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-04T01:01:52.059835+00:00",
+   [
+    "accus",
+    "bear",
+    "carolina",
+    "charg",
+    "dozen",
+    "father",
+    "illegally",
+    "kill",
+    "lur",
+    "north",
+    "son",
+    "tortur"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-04T00:46:40.751773+00:00",
+ "last_draft_at": "2026-12-04T01:01:24.297040+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-04T00:45:45.187505+00:00",
  "run_log": [
-  "12-03 22:28:27 run start",
-  "12-03 22:28:37 listening 11 min",
-  "12-03 22:44:41 run start",
-  "12-03 22:45:28 listening 11 min",
   "12-03 22:56:19 run start",
   "12-03 22:56:29 listening 11 min",
   "12-03 23:07:48 listening done",
@@ -18688,7 +18680,11 @@
   "12-04 00:45:44 run start",
   "12-04 00:46:49 listening 10 min",
   "12-04 00:57:18 listening done",
-  "12-04 00:57:18 run end after 693 s"
+  "12-04 00:57:18 run end after 693 s",
+  "12-04 01:01:23 run start",
+  "12-04 01:01:52 listening 11 min",
+  "12-04 01:12:57 listening done",
+  "12-04 01:12:57 run end after 693 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
