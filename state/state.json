@@ -14694,28 +14694,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-01T07:31:34.728869+00:00",
-   [
-    "bridg",
-    "clos",
-    "explosion",
-    "heard",
-    "imminent",
-    "kyiv",
-    "large-scal",
-    "missil",
-    "morn",
-    "moscow",
-    "prepar",
-    "strik",
-    "ukraine-russia",
-    "war",
-    "warn",
-    "zelensky"
-   ],
-   "1fdf028e10"
-  ],
-  [
    "2026-12-01T07:45:45.472577+00:00",
    [
     "advanc",
@@ -18473,17 +18451,13 @@
    "f05197b0f0"
   ]
  ],
- "last_draft_at": "2026-12-04T07:15:36.077534+00:00",
+ "last_draft_at": "2026-12-04T07:30:43.546102+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-04T06:46:49.749410+00:00",
  "run_log": [
-  "12-04 04:48:10 run start",
-  "12-04 04:48:29 listening 11 min",
-  "12-04 04:59:48 listening done",
-  "12-04 04:59:48 run end after 697 s",
   "12-04 05:00:48 run start",
   "12-04 05:01:27 listening 11 min",
   "12-04 05:12:23 listening done",
@@ -18519,7 +18493,11 @@
   "12-04 07:15:35 run start",
   "12-04 07:15:55 listening 11 min",
   "12-04 07:27:15 listening done",
-  "12-04 07:27:15 run end after 699 s"
+  "12-04 07:27:15 run end after 699 s",
+  "12-04 07:30:43 run start",
+  "12-04 07:30:53 listening 11 min",
+  "12-04 07:42:11 listening done",
+  "12-04 07:42:11 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
