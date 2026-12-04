@@ -1,103 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "03328189c9": {
-   "id": "03328189c9",
-   "headline": "Powerful earthquake strikes southern Mexico after recent California activity",
-   "summary": "A powerful 6.8 magnitude earthquake struck southern Mexico, according to the United States Geological Survey. The large tremor occurred as Mexico's president prepared for a news conference.",
-   "label": "WORLD",
-   "hook": "",
-   "key_points": [
-    "The 6.8 magnitude earthquake rocked southern Mexico.",
-    "The tremor happened during a planned news conference.",
-    "Recent earthquakes also hit California and Alaska."
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#MexicoEarthquake",
-    "#Earthquake",
-    "#WorldNews"
-   ],
-   "sources": [
-    "ABC News",
-    "Newsweek",
-    "The Independent"
-   ],
-   "link": "https://www.newsweek.com/predicted-odds-for-the-big-one-as-earthquakes-hit-california-12779730",
-   "links": [
-    [
-     "Newsweek",
-     "https://www.newsweek.com/predicted-odds-for-the-big-one-as-earthquakes-hit-california-12779730"
-    ],
-    [
-     "The Independent",
-     "https://www.independent.co.uk/news/world/americas/mexico-earthquake-magnitude-california-aftershocks-b3093948.html"
-    ],
-    [
-     "ABC News",
-     "https://abcnews.com/International/wireStory/powerful-68-earthquake-rocks-southern-mexico-immediate-damage-138531360"
-    ]
-   ],
-   "bg": {
-    "type": "map",
-    "photos": [],
-    "location": "Mexico",
-    "lat": 23.0,
-    "lon": -102.0,
-    "country": "Mexico",
-    "state": "",
-    "pin": false,
-    "fit": true
-   },
-   "img_post": {
-    "headline": "Powerful earthquake strikes southern Mexico after recent California activity",
-    "people": [],
-    "image_query": "Mexico City skyline",
-    "image_queries": [
-     "seismograph machine",
-     "emergency services",
-     "building cracks",
-     "street evacuation"
-    ],
-    "image_style": "incident",
-    "location": "Mexico",
-    "nearby_city": "Mexico City, Mexico",
-    "event_query": "Mexico earthquake damage",
-    "topic_photo": "seismograph",
-    "label": "WORLD",
-    "action_subject": "collapsed building rescue",
-    "news_time": "2026-11-30T14:49:37+00:00"
-   },
-   "created_at": "2026-11-30T18:32:06.134367+00:00",
-   "news_time": "2026-11-30T14:49:37+00:00",
-   "news_latest": "2026-11-30T18:21:40+00:00",
-   "importance": 8,
-   "caption": "Powerful earthquake strikes southern Mexico after recent California activity\n\nA powerful 6.8 magnitude earthquake struck southern Mexico, according to the United States Geological Survey. The large tremor occurred as Mexico's president prepared for a news conference.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#MexicoEarthquake #Earthquake #WorldNews #7SeasNews",
-   "photo_line": "📷 news map (no fitting photo)",
-   "status": "posted",
-   "tg_message_id": 1133,
-   "tg_file_id": "AgACAgUAAxkDAAIEbWsNwSlUM3emCAQGNWTbXEC57b6nAAJ3FmsbtvZxVPXDqSDjKBtWAQADAgADdwADPQQ",
-   "queued_at": "2026-11-30T18:32:09.595040+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-11-30T18:32:09.595063+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122114269197548584",
-   "posted_at": "2026-11-30T18:32:10.118154+00:00",
-   "log_text": "✅ <b>Published</b> · Nov 30 · 1:32 PM New York · 12:02 AM Sri Lanka\n\n<b>Powerful earthquake strikes southern Mexico after recent California activity</b>\n<i>ABC News, Newsweek, The Independent</i>\n🟢 <b>Latest:</b> 11:51 PM Sri Lanka (10 min ago) · first reported 8:19 PM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122114269197548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “Earthquake strikes Los Angeles area in Southern California”. Tap 🗑 Delete if it's the same news.</i>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 843,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122114269197548584_1448242376975035",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-03T17:30:43.139561+00:00"
-  },
   "7fc2c6b78e": {
    "id": "7fc2c6b78e",
    "headline": "Nvidia tightens export controls before congressional hearings",
@@ -13473,11 +13376,93 @@
     "shares": 0
    },
    "stats_at": "2026-12-04T18:04:50.693043+00:00"
+  },
+  "1975c673c7": {
+   "id": "1975c673c7",
+   "headline": "Death toll rises to 62 in Indonesia Papua unrest",
+   "summary": "Police in Indonesia report that the death toll from unrest in the Papua region has reached 62. Authorities state that more than 50 of the victims were civilians following the independence anniversary riots.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Unrest followed the independence anniversary",
+    "More than 50 victims were civilians",
+    "Police reported the updated death toll"
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Indonesia",
+    "#Papua",
+    "#WorldNews"
+   ],
+   "sources": [
+    "ABC News",
+    "BBC"
+   ],
+   "link": "https://abcnews.com/International/wireStory/death-toll-rises-62-unrest-indonesias-papua-region-138658932",
+   "links": [
+    [
+     "ABC News",
+     "https://abcnews.com/International/wireStory/death-toll-rises-62-unrest-indonesias-papua-region-138658932"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Papua, Indonesia",
+    "lat": -2.53333333,
+    "lon": 140.71666667,
+    "country": "Indonesia",
+    "state": ""
+   },
+   "img_post": {
+    "headline": "Death toll rises to 62 in Indonesia Papua unrest",
+    "people": [],
+    "image_query": "Papua landscape",
+    "image_queries": [
+     "Indonesian police officers",
+     "Papua street scene",
+     "Indonesian flag",
+     "urban unrest"
+    ],
+    "image_style": "incident",
+    "location": "Papua, Indonesia",
+    "nearby_city": "Jakarta, Indonesia",
+    "event_query": "Papua region unrest",
+    "topic_photo": "police line",
+    "label": "CONFLICT",
+    "action_subject": "police officers at work",
+    "news_time": "2026-12-04T16:00:32+00:00"
+   },
+   "created_at": "2026-12-04T18:31:39.982585+00:00",
+   "news_time": "2026-12-04T16:00:32+00:00",
+   "news_latest": "2026-12-04T18:22:45+00:00",
+   "importance": 7,
+   "caption": "Death toll rises to 62 in Indonesia Papua unrest\n\nPolice in Indonesia report that the death toll from unrest in the Papua region has reached 62. Authorities state that more than 50 of the victims were civilians following the independence anniversary riots.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Indonesia #Papua #WorldNews #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1292,
+   "tg_file_id": "AgACAgUAAxkDAAIFDGsTBw1KLoSahpFXmsINOZkwMzvsAAKzE2sbeV6ZVIkFDeulscy5AQADAgADdwADPQQ",
+   "queued_at": "2026-12-04T18:31:42.034542+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-04T18:31:42.034574+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122116152465548584",
+   "posted_at": "2026-12-04T18:31:42.335964+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 04 · 1:31 PM New York · 12:01 AM Sri Lanka\n\n<b>Death toll rises to 62 in Indonesia Papua unrest</b>\n<i>ABC News, BBC</i>\n🟢 <b>Latest:</b> 11:52 PM Sri Lanka (9 min ago) · first reported 9:30 PM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122116152465548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1003,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122116152465548584_1128660906645878"
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/americas/us-politics/trump-doj-midterms-election-fraud-cases-b3088073.html",
-  "https://www.nytimes.com/2026/11/19/us/politics/trump-mar-a-lago-search-bill-essayli.html",
   "https://www.independent.co.uk/news/world/americas/crime/susan-smith-sons-car-south-carolina-lake-b3088099.html",
   "https://www.bbc.co.uk/news/articles/ckdd1y09eqjmo?at_medium=RSS&at_campaign=rss",
   "https://www.nytimes.com/live/2026/11/18/world/trump-xi-putin-apec",
@@ -15475,21 +15460,11 @@
   "https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone?traffic_source=rss",
   "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
   "https://www.france24.com/en/france/20261204-france-deports-swedish-climate-academic-andreas-malm-over-october-7-comments",
-  "https://www.theguardian.com/world/2026/dec/04/french-police-arrest-climate-academic-andreas-malm"
+  "https://www.theguardian.com/world/2026/dec/04/french-police-arrest-climate-academic-andreas-malm",
+  "https://abcnews.com/International/wireStory/death-toll-rises-62-unrest-indonesias-papua-region-138658932",
+  "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss"
  ],
  "recent_topics": [
-  [
-   "2026-12-01T18:34:03.703888+00:00",
-   [
-    "century",
-    "pois",
-    "population",
-    "shrink",
-    "sinc",
-    "tim"
-   ],
-   "5eaea193aa"
-  ],
   [
    "2026-12-01T19:03:28.845818+00:00",
    [
@@ -19073,19 +19048,39 @@
     "swedish"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-04T18:31:42.034327+00:00",
+   [
+    "62",
+    "64",
+    "anniversary",
+    "deadly",
+    "death",
+    "independenc",
+    "indonesia",
+    "kill",
+    "least",
+    "link",
+    "movement",
+    "papua",
+    "region",
+    "riot",
+    "ris",
+    "toll",
+    "unfold",
+    "unrest"
+   ],
+   "1975c673c7"
   ]
  ],
- "last_draft_at": "2026-12-04T18:16:57.687580+00:00",
+ "last_draft_at": "2026-12-04T18:30:39.682208+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-04T18:04:50.693043+00:00",
  "run_log": [
-  "12-04 16:20:35 run start",
-  "12-04 16:22:28 listening 10 min",
-  "12-04 16:32:06 listening done",
-  "12-04 16:32:06 run end after 691 s",
   "12-04 16:32:39 run start",
   "12-04 16:33:08 listening 11 min",
   "12-04 16:44:27 listening done",
@@ -19121,7 +19116,11 @@
   "12-04 18:16:57 run start",
   "12-04 18:17:07 listening 11 min",
   "12-04 18:28:26 listening done",
-  "12-04 18:28:26 run end after 688 s"
+  "12-04 18:28:26 run end after 688 s",
+  "12-04 18:30:39 run start",
+  "12-04 18:31:58 listening 10 min",
+  "12-04 18:42:26 listening done",
+  "12-04 18:42:26 run end after 707 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -22748,21 +22747,6 @@
    "capitolio de la habana"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gogojo_iela_and_Riga_skyline_from_Latvian_Academy_of_Sciences_Observation_deck.jpg/1920px-Gogojo_iela_and_Riga_skyline_from_Latvian_Academy_of_Sciences_Observation_deck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|280d2fc6": {
-    "s": 5,
-    "w": "Riga cityscape and skyline",
-    "p": "photo shows city skyline instead of fighter jets scrambling"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/IMG7218_Notarzteinsatzfahrzeug_Wei%C3%9Fes_Kreuz_Bozen%2C_Mercedes-Benz_M-Class%2C_WK419%2C_Front_Left%2C_2019.jpg/1920px-IMG7218_Notarzteinsatzfahrzeug_Wei%C3%9Fes_Kreuz_Bozen%2C_Mercedes-Benz_M-Class%2C_WK419%2C_Front_Left%2C_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|e8285bb9": {
-    "s": 0,
-    "w": "emergency response vehicle parked",
-    "p": "archive image of an emergency vehicle, does not fit conflict strike story"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Al-Hurreya_Square-Taiz.JPG/1920px-Al-Hurreya_Square-Taiz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|e8285bb9": {
-    "s": 0,
-    "w": "protest in Taiz Yemen",
-    "p": "shows a protest, not an airstrike"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Sana%27a_skyline.jpg/1920px-Sana%27a_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|e8285bb9": {
     "s": 0,
     "w": "Sana'a skyline, Yemen",
@@ -25247,6 +25231,21 @@
     "s": 0,
     "w": "ruined street in Syria",
     "p": "shows ancient ruins instead of the military conflict event"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Bruneian_police_officer_in_Belait.jpg/1920px-Bruneian_police_officer_in_Belait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|3fa6a785": {
+    "s": 0,
+    "w": "police officer in uniform",
+    "p": "wrong country or person for Indonesia Papua unrest"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Jakarta_Indonesia_Police-officers-01.jpg/1920px-Jakarta_Indonesia_Police-officers-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|3fa6a785": {
+    "s": 6,
+    "w": "police officers standing at intersection",
+    "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Jakarta_skyline_at_dusk_from_Central_Jakarta%2C_Indonesia.jpg/1920px-Jakarta_skyline_at_dusk_from_Central_Jakarta%2C_Indonesia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|3fa6a785": {
+    "s": 0,
+    "w": "Jakarta skyline",
+    "p": "wrong city"
    }
   }
  },
@@ -25258,10 +25257,10 @@
   "2026-12-01": 34,
   "2026-12-02": 32,
   "2026-12-03": 30,
-  "2026-12-04": 26
+  "2026-12-04": 27
  },
- "last_auto_at": "2026-12-04T17:55:27.296186+00:00",
- "last_post_at": "2026-12-04T17:55:48.245791+00:00",
+ "last_auto_at": "2026-12-04T18:31:42.335964+00:00",
+ "last_post_at": "2026-12-04T18:31:47.315320+00:00",
  "reels_count": {
   "2026-11-27": 3,
   "2026-11-28": 3,
