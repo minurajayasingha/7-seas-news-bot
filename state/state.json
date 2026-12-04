@@ -18277,17 +18277,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-04T04:48:10.912059+00:00",
+ "last_draft_at": "2026-12-04T05:00:53.687650+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-04T04:35:52.403540+00:00",
  "run_log": [
-  "12-04 01:45:35 run start",
-  "12-04 01:49:03 listening 8 min",
-  "12-04 01:57:01 listening done",
-  "12-04 01:57:01 run end after 685 s",
   "12-04 02:00:44 run start",
   "12-04 02:00:53 listening 11 min",
   "12-04 02:12:12 listening done",
@@ -18323,7 +18319,11 @@
   "12-04 04:48:10 run start",
   "12-04 04:48:29 listening 11 min",
   "12-04 04:59:48 listening done",
-  "12-04 04:59:48 run end after 697 s"
+  "12-04 04:59:48 run end after 697 s",
+  "12-04 05:00:48 run start",
+  "12-04 05:01:27 listening 11 min",
+  "12-04 05:12:23 listening done",
+  "12-04 05:12:23 run end after 694 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -24441,222 +24441,6 @@
   "2026-12-03": 3
  },
  "roundup": {
-  "2026-11-25": {
-   "status": "built",
-   "plan": {
-    "parts": [
-     {
-      "name": "WAR & CONFLICT",
-      "tag": "#warnews",
-      "stories": [
-       4,
-       14,
-       26,
-       18,
-       7,
-       3,
-       5
-      ],
-      "hook": "Yemen loses territory. Ukraine intercepts jet drone.",
-      "title": "Houthi advances and ongoing drone warfare in Ukraine",
-      "question": "How will international allies respond to the Houthi advances in Yemen?",
-      "hashtags": [
-       "#ukraine",
-       "#yemen"
-      ],
-      "tags": [
-       "ukraine war",
-       "houthi attacks",
-       "yemeni government",
-       "military drone",
-       "middle east conflict",
-       "security news"
-      ],
-      "of": 3
-     },
-     {
-      "name": "US NEWS",
-      "tag": "#usnews",
-      "stories": [
-       2,
-       13,
-       8,
-       27,
-       1,
-       22,
-       16,
-       17,
-       29,
-       9
-      ],
-      "hook": "Trump raises tariffs. Judge blocks birthright order.",
-      "title": "Trump tariff hikes and federal court blocks birthright order",
-      "question": "What economic impact will the new tariff hikes have on global trade?",
-      "hashtags": [
-       "#economy",
-       "#supremecourt"
-      ],
-      "tags": [
-       "donald trump",
-       "us tariffs",
-       "birthright citizenship",
-       "federal judge",
-       "us politics",
-       "supreme court news"
-      ],
-      "of": 3
-     },
-     {
-      "name": "WORLD NEWS",
-      "tag": "#worldnews",
-      "stories": [
-       24,
-       28,
-       15,
-       10,
-       11,
-       12,
-       6,
-       19,
-       25,
-       21,
-       20,
-       23
-      ],
-      "hook": "Storm postpones parade. Judges recommend drop.",
-      "title": "Storm postpones New York parade and Israeli court updates",
-      "question": "",
-      "hashtags": [
-       "#worldnews",
-       "#weather"
-      ],
-      "tags": [
-       "new york parade",
-       "netanyahu trial",
-       "spacex data centers",
-       "storm damage",
-       "global news",
-       "international update"
-      ],
-      "of": 3
-     }
-    ],
-    "dropped": [
-     {
-      "n": 21,
-      "why": "obituary not hard news"
-     }
-    ],
-    "ids": [
-     "9e6b4eb1ce",
-     "d9608f9baa",
-     "51474f06b5",
-     "5e34a7a9f8",
-     "ec1374253b",
-     "5dfa604e0a",
-     "dd60faf785",
-     "493c59d042",
-     "fa9fe84258",
-     "78d97024b0",
-     "97048f5685",
-     "9f3c068b5d",
-     "851407ea19",
-     "4b6679d458",
-     "cadf7d77ed",
-     "3904eafdda",
-     "27a6a70713",
-     "e7cdb25570",
-     "4ea9865f2a",
-     "f9c9455fd6",
-     "3ee47cde15",
-     "7341fbff6e",
-     "4013517ff8",
-     "1d3483a120",
-     "405fa4f461",
-     "6cc600fdef",
-     "ec1efea0e0",
-     "66326824d0",
-     "2c907c668e"
-    ]
-   },
-   "heads": [
-    "Dan Sullivan concedes Alaska Senate race to Mary Peltola",
-    "Donald Trump raises tariffs on sixteen major economies",
-    "Colombian forces free hostages after storming Cartagena supermarket",
-    "Yemeni government loses territory as Houthi militia advances",
-    "Eisenkot issues warnings over potential new strikes on Iran",
-    "China investigates Politburo member and Shanghai party chief Chen Jining",
-    "Yemen Houthis claim attacks on Riyadh and Saudi refinery",
-    "Donald Trump and Gavin Newsom engage in political feud",
-    "US administration rules out troops in Ukraine under post-war security guarantees",
-    "Kilmar Abrego Garcia arrives in Spain after leaving United States",
-    "Melania Trump announces reunion of nine children amid Ukraine war",
-    "Israeli high court signals Netanyahu trial challenges as envoy urges Gaza plan",
-    "Federal judge blocks Donald Trump birthright citizenship order",
-    "Ukraine intercepts Russian jet-powered drone with laser system",
-    "FCC approves SpaceX plan for 1 million space data centers",
-    "Maine Senator elect Troy Jackson endorses Chris Van Hollen for Senate leader",
-    "House Minority Leader criticizes Trump administration over Iowa detonation",
-    "US approves possible sale of F-16 equipment to Ukraine",
-    "Fuel tanker crash ignites highway fire in Cairo killing dozens",
-    "Israeli parliament advances October 7 inquiry and proposed bill",
-    "Duran Duran guitarist Andy Taylor dies aged 65",
-    "Judge halts order for Fulton County 2020 ballot copies",
-    "US billionaire and agency reach deal for Lukoil assets",
-    "Powerful storm forces historic postponement of New York Thanksgiving Day Parade",
-    "Pacifica Pier collapses as storms bring high tides to California",
-    "Ukraine says it strikes Russian military base in Nizhny Novgorod",
-    "Judge blocks Federal Communications Commission review of broadcast licenses",
-    "Israeli judges recommend prosecutors drop Netanyahu corruption trial",
-    "Federal judge rules against Democrats on tax-funded ads"
-   ],
-   "asked_at": "2026-11-26T05:10:06.336056+00:00",
-   "test": false,
-   "msg_id": 1009,
-   "approved_by": "auto",
-   "approved_at": "2026-11-26T08:15:36.393358+00:00",
-   "dispatch_at": "2026-11-26T08:15:36.393366+00:00",
-   "dispatch_tries": 1,
-   "headlines": [
-    "Yemeni government loses territory as Houthi militia advances",
-    "Ukraine intercepts Russian jet-powered drone with laser system",
-    "Ukraine says it strikes Russian military base in Nizhny Novgorod",
-    "US approves possible sale of F-16 equipment to Ukraine",
-    "Yemen Houthis claim attacks on Riyadh and Saudi refinery",
-    "Colombian forces free hostages after storming Cartagena supermarket",
-    "Eisenkot issues warnings over potential new strikes on Iran",
-    "Donald Trump raises tariffs on sixteen major economies",
-    "Federal judge blocks Donald Trump birthright citizenship order",
-    "Donald Trump and Gavin Newsom engage in political feud",
-    "Judge blocks Federal Communications Commission review of broadcast licenses",
-    "Dan Sullivan concedes Alaska Senate race to Mary Peltola",
-    "Judge halts order for Fulton County 2020 ballot copies",
-    "Maine Senator elect Troy Jackson endorses Chris Van Hollen for Senate leader",
-    "House Minority Leader criticizes Trump administration over Iowa detonation",
-    "Federal judge rules against Democrats on tax-funded ads",
-    "US administration rules out troops in Ukraine under post-war security guarantees",
-    "Powerful storm forces historic postponement of New York Thanksgiving Day Parade",
-    "Israeli judges recommend prosecutors drop Netanyahu corruption trial",
-    "FCC approves SpaceX plan for 1 million space data centers",
-    "Kilmar Abrego Garcia arrives in Spain after leaving United States",
-    "Melania Trump announces reunion of nine children amid Ukraine war",
-    "Israeli high court signals Netanyahu trial challenges as envoy urges Gaza plan",
-    "China investigates Politburo member and Shanghai party chief Chen Jining",
-    "Fuel tanker crash ignites highway fire in Cairo killing dozens",
-    "Pacifica Pier collapses as storms bring high tides to California",
-    "Duran Duran guitarist Andy Taylor dies aged 65",
-    "Israeli parliament advances October 7 inquiry and proposed bill",
-    "US billionaire and agency reach deal for Lukoil assets"
-   ],
-   "done": {
-    "tt1": true,
-    "log1": true,
-    "tt2": true,
-    "log2": true,
-    "tt3": true,
-    "log3": true
-   }
-  },
   "2026-11-26": {
    "status": "built",
    "plan": {
@@ -26023,6 +25807,182 @@
     "tt3": true,
     "log3": true
    }
+  },
+  "2026-12-03": {
+   "status": "asked",
+   "plan": {
+    "parts": [
+     {
+      "name": "WAR & CONFLICT",
+      "tag": "#warnews",
+      "stories": [
+       16,
+       18,
+       3,
+       24,
+       25
+      ],
+      "hook": "France holds general. US troops to Gaza.",
+      "title": "France holds former Syrian general over chemical attacks",
+      "question": "",
+      "hashtags": [
+       "#conflict",
+       "#security"
+      ],
+      "tags": [
+       "syria chemical attacks",
+       "gaza troops",
+       "iran spying",
+       "mosque arson",
+       "us soldiers jordan",
+       "conflict news"
+      ],
+      "of": 3
+     },
+     {
+      "name": "US NEWS",
+      "tag": "#usnews",
+      "stories": [
+       22,
+       26,
+       27,
+       17,
+       2,
+       11,
+       9,
+       15,
+       21,
+       23,
+       28,
+       29,
+       30
+      ],
+      "hook": "Trump signs reform. Pardons issued.",
+      "title": "Trump signs permitting reform and issues pardons",
+      "question": "How will the new permitting reform bill impact the economy?",
+      "hashtags": [
+       "#useconomy",
+       "#uspolitics"
+      ],
+      "tags": [
+       "permitting reform",
+       "trump pardons",
+       "jobless claims",
+       "senate banking",
+       "execution rescheduled",
+       "us politics"
+      ],
+      "of": 3
+     },
+     {
+      "name": "WORLD NEWS",
+      "tag": "#worldnews",
+      "stories": [
+       10,
+       20,
+       1,
+       19,
+       14,
+       13,
+       4,
+       6,
+       7,
+       8,
+       12,
+       5
+      ],
+      "hook": "UN warns El Nino. Gonzalez returns.",
+      "title": "UN warns El Nino peak and Gonzalez returns to Venezuela",
+      "question": "What impact will the upcoming El Nino peak have globally?",
+      "hashtags": [
+       "#worldnews",
+       "#global"
+      ],
+      "tags": [
+       "el nino peak",
+       "venezuela exile",
+       "encryption upgrades",
+       "ethiopia overhaul",
+       "vatican report",
+       "world news"
+      ],
+      "of": 3
+     }
+    ],
+    "dropped": [
+     {
+      "n": 30,
+      "why": "Paused lower court ruling"
+     }
+    ],
+    "ids": [
+     "47d6e907d6",
+     "a5193eccd0",
+     "d0c6413f24",
+     "8ff66eddf5",
+     "effb525135",
+     "08e6a6be95",
+     "16e92bb3d2",
+     "96be03dbd4",
+     "a801a30a72",
+     "079334e734",
+     "ecdce6745a",
+     "178e248ef8",
+     "583876932e",
+     "c874a00a76",
+     "5a3e144f4d",
+     "f0c615c9cd",
+     "c66029a61f",
+     "9238e81a4d",
+     "0d94074e45",
+     "8a7f8ac5a0",
+     "33ea4a09b5",
+     "a5fb7eaa37",
+     "2e9e064cc4",
+     "a1df56b540",
+     "ad9d50160d",
+     "9822f5b6e1",
+     "29c0410424",
+     "cbdb2ea915",
+     "a479aaef52",
+     "4d1a9804ff"
+    ]
+   },
+   "heads": [
+    "Tech companies urge immediate encryption upgrades after US warning",
+    "US military reschedules Fort Hood shooter execution for Saturday",
+    "British police arrest two people on suspicion of spying for Iran",
+    "Iran tests US blockade limits while seeking regional economic ties",
+    "Six Israeli MPs leave Naftali Bennett party to join Gadi Eisenkot talks",
+    "United Arab Emirates announces exit from Quad in Sudan",
+    "Reform UK receives large donations and holds press conference",
+    "North Korean Leader Kim Jong Un Visits Chinese Port City",
+    "Trump denies reports of searching for a replacement for Hegseth",
+    "UN warns strongest El Nino on record will peak soon",
+    "Top State Department lawyer Brock Dahl abruptly resigns",
+    "Moscow summons British and French ambassadors over fake phone call",
+    "Marine Le Pen outlines foreign and EU policy plans",
+    "Vatican report finds religious superiors abused nuns and friars",
+    "Trump and Jeffries discuss health care and immigration in call",
+    "France holds former Syrian general over 2013 chemical attacks",
+    "Senate Banking Committee authorizes subpoena for Commerce Secretary Howard Lutnick",
+    "US military plans to deploy 500 international troops to Gaza",
+    "Ethiopia plans constitutional overhaul to replace parliamentary republic",
+    "Edmundo Gonzalez announces return to Venezuela from exile",
+    "Senate confirms Jesus Osete as federal judge",
+    "Trump signs major bipartisan permitting reform bill into law",
+    "Oregon Supreme Court upholds limits on gun magazine capacity",
+    "FBI investigates suspected arson attacks on two Texas mosques",
+    "Two US soldiers killed in vehicle accident in Jordan",
+    "Trump issues more than 60 pardons and commutations",
+    "US jobless claims drop to lowest level since 1969",
+    "Chuck Schumer names 15 people to Senate Democratic leadership",
+    "Department of Justice drops cases against sixteen Minnesota ICE protesters",
+    "Judge pauses Washington state ban on transgender sports"
+   ],
+   "asked_at": "2026-12-04T05:00:53.242474+00:00",
+   "test": false,
+   "msg_id": 1261
   }
  },
  "run_once_done": [
