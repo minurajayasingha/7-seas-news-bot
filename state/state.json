@@ -12784,13 +12784,97 @@
     "shares": 0
    },
    "stats_at": "2026-12-04T00:45:45.187505+00:00"
+  },
+  "a479aaef52": {
+   "id": "a479aaef52",
+   "headline": "Department of Justice drops cases against sixteen Minnesota ICE protesters",
+   "summary": "Federal criminal cases against sixteen demonstrators in Minnesota are on track to be dismissed. The arrests occurred during an immigration enforcement operation in January.",
+   "label": "US POLITICS",
+   "hook": "Why were the federal charges against these protesters dropped?",
+   "key_points": [
+    "Pam Bondi posted names and mugshots on X.",
+    "Protesters were accused of assaulting federal agents.",
+    "The arrests occurred during Operation Metro Surge."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USPolitics",
+    "#Minnesota",
+    "#DepartmentOfJustice"
+   ],
+   "sources": [
+    "NBC News",
+    "The Guardian"
+   ],
+   "link": "https://www.theguardian.com/us-news/2026/dec/03/minneapolis-ice-protesters-charges-dismissed",
+   "links": [
+    [
+     "The Guardian",
+     "https://www.theguardian.com/us-news/2026/dec/03/minneapolis-ice-protesters-charges-dismissed"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/politics/justice-department/doj-drops-minnesota-ice-protester-cases-posted-social-media-pam-bondi-rcna612652"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/WI_Crowd_in_Madison_around_noon_on_12_March._%285521175823%29.jpg/1920px-WI_Crowd_in_Madison_around_noon_on_12_March._%285521175823%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Yuri Keegstra from Milwaukee, USA / Wikimedia Commons (CC BY-SA 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 8,
+      "shows": "protest crowd with signs"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "Department of Justice drops cases against sixteen Minnesota ICE protesters",
+    "people": [],
+    "image_query": "Minnesota state capitol",
+    "image_queries": [
+     "Department of Justice building",
+     "federal courthouse",
+     "protest crowd with signs",
+     "Immigration and Customs Enforcement building"
+    ],
+    "image_style": "scene",
+    "location": "Minnesota, US",
+    "nearby_city": "Minneapolis, Minnesota",
+    "event_query": "Minnesota immigration protest",
+    "topic_photo": "judge gavel",
+    "label": "US POLITICS",
+    "action_subject": "protest crowd with signs",
+    "news_time": "2026-12-03T20:03:26+00:00"
+   },
+   "created_at": "2026-12-04T01:16:53.071350+00:00",
+   "news_time": "2026-12-03T20:03:26+00:00",
+   "news_latest": "2026-12-04T00:46:03+00:00",
+   "importance": 6,
+   "caption": "Department of Justice drops cases against sixteen Minnesota ICE protesters\n\nFederal criminal cases against sixteen demonstrators in Minnesota are on track to be dismissed. The arrests occurred during an immigration enforcement operation in January.\n\n💬 Why were the federal charges against these protesters dropped?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USPolitics #Minnesota #DepartmentOfJustice #7SeasNews",
+   "photo_line": "📷 8/10 protest crowd with signs · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1259,
+   "tg_file_id": "AgACAgUAAxkDAAIE62sSFIdGSHFRsYMZkTUCqTf6jG-aAAKSG2sbeV6RVGu0vLEMjMp9AQADAgADdwADPQQ",
+   "queued_at": "2026-12-04T01:16:55.528301+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-04T01:16:55.528323+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122115790983548584",
+   "posted_at": "2026-12-04T01:16:55.856825+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 03 · 8:17 PM New York · 6:47 AM Sri Lanka\n\n<b>Department of Justice drops cases against sixteen Minnesota ICE protesters</b>\n<i>NBC News, The Guardian</i>\n🟢 <b>Latest:</b> 6:16 AM Sri Lanka (30 min ago) · first reported 1:33 AM\n📷 8/10 protest crowd with signs · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122115790983548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 972,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122115790983548584_2440701643131276"
   }
  },
  "seen_links": [
-  "https://thehill.com/policy/defense/6228102-hegseth-meets-venezuela-rodriquez/",
-  "https://www.washingtonexaminer.com/policy/healthcare/4807680/sanders-vows-floor-vote-on-medicare-for-all-regardless-of-majority-leader/",
-  "https://www.independent.co.uk/news/world/americas/us-politics/bernie-sanders-medicare-for-all-plan-trump-b3087451.html",
-  "https://www.axios.com/2026/11/18/islam-largest-religion-christianity-pew-2035",
   "https://www.aljazeera.com/video/newsfeed/2026/11/18/muslims-projected-to-overtake-christians-as-worlds-largest-religious-group?traffic_source=rss",
   "https://www.washingtonpost.com/religion/2026/11/18/muslims-outnumber-christians-worlds-largest-religion-by-2035-study-finds/",
   "https://thehill.com/policy/healthcare/6228600-nih-retires-last-research-chimpanzees-2027/",
@@ -14786,28 +14870,13 @@
   "https://www.newsweek.com/trump-pardons-drug-offender-kim-kardashian-helped-save-from-life-sentence-12792389",
   "https://www.nytimes.com/2026/12/03/us/politics/trump-pardons-clean-air-act-violators-drug-offenders.html",
   "https://www.nbcnews.com/news/us-news/north-carolina-father-sons-accused-luring-illegally-killing-dozens-bla-rcna612735",
-  "https://www.independent.co.uk/news/world/americas/crime/north-carolina-family-indicted-torturing-black-bears-b3096498.html"
+  "https://www.independent.co.uk/news/world/americas/crime/north-carolina-family-indicted-torturing-black-bears-b3096498.html",
+  "https://www.cbsnews.com/video/russia-kills-ukrainian-civilians-shopping-mall-opera-attacks/",
+  "https://www.nbcnews.com/nightly-news/video/russia-s-deadly-new-attacks-in-broad-daylight-274622021671",
+  "https://www.theguardian.com/us-news/2026/dec/03/minneapolis-ice-protesters-charges-dismissed",
+  "https://www.nbcnews.com/politics/justice-department/doj-drops-minnesota-ice-protester-cases-posted-social-media-pam-bondi-rcna612652"
  ],
  "recent_topics": [
-  [
-   "2026-12-01T01:16:00.503839+00:00",
-   [
-    "campaign",
-    "clash",
-    "conversation",
-    "el-say",
-    "healthcar",
-    "kid",
-    "lovely",
-    "meet",
-    "midterm",
-    "polit",
-    "senat",
-    "trail",
-    "vanc"
-   ],
-   "skipped"
-  ],
   [
    "2026-12-01T01:31:55.021337+00:00",
    [
@@ -18636,19 +18705,61 @@
     "tortur"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-04T01:16:35.217762+00:00",
+   [
+    "attack",
+    "broad",
+    "caus",
+    "centr",
+    "chao",
+    "civilian",
+    "daylight",
+    "deadly",
+    "kill",
+    "kyiv",
+    "mall",
+    "opera",
+    "russia",
+    "shopp",
+    "strik",
+    "ukrainian",
+    "wav"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-04T01:16:55.528143+00:00",
+   [
+    "16",
+    "all",
+    "anti-ic",
+    "bondi",
+    "cas",
+    "charg",
+    "dismiss",
+    "doj",
+    "drop",
+    "federal",
+    "ice",
+    "media",
+    "minnesota",
+    "pam",
+    "post",
+    "protester",
+    "social"
+   ],
+   "a479aaef52"
   ]
  ],
- "last_draft_at": "2026-12-04T01:01:24.297040+00:00",
+ "last_draft_at": "2026-12-04T01:16:22.376270+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-04T00:45:45.187505+00:00",
  "run_log": [
-  "12-03 22:56:19 run start",
-  "12-03 22:56:29 listening 11 min",
-  "12-03 23:07:48 listening done",
-  "12-03 23:07:48 run end after 688 s",
   "12-03 23:08:16 run start",
   "12-03 23:08:53 listening 11 min",
   "12-03 23:19:48 listening done",
@@ -18684,12 +18795,15 @@
   "12-04 01:01:23 run start",
   "12-04 01:01:52 listening 11 min",
   "12-04 01:12:57 listening done",
-  "12-04 01:12:57 run end after 693 s"
+  "12-04 01:12:57 run end after 693 s",
+  "12-04 01:16:21 run start",
+  "12-04 01:17:11 listening 11 min",
+  "12-04 01:28:06 listening done",
+  "12-04 01:28:06 run end after 704 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/2014-05-12_12_17_52_View_of_the_%22Falls_of_the_Delaware%22_and_downtown_Trenton%2C_New_Jersey_from_Morrisville%2C_Pennsylvania.JPG/1920px-2014-05-12_12_17_52_View_of_the_%22Falls_of_the_Delaware%22_and_downtown_Trenton%2C_New_Jersey_from_Morrisville%2C_Pennsylvania.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/USA_State_House_1_MA.jpg/1920px-USA_State_House_1_MA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/US_Department_of_Justice_building_with_road.jpg/1920px-US_Department_of_Justice_building_with_road.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Belgian_Army%2C_BAS_24%2C_Brussels_%28P1170134-RR%29.jpg/1920px-Belgian_Army%2C_BAS_24%2C_Brussels_%28P1170134-RR%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -18728,7 +18842,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Amman_skyline_under_clouds%2C_Jordan%2C_2023.jpg/1920px-Amman_skyline_under_clouds%2C_Jordan%2C_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/3/3b/U.S._Department_of_Justice_headquarters%2C_August_12%2C_2006.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Texas_Workforce_Commission_Office_-_Austin_%2847967374396%29.jpg/1920px-Texas_Workforce_Commission_Office_-_Austin_%2847967374396%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Chuck_Schumer_official_photo.jpg/1280px-Chuck_Schumer_official_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Chuck_Schumer_official_photo.jpg/1280px-Chuck_Schumer_official_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/WI_Crowd_in_Madison_around_noon_on_12_March._%285521175823%29.jpg/1920px-WI_Crowd_in_Madison_around_noon_on_12_March._%285521175823%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -22264,7 +22379,6 @@
    }
   },
   "recent_ideas": [
-   "st peters basilica",
    "house chamber, united states capitol",
    "capitol reflecting pool",
    "addis ababa skyline",
@@ -22275,14 +22389,10 @@
    "firefighters fighting fire",
    "firefighters fighting fire",
    "department of justice",
-   "unemployment office building"
+   "unemployment office building",
+   "protest crowd with signs"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Monument_to_medical_workers_of_Tatarstan_%282024-05-18%29_02.jpg/1920px-Monument_to_medical_workers_of_Tatarstan_%282024-05-18%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|3091af43": {
-    "s": 0,
-    "w": "monument in a square",
-    "p": "photo shows a monument instead of medical workers"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Downtown_Lubumbashi%2C_Democratic_Republic_of_the_Congo_-_20061130.jpg/1920px-Downtown_Lubumbashi%2C_Democratic_Republic_of_the_Congo_-_20061130.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|3091af43": {
     "s": 4,
     "w": "street view in DR Congo",
@@ -24777,6 +24887,11 @@
     "s": 10,
     "w": "Chuck Schumer portrait",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/WI_Crowd_in_Madison_around_noon_on_12_March._%285521175823%29.jpg/1920px-WI_Crowd_in_Madison_around_noon_on_12_March._%285521175823%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|e3728024": {
+    "s": 8,
+    "w": "protest crowd with signs",
+    "p": ""
    }
   }
  },
@@ -24788,10 +24903,10 @@
   "2026-11-30": 33,
   "2026-12-01": 34,
   "2026-12-02": 32,
-  "2026-12-03": 28
+  "2026-12-03": 29
  },
- "last_auto_at": "2026-12-03T23:37:30.579756+00:00",
- "last_post_at": "2026-12-03T23:37:35.716034+00:00",
+ "last_auto_at": "2026-12-04T01:16:55.856825+00:00",
+ "last_post_at": "2026-12-04T01:17:02.212806+00:00",
  "reels_count": {
   "2026-11-27": 3,
   "2026-11-28": 3,
