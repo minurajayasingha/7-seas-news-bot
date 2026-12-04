@@ -13206,8 +13206,6 @@
   }
  },
  "seen_links": [
-  "https://www.nbcnews.com/politics/congress/elissa-slotkin-fires-back-aaron-reitz-investigation-political-speech-rcna610133",
-  "https://www.nbcnews.com/video/trump-touts-u-s-trade-deals-inflation-despite-increased-rates-273785413517",
   "https://www.aljazeera.com/economy/2026/11/19/eu-governments-approve-trade-deal-with-indonesia-to-offset-trump-tariffs?traffic_source=rss",
   "https://www.france24.com/en/middle-east/20261119-middle-east-crisis-energy-security-iea",
   "https://www.theguardian.com/world/2026/nov/19/datacentres-to-create-70-more-carbon-emissions-by-2030-iea-report-warns",
@@ -15205,48 +15203,11 @@
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-ai-truth-social-wonderful-life-reagan-b3096773.html",
   "https://thehill.com/business/6257618-us-november-jobs-data/",
   "https://www.nbcnews.com/business/economy/november-jobs-report-contraction-rcna612790",
-  "https://www.washingtonexaminer.com/policy/finance-and-economy/4822557/economy-jobs-report-november-trump/"
+  "https://www.washingtonexaminer.com/policy/finance-and-economy/4822557/economy-jobs-report-november-trump/",
+  "https://www.aljazeera.com/news/2026/12/4/us-backed-peacekeeping-force-to-enter-gaza-what-are-the-risks?traffic_source=rss",
+  "https://www.washingtonpost.com/world/2026/12/04/us-led-force-enter-gaza-small-step-trumps-peace-plan/"
  ],
  "recent_topics": [
-  [
-   "2026-12-01T14:16:28.244638+00:00",
-   [
-    "adversary",
-    "aid",
-    "country",
-    "drop",
-    "fall",
-    "fear",
-    "formidabl",
-    "fund",
-    "global",
-    "highlight",
-    "hiv",
-    "infection",
-    "prevention",
-    "progress",
-    "ris",
-    "several",
-    "world"
-   ],
-   "2e711b6756"
-  ],
-  [
-   "2026-12-01T14:16:45.860328+00:00",
-   [
-    "100",
-    "50",
-    "boat",
-    "capsiz",
-    "carry",
-    "dead",
-    "kill",
-    "least",
-    "mauritania",
-    "migrant"
-   ],
-   "bb415fa0dd"
-  ],
   [
    "2026-12-01T14:31:54.879691+00:00",
    [
@@ -18921,19 +18882,33 @@
     "troubl"
    ],
    "ddf6739310"
+  ],
+  [
+   "2026-12-04T14:15:49.877494+00:00",
+   [
+    "enter",
+    "forc",
+    "gaza",
+    "led",
+    "peac",
+    "peacekeep",
+    "plan",
+    "risk",
+    "small",
+    "step",
+    "trump",
+    "us-back"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-04T14:01:58.236530+00:00",
+ "last_draft_at": "2026-12-04T14:15:38.123082+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-04T14:01:01.234612+00:00",
  "run_log": [
-  "12-04 11:46:05 run start",
-  "12-04 11:49:31 listening 8 min",
-  "12-04 11:57:54 listening done",
-  "12-04 11:57:54 run end after 709 s",
   "12-04 12:00:50 run start",
   "12-04 12:05:01 listening 7 min",
   "12-04 12:12:34 listening done",
@@ -18969,7 +18944,11 @@
   "12-04 14:01:00 run start",
   "12-04 14:02:07 listening 10 min",
   "12-04 14:12:37 listening done",
-  "12-04 14:12:37 run end after 696 s"
+  "12-04 14:12:37 run end after 696 s",
+  "12-04 14:15:37 run start",
+  "12-04 14:15:49 listening 11 min",
+  "12-04 14:27:08 listening done",
+  "12-04 14:27:08 run end after 690 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
