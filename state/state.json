@@ -1,106 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "7fc2c6b78e": {
-   "id": "7fc2c6b78e",
-   "headline": "Nvidia tightens export controls before congressional hearings",
-   "summary": "Nvidia announced it is tightening its export control and national security compliance programs to limit foreign access to its AI chips. The announcement comes as CEO Jensen Huang prepares to face congressional inquiries amid scrutiny over Chinese access to American microchip technology.",
-   "label": "ECONOMY",
-   "hook": "Will these new export controls be enough to satisfy congressional concerns?",
-   "key_points": [
-    "The company announced the program changes in a press release.",
-    "Anthropic CEO has called for export controls.",
-    "Congressional hearings are scheduled to start Tuesday."
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#Nvidia",
-    "#Congress",
-    "#ExportControls"
-   ],
-   "sources": [
-    "NBC News",
-    "The Hill",
-    "The Independent"
-   ],
-   "link": "https://www.independent.co.uk/news/world/americas/nvidia-chinese-china-american-singapore-b3094143.html",
-   "links": [
-    [
-     "The Independent",
-     "https://www.independent.co.uk/news/world/americas/nvidia-chinese-china-american-singapore-b3094143.html"
-    ],
-    [
-     "NBC News",
-     "https://www.nbcnews.com/business/business-news/nvidia-foreign-chip-buyers-anthropic-export-controls-rcna611995"
-    ],
-    [
-     "The Hill",
-     "https://thehill.com/policy/technology/6248544-nvidia-tightens-export-control-program/"
-    ]
-   ],
-   "bg": {
-    "type": "photo",
-    "photos": [
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Virginia_House_of_Delegates_chamber_2017.jpg",
-      "credit": "Antony-22 / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "score": 6,
-      "shows": "House chamber interior"
-     }
-    ]
-   },
-   "img_post": {
-    "headline": "Nvidia tightens export controls before congressional hearings",
-    "people": [
-     "Jensen Huang"
-    ],
-    "image_query": "US Capitol building",
-    "image_queries": [
-     "US Capitol dome",
-     "Senate chamber",
-     "microchip technology",
-     "server room"
-    ],
-    "image_style": "person",
-    "location": "Washington, DC, US",
-    "nearby_city": "Washington, DC",
-    "event_query": "US Congress hearing",
-    "topic_photo": "microchip",
-    "label": "ECONOMY",
-    "action_subject": "computer microchips",
-    "news_time": "2026-11-30T16:13:39+00:00"
-   },
-   "created_at": "2026-11-30T18:46:07.398274+00:00",
-   "news_time": "2026-11-30T16:13:39+00:00",
-   "news_latest": "2026-11-30T18:30:56+00:00",
-   "importance": 7,
-   "caption": "Nvidia tightens export controls before congressional hearings\n\nNvidia announced it is tightening its export control and national security compliance programs to limit foreign access to its AI chips. The announcement comes as CEO Jensen Huang prepares to face congressional inquiries amid scrutiny over Chinese access to American microchip technology.\n\n💬 Will these new export controls be enough to satisfy congressional concerns?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Nvidia #Congress #ExportControls #7SeasNews",
-   "photo_line": "📷 6/10 House chamber interior",
-   "status": "posted",
-   "tg_message_id": 1134,
-   "tg_file_id": "AgACAgUAAxkDAAIEbmsNxHL8G9JhtgzEXhFoesB6ZHL2AAKCFmsbtvZxVHXfpbbie8FjAQADAgADdwADPQQ",
-   "queued_at": "2026-11-30T18:46:11.214926+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-11-30T18:46:11.214953+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122114275029548584",
-   "posted_at": "2026-11-30T18:46:11.558639+00:00",
-   "log_text": "✅ <b>Published</b> · Nov 30 · 1:46 PM New York · 12:16 AM Sri Lanka\n\n<b>Nvidia tightens export controls before congressional hearings</b>\n<i>NBC News, The Hill, The Independent</i>\n🟢 <b>Latest:</b> 12:00 AM Sri Lanka (15 min ago) · first reported 9:43 PM\n📷 6/10 House chamber interior\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122114275029548584\">Open on Facebook</a>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 844,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122114275029548584_1677127657192664",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-03T18:32:58.918417+00:00"
-  },
   "65a0983813": {
    "id": "65a0983813",
    "headline": "Iran addresses seized Starlink internet gear in war",
@@ -13460,16 +13360,197 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122116152465548584_1128660906645878"
+  },
+  "af31e4e4b2": {
+   "id": "af31e4e4b2",
+   "headline": "John Bolton receives six months in prison for mishandling information",
+   "summary": "President Trump's former national security adviser John Bolton received a six-month prison sentence for mishandling classified information. According to reports, Bolton had requested probation instead of serving time, but U.S. District Judge Theodore Chuang rejected the request.",
+   "label": "US POLITICS",
+   "hook": "Should courts give probation instead of prison time in classified information cases?",
+   "key_points": [
+    "Bolton apologized for his actions during the hearing.",
+    "The prosecution is one of the administration's wins."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#JohnBolton",
+    "#USPolitics",
+    "#Courts"
+   ],
+   "sources": [
+    "Axios",
+    "The Independent"
+   ],
+   "link": "https://www.axios.com/2026/12/04/john-bolton-sentenced-six-months-classified-information",
+   "links": [
+    [
+     "Axios",
+     "https://www.axios.com/2026/12/04/john-bolton-sentenced-six-months-classified-information"
+    ],
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/americas/us-politics/trump-ballroom-merchandise-store-b3096915.html"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Clay_County_Courthouse_courtroom_in_2007.jpg/1920px-The_Clay_County_Courthouse_courtroom_in_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Harrison Keely / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 9,
+      "shows": "courtroom interior"
+     }
+    ],
+    "file_photo": true,
+    "inset": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/John_R._Bolton_official_photo.jpg/1280px-John_R._Bolton_official_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "White House / Wikimedia Commons (Public domain)",
+     "short": "WIKIMEDIA COMMONS",
+     "score": 10,
+     "shows": "John Bolton smiling"
+    }
+   },
+   "img_post": {
+    "headline": "John Bolton receives six months in prison for mishandling information",
+    "people": [
+     "John Bolton"
+    ],
+    "image_query": "Supreme Court building",
+    "image_queries": [
+     "courtroom",
+     "judge gavel",
+     "US Capitol dome",
+     "Department of Justice"
+    ],
+    "image_style": "person",
+    "location": "US",
+    "nearby_city": "Washington, D.C.",
+    "event_query": "",
+    "topic_photo": "judge gavel",
+    "label": "US POLITICS",
+    "action_subject": "courtroom",
+    "news_time": "2026-12-04T15:05:59+00:00"
+   },
+   "created_at": "2026-12-04T18:47:05.933528+00:00",
+   "news_time": "2026-12-04T15:05:59+00:00",
+   "news_latest": "2026-12-04T18:38:59+00:00",
+   "importance": 7,
+   "caption": "John Bolton receives six months in prison for mishandling information\n\nPresident Trump's former national security adviser John Bolton received a six-month prison sentence for mishandling classified information. According to reports, Bolton had requested probation instead of serving time, but U.S. District Judge Theodore Chuang rejected the request.\n\n💬 Should courts give probation instead of prison time in classified information cases?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#JohnBolton #USPolitics #Courts #7SeasNews",
+   "photo_line": "📷 9/10 courtroom interior · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1293,
+   "tg_file_id": "AgACAgUAAxkDAAIFDWsTCqyO_oqbfh0NUbpEF_SrModNAAK1E2sbeV6ZVGYm0p4ohofaAQADAgADdwADPQQ",
+   "queued_at": "2026-12-04T18:47:08.618765+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-04T18:47:08.618788+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122116157577548584",
+   "posted_at": "2026-12-04T18:48:24.747024+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 04 · 1:48 PM New York · 12:18 AM Sri Lanka\n\n<b>John Bolton receives six months in prison for mishandling information</b>\n<i>Axios, The Independent</i>\n🟢 <b>Latest:</b> 12:08 AM Sri Lanka (9 min ago) · first reported 8:35 PM\n📷 9/10 courtroom interior · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122116157577548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1004,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122116157577548584_1188363130334982"
+  },
+  "929c08791d": {
+   "id": "929c08791d",
+   "headline": "New COVID-19 variant Perijove spreads across the US and Canada",
+   "summary": "According to the CDC, COVID-19 infections are growing in nearly all US states. A new variant called Perijove is spreading, though reports indicate it does not appear to cause more severe illness.",
+   "label": "WORLD",
+   "hook": "Are you seeing an increase in COVID-19 cases in your area?",
+   "key_points": [
+    "Perijove is a new COVID-19 variant.",
+    "CDC modelling shows rising infections in nearly all US states.",
+    "The new variant spreads in the US and Canada."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#COVID19",
+    "#HealthNews",
+    "#CDC"
+   ],
+   "sources": [
+    "Newsweek",
+    "The Hill"
+   ],
+   "link": "https://www.newsweek.com/map-shows-where-covid-cases-surging-amid-perijove-variant-spread-12793799",
+   "links": [
+    [
+     "Newsweek",
+     "https://www.newsweek.com/map-shows-where-covid-cases-surging-amid-perijove-variant-spread-12793799"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/policy/healthcare/6258270-new-covid-19-variant-perijove-what-to-know/"
+    ],
+    [
+     "Newsweek",
+     "https://www.newsweek.com/map-shows-where-us-homeownership-has-dropped-since-covid-12793462"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Production_cycle_of_exotic_radioisotopes_for_medical_research_MEDICIS_05.jpg/1920px-Production_cycle_of_exotic_radioisotopes_for_medical_research_MEDICIS_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Tovar Pascual, Ana / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 9,
+      "shows": "researcher at computer monitors"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "New COVID-19 variant Perijove spreads across the US and Canada",
+    "people": [],
+    "image_query": "hospital corridor",
+    "image_queries": [
+     "medical laboratory",
+     "health clinic",
+     "pharmacy sign",
+     "medical testing"
+    ],
+    "image_style": "person",
+    "location": "US",
+    "nearby_city": "Washington, D.C.",
+    "event_query": "",
+    "topic_photo": "hospital corridor",
+    "label": "WORLD",
+    "action_subject": "medical research",
+    "news_time": "2026-12-04T16:44:19+00:00"
+   },
+   "created_at": "2026-12-04T18:48:22.031924+00:00",
+   "news_time": "2026-12-04T16:44:19+00:00",
+   "news_latest": "2026-12-04T18:16:14+00:00",
+   "importance": 6,
+   "caption": "New COVID-19 variant Perijove spreads across the US and Canada\n\nAccording to the CDC, COVID-19 infections are growing in nearly all US states. A new variant called Perijove is spreading, though reports indicate it does not appear to cause more severe illness.\n\n💬 Are you seeing an increase in COVID-19 cases in your area?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#COVID19 #HealthNews #CDC #7SeasNews",
+   "photo_line": "📷 9/10 researcher at computer monitors · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1294,
+   "tg_file_id": "AgACAgUAAxkDAAIFDmsTCvjdECF8ervLLVQUUhiw5nUBAAK2E2sbeV6ZVE6GK2KvopT0AQADAgADdwADPQQ",
+   "queued_at": "2026-12-04T18:48:24.386488+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-04T18:48:24.386516+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122116157823548584",
+   "posted_at": "2026-12-04T18:48:24.747024+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 04 · 1:48 PM New York · 12:18 AM Sri Lanka\n\n<b>New COVID-19 variant Perijove spreads across the US and Canada</b>\n<i>Newsweek, The Hill</i>\n🟢 <b>Latest:</b> 11:46 PM Sri Lanka (32 min ago) · first reported 10:14 PM\n📷 9/10 researcher at computer monitors · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122116157823548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1005,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122116157823548584_1688479016212163"
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/americas/crime/susan-smith-sons-car-south-carolina-lake-b3088099.html",
-  "https://www.bbc.co.uk/news/articles/ckdd1y09eqjmo?at_medium=RSS&at_campaign=rss",
-  "https://www.nytimes.com/live/2026/11/18/world/trump-xi-putin-apec",
-  "https://www.france24.com/en/xi-demonstrating-china-s-global-status-occupying-central-position-in-relation-to-trump-putin",
-  "https://www.newsweek.com/united-states-lose-status-largest-christian-country-12741422",
-  "https://www.euronews.com/2026/11/19/islam-to-become-worlds-largest-religion-by-2035-as-christianity-also-grows-study-says",
-  "https://www.upi.com/Top_News/World-News/2026/11/19/eu-European-Commission-confirms-cyberattack-investigation-underway/7441795103450/",
   "https://www.dw.com/en/eu-commission-confirms-it-was-targeted-in-cyberattack-using-ai-tools/a-79993016?maca=en-rss-en-world-4025-rdf",
   "https://abcnews.com/International/wireStory/cyberattack-artificial-intelligence-targeted-eu-october-official-138284407",
   "https://www.theguardian.com/us-news/2026/nov/19/trump-apec-asleep-china",
@@ -15462,7 +15543,14 @@
   "https://www.france24.com/en/france/20261204-france-deports-swedish-climate-academic-andreas-malm-over-october-7-comments",
   "https://www.theguardian.com/world/2026/dec/04/french-police-arrest-climate-academic-andreas-malm",
   "https://abcnews.com/International/wireStory/death-toll-rises-62-unrest-indonesias-papua-region-138658932",
-  "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
+  "https://www.axios.com/2026/12/04/john-bolton-sentenced-six-months-classified-information",
+  "https://www.independent.co.uk/news/world/americas/us-politics/trump-ballroom-merchandise-store-b3096915.html",
+  "https://www.washingtonexaminer.com/restoring-america/community-family/4823435/trump-resist-compromise-abortion/",
+  "https://thehill.com/opinion/congress-blog/6254598-trump-administration-human-trafficking-cuts/",
+  "https://www.newsweek.com/map-shows-where-covid-cases-surging-amid-perijove-variant-spread-12793799",
+  "https://thehill.com/policy/healthcare/6258270-new-covid-19-variant-perijove-what-to-know/",
+  "https://www.newsweek.com/map-shows-where-us-homeownership-has-dropped-since-covid-12793462"
  ],
  "recent_topics": [
   [
@@ -19072,19 +19160,55 @@
     "unrest"
    ],
    "1975c673c7"
+  ],
+  [
+   "2026-12-04T18:47:08.618573+00:00",
+   [
+    "ballroom",
+    "bar",
+    "behind",
+    "bolton",
+    "critic",
+    "featur",
+    "get",
+    "john",
+    "middl",
+    "month",
+    "newest",
+    "six",
+    "smack",
+    "stor",
+    "trump"
+   ],
+   "af31e4e4b2"
+  ],
+  [
+   "2026-12-04T18:48:24.386328+00:00",
+   [
+    "19",
+    "cas",
+    "covid",
+    "dropp",
+    "homeownership",
+    "know",
+    "map",
+    "perijov",
+    "show",
+    "sinc",
+    "spread",
+    "surg",
+    "variant"
+   ],
+   "929c08791d"
   ]
  ],
- "last_draft_at": "2026-12-04T18:30:39.682208+00:00",
+ "last_draft_at": "2026-12-04T18:45:53.861213+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-04T18:04:50.693043+00:00",
  "run_log": [
-  "12-04 16:32:39 run start",
-  "12-04 16:33:08 listening 11 min",
-  "12-04 16:44:27 listening done",
-  "12-04 16:44:27 run end after 707 s",
   "12-04 16:45:43 run start",
   "12-04 16:47:37 listening 10 min",
   "12-04 16:57:16 listening done",
@@ -19120,14 +19244,15 @@
   "12-04 18:30:39 run start",
   "12-04 18:31:58 listening 10 min",
   "12-04 18:42:26 listening done",
-  "12-04 18:42:26 run end after 707 s"
+  "12-04 18:42:26 run end after 707 s",
+  "12-04 18:45:53 run start",
+  "12-04 18:48:51 listening 9 min",
+  "12-04 18:57:39 listening done",
+  "12-04 18:57:39 run end after 706 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Reunion_entre_Edmundo_Gonzalez_Urrutia_y_Rodrigo_Chaves_Robles_en_la_Casa_Presidencial_de_Costa_Rica_07.jpg/1280px-Reunion_entre_Edmundo_Gonzalez_Urrutia_y_Rodrigo_Chaves_Robles_en_la_Casa_Presidencial_de_Costa_Rica_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/A_courtroom_at_the_Cherokee_County_Courthouse_in_North_Carolina%2C_United_States_01.jpg/1920px-A_courtroom_at_the_Cherokee_County_Courthouse_in_North_Carolina%2C_United_States_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://upload.wikimedia.org/wikipedia/commons/f/f6/California_Senate_chamber_p1080899.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg/1280px-January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg/1920px-Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Amman_skyline_under_clouds%2C_Jordan%2C_2023.jpg/1920px-Amman_skyline_under_clouds%2C_Jordan%2C_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -19164,7 +19289,10 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Encontro_do_Assessor_de_Seguran%C3%A7a_Nacional_dos_EUA_John_Bolton_com_Presidente_Eleito_do_Brasil_Jair_Bolsonaro_2.jpg/1280px-Encontro_do_Assessor_de_Seguran%C3%A7a_Nacional_dos_EUA_John_Bolton_com_Presidente_Eleito_do_Brasil_Jair_Bolsonaro_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://live.staticflickr.com/8229/8479162405_8b042715bb_b.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Leningrad_Oblast._Tikhvin._Tikhvin_Monastery_of_the_Dormition_P8140784_2800.jpg/1920px-Leningrad_Oblast._Tikhvin._Tikhvin_Monastery_of_the_Dormition_P8140784_2800.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Capitolio_de_La_Habana_20240419_201307.jpg/1920px-Capitolio_de_La_Habana_20240419_201307.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Capitolio_de_La_Habana_20240419_201307.jpg/1920px-Capitolio_de_La_Habana_20240419_201307.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Clay_County_Courthouse_courtroom_in_2007.jpg/1920px-The_Clay_County_Courthouse_courtroom_in_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/John_R._Bolton_official_photo.jpg/1280px-John_R._Bolton_official_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Production_cycle_of_exotic_radioisotopes_for_medical_research_MEDICIS_05.jpg/1920px-Production_cycle_of_exotic_radioisotopes_for_medical_research_MEDICIS_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -22734,8 +22862,6 @@
   },
   "recent_ideas": [
    "courtroom",
-   "firefighters fighting fire",
-   "courtroom",
    "oil tanker",
    "judge gavel",
    "voters at polling station",
@@ -22744,29 +22870,11 @@
    "florida resort hotel",
    "moscow kremlin",
    "leningrad oblast, russia",
-   "capitolio de la habana"
+   "capitolio de la habana",
+   "courtroom",
+   "medical research"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Sana%27a_skyline.jpg/1920px-Sana%27a_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|e8285bb9": {
-    "s": 0,
-    "w": "Sana'a skyline, Yemen",
-    "p": "Wrong city; story is in Taiz, not Sana'a, and lacks airstrike action"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/WikimediaServersOct07_2.JPG/1920px-WikimediaServersOct07_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|03ee4d86": {
-    "s": 10,
-    "w": "computer servers",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Federal_courtroom_in_Supreme_Court_of_Canada_Building.jpg/1920px-Federal_courtroom_in_Supreme_Court_of_Canada_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|c807c1f0": {
-    "s": 10,
-    "w": "Canadian courtroom",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Evening_at_Flakstadpollen_in_Flakstad%2C_Nordland%2C_Norway%2C_2017_April.jpg/1920px-Evening_at_Flakstadpollen_in_Flakstad%2C_Nordland%2C_Norway%2C_2017_April.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|95554b9b": {
-    "s": 3,
-    "w": "Norwegian mountain landscape and lake",
-    "p": "shows a landscape instead of the airline or flights"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Oslo_Skyline%2C_drone.jpg/1920px-Oslo_Skyline%2C_drone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|95554b9b": {
     "s": 6,
     "w": "Oslo skyline",
@@ -25246,6 +25354,26 @@
     "s": 0,
     "w": "Jakarta skyline",
     "p": "wrong city"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Clay_County_Courthouse_courtroom_in_2007.jpg/1920px-The_Clay_County_Courthouse_courtroom_in_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|1edc1bac": {
+    "s": 9,
+    "w": "courtroom interior",
+    "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Encontro_do_Assessor_de_Seguran%C3%A7a_Nacional_dos_EUA_John_Bolton_com_Presidente_Eleito_do_Brasil_Jair_Bolsonaro.jpg/1280px-Encontro_do_Assessor_de_Seguran%C3%A7a_Nacional_dos_EUA_John_Bolton_com_Presidente_Eleito_do_Brasil_Jair_Bolsonaro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: John Bolton": {
+    "s": 0,
+    "w": "Bolsonaro and Bolton standing together",
+    "p": "Two people visible, Bolton is not the main sole subject and not in a courtroom s"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/John_R._Bolton_official_photo.jpg/1280px-John_R._Bolton_official_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: John Bolton": {
+    "s": 10,
+    "w": "John Bolton smiling",
+    "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Production_cycle_of_exotic_radioisotopes_for_medical_research_MEDICIS_05.jpg/1920px-Production_cycle_of_exotic_radioisotopes_for_medical_research_MEDICIS_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|9ab2e535": {
+    "s": 9,
+    "w": "researcher at computer monitors",
+    "p": ""
    }
   }
  },
@@ -25257,10 +25385,10 @@
   "2026-12-01": 34,
   "2026-12-02": 32,
   "2026-12-03": 30,
-  "2026-12-04": 27
+  "2026-12-04": 29
  },
- "last_auto_at": "2026-12-04T18:31:42.335964+00:00",
- "last_post_at": "2026-12-04T18:31:47.315320+00:00",
+ "last_auto_at": "2026-12-04T18:48:24.747024+00:00",
+ "last_post_at": "2026-12-04T18:48:42.411724+00:00",
  "reels_count": {
   "2026-11-27": 3,
   "2026-11-28": 3,
