@@ -12314,12 +12314,102 @@
     "shares": 0
    },
    "stats_at": "2026-12-04T08:51:39.108037+00:00"
+  },
+  "21a6cb4d89": {
+   "id": "21a6cb4d89",
+   "headline": "Five reported dead in incident at Russian research facility",
+   "summary": "Five people are reported dead following an emergency incident at a nuclear research centre in central Russia. Local officials state there is no danger to the public or the environment.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "The incident occurred during routine work.",
+    "The facility is located in the Nizhny Novgorod region.",
+    "A fire broke out at the production site."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Russia",
+    "#NuclearNews",
+    "#WorldNews"
+   ],
+   "sources": [
+    "BBC",
+    "The Guardian",
+    "The Independent"
+   ],
+   "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+   "links": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident"
+    ],
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/europe/russia-nuclear-emergency-sarov-incident-latest-updates-b3096670.html"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Firefighters_fighting_fire_action.jpg/1920px-Firefighters_fighting_fire_action.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Smith Elise, U.S. Fish and Wildlife Service / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 8,
+      "shows": "firefighters putting out a fire"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "Five reported dead in incident at Russian research facility",
+    "people": [],
+    "image_query": "Sarov research facility",
+    "image_queries": [
+     "Russian nuclear facility",
+     "Nizhny Novgorod region",
+     "research center building",
+     "industrial production site"
+    ],
+    "image_style": "incident",
+    "location": "Sarov, Russia",
+    "nearby_city": "Nizhny Novgorod, Russia",
+    "event_query": "Sarov nuclear centre fire",
+    "topic_photo": "nuclear research facility",
+    "label": "WORLD",
+    "action_subject": "firefighters fighting fire",
+    "news_time": "2026-12-04T08:26:03+00:00"
+   },
+   "created_at": "2026-12-04T09:04:25.315711+00:00",
+   "news_time": "2026-12-04T08:26:03+00:00",
+   "news_latest": "2026-12-04T09:00:43+00:00",
+   "importance": 7,
+   "caption": "Five reported dead in incident at Russian research facility\n\nFive people are reported dead following an emergency incident at a nuclear research centre in central Russia. Local officials state there is no danger to the public or the environment.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Russia #NuclearNews #WorldNews #7SeasNews",
+   "photo_line": "📷 8/10 firefighters putting out a fire · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1266,
+   "tg_file_id": "AgACAgUAAxkDAAIE8msSghvv-SGGLHGUr8CuzaUUXjbMAAKmHGsbeV6RVF1tSROLJYrrAQADAgADdwADPQQ",
+   "queued_at": "2026-12-04T09:04:27.634030+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-04T09:04:27.634066+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122115906375548584",
+   "posted_at": "2026-12-04T09:04:27.978563+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 04 · 4:04 AM New York · 2:34 PM Sri Lanka\n\n<b>Five reported dead in incident at Russian research facility</b>\n<i>BBC, The Guardian, The Independent</i>\n🟢 <b>Latest:</b> 2:30 PM Sri Lanka (3 min ago) · first reported 1:56 PM\n📷 8/10 firefighters putting out a fire · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122115906375548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 977,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122115906375548584_1521098196551691"
   }
  },
  "seen_links": [
-  "https://www.newsweek.com/white-house-lawyers-rebuff-democrat-demands-trump-oversight-12737063",
-  "https://www.washingtonexaminer.com/news/white-house/4807936/white-house-oversight-requests-democrats-minority/",
-  "https://www.euronews.com/2026/11/18/us-defence-secretary-announces-military-cooperation-in-surprise-caracas-visit",
   "https://www.aljazeera.com/news/2026/11/18/us-defence-secretary-announces-military-partnership-on-trip-to-venezuela?traffic_source=rss",
   "https://www.upi.com/Top_News/World-News/2026/11/18/latam-venezuela-us-military-cooperation/5731795032282/",
   "https://www.washingtonpost.com/world/2026/11/18/hegseth-makes-surprise-appearance-venezuela-renews-military-partnership/",
@@ -14316,7 +14406,10 @@
   "https://www.foxnews.com/politics/california-ag-bonta-death-penalty-violates-state-constitution-refuses-defend-court",
   "https://www.newsweek.com/california-ag-follows-newsom-away-from-death-penalty-voters-chose-to-keep-12792701",
   "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest?traffic_source=rss",
-  "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia"
+  "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
+  "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+  "https://www.independent.co.uk/news/world/europe/russia-nuclear-emergency-sarov-incident-latest-updates-b3096670.html"
  ],
  "recent_topics": [
   [
@@ -18071,19 +18164,37 @@
     "user"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-04T09:04:27.633864+00:00",
+   [
+    "break",
+    "centr",
+    "consequenc",
+    "dead",
+    "facility",
+    "fir",
+    "fiv",
+    "incident",
+    "kill",
+    "nuclear",
+    "peopl",
+    "research",
+    "russia",
+    "russian",
+    "sarov",
+    "seriou"
+   ],
+   "21a6cb4d89"
   ]
  ],
- "last_draft_at": "2026-12-04T08:52:23.281335+00:00",
+ "last_draft_at": "2026-12-04T09:03:52.250274+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-04T08:51:39.108037+00:00",
  "run_log": [
-  "12-04 06:46:49 run start",
-  "12-04 06:47:55 listening 10 min",
-  "12-04 06:58:25 listening done",
-  "12-04 06:58:25 run end after 696 s",
   "12-04 07:00:57 run start",
   "12-04 07:01:29 listening 11 min",
   "12-04 07:12:23 listening done",
@@ -18119,7 +18230,11 @@
   "12-04 08:51:38 run start",
   "12-04 08:52:55 listening 10 min",
   "12-04 09:03:24 listening done",
-  "12-04 09:03:24 run end after 705 s"
+  "12-04 09:03:24 run end after 705 s",
+  "12-04 09:03:51 run start",
+  "12-04 09:04:43 listening 11 min",
+  "12-04 09:15:37 listening done",
+  "12-04 09:15:37 run end after 705 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -18153,7 +18268,6 @@
    "https://upload.wikimedia.org/wikipedia/commons/f/f6/California_Senate_chamber_p1080899.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg/1280px-January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg/1920px-Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Firefighters_fighting_fire_action.jpg/1920px-Firefighters_fighting_fire_action.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Amman_skyline_under_clouds%2C_Jordan%2C_2023.jpg/1920px-Amman_skyline_under_clouds%2C_Jordan%2C_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/3/3b/U.S._Department_of_Justice_headquarters%2C_August_12%2C_2006.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Texas_Workforce_Commission_Office_-_Austin_%2847967374396%29.jpg/1920px-Texas_Workforce_Commission_Office_-_Austin_%2847967374396%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -18163,7 +18277,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/The_Court_of_Final_Appeal_Building_2024_06_part2.jpg/1920px-The_Court_of_Final_Appeal_Building_2024_06_part2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Ottawa_skyline_panorama.jpg/1920px-Ottawa_skyline_panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/f/f8/Bank_of_England_Governor_Mark_Carney_speaks_at_the_2015_Policy_Exchange_summer_party_%2820067561959%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Judge_seat_in_3rd_floor_courtroom_of_the_Conway_County_Courthouse_in_Morrilton%2C_AR.jpg/1920px-Judge_seat_in_3rd_floor_courtroom_of_the_Conway_County_Courthouse_in_Morrilton%2C_AR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Judge_seat_in_3rd_floor_courtroom_of_the_Conway_County_Courthouse_in_Morrilton%2C_AR.jpg/1920px-Judge_seat_in_3rd_floor_courtroom_of_the_Conway_County_Courthouse_in_Morrilton%2C_AR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Firefighters_fighting_fire_action.jpg/1920px-Firefighters_fighting_fire_action.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -21739,7 +21854,6 @@
    }
   },
   "recent_ideas": [
-   "senate chamber",
    "judge gavel",
    "firefighters fighting fire",
    "firefighters fighting fire",
@@ -21750,19 +21864,10 @@
    "court building",
    "ottawa skyline",
    "courtroom",
-   "courtroom"
+   "courtroom",
+   "firefighters fighting fire"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/A_man_walking_past_a_wall_with_street_art_on_Barzani_Nemir_Street_in_Erbil%2C_Iraqi_Kurdistan.jpg/1920px-A_man_walking_past_a_wall_with_street_art_on_Barzani_Nemir_Street_in_Erbil%2C_Iraqi_Kurdistan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|1eab2a08": {
-    "s": 0,
-    "w": "person standing by painted wall",
-    "p": "shows a person on a street instead of a protest crowd with flags"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg/1920px-Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4189e84e": {
-    "s": 10,
-    "w": "Federal Reserve Board Building",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/AC_SO_Karlspreisverleihung_2026_14._Mai_Dom_Christine_Lagarde_und_Michael_Ziemons_II.jpg/1280px-AC_SO_Karlspreisverleihung_2026_14._Mai_Dom_Christine_Lagarde_und_Michael_Ziemons_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Christine Lagarde": {
     "s": 10,
     "w": "Christine Lagarde shaking hands",
@@ -24252,6 +24357,16 @@
     "s": 8,
     "w": "courtroom",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/PMG-1_fire_engine_based_on_GAZ-AA.jpg/1920px-PMG-1_fire_engine_based_on_GAZ-AA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|88ae7554": {
+    "s": 0,
+    "w": "vintage fire trucks on display",
+    "p": "shows exhibition or parade fire trucks, not active firefighting"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Firefighters_fighting_fire_action.jpg/1920px-Firefighters_fighting_fire_action.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|88ae7554": {
+    "s": 8,
+    "w": "firefighters putting out a fire",
+    "p": ""
    }
   }
  },
@@ -24263,10 +24378,10 @@
   "2026-12-01": 34,
   "2026-12-02": 32,
   "2026-12-03": 30,
-  "2026-12-04": 3
+  "2026-12-04": 4
  },
- "last_auto_at": "2026-12-04T06:47:42.202300+00:00",
- "last_post_at": "2026-12-04T06:47:47.034475+00:00",
+ "last_auto_at": "2026-12-04T09:04:27.978563+00:00",
+ "last_post_at": "2026-12-04T09:04:33.220133+00:00",
  "reels_count": {
   "2026-11-27": 3,
   "2026-11-28": 3,
