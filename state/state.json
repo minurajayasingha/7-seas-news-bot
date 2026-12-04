@@ -1,101 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "bb44c33c69": {
-   "id": "bb44c33c69",
-   "headline": "El Salvador deploys armed robot dogs and troops to Haiti",
-   "summary": "Salvadoran forces deploy armed robot dogs and troops during nighttime raids in Port-au-Prince to combat gangs. Meanwhile, Jamaica reinforces coastal borders due to growing fears of fleeing gang members.",
-   "label": "CONFLICT",
-   "hook": "",
-   "key_points": [
-    "Nayib Bukele shared footage of a robot dog firing shots.",
-    "Military intervention helps push gangs out of certain neighborhoods.",
-    "Residents are returning to homes after years of fleeing violence."
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#Haiti",
-    "#ElSalvador",
-    "#Jamaica"
-   ],
-   "sources": [
-    "ABC News",
-    "Fox News",
-    "France 24"
-   ],
-   "link": "https://www.foxnews.com/world/salvadoran-forces-deploy-armed-robot-dogs-alongside-troops-combat-gangs-haiti",
-   "links": [
-    [
-     "Fox News",
-     "https://www.foxnews.com/world/salvadoran-forces-deploy-armed-robot-dogs-alongside-troops-combat-gangs-haiti"
-    ],
-    [
-     "France 24",
-     "https://www.france24.com/en/americas/20261130-haiti-bukele-has-given-security-forces-the-impetus-to-launch-operations"
-    ],
-    [
-     "ABC News",
-     "https://abcnews.com/International/wireStory/jamaica-reinforces-coastal-borders-fears-grow-gangs-fleeing-138535498"
-    ]
-   ],
-   "bg": {
-    "type": "map",
-    "photos": [],
-    "location": "Port-au-Prince, Haiti",
-    "lat": 18.53638889,
-    "lon": -72.34638889,
-    "country": "Haiti",
-    "state": ""
-   },
-   "img_post": {
-    "headline": "El Salvador deploys armed robot dogs and troops to Haiti",
-    "people": [],
-    "image_query": "Port-au-Prince skyline",
-    "image_queries": [
-     "Haiti street",
-     "military troops",
-     "Caribbean coastline",
-     "Port-au-Prince neighborhood"
-    ],
-    "image_style": "incident",
-    "location": "Port-au-Prince, Haiti",
-    "nearby_city": "Port-au-Prince, Haiti",
-    "event_query": "Port-au-Prince gang raid",
-    "topic_photo": "police patrol",
-    "label": "CONFLICT",
-    "action_subject": "military troops in operation",
-    "news_time": "2026-11-30T16:30:04+00:00"
-   },
-   "created_at": "2026-11-30T20:31:47.395608+00:00",
-   "news_time": "2026-11-30T16:30:04+00:00",
-   "news_latest": "2026-11-30T20:20:11+00:00",
-   "importance": 7,
-   "caption": "El Salvador deploys armed robot dogs and troops to Haiti\n\nSalvadoran forces deploy armed robot dogs and troops during nighttime raids in Port-au-Prince to combat gangs. Meanwhile, Jamaica reinforces coastal borders due to growing fears of fleeing gang members.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Haiti #ElSalvador #Jamaica #7SeasNews",
-   "photo_line": "📷 news map (no fitting photo)",
-   "status": "posted",
-   "tg_message_id": 1138,
-   "tg_file_id": "AgACAgUAAxkDAAIEcmsN3TU8QuxuJQxP9np3xSRlfxB4AAKcFmsbtvZxVB-ywbE1-AABfgEAAwIAA3cAAz0E",
-   "queued_at": "2026-11-30T20:31:49.411044+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-11-30T20:31:49.411067+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122114306451548584",
-   "posted_at": "2026-11-30T20:31:49.740664+00:00",
-   "log_text": "✅ <b>Published</b> · Nov 30 · 3:31 PM New York · 2:01 AM Sri Lanka\n\n<b>El Salvador deploys armed robot dogs and troops to Haiti</b>\n<i>ABC News, Fox News, France 24</i>\n🟢 <b>Latest:</b> 1:50 AM Sri Lanka (11 min ago) · first reported 10:00 PM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122114306451548584\">Open on Facebook</a>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 848,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122114306451548584_5350331658526849",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-03T19:51:20.853887+00:00"
-  },
   "93be081264": {
    "id": "93be081264",
    "headline": "House oversight report says CIA misled investigators about Lee Harvey Oswald",
@@ -13271,20 +13176,209 @@
     "shares": 0
    },
    "stats_at": "2026-12-04T20:01:04.031392+00:00"
+  },
+  "e5068abcf5": {
+   "id": "e5068abcf5",
+   "headline": "Trump speaks at Arizona semiconductor factory groundbreaking",
+   "summary": "President Trump traveled to Arizona to speak at the groundbreaking event for a new computer chip foundry operated by Taiwan Semiconductor Manufacturing Co. The Trump administration has highlighted a manufacturing revival, while economists offer differing views on the sector's recovery.",
+   "label": "ECONOMY",
+   "hook": "How will the new semiconductor foundry impact local manufacturing growth in Arizona?",
+   "key_points": [
+    "The facility is a Taiwan Semiconductor Manufacturing Co. foundry.",
+    "The Trump administration has touted a manufacturing renaissance."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USPolitics",
+    "#Manufacturing",
+    "#Arizona"
+   ],
+   "sources": [
+    "NBC News",
+    "Newsweek"
+   ],
+   "link": "https://www.newsweek.com/tsmc-groundbreaking-how-manufacturing-has-changed-across-us-under-trump-12795545",
+   "links": [
+    [
+     "Newsweek",
+     "https://www.newsweek.com/tsmc-groundbreaking-how-manufacturing-has-changed-across-us-under-trump-12795545"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/video/watch-live-trump-speaks-at-groundbreaking-of-chip-factory-in-arizona-274664517622"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Phoenix_Skyline_from_Sky_Harbor_International_Airport.jpg/1920px-Phoenix_Skyline_from_Sky_Harbor_International_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Robert693 / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 5,
+      "shows": "Phoenix skyline from airport"
+     }
+    ],
+    "inset": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg/1280px-Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Master Sgt. Michel Sauret / Wikimedia Commons (Public domain)",
+     "short": "WIKIMEDIA COMMONS",
+     "score": 10,
+     "shows": "Donald Trump waving"
+    }
+   },
+   "img_post": {
+    "headline": "Trump speaks at Arizona semiconductor factory groundbreaking",
+    "people": [
+     "Donald Trump"
+    ],
+    "image_query": "Phoenix skyline",
+    "image_queries": [
+     "computer chip manufacturing",
+     "factory construction site",
+     "industrial manufacturing plant",
+     "silicon wafer production"
+    ],
+    "image_style": "scene",
+    "location": "Arizona, US",
+    "nearby_city": "Phoenix, Arizona",
+    "event_query": "Arizona chip factory groundbreaking",
+    "topic_photo": "computer chips",
+    "label": "ECONOMY",
+    "action_subject": "semiconductor computer chip foundry",
+    "news_time": "2026-12-04T17:19:47+00:00"
+   },
+   "created_at": "2026-12-04T20:31:10.244596+00:00",
+   "news_time": "2026-12-04T17:19:47+00:00",
+   "news_latest": "2026-12-04T20:24:19+00:00",
+   "importance": 6,
+   "caption": "Trump speaks at Arizona semiconductor factory groundbreaking\n\nPresident Trump traveled to Arizona to speak at the groundbreaking event for a new computer chip foundry operated by Taiwan Semiconductor Manufacturing Co. The Trump administration has highlighted a manufacturing revival, while economists offer differing views on the sector's recovery.\n\n💬 How will the new semiconductor foundry impact local manufacturing growth in Arizona?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USPolitics #Manufacturing #Arizona #7SeasNews",
+   "photo_line": "📷 5/10 Phoenix skyline from airport",
+   "status": "posted",
+   "tg_message_id": 1295,
+   "tg_file_id": "AgACAgUAAxkDAAIFD2sTIxAHVu4OMOSJiawNNd-Opth3AALBE2sbeV6ZVMnb6bMSXsltAQADAgADdwADPQQ",
+   "queued_at": "2026-12-04T20:31:12.462480+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_label": "🤖 Auto-posting",
+   "post_at": "2026-12-04T20:35:23.561008+00:00",
+   "fb_post_id": "1413030521900096_122116186269548584",
+   "posted_at": "2026-12-04T20:35:19.048803+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 04 · 3:36 PM New York · 2:06 AM Sri Lanka\n\n<b>Trump speaks at Arizona semiconductor factory groundbreaking</b>\n<i>NBC News, Newsweek</i>\n🟢 <b>Latest:</b> 1:54 AM Sri Lanka (11 min ago) · first reported 10:49 PM\n📷 5/10 Phoenix skyline from airport\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122116186269548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1008,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122116186269548584_1517648243706965"
+  },
+  "67b3c31bcb": {
+   "id": "67b3c31bcb",
+   "headline": "Christine Lagarde receives offer to lead World Economic Forum",
+   "summary": "Christine Lagarde has been selected to head the World Economic Forum. She is set to accept the position after she steps down from her role at the European Central Bank.",
+   "label": "ECONOMY",
+   "hook": "",
+   "key_points": [
+    "Lagarde plans to assume the new role in March 2027.",
+    "She has often ranked among the world's most powerful women."
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#WorldEconomicForum",
+    "#ChristineLagarde",
+    "#ECB"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "DW",
+    "The Independent"
+   ],
+   "link": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum?traffic_source=rss",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum?traffic_source=rss"
+    ],
+    [
+     "DW",
+     "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-world-4025-rdf"
+    ],
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/europe/christine-lagarde-world-economic-forum-european-central-bank-geneva-klaus-schwab-b3097065.html"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Horasis_convened_prominent_global_business_leaders_in_Zurich_at_the_Horasis_Annual_Meeting_2013_%288436888493%29.jpg/1920px-Horasis_convened_prominent_global_business_leaders_in_Zurich_at_the_Horasis_Annual_Meeting_2013_%288436888493%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Richter Frank-Jurgen / Wikimedia Commons (CC BY-SA 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 7,
+      "shows": "business meeting"
+     }
+    ],
+    "file_photo": true,
+    "inset": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Mario_Marcel_con_Christine_Lagarde.jpg/1280px-Mario_Marcel_con_Christine_Lagarde.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Banco Central de Chile / Wikimedia Commons (CC0)",
+     "short": "WIKIMEDIA COMMONS",
+     "score": 10,
+     "shows": "Christine Lagarde at meeting"
+    },
+    "_loaded": 1
+   },
+   "img_post": {
+    "headline": "Christine Lagarde receives offer to lead World Economic Forum",
+    "people": [
+     "Christine Lagarde"
+    ],
+    "image_query": "Davos congress center",
+    "image_queries": [
+     "European Central Bank building",
+     "Frankfurt skyline",
+     "Swiss Alps landscape",
+     "conference hall"
+    ],
+    "image_style": "person",
+    "location": "Davos, Switzerland",
+    "nearby_city": "Zurich, Switzerland",
+    "event_query": "World Economic Forum meeting",
+    "topic_photo": "judge gavel",
+    "label": "ECONOMY",
+    "action_subject": "business meeting",
+    "news_time": "2026-12-04T17:49:27+00:00"
+   },
+   "created_at": "2026-12-04T20:35:11.473397+00:00",
+   "news_time": "2026-12-04T17:49:27+00:00",
+   "news_latest": "2026-12-04T20:19:52+00:00",
+   "importance": 7,
+   "caption": "🚨 BREAKING: Christine Lagarde receives offer to lead World Economic Forum\n\nChristine Lagarde has been selected to head the World Economic Forum. She is set to accept the position after she steps down from her role at the European Central Bank.\n\nWhat we know so far:\n• Lagarde plans to assume the new role in March 2027.\n• She has often ranked among the world's most powerful women.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#WorldEconomicForum #ChristineLagarde #ECB #7SeasNews",
+   "photo_line": "📷 7/10 business meeting · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1296,
+   "tg_file_id": "AgACAgUAAxkDAAIFEGsTJAG6fhBULSnxu2JPfwABsOnLWQACwxNrG3lemVSdDgeDI1IGKgEAAwIAA3cAAz0E",
+   "queued_at": "2026-12-04T20:35:13.334745+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-04T20:35:13.334765+00:00",
+   "post_label": "🤖 Auto-posting + Reel",
+   "fb_post_id": "1413030521900096_122116185771548584",
+   "posted_at": "2026-12-04T20:35:19.048803+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 04 · 3:35 PM New York · 2:05 AM Sri Lanka\n\n<b>Christine Lagarde receives offer to lead World Economic Forum</b>\n<i>Al Jazeera, DW, The Independent</i>\n🟢 <b>Latest:</b> 1:49 AM Sri Lanka (15 min ago) · first reported 11:19 PM\n📷 7/10 business meeting · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122116185771548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1006,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122116185771548584_1860770818396872",
+   "fb_story_id": "2238557883746952",
+   "fb_reel_id": "1637317260727280",
+   "reel_status": "live"
   }
  },
  "seen_links": [
-  "https://www.axios.com/2026/11/19/trump-elon-musk-not-maga-friend",
-  "https://www.npr.org/2026/11/19/nx-s1-6047151/trump-arch-golf-course-judge-orders",
-  "https://www.washingtonpost.com/sports/2026/11/19/arts-panel-asks-trump-administration-rethink-east-potomac-golf-courses-scope/",
-  "https://abcnews.com/Politics/wireStory/trumps-cisa-pick-michael-losapio-rejects-jan-6-138299268",
-  "https://www.newsweek.com/trump-pick-cisa-chief-questioned-cyber-911-fears-12742226",
-  "https://www.upi.com/Top_News/World-News/2026/11/19/uk-sexual-assault-four-men-convicted/9661795117080/",
-  "https://www.theguardian.com/uk-news/2026/nov/19/men-convicted-sexual-assault-and-rape-woman-at-invitation-of-husband",
-  "https://abcnews.com/International/wireStory/4-men-found-guilty-crimes-british-woman-husband-138292217",
-  "https://thehill.com/homenews/state-watch/6231637-fiona-the-hippo-dies-days-after-ingesting-hat-cincinnati-zoo-announces/",
-  "https://www.independent.co.uk/news/world/americas/fiona-the-hippo-dead-hat-cincinnati-zoo-b3088276.html",
-  "https://www.newsweek.com/fiona-hippo-update-dead-cincinnati-zoo-hat-12743167",
   "https://www.bbc.co.uk/news/articles/cwz0k3172xzko?at_medium=RSS&at_campaign=rss",
   "https://www.nbcnews.com/pop-culture/pop-culture-news/fiona-hippo-dies-cincinnati-zoo-rcna610297",
   "https://www.nbcnews.com/meet-the-press/video/-putin-is-no-friend-lawmakers-react-to-trump-s-praise-of-putin-and-xi-jinping-273843269771",
@@ -15273,7 +15367,18 @@
   "https://www.upi.com/Top_News/World-News/2026/12/04/latam-mercosur-trade-policy-divisions/5401796412669/",
   "https://www.euronews.com/2026/12/04/brazilian-president-warns-mercosur-allies-over-independent-trade-deals",
   "https://thehill.com/homenews/state-watch/6260138-duffy-keeps-john-wayne-airport/",
-  "https://www.newsweek.com/john-waynes-son-thanks-trump-admin-for-honoring-his-fathers-legacy-12795683"
+  "https://www.newsweek.com/john-waynes-son-thanks-trump-admin-for-honoring-his-fathers-legacy-12795683",
+  "https://www.newsweek.com/tsmc-groundbreaking-how-manufacturing-has-changed-across-us-under-trump-12795545",
+  "https://www.nbcnews.com/video/watch-live-trump-speaks-at-groundbreaking-of-chip-factory-in-arizona-274664517622",
+  "https://www.nytimes.com/2026/12/03/us/politics/mississippi-republicans-state-supreme-court-map.html",
+  "https://www.independent.co.uk/news/world/americas/us-politics/trump-team-tells-supreme-court-there-is-no-constitutionally-protected-right-to-vote-b3096961.html",
+  "https://www.foxnews.com/politics/rubios-longtime-trusted-adviser-exit-top-role-state-department-report",
+  "https://www.axios.com/2026/12/04/marco-rubio-state-department-dan-holler",
+  "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum?traffic_source=rss",
+  "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-world-4025-rdf",
+  "https://www.independent.co.uk/news/world/europe/christine-lagarde-world-economic-forum-european-central-bank-geneva-klaus-schwab-b3097065.html",
+  "https://www.axios.com/2026/12/04/trump-kennedy-center-two-year-closure",
+  "https://www.theguardian.com/us-news/2026/dec/04/kennedy-center-closure-renovation"
  ],
  "recent_topics": [
   [
@@ -18876,19 +18981,77 @@
     "within"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-04T20:31:12.462328+00:00",
+   [
+    "across",
+    "arizona",
+    "chang",
+    "chip",
+    "factory",
+    "groundbreak",
+    "manufactur",
+    "speak",
+    "trump",
+    "tsmc"
+   ],
+   "e5068abcf5"
+  ],
+  [
+   "2026-12-04T20:35:13.334642+00:00",
+   [
+    "bank",
+    "central",
+    "christin",
+    "davo",
+    "ecb",
+    "economic",
+    "elect",
+    "european",
+    "forum",
+    "head",
+    "job",
+    "lagard",
+    "leav",
+    "next",
+    "offer",
+    "outgo",
+    "pick",
+    "president",
+    "stint",
+    "wef",
+    "world",
+    "wrap"
+   ],
+   "67b3c31bcb"
+  ],
+  [
+   "2026-12-04T20:35:19.048789+00:00",
+   [
+    "can",
+    "center",
+    "closur",
+    "judg",
+    "kennedy",
+    "lift",
+    "partial",
+    "proc",
+    "renam",
+    "renovation",
+    "stay",
+    "trump"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-04T20:15:42.477057+00:00",
+ "last_draft_at": "2026-12-04T20:30:38.881440+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-04T20:01:04.031392+00:00",
  "run_log": [
-  "12-04 18:04:50 run start",
-  "12-04 18:05:58 listening 10 min",
-  "12-04 18:16:28 listening done",
-  "12-04 18:16:28 run end after 698 s",
   "12-04 18:16:57 run start",
   "12-04 18:17:07 listening 11 min",
   "12-04 18:28:26 listening done",
@@ -18924,15 +19087,15 @@
   "12-04 20:15:42 run start",
   "12-04 20:17:58 listening 9 min",
   "12-04 20:27:11 listening done",
-  "12-04 20:27:11 run end after 689 s"
+  "12-04 20:27:11 run end after 689 s",
+  "12-04 20:30:38 run start",
+  "12-04 20:36:24 listening 6 min",
+  "12-04 20:42:16 listening done",
+  "12-04 20:42:16 run end after 698 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg/1280px-January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg/1920px-Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Amman_skyline_under_clouds%2C_Jordan%2C_2023.jpg/1920px-Amman_skyline_under_clouds%2C_Jordan%2C_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://upload.wikimedia.org/wikipedia/commons/3/3b/U.S._Department_of_Justice_headquarters%2C_August_12%2C_2006.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Texas_Workforce_Commission_Office_-_Austin_%2847967374396%29.jpg/1920px-Texas_Workforce_Commission_Office_-_Austin_%2847967374396%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Chuck_Schumer_official_photo.jpg/1280px-Chuck_Schumer_official_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/WI_Crowd_in_Madison_around_noon_on_12_March._%285521175823%29.jpg/1920px-WI_Crowd_in_Madison_around_noon_on_12_March._%285521175823%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -18968,7 +19131,11 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Capitolio_de_La_Habana_20240419_201307.jpg/1920px-Capitolio_de_La_Habana_20240419_201307.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Clay_County_Courthouse_courtroom_in_2007.jpg/1920px-The_Clay_County_Courthouse_courtroom_in_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/John_R._Bolton_official_photo.jpg/1280px-John_R._Bolton_official_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Production_cycle_of_exotic_radioisotopes_for_medical_research_MEDICIS_05.jpg/1920px-Production_cycle_of_exotic_radioisotopes_for_medical_research_MEDICIS_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Production_cycle_of_exotic_radioisotopes_for_medical_research_MEDICIS_05.jpg/1920px-Production_cycle_of_exotic_radioisotopes_for_medical_research_MEDICIS_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Phoenix_Skyline_from_Sky_Harbor_International_Airport.jpg/1920px-Phoenix_Skyline_from_Sky_Harbor_International_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg/1280px-Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Horasis_convened_prominent_global_business_leaders_in_Zurich_at_the_Horasis_Annual_Meeting_2013_%288436888493%29.jpg/1920px-Horasis_convened_prominent_global_business_leaders_in_Zurich_at_the_Horasis_Annual_Meeting_2013_%288436888493%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Mario_Marcel_con_Christine_Lagarde.jpg/1280px-Mario_Marcel_con_Christine_Lagarde.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -20343,7 +20510,7 @@
     "v": 2
    },
    "christine lagarde": {
-    "t": "2026-11-26T16:46:46.014324+00:00",
+    "t": "2026-12-04T20:35:08.689808+00:00",
     "photos": [
      {
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Christine_Lagarde%2C_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -20360,22 +20527,15 @@
       "only": true
      },
      {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Christine_Lagarde_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "credit": "European Parliament from EU / Wikimedia Commons (CC BY 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Zeina_Soufan_-_Christine_Lagarde.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "credit": "Alanwiks / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Christine_Lagarde_Complexo_Alem%C3%A3o-2015_05_21_7.jpg/1280px-Christine_Lagarde_Complexo_Alem%C3%A3o-2015_05_21_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Tomaz Silva/ABr / Wikimedia Commons (CC BY 3.0 br)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Mario_Marcel_con_Christine_Lagarde.jpg/1280px-Mario_Marcel_con_Christine_Lagarde.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Banco Central de Chile / Wikimedia Commons (CC0)",
       "short": "WIKIMEDIA COMMONS",
       "portrait": false,
       "only": true
@@ -20388,11 +20548,11 @@
       "only": true
      },
      {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Mario_Marcel_con_Christine_Lagarde.jpg/1280px-Mario_Marcel_con_Christine_Lagarde.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Christine_Lagarde_junto_a_Rodrigo_Vergara_%2830172561841%29.jpg/1280px-Christine_Lagarde_junto_a_Rodrigo_Vergara_%2830172561841%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Banco Central de Chile / Wikimedia Commons (CC0)",
       "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": true
+      "portrait": true,
+      "only": false
      },
      {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/AC_SO_Karlspreisverleihung_2026_14._Mai_Dom_Christine_Lagarde_und_Michael_Ziemons_II.jpg/1280px-AC_SO_Karlspreisverleihung_2026_14._Mai_Dom_Christine_Lagarde_und_Michael_Ziemons_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -20416,6 +20576,13 @@
       "only": false
      },
      {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Women_in_Economic_Decision-making_Christine_Lagarde_%288414041294%29.jpg/1280px-Women_in_Economic_Decision-making_Christine_Lagarde_%288414041294%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "World Economic Forum from Cologny, Switzerland / Wikimedia Commons (CC BY-SA 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": false
+     },
+     {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/AC_SO_Karlspreisverleihung_2026_14._Mai_Kr%C3%B6nungssaal_Christine_Lagarde_I.jpg/1280px-AC_SO_Karlspreisverleihung_2026_14._Mai_Kr%C3%B6nungssaal_Christine_Lagarde_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Grunpfnul / Wikimedia Commons (CC BY-SA 4.0)",
       "short": "WIKIMEDIA COMMONS",
@@ -20423,8 +20590,8 @@
       "only": false
      },
      {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Women_in_Economic_Decision-making_Christine_Lagarde_%288414041294%29.jpg/1280px-Women_in_Economic_Decision-making_Christine_Lagarde_%288414041294%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "World Economic Forum from Cologny, Switzerland / Wikimedia Commons (CC BY-SA 2.0)",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Christine_Lagarde_at_Albright_Institute_public_forum.jpg/1280px-Christine_Lagarde_at_Albright_Institute_public_forum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Brinacor / Wikimedia Commons (CC BY-SA 4.0)",
       "short": "WIKIMEDIA COMMONS",
       "portrait": false,
       "only": false
@@ -22537,8 +22704,6 @@
    }
   },
   "recent_ideas": [
-   "courtroom",
-   "oil tanker",
    "judge gavel",
    "voters at polling station",
    "golf course",
@@ -22548,29 +22713,11 @@
    "leningrad oblast, russia",
    "capitolio de la habana",
    "courtroom",
-   "medical research"
+   "medical research",
+   "phoenix skyline",
+   "business meeting"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Oslo_Skyline%2C_drone.jpg/1920px-Oslo_Skyline%2C_drone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|95554b9b": {
-    "s": 6,
-    "w": "Oslo skyline",
-    "p": "Generic city skyline for aviation bankruptcy story"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Stained-glass_window_-_The_Courts%2C_Bristol_-_DSC_7655.jpg/1920px-Stained-glass_window_-_The_Courts%2C_Bristol_-_DSC_7655.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|25c6ad3f": {
-    "s": 0,
-    "w": "stained glass window",
-    "p": "photo is a stained glass window, completely unrelated to courtroom"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg/1920px-Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|25c6ad3f": {
-    "s": 0,
-    "w": "gavel on pride flag",
-    "p": "conceptual stock image with pride flag not suitable for neutral news story"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Kenya_High_Court.JPG/1920px-Kenya_High_Court.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|25c6ad3f": {
-    "s": 7,
-    "w": "Kenyan Supreme Court building",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Xentrix_-_Paul_MacKenzie_%E2%80%93_Headbangers_Open_Air_2014_01.jpg/1280px-Xentrix_-_Paul_MacKenzie_%E2%80%93_Headbangers_Open_Air_2014_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Paul Mackenzie": {
     "s": 0,
     "w": "bassist playing on stage",
@@ -25050,6 +25197,26 @@
     "s": 9,
     "w": "researcher at computer monitors",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Phoenix_Skyline_from_Sky_Harbor_International_Airport.jpg/1920px-Phoenix_Skyline_from_Sky_Harbor_International_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|e6498454": {
+    "s": 5,
+    "w": "Phoenix skyline from airport",
+    "p": "shows Phoenix skyline instead of semiconductor factory"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Horasis_convened_prominent_global_business_leaders_in_Zurich_at_the_Horasis_Annual_Meeting_2013_%288436888493%29.jpg/1920px-Horasis_convened_prominent_global_business_leaders_in_Zurich_at_the_Horasis_Annual_Meeting_2013_%288436888493%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|966bcc58": {
+    "s": 7,
+    "w": "business meeting",
+    "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Royal_Society_-_Council_Minutes_of_the_Royal_Society_5.jpg/1920px-Royal_Society_-_Council_Minutes_of_the_Royal_Society_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|966bcc58": {
+    "s": 0,
+    "w": "old handwritten book page",
+    "p": "archive scan of an old book/document instead of a business meeting"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Mario_Marcel_con_Christine_Lagarde.jpg/1280px-Mario_Marcel_con_Christine_Lagarde.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Christine Lagarde": {
+    "s": 10,
+    "w": "Christine Lagarde at meeting",
+    "p": ""
    }
   }
  },
@@ -25061,18 +25228,18 @@
   "2026-12-01": 34,
   "2026-12-02": 32,
   "2026-12-03": 30,
-  "2026-12-04": 29
+  "2026-12-04": 31
  },
- "last_auto_at": "2026-12-04T18:48:24.747024+00:00",
- "last_post_at": "2026-12-04T18:48:42.411724+00:00",
+ "last_auto_at": "2026-12-04T20:35:19.048803+00:00",
+ "last_post_at": "2026-12-04T20:36:15.908032+00:00",
  "reels_count": {
-  "2026-11-27": 3,
   "2026-11-28": 3,
   "2026-11-29": 3,
   "2026-11-30": 3,
   "2026-12-01": 3,
   "2026-12-02": 1,
-  "2026-12-03": 3
+  "2026-12-03": 3,
+  "2026-12-04": 1
  },
  "roundup": {
   "2026-11-26": {
