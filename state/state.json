@@ -1,106 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "ed17aa83d1": {
-   "id": "ed17aa83d1",
-   "headline": "Trump states Israel should form government before striking Iran",
-   "summary": "President Trump stated in an interview that Israel should not launch new strikes against Iran until a stable government is formed. The Israeli prime minister leads a caretaker government and has been pressing to resume strikes.",
-   "label": "DIPLOMACY",
-   "hook": "Should caretaker leaders be able to launch military strikes before a new government takes office?",
-   "key_points": [
-    "Trump shared his views in an interview with Axios.",
-    "Gadi Eisenkot is working to form a new coalition.",
-    "Netanyahu's government faces potential replacement."
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#Trump",
-    "#Israel",
-    "#Iran"
-   ],
-   "sources": [
-    "Axios",
-    "The Hill",
-    "Washington Examiner"
-   ],
-   "link": "https://thehill.com/policy/international/6248353-trump-warns-netanyahu-iran-strikes/",
-   "links": [
-    [
-     "The Hill",
-     "https://thehill.com/policy/international/6248353-trump-warns-netanyahu-iran-strikes/"
-    ],
-    [
-     "Washington Examiner",
-     "https://www.washingtonexaminer.com/op-eds/4816816/us-iran-war-stalemate-regional-coalition/"
-    ],
-    [
-     "Axios",
-     "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government"
-    ]
-   ],
-   "bg": {
-    "type": "people",
-    "photos": [
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Donald_Trump_official_portrait.jpg/1280px-Donald_Trump_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Shealeah Craighead / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "score": 10,
-      "shows": "portrait of Donald Trump"
-     }
-    ]
-   },
-   "img_post": {
-    "headline": "Trump states Israel should form government before striking Iran",
-    "people": [
-     "Donald Trump"
-    ],
-    "image_query": "US Capitol dome",
-    "image_queries": [
-     "White House",
-     "government building",
-     "political office",
-     "news interview"
-    ],
-    "image_style": "person",
-    "location": "Washington, United States",
-    "nearby_city": "Washington, D.C.",
-    "event_query": "",
-    "topic_photo": "judge gavel",
-    "label": "DIPLOMACY",
-    "action_subject": "",
-    "news_time": "2026-11-30T11:58:55+00:00"
-   },
-   "created_at": "2026-11-30T14:46:31.528303+00:00",
-   "news_time": "2026-11-30T11:58:55+00:00",
-   "news_latest": "2026-11-30T14:44:55+00:00",
-   "importance": 7,
-   "caption": "Trump states Israel should form government before striking Iran\n\nPresident Trump stated in an interview that Israel should not launch new strikes against Iran until a stable government is formed. The Israeli prime minister leads a caretaker government and has been pressing to resume strikes.\n\n💬 Should caretaker leaders be able to launch military strikes before a new government takes office?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Trump #Israel #Iran #7SeasNews",
-   "photo_line": "📷 10/10 portrait of Donald Trump",
-   "status": "posted",
-   "tg_message_id": 1125,
-   "tg_file_id": "AgACAgUAAxkDAAIEZWsNjEnhoXubTROOTatQOn2A8SYRAAIlFmsbtvZxVICpY3G9s3S8AQADAgADdwADPQQ",
-   "queued_at": "2026-11-30T14:46:34.715077+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-11-30T14:46:34.715097+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122114182635548584",
-   "posted_at": "2026-11-30T14:46:36.369668+00:00",
-   "log_text": "✅ <b>Published</b> · Nov 30 · 9:46 AM New York · 8:16 PM Sri Lanka\n\n<b>Trump states Israel should form government before striking Iran</b>\n<i>Axios, The Hill, Washington Examiner</i>\n🟢 <b>Latest:</b> 8:14 PM Sri Lanka (1 min ago) · first reported 5:28 PM\n📷 10/10 portrait of Donald Trump\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122114182635548584\">Open on Facebook</a>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 835,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122114182635548584_1560708719416008",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-03T14:28:12.099044+00:00"
-  },
   "be8ef554f9": {
    "id": "be8ef554f9",
    "headline": "Supreme Court hears cases on gun laws and employment",
@@ -13203,11 +13103,97 @@
     "shares": 0
    },
    "stats_at": "2026-12-04T14:01:01.234612+00:00"
+  },
+  "e4aaedfbf5": {
+   "id": "e4aaedfbf5",
+   "headline": "Lawmakers question Nvidia CEO Jensen Huang on Capitol Hill",
+   "summary": "Lawmakers from both parties questioned Nvidia CEO Jensen Huang during a public hearing on Capitol Hill. Discussions focused on chips, an affair with a former Megaspeed executive, and Nvidia's space AI system on SpaceX satellites.",
+   "label": "US POLITICS",
+   "hook": "Should lawmakers question tech executives about personal relationships during hearings?",
+   "key_points": [
+    "U.S. intelligence believes the former Megaspeed executive is a Chinese asset.",
+    "Megaspeed is accused of smuggling Nvidia chips into China."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Nvidia",
+    "#USPolitics",
+    "#Congress"
+   ],
+   "sources": [
+    "NBC News",
+    "The Independent"
+   ],
+   "link": "https://www.independent.co.uk/news/world/americas/us-politics/nvidia-jensen-huang-congress-china-b3096828.html",
+   "links": [
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/americas/us-politics/nvidia-jensen-huang-congress-china-b3096828.html"
+    ],
+    [
+     "NBC News",
+     "https://www.today.com/video/bipartisan-lawmakers-grill-jensen-huang-over-chips-and-affair-274645061627"
+    ]
+   ],
+   "bg": {
+    "type": "people",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Jensen_Huang_20231109.jpg/1280px-Jensen_Huang_20231109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "總統府 / Wikimedia Commons (CC BY 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 7,
+      "shows": "Jensen Huang speaking with microphone"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Lawmakers question Nvidia CEO Jensen Huang on Capitol Hill",
+    "people": [
+     "Jensen Huang"
+    ],
+    "image_query": "US Capitol building",
+    "image_queries": [
+     "Senate chamber",
+     "Capitol Hill",
+     "House of Representatives chamber",
+     "US Capitol dome"
+    ],
+    "image_style": "person",
+    "location": "Washington, D.C., US",
+    "nearby_city": "Washington, D.C.",
+    "event_query": "Capitol Hill hearing",
+    "topic_photo": "judge gavel",
+    "label": "US POLITICS",
+    "action_subject": "",
+    "news_time": "2026-12-04T12:11:35+00:00"
+   },
+   "created_at": "2026-12-04T14:46:08.935662+00:00",
+   "news_time": "2026-12-04T12:11:35+00:00",
+   "news_latest": "2026-12-04T12:24:19+00:00",
+   "importance": 6,
+   "caption": "Lawmakers question Nvidia CEO Jensen Huang on Capitol Hill\n\nLawmakers from both parties questioned Nvidia CEO Jensen Huang during a public hearing on Capitol Hill. Discussions focused on chips, an affair with a former Megaspeed executive, and Nvidia's space AI system on SpaceX satellites.\n\n💬 Should lawmakers question tech executives about personal relationships during hearings?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Nvidia #USPolitics #Congress #7SeasNews",
+   "photo_line": "📷 7/10 Jensen Huang speaking with microphone",
+   "status": "posted",
+   "tg_message_id": 1280,
+   "tg_file_id": "AgACAgUAAxkDAAIFAAFrEtIyG-cGMRpYkkPTkHQxTvABUAACZRNrG3lemVQgVyrgAQcibwEAAwIAA3cAAz0E",
+   "queued_at": "2026-12-04T14:46:10.957305+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-04T14:46:10.957345+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122116062333548584",
+   "posted_at": "2026-12-04T14:46:11.270707+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 04 · 9:46 AM New York · 8:16 PM Sri Lanka\n\n<b>Lawmakers question Nvidia CEO Jensen Huang on Capitol Hill</b>\n<i>NBC News, The Independent</i>\n🟡 <b>Latest:</b> 5:54 PM Sri Lanka (2h 21m ago) · first reported 5:41 PM\n📷 7/10 Jensen Huang speaking with microphone\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122116062333548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “Nvidia CEO Jensen Huang testifies before lawmakers in US”. Tap 🗑 Delete if it's the same news.</i>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 991,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122116062333548584_1185934167734383"
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/economy/2026/11/19/eu-governments-approve-trade-deal-with-indonesia-to-offset-trump-tariffs?traffic_source=rss",
-  "https://www.france24.com/en/middle-east/20261119-middle-east-crisis-energy-security-iea",
   "https://www.theguardian.com/world/2026/nov/19/datacentres-to-create-70-more-carbon-emissions-by-2030-iea-report-warns",
   "https://www.independent.co.uk/news/world/australasia/australia-spitfire-warship-wreck-found-queensland-b3087663.html",
   "https://www.theguardian.com/environment/2026/nov/19/first-australian-built-warship-wreck-discovered",
@@ -15205,7 +15191,9 @@
   "https://www.nbcnews.com/business/economy/november-jobs-report-contraction-rcna612790",
   "https://www.washingtonexaminer.com/policy/finance-and-economy/4822557/economy-jobs-report-november-trump/",
   "https://www.aljazeera.com/news/2026/12/4/us-backed-peacekeeping-force-to-enter-gaza-what-are-the-risks?traffic_source=rss",
-  "https://www.washingtonpost.com/world/2026/12/04/us-led-force-enter-gaza-small-step-trumps-peace-plan/"
+  "https://www.washingtonpost.com/world/2026/12/04/us-led-force-enter-gaza-small-step-trumps-peace-plan/",
+  "https://www.independent.co.uk/news/world/americas/us-politics/nvidia-jensen-huang-congress-china-b3096828.html",
+  "https://www.today.com/video/bipartisan-lawmakers-grill-jensen-huang-over-chips-and-affair-274645061627"
  ],
  "recent_topics": [
   [
@@ -18878,19 +18866,37 @@
     "us-back"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-04T14:46:10.957062+00:00",
+   [
+    "affair",
+    "bipartisan",
+    "capitol",
+    "chip",
+    "clash",
+    "grill",
+    "hill",
+    "huang",
+    "jensen",
+    "lawmaker",
+    "nvidia",
+    "satellit",
+    "spac",
+    "spacex",
+    "system",
+    "tout"
+   ],
+   "e4aaedfbf5"
   ]
  ],
- "last_draft_at": "2026-12-04T14:30:48.476626+00:00",
+ "last_draft_at": "2026-12-04T14:45:36.708297+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-04T14:01:01.234612+00:00",
  "run_log": [
-  "12-04 12:15:33 run start",
-  "12-04 12:16:35 listening 10 min",
-  "12-04 12:27:04 listening done",
-  "12-04 12:27:04 run end after 690 s",
   "12-04 12:30:41 run start",
   "12-04 12:31:14 listening 11 min",
   "12-04 12:42:08 listening done",
@@ -18926,12 +18932,15 @@
   "12-04 14:30:47 run start",
   "12-04 14:30:57 listening 11 min",
   "12-04 14:42:17 listening done",
-  "12-04 14:42:17 run end after 689 s"
+  "12-04 14:42:17 run end after 689 s",
+  "12-04 14:45:36 run start",
+  "12-04 14:46:26 listening 11 min",
+  "12-04 14:57:19 listening done",
+  "12-04 14:57:19 run end after 703 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://live.staticflickr.com/5225/5596155149_f862c5461f_b.jpg",
    "https://upload.wikimedia.org/wikipedia/commons/7/71/Moscow_River_near_the_Kremlin_walls.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Marine_Le_Pen_%282017-03-24%29_01.jpg/1280px-Marine_Le_Pen_%282017-03-24%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/f/fe/Vatican_panorama_from_St._Peters_Basilica.jpg",
@@ -18970,7 +18979,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Skyline_of_Tehran_on_a_hot_summer_day_in_2015_-_02.jpg/1920px-Skyline_of_Tehran_on_a_hot_summer_day_in_2015_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/d/d9/Bill_Gates_at_the_European_Commission_-_P067383-987995_%28cropped%29_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/U.S._Service_members_pose_for_a_photo_after_ringing_the_closing_bell_at_the_New_York_Stock_Exchange_in_New_York_May_24%2C_2013_130524-O-ZZ999-002.jpg/1920px-U.S._Service_members_pose_for_a_photo_after_ringing_the_closing_bell_at_the_New_York_Stock_Exchange_in_New_York_May_24%2C_2013_130524-O-ZZ999-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/U.S._Service_members_pose_for_a_photo_after_ringing_the_closing_bell_at_the_New_York_Stock_Exchange_in_New_York_May_24%2C_2013_130524-O-ZZ999-002.jpg/1920px-U.S._Service_members_pose_for_a_photo_after_ringing_the_closing_bell_at_the_New_York_Stock_Exchange_in_New_York_May_24%2C_2013_130524-O-ZZ999-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Jensen_Huang_20231109.jpg/1280px-Jensen_Huang_20231109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -22588,11 +22598,6 @@
    "stock exchange trading floor"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Balotaje_Argentina_2015_04.jpg/1920px-Balotaje_Argentina_2015_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|daedcfca": {
-    "s": 10,
-    "w": "Argentine ballot box",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Volodymyr_Zelensky_2019_presidential_inauguration_11.jpg/1280px-Volodymyr_Zelensky_2019_presidential_inauguration_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Volodymyr Zelensky": {
     "s": 7,
     "w": "Volodymyr Zelensky holding a cylinder",
@@ -25087,6 +25092,11 @@
     "s": 10,
     "w": "stock exchange trading floor",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Jensen_Huang_20231109.jpg/1280px-Jensen_Huang_20231109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Jensen Huang": {
+    "s": 7,
+    "w": "Jensen Huang speaking with microphone",
+    "p": ""
    }
   }
  },
@@ -25098,10 +25108,10 @@
   "2026-12-01": 34,
   "2026-12-02": 32,
   "2026-12-03": 30,
-  "2026-12-04": 16
+  "2026-12-04": 17
  },
- "last_auto_at": "2026-12-04T13:46:07.505665+00:00",
- "last_post_at": "2026-12-04T13:46:12.282597+00:00",
+ "last_auto_at": "2026-12-04T14:46:11.270707+00:00",
+ "last_post_at": "2026-12-04T14:46:16.796505+00:00",
  "reels_count": {
   "2026-11-27": 3,
   "2026-11-28": 3,
