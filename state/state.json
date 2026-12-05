@@ -12484,8 +12484,6 @@
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/americas/us-politics/lauren-boebert-colorado-congress-loss-b3088539.html",
-  "https://abcnews.com/Politics/wireStory/maga-stardom-haul-lauren-boebert-considers-gops-losses-138305606",
   "https://www.france24.com/en/asia-pacific/20261120-was-the-historic-shenzhen-summit-political-win-or-humiliation-for-putin",
   "https://www.nytimes.com/2026/11/20/world/europe/putin-trump-xi-summit-apec.html",
   "https://www.theguardian.com/us-news/live/2026/nov/20/donald-trump-brooke-rollins-religion-sean-cairncross-senate-alaska-white-house-press-conference-us-politics-latest-news-updates",
@@ -14483,7 +14481,9 @@
   "https://www.npr.org/2026/12/05/nx-s1-6060150/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on-funding-bill",
   "https://thehill.com/policy/technology/6260595-nvidia-ceo-congress-tech-divide/",
   "https://www.independent.co.uk/news/world/americas/trump-border-wall-big-bend-protest-b3081940.html",
-  "https://www.axios.com/2026/12/05/border-wall-texas-massacre-site-latinos-lynching"
+  "https://www.axios.com/2026/12/05/border-wall-texas-massacre-site-latinos-lynching",
+  "https://thehill.com/homenews/house/6261194-nvidia-ceo-jensen-huang-testimony/",
+  "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html"
  ],
  "recent_topics": [
   [
@@ -18038,19 +18038,41 @@
     "wall"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-05T14:31:16.301739+00:00",
+   [
+    "bill",
+    "china",
+    "closed-door",
+    "congress",
+    "detail",
+    "divid",
+    "fund",
+    "grill",
+    "hear",
+    "hous",
+    "huang",
+    "indignation",
+    "jensen",
+    "point",
+    "politic",
+    "senat",
+    "silicon",
+    "stick",
+    "sympathy",
+    "valley"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-05T14:15:34.760073+00:00",
+ "last_draft_at": "2026-12-05T14:30:41.719194+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-05T14:00:53.774842+00:00",
  "run_log": [
-  "12-05 12:00:49 run start",
-  "12-05 12:01:45 listening 11 min",
-  "12-05 12:12:38 listening done",
-  "12-05 12:12:38 run end after 708 s",
   "12-05 12:15:34 run start",
   "12-05 12:16:39 listening 10 min",
   "12-05 12:27:07 listening done",
@@ -18086,7 +18108,11 @@
   "12-05 14:15:34 run start",
   "12-05 14:15:54 listening 11 min",
   "12-05 14:27:13 listening done",
-  "12-05 14:27:13 run end after 698 s"
+  "12-05 14:27:13 run end after 698 s",
+  "12-05 14:30:41 run start",
+  "12-05 14:31:16 listening 11 min",
+  "12-05 14:42:11 listening done",
+  "12-05 14:42:11 run end after 689 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
