@@ -1,100 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "04711686eb": {
-   "id": "04711686eb",
-   "headline": "Canada warns public websites may go offline after cyberattacks",
-   "summary": "The Canadian government detected unauthorized activity in its digital networks involving AI tools over the past several weeks. Officials warned that some public websites and services may temporarily go offline while security patches are installed.",
-   "label": "WORLD",
-   "hook": "",
-   "key_points": [
-    "Intrusion into digital networks was found over recent weeks",
-    "Activity apparently involves artificial intelligence tools",
-    "Shutdowns are precautionary during security updates"
-   ],
-   "breaking": true,
-   "hashtags": [
-    "#Canada",
-    "#CyberSecurity",
-    "#WorldNews"
-   ],
-   "sources": [
-    "Al Jazeera",
-    "The Guardian"
-   ],
-   "link": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss",
-   "links": [
-    [
-     "Al Jazeera",
-     "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss"
-    ],
-    [
-     "The Guardian",
-     "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
-    ]
-   ],
-   "bg": {
-    "type": "photo",
-    "photos": [
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Ottawa_skyline_panorama1.jpg/1920px-Ottawa_skyline_panorama1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Óðinn / Wikimedia Commons (CC BY-SA 2.5 ca)",
-      "short": "WIKIMEDIA COMMONS",
-      "score": 6,
-      "shows": "Ottawa skyline, Canada"
-     }
-    ]
-   },
-   "img_post": {
-    "headline": "Canada warns public websites may go offline after cyberattacks",
-    "people": [],
-    "image_query": "Ottawa skyline",
-    "image_queries": [
-     "server room",
-     "computer network cables",
-     "digital security monitoring",
-     "parliament hill ottawa"
-    ],
-    "image_style": "incident",
-    "location": "Canada",
-    "nearby_city": "Ottawa, Canada",
-    "event_query": "Canada cyber attack security",
-    "topic_photo": "computer servers",
-    "label": "WORLD",
-    "action_subject": "computer servers and digital networks",
-    "news_time": "2026-12-01T03:19:08+00:00"
-   },
-   "created_at": "2026-12-01T04:16:27.072421+00:00",
-   "news_time": "2026-12-01T03:19:08+00:00",
-   "news_latest": "2026-12-01T04:01:01+00:00",
-   "importance": 7,
-   "caption": "🚨 BREAKING: Canada warns public websites may go offline after cyberattacks\n\nThe Canadian government detected unauthorized activity in its digital networks involving AI tools over the past several weeks. Officials warned that some public websites and services may temporarily go offline while security patches are installed.\n\nWhat we know so far:\n• Intrusion into digital networks was found over recent weeks\n• Activity apparently involves artificial intelligence tools\n• Shutdowns are precautionary during security updates\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Canada #CyberSecurity #WorldNews #7SeasNews",
-   "photo_line": "📷 6/10 Ottawa skyline, Canada",
-   "status": "posted",
-   "tg_message_id": 1149,
-   "tg_file_id": "AgACAgUAAxkDAAIEfWsOShxM_3Lls-KNm-Eok7W_-ZHgAAKHEmsb2BhxVP_RG6fb2NfRAQADAgADdwADPQQ",
-   "queued_at": "2026-12-01T04:16:29.249680+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-01T04:16:29.249699+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122114462187548584",
-   "posted_at": "2026-12-01T04:16:29.555917+00:00",
-   "log_text": "✅ <b>Published</b> · Nov 30 · 11:16 PM New York · 9:46 AM Sri Lanka\n\n<b>Canada warns public websites may go offline after cyberattacks</b>\n<i>Al Jazeera, The Guardian</i>\n🟢 <b>Latest:</b> 9:31 AM Sri Lanka (15 min ago) · first reported 8:49 AM\n📷 6/10 Ottawa skyline, Canada\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122114462187548584\">Open on Facebook</a>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 861,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122114462187548584_1153053887583122",
-   "fb_story_id": "1168494112345023",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-04T03:08:25.232932+00:00"
-  },
   "6ec3aa797d": {
    "id": "6ec3aa797d",
    "headline": "Greens become official opposition in Australian state of Victoria",
@@ -18392,17 +18298,13 @@
    "7a3ebec3dc"
   ]
  ],
- "last_draft_at": "2026-12-05T04:01:27.014810+00:00",
+ "last_draft_at": "2026-12-05T04:15:31.908058+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-05T04:00:49.660352+00:00",
  "run_log": [
-  "12-05 01:45:29 run start",
-  "12-05 01:45:38 listening 11 min",
-  "12-05 01:56:57 listening done",
-  "12-05 01:56:57 run end after 687 s",
   "12-05 02:00:44 run start",
   "12-05 02:01:27 listening 11 min",
   "12-05 02:12:21 listening done",
@@ -18438,7 +18340,11 @@
   "12-05 04:00:49 run start",
   "12-05 04:01:36 listening 11 min",
   "12-05 04:12:30 listening done",
-  "12-05 04:12:30 run end after 701 s"
+  "12-05 04:12:30 run end after 701 s",
+  "12-05 04:15:31 run start",
+  "12-05 04:16:05 listening 11 min",
+  "12-05 04:26:59 listening done",
+  "12-05 04:26:59 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
