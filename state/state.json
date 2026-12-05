@@ -12524,8 +12524,6 @@
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/americas/cyber-director-sean-cairncross-quits-leaving-job-b3088339.html",
-  "https://www.axios.com/2026/11/19/trump-national-cyber-director-sean-cairncross-leaving",
   "https://www.politico.com/news/2026/11/19/after-texas-triumph-daga-chief-steps-aside-01176340",
   "https://www.washingtonexaminer.com/news/senate/4809591/slotkin-snubs-schumer-chris-van-hollen-leader-endorsement/",
   "https://thehill.com/homenews/senate/6232111-senate-leadership-race-updates/",
@@ -14523,7 +14521,9 @@
   "https://www.nbcnews.com/world/china/fire-breaks-chinese-traffic-tunnel-killing-22-rcna612932",
   "https://abcnews.com/International/wireStory/fire-breaks-chinese-traffic-tunnel-killing-22-138682700",
   "https://thehill.com/homenews/administration/6260984-trump-hints-waltz-new-role/",
-  "https://www.washingtonexaminer.com/news/white-house/4824092/trump-mike-waltz-move-very-good-position/"
+  "https://www.washingtonexaminer.com/news/white-house/4824092/trump-mike-waltz-move-very-good-position/",
+  "https://www.france24.com/en/africa/20261205-gambians-to-vote-with-marbles-as-barrow-seeks-third-term",
+  "https://abcnews.com/International/wireStory/gambians-voting-marbles-president-incumbent-barrow-seeking-3rd-138684089"
  ],
  "recent_topics": [
   [
@@ -18104,19 +18104,31 @@
     "waltz"
    ],
    "7a3ebec3dc"
+  ],
+  [
+   "2026-12-05T06:45:59.166432+00:00",
+   [
+    "barrow",
+    "gambian",
+    "incumbent",
+    "marbl",
+    "next",
+    "president",
+    "seek",
+    "term",
+    "third",
+    "vot"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-05T06:30:41.656687+00:00",
+ "last_draft_at": "2026-12-05T06:45:36.605355+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-05T06:00:49.020499+00:00",
  "run_log": [
-  "12-05 04:15:31 run start",
-  "12-05 04:16:05 listening 11 min",
-  "12-05 04:26:59 listening done",
-  "12-05 04:26:59 run end after 688 s",
   "12-05 04:30:37 run start",
   "12-05 04:30:57 listening 11 min",
   "12-05 04:42:15 listening done",
@@ -18152,7 +18164,11 @@
   "12-05 06:30:41 run start",
   "12-05 06:30:51 listening 11 min",
   "12-05 06:42:10 listening done",
-  "12-05 06:42:10 run end after 688 s"
+  "12-05 06:42:10 run end after 688 s",
+  "12-05 06:45:36 run start",
+  "12-05 06:45:59 listening 11 min",
+  "12-05 06:57:19 listening done",
+  "12-05 06:57:19 run end after 703 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
