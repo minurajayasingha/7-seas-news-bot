@@ -12702,11 +12702,102 @@
    "fb_story_id": "2209476476669468",
    "fb_reel_id": "1166383705984754",
    "reel_status": "live"
+  },
+  "7a3ebec3dc": {
+   "id": "7a3ebec3dc",
+   "headline": "Trump hints at new administration role for UN Ambassador Mike Waltz",
+   "summary": "President Trump stated Friday that U.S. Ambassador to the United Nations Mike Waltz may transition to a new position within the administration. The remarks were made during the Ronald Reagan National Defense Forum.",
+   "label": "US POLITICS",
+   "hook": "",
+   "key_points": [
+    "Trump announced the potential change Friday night",
+    "The announcement occurred at the Ronald Reagan National Defense Forum",
+    "Trump described the potential role as a very good position"
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#USPolitics",
+    "#MikeWaltz",
+    "#DonaldTrump"
+   ],
+   "sources": [
+    "The Hill",
+    "Washington Examiner"
+   ],
+   "link": "https://thehill.com/homenews/administration/6260984-trump-hints-waltz-new-role/",
+   "links": [
+    [
+     "The Hill",
+     "https://thehill.com/homenews/administration/6260984-trump-hints-waltz-new-role/"
+    ],
+    [
+     "Washington Examiner",
+     "https://www.washingtonexaminer.com/news/white-house/4824092/trump-mike-waltz-move-very-good-position/"
+    ]
+   ],
+   "bg": {
+    "type": "people",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Official_Portrait_of_UN_Ambassador_Mike_Waltz.jpg/1280px-Official_Portrait_of_UN_Ambassador_Mike_Waltz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Unknown author Unknown author / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "Mike Waltz official portrait"
+     }
+    ],
+    "_loaded": 1
+   },
+   "img_post": {
+    "headline": "Trump hints at new administration role for UN Ambassador Mike Waltz",
+    "people": [
+     "Mike Waltz"
+    ],
+    "image_query": "United Nations headquarters",
+    "image_queries": [
+     "UN building exterior",
+     "U.N. flag",
+     "White House",
+     "US Capitol building"
+    ],
+    "image_style": "person",
+    "location": "US",
+    "nearby_city": null,
+    "event_query": "Ronald Reagan National Defense Forum",
+    "topic_photo": "podium",
+    "label": "US POLITICS",
+    "action_subject": "",
+    "news_time": "2026-12-05T02:16:10+00:00"
+   },
+   "created_at": "2026-12-05T03:46:29.976240+00:00",
+   "news_time": "2026-12-05T02:16:10+00:00",
+   "news_latest": "2026-12-05T03:34:35+00:00",
+   "importance": 7,
+   "caption": "🚨 BREAKING: Trump hints at new administration role for UN Ambassador Mike Waltz\n\nPresident Trump stated Friday that U.S. Ambassador to the United Nations Mike Waltz may transition to a new position within the administration. The remarks were made during the Ronald Reagan National Defense Forum.\n\nWhat we know so far:\n• Trump announced the potential change Friday night\n• The announcement occurred at the Ronald Reagan National Defense Forum\n• Trump described the potential role as a very good position\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USPolitics #MikeWaltz #DonaldTrump #7SeasNews",
+   "photo_line": "📷 10/10 Mike Waltz official portrait",
+   "status": "posted",
+   "tg_message_id": 1300,
+   "tg_file_id": "AgACAgUAAxkDAAIFFGsTiRyQbQPceuJfhj_3VhH80EoQAAI6FGsbeV6ZVNE4S59EHKfjAQADAgADdwADPQQ",
+   "queued_at": "2026-12-05T03:46:36.314892+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-05T03:46:36.314952+00:00",
+   "post_label": "🤖 Auto-posting + Reel",
+   "fb_post_id": "1413030521900096_122116322733548584",
+   "posted_at": "2026-12-05T03:46:36.612958+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 04 · 10:46 PM New York · 9:16 AM Sri Lanka\n\n<b>Trump hints at new administration role for UN Ambassador Mike Waltz</b>\n<i>The Hill, Washington Examiner</i>\n🟢 <b>Latest:</b> 9:04 AM Sri Lanka (12 min ago) · first reported 7:46 AM\n📷 10/10 Mike Waltz official portrait\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122116322733548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1013,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122116322733548584_1178642398224542",
+   "fb_story_id": "1895999731428079",
+   "fb_reel_id": "1669678341508036",
+   "reel_status": "live"
   }
  },
  "seen_links": [
-  "https://www.cbsnews.com/news/white-house-national-cyber-director-sean-cairncross-leaving/",
-  "https://thehill.com/homenews/administration/6231938-sean-cairncross-resigns-cyber-director/",
   "https://www.independent.co.uk/news/world/americas/cyber-director-sean-cairncross-quits-leaving-job-b3088339.html",
   "https://www.axios.com/2026/11/19/trump-national-cyber-director-sean-cairncross-leaving",
   "https://www.politico.com/news/2026/11/19/after-texas-triumph-daga-chief-steps-aside-01176340",
@@ -14704,7 +14795,9 @@
   "https://www.foxnews.com/politics/trump-invokes-reagans-peace-through-strength-doctrine-calls-1-5t-defense-budget",
   "https://www.independent.co.uk/news/world/americas/keystone-xl-donald-trump-joe-biden-facts-canada-b3097176.html",
   "https://www.nbcnews.com/world/china/fire-breaks-chinese-traffic-tunnel-killing-22-rcna612932",
-  "https://abcnews.com/International/wireStory/fire-breaks-chinese-traffic-tunnel-killing-22-138682700"
+  "https://abcnews.com/International/wireStory/fire-breaks-chinese-traffic-tunnel-killing-22-138682700",
+  "https://thehill.com/homenews/administration/6260984-trump-hints-waltz-new-role/",
+  "https://www.washingtonexaminer.com/news/white-house/4824092/trump-mike-waltz-move-very-good-position/"
  ],
  "recent_topics": [
   [
@@ -18267,19 +18360,33 @@
     "tunnel"
    ],
    "fc0dd9e4ff"
+  ],
+  [
+   "2026-12-05T03:46:36.314752+00:00",
+   [
+    "administration",
+    "ambassador",
+    "good",
+    "hint",
+    "mik",
+    "mov",
+    "position",
+    "reveal",
+    "rol",
+    "trump",
+    "very",
+    "waltz"
+   ],
+   "7a3ebec3dc"
   ]
  ],
- "last_draft_at": "2026-12-05T03:30:49.226531+00:00",
+ "last_draft_at": "2026-12-05T03:46:05.796400+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-05T03:00:45.267329+00:00",
  "run_log": [
-  "12-05 01:16:26 run start",
-  "12-05 01:16:27 listening 11 min",
-  "12-05 01:28:13 listening done",
-  "12-05 01:28:13 run end after 706 s",
   "12-05 01:30:41 run start",
   "12-05 01:31:01 listening 11 min",
   "12-05 01:42:20 listening done",
@@ -18315,12 +18422,15 @@
   "12-05 03:30:48 run start",
   "12-05 03:31:22 listening 11 min",
   "12-05 03:42:15 listening done",
-  "12-05 03:42:15 run end after 687 s"
+  "12-05 03:42:15 run end after 687 s",
+  "12-05 03:46:05 run start",
+  "12-05 03:47:26 listening 10 min",
+  "12-05 03:57:53 listening done",
+  "12-05 03:57:53 run end after 708 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/WI_Crowd_in_Madison_around_noon_on_12_March._%285521175823%29.jpg/1920px-WI_Crowd_in_Madison_around_noon_on_12_March._%285521175823%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/0/0a/Courtroom_at_the_United_States_Courthouse_in_Augusta%2C_GA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/The_Court_of_Final_Appeal_Building_2024_06_part2.jpg/1920px-The_Court_of_Final_Appeal_Building_2024_06_part2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Ottawa_skyline_panorama.jpg/1920px-Ottawa_skyline_panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -18359,7 +18469,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Mario_Marcel_con_Christine_Lagarde.jpg/1280px-Mario_Marcel_con_Christine_Lagarde.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Ballot_box_in_Denver%2C_October_2020_2.jpg/1920px-Ballot_box_in_Denver%2C_October_2020_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/20181208_JASDF_E-2_Hawkeye_landing_Naha_Air_Show_2018-21.jpg/1920px-20181208_JASDF_E-2_Hawkeye_landing_Naha_Air_Show_2018-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Firefighters_fighting_fire_action.jpg/1920px-Firefighters_fighting_fire_action.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Firefighters_fighting_fire_action.jpg/1920px-Firefighters_fighting_fire_action.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Official_Portrait_of_UN_Ambassador_Mike_Waltz.jpg/1280px-Official_Portrait_of_UN_Ambassador_Mike_Waltz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -18911,94 +19022,6 @@
       "short": "WIKIMEDIA COMMONS",
       "portrait": false,
       "only": true
-     }
-    ],
-    "v": 2
-   },
-   "abdul el-sayed": {
-    "t": "2026-11-22T17:46:29.511454+00:00",
-    "photos": [
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_5_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "credit": "Conlan Houston / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS"
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Abdul_El-Sayed.jpg/1280px-Abdul_El-Sayed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_8.jpg/1280px-Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Conlan Houston / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_5.jpg/1280px-Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Conlan Houston / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_6.jpg/1280px-Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Conlan Houston / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_4.jpg/1280px-Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Conlan Houston / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_1.jpg/1280px-Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Conlan Houston / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_10.jpg/1280px-Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Conlan Houston / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_7.jpg/1280px-Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Conlan Houston / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_9.jpg/1280px-Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Conlan Houston / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_2.jpg/1280px-Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Conlan Houston / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_11.jpg/1280px-Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Conlan Houston / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": false
      }
     ],
     "v": 2
@@ -21925,6 +21948,94 @@
      }
     ],
     "v": 2
+   },
+   "mike waltz": {
+    "t": "2026-12-05T03:46:23.297960+00:00",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Michael_G._Waltz.jpg/1280px-Michael_G._Waltz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "HumDrum931 / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Official_portrait_of_National_Security_Advisor_Mike_Waltz_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Executive the Office of the President of the United States / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Official_portrait_of_National_Security_Advisor_Mike_Waltz.jpg/1280px-Official_portrait_of_National_Security_Advisor_Mike_Waltz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Executive Office of the President of the United States / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Official_portrait_of_National_Security_Advisor_Mike_Waltz_%28cropped_3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Executive the Office of the President of the United States / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Official_Portrait_of_UN_Ambassador_Mike_Waltz_%28cropped%29.jpg/1280px-Official_Portrait_of_UN_Ambassador_Mike_Waltz_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Unknown author Unknown author / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Official_Portrait_of_UN_Ambassador_Mike_Waltz.jpg/1280px-Official_Portrait_of_UN_Ambassador_Mike_Waltz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Unknown author Unknown author / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Official_Portrait_of_UN_Ambassador_Mike_Waltz_%28cropped1%29.jpg/1280px-Official_Portrait_of_UN_Ambassador_Mike_Waltz_%28cropped1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Unknown author Unknown author / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Official_portrait_of_National_Security_Advisor_Mike_Waltz_%28cropped_4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Executive the Office of the President of the United States / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Official_Portrait_of_UN_Ambassador_Mike_Waltz_%28cropped_1%29.jpg/1280px-Official_Portrait_of_UN_Ambassador_Mike_Waltz_%28cropped_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Unknown author Unknown author / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Official_portrait_of_National_Security_Advisor_Mike_Waltz_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Executive the Office of the President of the United States / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Official_portrait_of_National_Security_Advisor_Mike_Waltz_%28cropped_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Executive the Office of the President of the United States / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Mike_Waltz_retiring_from_the_U.S._Army.jpg/1280px-Mike_Waltz_retiring_from_the_U.S._Army.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Congressman Waltz Press / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": false
+     }
+    ],
+    "v": 2
    }
   },
   "recent_ideas": [
@@ -21942,16 +22053,6 @@
    "firefighters fighting fire"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/%C4%B0ntrepid_aircraft_carrier.jpg/1920px-%C4%B0ntrepid_aircraft_carrier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|41fec45b": {
-    "s": 7,
-    "w": "aircraft carrier moored at pier",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Mexico_City_Skyline_%2832507119557%29.jpg/1920px-Mexico_City_Skyline_%2832507119557%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|f866c8ca": {
-    "s": 0,
-    "w": "modern skyscrapers",
-    "p": "Photo shows generic skyscrapers, not Mexico City skyline or government officials"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Young_woman_stirring_food_at_Mexico_City_street_market.jpg/1920px-Young_woman_stirring_food_at_Mexico_City_street_market.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|f866c8ca": {
     "s": 0,
     "w": "street vendor sorting seeds",
@@ -24441,6 +24542,16 @@
     "s": 8,
     "w": "firefighters fighting fire",
     "p": ""
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/d/d2/Usoa_Ostolaza_on_the_podium_for_yellow_jersey_of_TFIP_2024_stage_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|9fcd3acd": {
+    "s": 0,
+    "w": "cyclist on podium",
+    "p": "shows a cyclist, irrelevant to US politics"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Official_Portrait_of_UN_Ambassador_Mike_Waltz.jpg/1280px-Official_Portrait_of_UN_Ambassador_Mike_Waltz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Mike Waltz": {
+    "s": 10,
+    "w": "Mike Waltz official portrait",
+    "p": ""
    }
   }
  },
@@ -24452,10 +24563,10 @@
   "2026-12-01": 34,
   "2026-12-02": 32,
   "2026-12-03": 30,
-  "2026-12-04": 34
+  "2026-12-04": 35
  },
- "last_auto_at": "2026-12-05T03:02:33.579248+00:00",
- "last_post_at": "2026-12-05T03:02:39.895177+00:00",
+ "last_auto_at": "2026-12-05T03:46:36.612958+00:00",
+ "last_post_at": "2026-12-05T03:46:41.210770+00:00",
  "reels_count": {
   "2026-11-28": 3,
   "2026-11-29": 3,
@@ -24463,7 +24574,7 @@
   "2026-12-01": 3,
   "2026-12-02": 1,
   "2026-12-03": 3,
-  "2026-12-04": 2
+  "2026-12-04": 3
  },
  "roundup": {
   "2026-11-26": {
