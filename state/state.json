@@ -1,99 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "ca46dca750": {
-   "id": "ca46dca750",
-   "headline": "Qatar works to revive US and Iran talks",
-   "summary": "Qatar is attempting to restart negotiations between the US and Iran. Meanwhile, Qatar calls for increased humanitarian aid and reconstruction in Gaza.",
-   "label": "DIPLOMACY",
-   "hook": "Can these talks successfully resume between the US and Iran?",
-   "key_points": [
-    "Qatar Ministry of Foreign Affairs reported the diplomatic effort.",
-    "Gaza faces winter conditions while over a million people live in tents.",
-    "Israel states rebuilding cannot begin until Hamas disarms."
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#Qatar",
-    "#US",
-    "#Iran"
-   ],
-   "sources": [
-    "Al Jazeera",
-    "Euronews"
-   ],
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/qatar-says-its-trying-to-revive-us-iran-talks?traffic_source=rss",
-   "links": [
-    [
-     "Al Jazeera",
-     "https://www.aljazeera.com/video/newsfeed/2026/12/1/qatar-says-its-trying-to-revive-us-iran-talks?traffic_source=rss"
-    ],
-    [
-     "Euronews",
-     "https://www.euronews.com/2026/12/01/qatar-working-on-reviving-the-us-iran-peace-negotiations"
-    ]
-   ],
-   "bg": {
-    "type": "photo",
-    "photos": [
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Doha_Skyline_10.jpg/1920px-Doha_Skyline_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Zairon / Wikimedia Commons (CC BY 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "score": 10,
-      "shows": "Doha skyline"
-     }
-    ]
-   },
-   "img_post": {
-    "headline": "Qatar works to revive US and Iran talks",
-    "people": [],
-    "image_query": "Doha skyline",
-    "image_queries": [
-     "White House",
-     "United Nations headquarters",
-     "Gaza Strip tents",
-     "diplomatic meeting room"
-    ],
-    "image_style": "scene",
-    "location": "Doha, Qatar",
-    "nearby_city": "Doha, Qatar",
-    "event_query": "",
-    "topic_photo": "diplomatic meeting table",
-    "label": "DIPLOMACY",
-    "action_subject": "",
-    "news_time": "2026-12-01T15:13:02+00:00"
-   },
-   "created_at": "2026-12-01T15:46:19.830027+00:00",
-   "news_time": "2026-12-01T15:13:02+00:00",
-   "news_latest": "2026-12-01T15:27:17+00:00",
-   "importance": 6,
-   "caption": "Qatar works to revive US and Iran talks\n\nQatar is attempting to restart negotiations between the US and Iran. Meanwhile, Qatar calls for increased humanitarian aid and reconstruction in Gaza.\n\n💬 Can these talks successfully resume between the US and Iran?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Qatar #US #Iran #7SeasNews",
-   "photo_line": "📷 10/10 Doha skyline",
-   "status": "posted",
-   "tg_message_id": 1171,
-   "tg_file_id": "AgACAgUAAxkDAAIEk2sO687GpPJsjWJfMXLyptHdaIofAAIsFGsb2BhxVAAB8kOG1m35swEAAwIAA3cAAz0E",
-   "queued_at": "2026-12-01T15:46:22.478008+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-01T15:46:22.478036+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122114709567548584",
-   "posted_at": "2026-12-01T15:46:22.810575+00:00",
-   "log_text": "✅ <b>Published</b> · Dec 01 · 10:46 AM New York · 9:16 PM Sri Lanka\n\n<b>Qatar works to revive US and Iran talks</b>\n<i>Al Jazeera, Euronews</i>\n🟢 <b>Latest:</b> 8:57 PM Sri Lanka (19 min ago) · first reported 8:43 PM\n📷 10/10 Doha skyline\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122114709567548584\">Open on Facebook</a>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 884,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122114709567548584_1459784899613392",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-04T15:01:05.703430+00:00"
-  },
   "09cd53a280": {
    "id": "09cd53a280",
    "headline": "Alberto Nunez Feijoo vows to govern Spain following election",
@@ -12189,14 +12096,101 @@
     "shares": 0
    },
    "stats_at": "2026-12-05T15:00:45.557673+00:00"
+  },
+  "b94ba66c52": {
+   "id": "b94ba66c52",
+   "headline": "Russian drone injures five people in Zaporizhzhia",
+   "summary": "Russian drones targeted a Christmas tree in Zaporizhzhia's main square, injuring five people including two children. According to reports, the victims were posing for photographs in front of the tree when the drone struck and exploded.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Five people were injured in the attack",
+    "Two children were among the injured",
+    "The drone struck while people posed for photos"
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#Zaporizhzhia",
+    "#Ukraine",
+    "#WorldNews"
+   ],
+   "sources": [
+    "Kyiv Independent",
+    "The Guardian"
+   ],
+   "link": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
+   "links": [
+    [
+     "The Guardian",
+     "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia"
+    ],
+    [
+     "Kyiv Independent",
+     "https://kyivindependent.com/vile-brutal-russian-drone-targets-people-gathered-around-christmas-tree-in-zaporizhzhia/"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Ukrainian_woman_drone_operator_Miroslava.jpg/1920px-Ukrainian_woman_drone_operator_Miroslava.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "ArmyInform / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 8,
+      "shows": "woman holding military drone"
+     }
+    ],
+    "file_photo": true,
+    "_loaded": 1
+   },
+   "img_post": {
+    "headline": "Russian drone injures five people in Zaporizhzhia",
+    "people": [],
+    "image_query": "Zaporizhzhia main square",
+    "image_queries": [
+     "Zaporizhzhia city",
+     "Ukrainian city square",
+     "Christmas tree in town square",
+     "emergency response Ukraine"
+    ],
+    "image_style": "incident",
+    "location": "Zaporizhzhia, Ukraine",
+    "nearby_city": "Kyiv, Ukraine",
+    "event_query": "Zaporizhzhia drone attack",
+    "topic_photo": "Christmas tree",
+    "label": "CONFLICT",
+    "action_subject": "drone wreckage",
+    "news_time": "2026-12-05T15:08:59+00:00"
+   },
+   "created_at": "2026-12-05T15:46:08.424351+00:00",
+   "news_time": "2026-12-05T15:08:59+00:00",
+   "news_latest": "2026-12-05T15:38:18+00:00",
+   "importance": 9,
+   "caption": "🚨 BREAKING: Russian drone injures five people in Zaporizhzhia\n\nRussian drones targeted a Christmas tree in Zaporizhzhia's main square, injuring five people including two children. According to reports, the victims were posing for photographs in front of the tree when the drone struck and exploded.\n\nWhat we know so far:\n• Five people were injured in the attack\n• Two children were among the injured\n• The drone struck while people posed for photos\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Zaporizhzhia #Ukraine #WorldNews #7SeasNews",
+   "photo_line": "📷 8/10 woman holding military drone · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1317,
+   "tg_file_id": "AgACAgUAAxkDAAIFJWsUMcL4ImMVQPMNTZaMlQfJ8dLGAAKgFmsb1jqhVGYZqAUaH6EnAQADAgADdwADPQQ",
+   "queued_at": "2026-12-05T15:46:10.358394+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-05T15:46:10.358419+00:00",
+   "post_label": "🤖 Auto-posting + Reel",
+   "fb_post_id": "1413030521900096_122116555671548584",
+   "posted_at": "2026-12-05T15:46:10.650247+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 05 · 10:46 AM New York · 9:16 PM Sri Lanka\n\n<b>Russian drone injures five people in Zaporizhzhia</b>\n<i>Kyiv Independent, The Guardian</i>\n🟢 <b>Latest:</b> 9:08 PM Sri Lanka (7 min ago) · first reported 8:38 PM\n📷 8/10 woman holding military drone · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122116555671548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “Russian strikes kill ten people and injure dozens in Kyiv”. Tap 🗑 Delete if it's the same news.</i>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1030,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122116555671548584_1469524661300543",
+   "fb_story_id": "1362908639188878",
+   "fb_reel_id": "2581677352339022",
+   "reel_status": "live"
   }
  },
  "seen_links": [
-  "https://www.theguardian.com/us-news/live/2026/nov/20/donald-trump-brooke-rollins-religion-sean-cairncross-senate-alaska-white-house-press-conference-us-politics-latest-news-updates",
-  "https://www.independent.co.uk/news/world/americas/us-politics/brooke-rollins-usda-religious-emails-b3088541.html",
-  "https://www.nytimes.com/2026/11/20/podcasts/the-daily/trump-putin-xi-summit-ai.html",
-  "https://www.independent.co.uk/news/world/donald-trump-vladimir-putin-xi-jinping-un-icc-b3088430.html",
-  "https://www.upi.com/Top_News/World-News/2026/11/20/Ukraine-Russia-mounts-deadly-missile-drone-assault/8421795165920/",
   "https://abcnews.com/International/wireStory/russian-attacks-kyiv-kill-3-cripple-bridges-cut-138313948",
   "https://www.aljazeera.com/video/newsfeed/2026/11/20/kataib-hezbollah-faces-deadline-to-leave-iraqi-stronghold?traffic_source=rss",
   "https://www.france24.com/en/middle-east/20261120-iraqi-security-forces-to-deploy-in-hezbollah-stronghold-under-compromise-deal",
@@ -14191,7 +14185,12 @@
   "https://thehill.com/homenews/house/6261194-nvidia-ceo-jensen-huang-testimony/",
   "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-john-wayne-forest-airport-name-change-b3097315.html",
-  "https://www.theguardian.com/us-news/video/2026/dec/05/trump-signs-order-renaming-california-forest-and-peak-after-john-wayne-video"
+  "https://www.theguardian.com/us-news/video/2026/dec/05/trump-signs-order-renaming-california-forest-and-peak-after-john-wayne-video",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
+  "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
+  "https://www.independent.co.uk/news/world/americas/gaza-israel-antonio-guterres-hamas-iran-b3097264.html",
+  "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
+  "https://kyivindependent.com/vile-brutal-russian-drone-targets-people-gathered-around-christmas-tree-in-zaporizhzhia/"
  ],
  "recent_topics": [
   [
@@ -17678,19 +17677,62 @@
     "wayn"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-05T15:45:51.295215+00:00",
+   [
+    "araghchi",
+    "bas",
+    "bomb",
+    "can",
+    "cant",
+    "doha",
+    "drag",
+    "fail",
+    "forum",
+    "frustration",
+    "gaza",
+    "goal",
+    "hit",
+    "iran",
+    "leader",
+    "negotiat",
+    "soil",
+    "solution",
+    "strik",
+    "urg",
+    "us-iran",
+    "voic",
+    "war"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-05T15:46:10.358263+00:00",
+   [
+    "around",
+    "brutal",
+    "christma",
+    "dron",
+    "gather",
+    "peopl",
+    "round",
+    "russian",
+    "target",
+    "tre",
+    "vil",
+    "zaporizhzhia"
+   ],
+   "b94ba66c52"
   ]
  ],
- "last_draft_at": "2026-12-05T15:30:42.938622+00:00",
+ "last_draft_at": "2026-12-05T15:45:40.673955+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-05T15:00:45.557673+00:00",
  "run_log": [
-  "12-05 13:16:01 run start",
-  "12-05 13:16:42 listening 11 min",
-  "12-05 13:27:34 listening done",
-  "12-05 13:27:34 run end after 692 s",
   "12-05 13:30:50 run start",
   "12-05 13:32:09 listening 10 min",
   "12-05 13:42:38 listening done",
@@ -17726,12 +17768,15 @@
   "12-05 15:30:42 run start",
   "12-05 15:31:07 listening 11 min",
   "12-05 15:42:27 listening done",
-  "12-05 15:42:27 run end after 704 s"
+  "12-05 15:42:27 run end after 704 s",
+  "12-05 15:45:40 run start",
+  "12-05 15:47:01 listening 10 min",
+  "12-05 15:57:30 listening done",
+  "12-05 15:57:30 run end after 709 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Anna_Chemical_Oil_tanker_-_IMO_7384986_on_De%C3%BBle_%283%29.jpg/1920px-Anna_Chemical_Oil_tanker_-_IMO_7384986_on_De%C3%BBle_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg/1920px-Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/South_Korea_President_Yoon_Suk_Yeol_portrait.jpg/1280px-South_Korea_President_Yoon_Suk_Yeol_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Jensen_huang_stanford_2026-04-30_010_%28cropped%29.jpg/1280px-Jensen_huang_stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -17770,7 +17815,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Cedar_Revolution_Demonstrators.jpg/1920px-Cedar_Revolution_Demonstrators.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Headquarters_of_MI6_-_Secret_Intelligence_Service%2C_Vauxhall%2C_London%2C_England_%28U.K.%29_%2853337074714%29.jpg/1920px-Headquarters_of_MI6_-_Secret_Intelligence_Service%2C_Vauxhall%2C_London%2C_England_%28U.K.%29_%2853337074714%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg/1920px-Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://upload.wikimedia.org/wikipedia/commons/8/87/Merged_CCTV_of_suspect_in_Thompson%27s_murder_%28no_watermark_or_cursor%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "https://upload.wikimedia.org/wikipedia/commons/8/87/Merged_CCTV_of_suspect_in_Thompson%27s_murder_%28no_watermark_or_cursor%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Ukrainian_woman_drone_operator_Miroslava.jpg/1920px-Ukrainian_woman_drone_operator_Miroslava.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -21304,7 +21350,6 @@
    }
   },
   "recent_ideas": [
-   "firefighters fighting fire",
    "emergency services of that city",
    "uk parliament building",
    "voting ballot box",
@@ -21315,19 +21360,10 @@
    "demonstrators with flags",
    "mi6 headquarters london",
    "courtroom",
-   "judge gavel"
+   "judge gavel",
+   "military drone"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Drone_group_22nd_ombr.jpg/1920px-Drone_group_22nd_ombr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|7e858104": {
-    "s": 6,
-    "w": "Ukrainian soldiers holding drones",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/DJI_-_Drohne_Mavic_Air_2.JPG/1920px-DJI_-_Drohne_Mavic_Air_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|7e858104": {
-    "s": 6,
-    "w": "drone in flight",
-    "p": "Generic file photo of a drone"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Kyiv_skyline_%2815688086793%29.jpg/1920px-Kyiv_skyline_%2815688086793%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|7e858104": {
     "s": 3,
     "w": "Kyiv city skyline at dawn",
@@ -23817,6 +23853,16 @@
     "s": 10,
     "w": "Luigi Mangione",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Drone_group_22nd_ombr.jpg/1920px-Drone_group_22nd_ombr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|5826c4d8": {
+    "s": 6,
+    "w": "soldiers holding drones at sunset",
+    "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Ukrainian_woman_drone_operator_Miroslava.jpg/1920px-Ukrainian_woman_drone_operator_Miroslava.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|5826c4d8": {
+    "s": 8,
+    "w": "woman holding military drone",
+    "p": ""
    }
   }
  },
@@ -23828,10 +23874,10 @@
   "2026-12-02": 32,
   "2026-12-03": 30,
   "2026-12-04": 35,
-  "2026-12-05": 12
+  "2026-12-05": 13
  },
- "last_auto_at": "2026-12-05T13:31:41.374868+00:00",
- "last_post_at": "2026-12-05T13:32:00.382256+00:00",
+ "last_auto_at": "2026-12-05T15:46:10.650247+00:00",
+ "last_post_at": "2026-12-05T15:46:14.780023+00:00",
  "reels_count": {
   "2026-11-29": 3,
   "2026-11-30": 3,
@@ -23839,7 +23885,7 @@
   "2026-12-02": 1,
   "2026-12-03": 3,
   "2026-12-04": 3,
-  "2026-12-05": 1
+  "2026-12-05": 2
  },
  "roundup": {
   "2026-11-27": {
