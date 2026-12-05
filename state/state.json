@@ -14514,25 +14514,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-02T08:16:33.062357+00:00",
-   [
-    "answer",
-    "bid",
-    "follow",
-    "moscow",
-    "outer",
-    "russia",
-    "sanction",
-    "satellit",
-    "spac",
-    "starlink",
-    "system",
-    "target",
-    "thwart"
-   ],
-   "adc067131d"
-  ],
-  [
    "2026-12-02T08:46:52.088922+00:00",
    [
     "act",
@@ -18114,17 +18095,13 @@
    "ec7b014d35"
   ]
  ],
- "last_draft_at": "2026-12-05T07:58:29.485043+00:00",
+ "last_draft_at": "2026-12-05T08:09:47.768563+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-05T07:57:34.451888+00:00",
  "run_log": [
-  "12-05 05:45:32 run start",
-  "12-05 05:45:40 listening 11 min",
-  "12-05 05:56:59 listening done",
-  "12-05 05:56:59 run end after 687 s",
   "12-05 06:00:48 run start",
   "12-05 06:01:47 listening 11 min",
   "12-05 06:12:17 listening done",
@@ -18160,7 +18137,11 @@
   "12-05 07:57:33 run start",
   "12-05 07:58:38 listening 10 min",
   "12-05 08:09:06 listening done",
-  "12-05 08:09:06 run end after 692 s"
+  "12-05 08:09:06 run end after 692 s",
+  "12-05 08:09:46 run start",
+  "12-05 08:10:20 listening 11 min",
+  "12-05 08:21:13 listening done",
+  "12-05 08:21:13 run end after 686 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -25696,7 +25677,7 @@
    }
   },
   "2026-12-04": {
-   "status": "asked",
+   "status": "building",
    "plan": {
     "parts": [
      {
@@ -25895,7 +25876,43 @@
    ],
    "asked_at": "2026-12-05T05:01:38.038534+00:00",
    "test": false,
-   "msg_id": 1301
+   "msg_id": 1301,
+   "approved_by": "auto",
+   "approved_at": "2026-12-05T08:09:47.262517+00:00",
+   "dispatch_at": "2026-12-05T08:09:47.262523+00:00",
+   "dispatch_tries": 1,
+   "headlines": [
+    "US military jet goes down near Iran and pilot safely rescued",
+    "Iran sets conditions to reopen the Strait of Hormuz",
+    "Israeli army kills at least four people in southern Syria",
+    "Satellite images show Russian military site expansion near Finnish border",
+    "Russia doubts negotiating with Europe over Ukraine peace deal",
+    "Grenade attack injures Lebanese soldiers amid protests in Beirut",
+    "Death toll rises to 62 in Indonesia Papua unrest",
+    "Democrats secure 260 seats in United States House",
+    "John Bolton receives six months in prison for mishandling information",
+    "US economy loses 6,000 jobs in November",
+    "Senators subpoena Nvidia board following CEO Jensen Huang testimony",
+    "Trump speaks at Arizona semiconductor factory groundbreaking",
+    "Trump super PAC spends $471 million on midterm losses",
+    "Federal judge extends block on triumphal arch backed by Trump",
+    "Trump hints at new administration role for UN Ambassador Mike Waltz",
+    "National Capital Planning Commission approves Donald Trump golf course plan",
+    "Bill Gates urges Congress to prioritize artificial intelligence",
+    "Prime Minister Carney abandons Canada emissions target for 2030",
+    "Trump states Vladimir Putin will not attend G20 summit",
+    "European leaders meet in Paris to discuss Russia shadow fleet",
+    "Philippine Vice President Sara Duterte testifies in impeachment trial",
+    "South Korean court reduces former President Yoon sentence in drone case",
+    "Gambians vote as president seeks third term in office",
+    "Christine Lagarde receives offer to lead World Economic Forum",
+    "Small planes drop leaflets over Havana calling for government changes",
+    "New COVID-19 variant Perijove spreads across the US and Canada",
+    "Five reported dead in incident at Russian research facility",
+    "Tunnel Fire in Southeastern China Kills Twenty-Two People",
+    "France holds national tribute for black man killed in racist attack",
+    "Hong Kong court finds ex-husband and in-laws guilty of murder"
+   ]
   }
  },
  "run_once_done": [
