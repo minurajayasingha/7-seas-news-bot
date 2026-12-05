@@ -12805,11 +12805,6 @@
   }
  },
  "seen_links": [
-  "https://www.theguardian.com/us-news/2026/nov/19/thomas-markle-mentally-competent",
-  "https://www.newsweek.com/what-trump-has-said-about-ai-kill-switch-as-democrats-take-congress-12743122",
-  "https://www.axios.com/2026/11/19/gregory-meeks-congress-powers-trump-foreign-policy",
-  "https://www.foxnews.com/world/zelenskyy-presses-us-expanded-russia-talks-kushner-announces-breakthrough",
-  "https://www.washingtonexaminer.com/news/world/4809281/kushner-russia-comfortable-ukraine-security-guarantees-article-5-collective-defense/",
   "https://abcnews.com/Politics/wireStory/judge-agriculture-secretarys-religious-emails-unconstitutional-138305215",
   "https://www.nytimes.com/2026/11/19/us/politics/rollins-christian-messages.html",
   "https://www.washingtonexaminer.com/policy/technology/4809492/becerra-criminally-prosecute-companies-rogue-ai/",
@@ -14804,27 +14799,14 @@
   "https://www.washingtonpost.com/national-security/2026/12/04/us-military-jet-goes-down-near-iran-pilot-is-safely-rescued/",
   "https://kyivindependent.com/ukraine-offers-fivefold-reward-points-to-military-units-for-downing-jet-drones/",
   "https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-hearing/",
-  "https://thehill.com/policy/technology/6260520-brennan-nvidia-senate-grilling/"
+  "https://thehill.com/policy/technology/6260520-brennan-nvidia-senate-grilling/",
+  "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+  "https://www.nbcnews.com/video/trump-rejects-lawmakers-decision-to-rename-california-s-john-wayne-airport-274692677602",
+  "https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html",
+  "https://www.upi.com/Top_News/US/2026/12/04/ny-measles-outbreak-death/1241796429046/",
+  "https://www.nbcnews.com/news/us-news/second-child-dies-measles-new-york-us-death-toll-16-rcna612843"
  ],
  "recent_topics": [
-  [
-   "2026-12-02T00:16:05.820575+00:00",
-   [
-    "34",
-    "aliyev",
-    "azerbaijan",
-    "charter",
-    "end",
-    "longtim",
-    "remov",
-    "restriction",
-    "sanction",
-    "sign",
-    "strategic",
-    "trump"
-   ],
-   "19f8638363"
-  ],
   [
    "2026-12-02T01:16:08.700836+00:00",
    [
@@ -18447,19 +18429,76 @@
     "wrong"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-05T00:13:33.296342+00:00",
+   [
+    "administration",
+    "airport",
+    "arriv",
+    "california",
+    "county",
+    "decision",
+    "defend",
+    "despit",
+    "duffy",
+    "faa",
+    "janet",
+    "john",
+    "keep",
+    "lawmaker",
+    "library",
+    "liv",
+    "nam",
+    "nguyen",
+    "orang",
+    "outsid",
+    "politic",
+    "presidential",
+    "protest",
+    "reagan",
+    "reject",
+    "removal",
+    "renam",
+    "ronald",
+    "sav",
+    "speech",
+    "standoff",
+    "supervisor",
+    "system",
+    "trump",
+    "vot",
+    "vow",
+    "wayn"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-05T00:13:44.434583+00:00",
+   [
+    "16",
+    "bring",
+    "child",
+    "death",
+    "die",
+    "measl",
+    "nationwid",
+    "outbreak",
+    "second",
+    "toll",
+    "unvaccinat",
+    "york"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-05T00:01:27.361722+00:00",
+ "last_draft_at": "2026-12-05T00:13:27.225737+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-05T00:00:49.161771+00:00",
  "run_log": [
-  "12-04 21:45:38 run start",
-  "12-04 21:46:33 listening 11 min",
-  "12-04 21:57:28 listening done",
-  "12-04 21:57:28 run end after 709 s",
   "12-04 22:00:53 run start",
   "12-04 22:01:41 listening 11 min",
   "12-04 22:12:35 listening done",
@@ -18495,7 +18534,11 @@
   "12-05 00:00:48 run start",
   "12-05 00:01:36 listening 11 min",
   "12-05 00:12:30 listening done",
-  "12-05 00:12:30 run end after 701 s"
+  "12-05 00:12:30 run end after 701 s",
+  "12-05 00:13:26 run start",
+  "12-05 00:13:44 listening 11 min",
+  "12-05 00:25:02 listening done",
+  "12-05 00:25:02 run end after 695 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
