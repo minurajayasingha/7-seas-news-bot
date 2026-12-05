@@ -14514,25 +14514,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-02T08:46:52.088922+00:00",
-   [
-    "act",
-    "attack",
-    "authority",
-    "azerbaijan",
-    "balanc",
-    "dron",
-    "kill",
-    "least",
-    "massiv",
-    "peopl",
-    "risky",
-    "russia",
-    "ukrain"
-   ],
-   "19aeb24638"
-  ],
-  [
    "2026-12-02T09:01:56.198729+00:00",
    [
     "allianc",
@@ -18095,17 +18076,13 @@
    "ec7b014d35"
   ]
  ],
- "last_draft_at": "2026-12-05T08:34:04.729952+00:00",
+ "last_draft_at": "2026-12-05T08:46:13.016475+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-05T07:57:34.451888+00:00",
  "run_log": [
-  "12-05 06:30:41 run start",
-  "12-05 06:30:51 listening 11 min",
-  "12-05 06:42:10 listening done",
-  "12-05 06:42:10 run end after 688 s",
   "12-05 06:45:36 run start",
   "12-05 06:45:59 listening 11 min",
   "12-05 06:57:19 listening done",
@@ -18141,7 +18118,11 @@
   "12-05 08:34:04 run start",
   "12-05 08:34:05 listening 11 min",
   "12-05 08:45:48 listening done",
-  "12-05 08:45:48 run end after 704 s"
+  "12-05 08:45:48 run end after 704 s",
+  "12-05 08:46:12 run start",
+  "12-05 08:46:32 listening 11 min",
+  "12-05 08:57:50 listening done",
+  "12-05 08:57:50 run end after 698 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
