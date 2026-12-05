@@ -12614,11 +12614,6 @@
   }
  },
  "seen_links": [
-  "https://abcnews.com/Politics/wireStory/judge-agriculture-secretarys-religious-emails-unconstitutional-138305215",
-  "https://www.nytimes.com/2026/11/19/us/politics/rollins-christian-messages.html",
-  "https://www.washingtonexaminer.com/policy/technology/4809492/becerra-criminally-prosecute-companies-rogue-ai/",
-  "https://thehill.com/homenews/state-watch/6231598-becerra-proposes-ai-cyberattack-prosecution/",
-  "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
   "https://www.washingtonpost.com/national-security/2026/11/19/gao-report-finds-iran-war-has-worsened-us-munitions-shortage/",
   "https://www.axios.com/2026/11/19/republicans-house-oversight-gill-fallon",
   "https://thehill.com/policy/healthcare/6231695-outgoing-senators-rebuke-trump/",
@@ -14613,25 +14608,14 @@
   "https://www.nbcnews.com/video/trump-rejects-lawmakers-decision-to-rename-california-s-john-wayne-airport-274692677602",
   "https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html",
   "https://www.upi.com/Top_News/US/2026/12/04/ny-measles-outbreak-death/1241796429046/",
-  "https://www.nbcnews.com/news/us-news/second-child-dies-measles-new-york-us-death-toll-16-rcna612843"
+  "https://www.nbcnews.com/news/us-news/second-child-dies-measles-new-york-us-death-toll-16-rcna612843",
+  "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+  "https://thehill.com/homenews/house/6260900-read-huangs-over-250-page-testimony-from-his-closed-door-house-hearing/",
+  "https://www.cbsnews.com/news/jensen-huang-transcript-release/",
+  "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released",
+  "https://www.washingtonexaminer.com/news/house/4824061/jensen-huang-closed-door-testimony-transcript/"
  ],
  "recent_topics": [
-  [
-   "2026-12-02T02:31:02.778171+00:00",
-   [
-    "cap",
-    "lock",
-    "mlb",
-    "mov",
-    "owner",
-    "player",
-    "salary",
-    "season",
-    "stak",
-    "threaten"
-   ],
-   "skipped"
-  ],
   [
    "2026-12-02T03:15:44.103280+00:00",
    [
@@ -18206,19 +18190,44 @@
     "york"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-05T02:31:12.337241+00:00",
+   [
+    "138",
+    "250",
+    "closed-door",
+    "don't",
+    "dont",
+    "full",
+    "hear",
+    "hous",
+    "huang",
+    "hundr",
+    "includ",
+    "interview",
+    "jensen",
+    "know",
+    "lawmaker",
+    "pag",
+    "read",
+    "recall",
+    "releas",
+    "show",
+    "testimony",
+    "tim",
+    "transcript"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-05T02:15:34.841310+00:00",
+ "last_draft_at": "2026-12-05T02:30:44.624068+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-05T02:00:44.675968+00:00",
  "run_log": [
-  "12-05 00:13:26 run start",
-  "12-05 00:13:44 listening 11 min",
-  "12-05 00:25:02 listening done",
-  "12-05 00:25:02 run end after 695 s",
   "12-05 00:25:25 run start",
   "12-05 00:25:59 listening 11 min",
   "12-05 00:36:53 listening done",
@@ -18254,7 +18263,11 @@
   "12-05 02:15:34 run start",
   "12-05 02:15:44 listening 11 min",
   "12-05 02:27:02 listening done",
-  "12-05 02:27:02 run end after 688 s"
+  "12-05 02:27:02 run end after 688 s",
+  "12-05 02:30:44 run start",
+  "12-05 02:31:12 listening 11 min",
+  "12-05 02:42:32 listening done",
+  "12-05 02:42:32 run end after 708 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
