@@ -11242,12 +11242,102 @@
     "shares": 0
    },
    "stats_at": "2026-12-06T07:01:11.443272+00:00"
+  },
+  "483b1d9fac": {
+   "id": "483b1d9fac",
+   "headline": "Israel targets Hamas military chief in Gaza strike",
+   "summary": "Israel states its forces targeted Nafez Sabih, the fifth head of Hamas's military wing since the Gaza war began in October 2023. It remains unclear if Sabih survived the overnight strike, while a hospital source reports at least four deaths from a residential building attack in Gaza City.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Nafez Sabih is the fifth Hamas military wing chief targeted.",
+    "Al-Shifa Hospital source reports at least four people killed.",
+    "The strike hit a residential building in Gaza City."
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#Gaza",
+    "#Israel",
+    "#MiddleEast"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "BBC",
+    "Euronews"
+   ],
+   "link": "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza",
+   "links": [
+    [
+     "Euronews",
+     "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Gaza City, Palestine",
+    "lat": 31.5075,
+    "lon": 34.45972222,
+    "country": "Palestine",
+    "state": "",
+    "_loaded": 0
+   },
+   "img_post": {
+    "headline": "Israel targets Hamas military chief in Gaza strike",
+    "people": [],
+    "image_query": "Gaza City skyline",
+    "image_queries": [
+     "Gaza Strip buildings",
+     "hospital building Gaza",
+     "residential street Gaza",
+     "city damage"
+    ],
+    "image_style": "incident",
+    "location": "Gaza City, Palestine",
+    "nearby_city": "Gaza City, Palestine",
+    "event_query": "Gaza City airstrike",
+    "topic_photo": "hospital corridor",
+    "label": "CONFLICT",
+    "action_subject": "damaged residential building",
+    "news_time": "2026-12-06T06:17:58+00:00"
+   },
+   "created_at": "2026-12-06T07:46:34.887923+00:00",
+   "news_time": "2026-12-06T06:17:58+00:00",
+   "news_latest": "2026-12-06T07:39:22+00:00",
+   "importance": 9,
+   "caption": "🚨 BREAKING: Israel targets Hamas military chief in Gaza strike\n\nIsrael states its forces targeted Nafez Sabih, the fifth head of Hamas's military wing since the Gaza war began in October 2023. It remains unclear if Sabih survived the overnight strike, while a hospital source reports at least four deaths from a residential building attack in Gaza City.\n\nWhat we know so far:\n• Nafez Sabih is the fifth Hamas military wing chief targeted.\n• Al-Shifa Hospital source reports at least four people killed.\n• The strike hit a residential building in Gaza City.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Gaza #Israel #MiddleEast #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1327,
+   "tg_file_id": "AgACAgUAAxkDAAIFL2sVEtwzhkHuRSvFw1xc1hLkiGtmAALNFGsb1jqpVAYOCaTVCV3AAQADAgADdwADPQQ",
+   "queued_at": "2026-12-06T07:46:37.252293+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-06T07:46:37.252319+00:00",
+   "post_label": "🤖 Auto-posting + Reel",
+   "fb_post_id": "1413030521900096_122116807965548584",
+   "posted_at": "2026-12-06T07:46:37.608638+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 06 · 2:46 AM New York · 1:16 PM Sri Lanka\n\n<b>Israel targets Hamas military chief in Gaza strike</b>\n<i>Al Jazeera, BBC, Euronews</i>\n🟢 <b>Latest:</b> 1:09 PM Sri Lanka (7 min ago) · first reported 11:47 AM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122116807965548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1041,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122116807965548584_3542804045902466",
+   "fb_story_id": "1178620821354631",
+   "fb_reel_id": "2067044467345841",
+   "reel_status": "live"
   }
  },
  "seen_links": [
-  "https://thehill.com/policy/international/6232720-john-bolton-trump-putin-xi-trilateral-meeting/",
-  "https://www.france24.com/en/france/20261120-france-probes-suspected-leak-confidential-information-le-pen-far-right-party",
-  "https://abcnews.com/International/wireStory/france-probes-suspected-leaks-confidential-information-le-pens-138315239",
   "https://www.france24.com/en/video/20261120-gen-z-protests-spread-across-europe-mass-rallies-over-cost-of-living-in-spain",
   "https://www.theguardian.com/world/2026/nov/20/young-people-europe-coordinated-protests-cost-of-living",
   "https://thehill.com/homenews/house/6233228-mike-johnson-urges-gop-attendance/",
@@ -13244,7 +13334,10 @@
   "https://www.cbsnews.com/video/trump-says-government-has-no-plans-to-comply-with-john-wayne-airport-name-change-on-maps/",
   "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
   "https://news.sky.com/story/human-remains-found-after-shark-attack-on-surfer-in-australia-13620642",
-  "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast"
+  "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
+  "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza",
+  "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+  "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss"
  ],
  "recent_topics": [
   [
@@ -16208,19 +16301,37 @@
     "suspect"
    ],
    "1fa817af85"
+  ],
+  [
+   "2026-12-06T07:46:37.252122+00:00",
+   [
+    "attack",
+    "chief",
+    "commander",
+    "forc",
+    "gaza",
+    "hama",
+    "head",
+    "israel",
+    "kill",
+    "military",
+    "nafez",
+    "overnight",
+    "sabih",
+    "strik",
+    "target",
+    "wing"
+   ],
+   "483b1d9fac"
   ]
  ],
- "last_draft_at": "2026-12-06T07:30:44.025866+00:00",
+ "last_draft_at": "2026-12-06T07:46:06.103125+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-06T07:01:11.443272+00:00",
  "run_log": [
-  "12-06 05:15:33 run start",
-  "12-06 05:15:43 listening 11 min",
-  "12-06 05:27:01 listening done",
-  "12-06 05:27:01 run end after 688 s",
   "12-06 05:30:43 run start",
   "12-06 05:31:03 listening 11 min",
   "12-06 05:42:21 listening done",
@@ -16256,7 +16367,11 @@
   "12-06 07:30:41 run start",
   "12-06 07:31:02 listening 11 min",
   "12-06 07:42:22 listening done",
-  "12-06 07:42:22 run end after 701 s"
+  "12-06 07:42:22 run end after 701 s",
+  "12-06 07:46:05 run start",
+  "12-06 07:47:26 listening 10 min",
+  "12-06 07:57:31 listening done",
+  "12-06 07:57:31 run end after 685 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -19848,16 +19963,6 @@
    "texas state capitol"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Helliar_SAR_%26_Hope_III_IMG_7402_%2824767805896%29.jpg/1920px-Helliar_SAR_%26_Hope_III_IMG_7402_%2824767805896%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|351eed2d": {
-    "s": 0,
-    "w": "Cargo ship at sea",
-    "p": "Shows a cargo ship instead of a coastguard rescue boat."
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Central_square_in_Vori_%28Crete%29_2009.jpg/1920px-Central_square_in_Vori_%28Crete%29_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|351eed2d": {
-    "s": 0,
-    "w": "people sitting at cafe square",
-    "p": "photo shows a cafe square, not a migrant rescue or arrival"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Athens_Skyline.jpg/1920px-Athens_Skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|351eed2d": {
     "s": 0,
     "w": "Athens skyline",
@@ -22347,29 +22452,39 @@
     "s": 3,
     "w": "Sydney downtown buildings",
     "p": "shows city buildings instead of rescue operations"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Residential_Building_%22Laziq%22_06.jpg/1920px-Residential_Building_%22Laziq%22_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|ad6c6214": {
+    "s": 0,
+    "w": "building with statues",
+    "p": "old building in Europe, not Gaza"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Mitsubishi_L200_in_Bruneian_military_police_service.jpg/1920px-Mitsubishi_L200_in_Bruneian_military_police_service.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|ad6c6214": {
+    "s": 0,
+    "w": "military police pickup truck",
+    "p": "Wrong country and wrong context; shows a Malaysian military police vehicle inste"
    }
   }
  },
  "comment_perm_told": true,
  "auto_count": {
-  "2026-11-29": 15,
   "2026-11-30": 33,
   "2026-12-01": 34,
   "2026-12-02": 32,
   "2026-12-03": 30,
   "2026-12-04": 35,
-  "2026-12-05": 20
+  "2026-12-05": 20,
+  "2026-12-06": 1
  },
- "last_auto_at": "2026-12-06T04:48:34.688943+00:00",
- "last_post_at": "2026-12-06T04:48:39.661409+00:00",
+ "last_auto_at": "2026-12-06T07:46:37.608638+00:00",
+ "last_post_at": "2026-12-06T07:46:42.393200+00:00",
  "reels_count": {
-  "2026-11-29": 3,
   "2026-11-30": 3,
   "2026-12-01": 3,
   "2026-12-02": 1,
   "2026-12-03": 3,
   "2026-12-04": 3,
-  "2026-12-05": 3
+  "2026-12-05": 3,
+  "2026-12-06": 1
  },
  "roundup": {
   "2026-11-28": {
