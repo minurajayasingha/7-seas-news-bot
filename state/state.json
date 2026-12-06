@@ -11155,9 +11155,6 @@
   }
  },
  "seen_links": [
-  "https://www.washingtonexaminer.com/news/house/4809758/jamie-raskin-investigates-government-agencies-use-messaging-apps/",
-  "https://www.independent.co.uk/news/world/americas/jamie-raskin-white-house-fbi-washington-donald-trump-b3088626.html",
-  "https://www.bbc.co.uk/news/articles/cqx2x9dklxnro?at_medium=RSS&at_campaign=rss",
   "https://www.washingtonexaminer.com/news/world/4809740/poland-investigating-suspected-russian-violation-airspace/",
   "https://www.npr.org/2026/11/20/nx-s1-6047594/trump-asia-trip-xi-putin-press-conference",
   "https://thehill.com/policy/international/6232720-john-bolton-trump-putin-xi-trilateral-meeting/",
@@ -13154,7 +13151,10 @@
   "https://thehill.com/homenews/administration/6261425-who-mike-waltz-new-press-secretary/",
   "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/",
   "https://www.washingtonexaminer.com/news/4824358/kristi-noem-divorce-finalized-husband-dhs-scandals/",
-  "https://www.washingtonpost.com/politics/2026/12/05/former-dhs-secretary-kristi-l-noems-divorce-has-been-finalized/"
+  "https://www.washingtonpost.com/politics/2026/12/05/former-dhs-secretary-kristi-l-noems-divorce-has-been-finalized/",
+  "https://www.foxnews.com/politics/trumps-transportation-chief-sean-duffy-orders-faa-protect-john-wayne-airport-name-california",
+  "https://www.cbsnews.com/video/trump-says-government-has-no-plans-to-comply-with-john-wayne-airport-name-change-on-maps/",
+  "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change"
  ],
  "recent_topics": [
   [
@@ -16115,19 +16115,42 @@
     "secretary"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-06T03:46:04.512890+00:00",
+   [
+    "airport",
+    "california",
+    "chang",
+    "chief",
+    "comply",
+    "duffy",
+    "faa",
+    "government",
+    "honor",
+    "john",
+    "landmark",
+    "map",
+    "nam",
+    "order",
+    "plan",
+    "protect",
+    "renam",
+    "sean",
+    "transportation",
+    "trump",
+    "wayn"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-06T03:30:50.352171+00:00",
+ "last_draft_at": "2026-12-06T03:45:58.532134+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-06T03:00:53.454545+00:00",
  "run_log": [
-  "12-06 01:15:33 run start",
-  "12-06 01:15:44 listening 11 min",
-  "12-06 01:27:23 listening done",
-  "12-06 01:27:23 run end after 709 s",
   "12-06 01:31:06 run start",
   "12-06 01:31:07 listening 11 min",
   "12-06 01:42:50 listening done",
@@ -16163,7 +16186,11 @@
   "12-06 03:30:50 run start",
   "12-06 03:30:59 listening 11 min",
   "12-06 03:42:17 listening done",
-  "12-06 03:42:17 run end after 687 s"
+  "12-06 03:42:17 run end after 687 s",
+  "12-06 03:45:58 run start",
+  "12-06 03:46:04 listening 11 min",
+  "12-06 03:57:47 listening done",
+  "12-06 03:57:47 run end after 709 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
