@@ -10802,13 +10802,97 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122117080749548584_2757552767992869"
+  },
+  "0eeb738710": {
+   "id": "0eeb738710",
+   "headline": "Landslide and floods kill five children in Ecuador",
+   "summary": "A landslide buried a family home in northwest Ecuador, killing five children. Heavy rains linked to El Nino also caused coastal flooding that resulted in at least three deaths.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "Heavy rains pelted the area.",
+    "The landslide struck a family home.",
+    "Flooding hit the coast."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Ecuador",
+    "#WorldNews",
+    "#Landslide"
+   ],
+   "sources": [
+    "ABC News",
+    "Al Jazeera"
+   ],
+   "link": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/International/wireStory/5-children-killed-heavy-rains-ecuador-unleash-landslide-138706425"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Smueia_de_Badia.jpg/1920px-Smueia_de_Badia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "This Photo was taken by Wolfgang Moroder . Feel free to use  / Wikimedia Commons (CC BY-SA 3.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 8,
+      "shows": "landslide debris in landscape"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "Landslide and floods kill five children in Ecuador",
+    "people": [],
+    "image_query": "Ecuador landscape",
+    "image_queries": [
+     "Ecuador coast",
+     "heavy rain weather",
+     "flooded street",
+     "mountain landscape"
+    ],
+    "image_style": "incident",
+    "location": "Ecuador",
+    "nearby_city": "Quito, Ecuador",
+    "event_query": "Ecuador landslide disaster",
+    "topic_photo": "heavy rain",
+    "label": "WORLD",
+    "action_subject": "landslide debris",
+    "news_time": "2026-12-06T18:10:52+00:00"
+   },
+   "created_at": "2026-12-06T21:52:57.557583+00:00",
+   "news_time": "2026-12-06T18:10:52+00:00",
+   "news_latest": "2026-12-06T21:17:08+00:00",
+   "importance": 7,
+   "caption": "Landslide and floods kill five children in Ecuador\n\nA landslide buried a family home in northwest Ecuador, killing five children. Heavy rains linked to El Nino also caused coastal flooding that resulted in at least three deaths.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Ecuador #WorldNews #Landslide #7SeasNews",
+   "photo_line": "📷 8/10 landslide debris in landscape · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1351,
+   "tg_file_id": "AgACAgUAAxkDAAIFR2sV2TvE70Qadkk23JJzCpCHlCQLAAKuE2sb1jqxVJfRV8jY17RjAQADAgADdwADPQQ",
+   "queued_at": "2026-12-06T21:53:00.202239+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-06T21:53:00.202266+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122117085609548584",
+   "posted_at": "2026-12-06T21:53:00.555853+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 06 · 4:53 PM New York · 3:23 AM Sri Lanka\n\n<b>Landslide and floods kill five children in Ecuador</b>\n<i>ABC News, Al Jazeera</i>\n🟢 <b>Latest:</b> 2:47 AM Sri Lanka (35 min ago) · first reported 11:40 PM\n📷 8/10 landslide debris in landscape · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122117085609548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1067,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122117085609548584_4616196865302705"
   }
  },
  "seen_links": [
-  "https://www.washingtonpost.com/politics/2026/11/20/trump-threatens-penalties-us-companies-building-data-centers-abroad/",
-  "https://www.upi.com/Top_News/US/2026/11/20/palisades-fire-trial/3571795218859/",
-  "https://news.sky.com/story/man-found-guilty-of-starting-deadly-palisades-fire-in-los-angeles-in-2025-13614570",
-  "https://www.nbcnews.com/news/us-news/pacific-palisades-fire-retrial-jonathan-rinderknecht-rcna610336",
   "https://www.nbcnews.com/nightly-news/video/stock-markets-plunge-as-nasdaq-erases-2026-gains-273933381824",
   "https://www.upi.com/Top_News/US/2026/11/20/stocks-dow-jones-nasdaq-correction-territory/1061795214998/",
   "https://www.nytimes.com/2026/11/20/us/politics/trump-news-conference-asia-trip.html",
@@ -12804,7 +12888,11 @@
   "https://www.france24.com/en/video/20261206-marine-le-pen-giorgia-meloni-who-gains-from-the-reunion",
   "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
   "https://thehill.com/policy/international/6262291-zelensky-questions-g20-exclusion/",
-  "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-cia-uk-nato-b3097466.html"
+  "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-cia-uk-nato-b3097466.html",
+  "https://www.washingtonpost.com/politics/2026/12/06/aoc-draws-speculation-potential-contender-chuck-schumer-senate-seat/",
+  "https://www.nytimes.com/2026/12/06/us/politics/schumer-retirement-ocasio-cortez-senate-president-2028.html",
+  "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss",
+  "https://abcnews.com/International/wireStory/5-children-killed-heavy-rains-ecuador-unleash-landslide-138706425"
  ],
  "recent_topics": [
   [
@@ -15492,19 +15580,51 @@
     "zelensky"
    ],
    "d739efd6d5"
+  ],
+  [
+   "2026-12-06T21:52:48.684017+00:00",
+   [
+    "contender",
+    "dilemma",
+    "draw",
+    "ocasio-cortez",
+    "president",
+    "retirement",
+    "run",
+    "schumer",
+    "senat",
+    "sharpen",
+    "speculation",
+    "succ"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-06T21:53:00.202087+00:00",
+   [
+    "bury",
+    "children",
+    "ecuador",
+    "family",
+    "fiv",
+    "flood",
+    "heavy",
+    "hom",
+    "kill",
+    "landslid",
+    "rain",
+    "unleash"
+   ],
+   "0eeb738710"
   ]
  ],
- "last_draft_at": "2026-12-06T21:40:03.153988+00:00",
+ "last_draft_at": "2026-12-06T21:52:46.540106+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-06T21:00:49.780502+00:00",
  "run_log": [
-  "12-06 19:30:38 run start",
-  "12-06 19:31:09 listening 11 min",
-  "12-06 19:42:03 listening done",
-  "12-06 19:42:03 run end after 685 s",
   "12-06 19:45:33 run start",
   "12-06 19:49:35 listening 7 min",
   "12-06 19:57:07 listening done",
@@ -15540,12 +15660,15 @@
   "12-06 21:40:02 run start",
   "12-06 21:40:21 listening 11 min",
   "12-06 21:51:41 listening done",
-  "12-06 21:51:41 run end after 698 s"
+  "12-06 21:51:41 run end after 698 s",
+  "12-06 21:52:46 run start",
+  "12-06 21:53:14 listening 11 min",
+  "12-06 22:04:34 listening done",
+  "12-06 22:04:34 run end after 708 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Mario_Marcel_con_Christine_Lagarde.jpg/1280px-Mario_Marcel_con_Christine_Lagarde.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Ballot_box_in_Denver%2C_October_2020_2.jpg/1920px-Ballot_box_in_Denver%2C_October_2020_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/20181208_JASDF_E-2_Hawkeye_landing_Naha_Air_Show_2018-21.jpg/1920px-20181208_JASDF_E-2_Hawkeye_landing_Naha_Air_Show_2018-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Firefighters_fighting_fire_action.jpg/1920px-Firefighters_fighting_fire_action.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -15584,7 +15707,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Visita_del_Primer_Ministro_de_Israel%2C_Benjam%C3%ADn_Netanyahu_2017_39.jpg/1280px-Visita_del_Primer_Ministro_de_Israel%2C_Benjam%C3%ADn_Netanyahu_2017_39.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/0/0b/Gadi_Eisenkot_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Supreme_Federal_Court_-_Justice_Statue.jpg/1920px-Supreme_Federal_Court_-_Justice_Statue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Volodymyr_Zelensky_2019_presidential_inauguration_20.jpg/1280px-Volodymyr_Zelensky_2019_presidential_inauguration_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Volodymyr_Zelensky_2019_presidential_inauguration_20.jpg/1280px-Volodymyr_Zelensky_2019_presidential_inauguration_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Smueia_de_Badia.jpg/1920px-Smueia_de_Badia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -19041,7 +19165,6 @@
    }
   },
   "recent_ideas": [
-   "protest march",
    "police officers at work",
    "texas state capitol",
    "sydney skyline",
@@ -19052,14 +19175,10 @@
    "voters at polling station",
    "senate hearing room",
    "storm clouds",
-   "court building"
+   "court building",
+   "landslide debris"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/United_States_Botanic_Garden%2C_Washington%2C_D.C.%2C_USA3.jpg/1920px-United_States_Botanic_Garden%2C_Washington%2C_D.C.%2C_USA3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4ee59ba6": {
-    "s": 0,
-    "w": "close-up of orchid flowers",
-    "p": "photo shows flowers instead of politics or Washington"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Nissan_Skyline_GT-R_%28R32%29_Washington_DC_Metro_Area%2C_USA.jpg/1920px-Nissan_Skyline_GT-R_%28R32%29_Washington_DC_Metro_Area%2C_USA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4ee59ba6": {
     "s": 0,
     "w": "grey car on road",
@@ -21554,6 +21673,11 @@
     "s": 10,
     "w": "Statue of Justice, Supreme Court",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Smueia_de_Badia.jpg/1920px-Smueia_de_Badia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|d1ac7d4e": {
+    "s": 8,
+    "w": "landslide debris in landscape",
+    "p": ""
    }
   }
  },
@@ -21565,10 +21689,10 @@
   "2026-12-03": 30,
   "2026-12-04": 35,
   "2026-12-05": 20,
-  "2026-12-06": 20
+  "2026-12-06": 21
  },
- "last_auto_at": "2026-12-06T21:27:56.439444+00:00",
- "last_post_at": "2026-12-06T21:28:00.768211+00:00",
+ "last_auto_at": "2026-12-06T21:53:00.555853+00:00",
+ "last_post_at": "2026-12-06T21:53:06.189323+00:00",
  "reels_count": {
   "2026-11-30": 3,
   "2026-12-01": 3,
