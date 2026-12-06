@@ -10887,11 +10887,101 @@
     "shares": 0
    },
    "stats_at": "2026-12-06T14:00:54.827996+00:00"
+  },
+  "24f16748de": {
+   "id": "24f16748de",
+   "headline": "Gunmen kill dozens in simultaneous attacks in north-central Nigeria",
+   "summary": "Gunmen have carried out simultaneous attacks on communities in north-central Nigeria. Rights groups state that the death toll has reached at least 72 people, while NGOs report the figure has risen to 80.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Villages in Nigeria's central region experience recurring clashes.",
+    "Violence is fuelled by conflict over land, ethnicity and religion.",
+    "Attacks occurred across Nigeria's plateau."
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#Nigeria",
+    "#WorldNews",
+    "#Conflict"
+   ],
+   "sources": [
+    "ABC News",
+    "France 24"
+   ],
+   "link": "https://www.france24.com/en/africa/20261206-scores-killed-in-north-central-nigeria-during-spate-of-violent-attacks",
+   "links": [
+    [
+     "France 24",
+     "https://www.france24.com/en/africa/20261206-scores-killed-in-north-central-nigeria-during-spate-of-violent-attacks"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/International/wireStory/72-people-killed-gunmen-simultaneous-attacks-north-central-138700687"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Police_vehicle_by_the_roadside_in_Abuja.jpg/1920px-Police_vehicle_by_the_roadside_in_Abuja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Kritzolina / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 7,
+      "shows": "Nigerian police patrol vehicle parked"
+     }
+    ],
+    "file_photo": true,
+    "_loaded": 1
+   },
+   "img_post": {
+    "headline": "Gunmen kill dozens in simultaneous attacks in north-central Nigeria",
+    "people": [],
+    "image_query": "Nigerian landscape",
+    "image_queries": [
+     "Nigerian plateau",
+     "central Nigeria village",
+     "rural Nigerian community",
+     "Nigerian countryside"
+    ],
+    "image_style": "incident",
+    "location": "Nigeria",
+    "nearby_city": "Abuja, Nigeria",
+    "event_query": "Nigeria village attack",
+    "topic_photo": "rural landscape",
+    "label": "CONFLICT",
+    "action_subject": "security forces on patrol",
+    "news_time": "2026-12-06T12:53:33+00:00"
+   },
+   "created_at": "2026-12-06T14:31:19.393975+00:00",
+   "news_time": "2026-12-06T12:53:33+00:00",
+   "news_latest": "2026-12-06T14:16:23+00:00",
+   "importance": 9,
+   "caption": "🚨 BREAKING: Gunmen kill dozens in simultaneous attacks in north-central Nigeria\n\nGunmen have carried out simultaneous attacks on communities in north-central Nigeria. Rights groups state that the death toll has reached at least 72 people, while NGOs report the figure has risen to 80.\n\nWhat we know so far:\n• Villages in Nigeria's central region experience recurring clashes.\n• Violence is fuelled by conflict over land, ethnicity and religion.\n• Attacks occurred across Nigeria's plateau.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Nigeria #WorldNews #Conflict #7SeasNews",
+   "photo_line": "📷 7/10 Nigerian police patrol vehicle parked · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1336,
+   "tg_file_id": "AgACAgUAAxkDAAIFOGsVcbrQRM53CU8JzfKGWUbBm3zdAALzFWsb1jqpVLkzMKoCwJl4AQADAgADdwADPQQ",
+   "queued_at": "2026-12-06T14:31:22.570753+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-06T14:31:22.570812+00:00",
+   "post_label": "🤖 Auto-posting + Reel",
+   "fb_post_id": "1413030521900096_122116937529548584",
+   "posted_at": "2026-12-06T14:31:22.918609+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 06 · 9:31 AM New York · 8:01 PM Sri Lanka\n\n<b>Gunmen kill dozens in simultaneous attacks in north-central Nigeria</b>\n<i>ABC News, France 24</i>\n🟢 <b>Latest:</b> 7:46 PM Sri Lanka (15 min ago) · first reported 6:23 PM\n📷 7/10 Nigerian police patrol vehicle parked · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122116937529548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1051,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122116937529548584_1541377674484605",
+   "fb_story_id": "1788252528909384",
+   "fb_reel_id": "2384241039065619",
+   "reel_status": "live"
   }
  },
  "seen_links": [
-  "https://www.newsweek.com/americas-biggest-data-centers-use-as-much-power-as-entire-countries-12748493",
-  "https://abcnews.com/International/wireStory/denmark-accuses-russian-intelligence-plotting-kill-american-ukrainian-138323497",
   "https://www.independent.co.uk/news/world/europe/american-copenhagen-denmark-poland-europe-b3088896.html",
   "https://www.washingtonexaminer.com/news/campaigns/presidential/4810140/hawley-leave-door-open-2028-presidential-campaign/",
   "https://www.foxnews.com/politics/republican-senator-opens-door-possibility-presidential-bid-shift-past-position",
@@ -12889,61 +12979,11 @@
   "https://www.france24.com/en/france-s-le-pen-meets-meloni-with-eye-on-new-european-alliances",
   "https://www.france24.com/en/europe/20261206-france-s-le-pen-to-meet-meloni-in-rome-with-eye-on-new-european-alliances",
   "https://www.washingtonexaminer.com/news/white-house/4823932/trump-nostalgia-politics-young-voters/",
-  "https://www.newsweek.com/donald-trump-jr-young-republicans-2028-poll-12794046"
+  "https://www.newsweek.com/donald-trump-jr-young-republicans-2028-poll-12794046",
+  "https://www.france24.com/en/africa/20261206-scores-killed-in-north-central-nigeria-during-spate-of-violent-attacks",
+  "https://abcnews.com/International/wireStory/72-people-killed-gunmen-simultaneous-attacks-north-central-138700687"
  ],
  "recent_topics": [
-  [
-   "2026-12-03T14:29:54.585566+00:00",
-   [
-    "china",
-    "conclud",
-    "cruis",
-    "district",
-    "eclips",
-    "economic",
-    "end",
-    "help",
-    "historic",
-    "jong",
-    "kim",
-    "night",
-    "putin",
-    "shopp",
-    "stat",
-    "tak",
-    "tianjin",
-    "tour",
-    "trip",
-    "visit"
-   ],
-   "96be03dbd4"
-  ],
-  [
-   "2026-12-03T14:40:41.090664+00:00",
-   [
-    "ally",
-    "ask",
-    "ass",
-    "bad",
-    "defend",
-    "defens",
-    "deny",
-    "doubl",
-    "down",
-    "exactly",
-    "hegseth",
-    "replac",
-    "replacement",
-    "rumor",
-    "search",
-    "secretary",
-    "support",
-    "trump",
-    "under-fir",
-    "want"
-   ],
-   "a801a30a72"
-  ],
   [
    "2026-12-03T15:06:03.447222+00:00",
    [
@@ -15737,19 +15777,33 @@
     "young"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-06T14:31:22.570583+00:00",
+   [
+    "72",
+    "attack",
+    "gunmen",
+    "kill",
+    "least",
+    "nigeria",
+    "north-central",
+    "peopl",
+    "scor",
+    "simultaneou",
+    "spat",
+    "violent"
+   ],
+   "24f16748de"
   ]
  ],
- "last_draft_at": "2026-12-06T14:15:32.440123+00:00",
+ "last_draft_at": "2026-12-06T14:30:39.002171+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-06T14:00:54.827996+00:00",
  "run_log": [
-  "12-06 12:15:37 run start",
-  "12-06 12:15:47 listening 11 min",
-  "12-06 12:27:06 listening done",
-  "12-06 12:27:06 run end after 688 s",
   "12-06 12:30:50 run start",
   "12-06 12:31:21 listening 11 min",
   "12-06 12:42:15 listening done",
@@ -15785,12 +15839,15 @@
   "12-06 14:15:32 run start",
   "12-06 14:15:41 listening 11 min",
   "12-06 14:27:00 listening done",
-  "12-06 14:27:00 run end after 688 s"
+  "12-06 14:27:00 run end after 688 s",
+  "12-06 14:30:38 run start",
+  "12-06 14:32:20 listening 10 min",
+  "12-06 14:42:24 listening done",
+  "12-06 14:42:24 run end after 705 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Donald_Trump_official_portrait_%28cropped%29.jpg/1280px-Donald_Trump_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Encontro_do_Assessor_de_Seguran%C3%A7a_Nacional_dos_EUA_John_Bolton_com_Presidente_Eleito_do_Brasil_Jair_Bolsonaro_2.jpg/1280px-Encontro_do_Assessor_de_Seguran%C3%A7a_Nacional_dos_EUA_John_Bolton_com_Presidente_Eleito_do_Brasil_Jair_Bolsonaro_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://live.staticflickr.com/8229/8479162405_8b042715bb_b.jpg",
@@ -15829,7 +15886,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Cedar_Revolution_Demonstrators.jpg/1920px-Cedar_Revolution_Demonstrators.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Joseph_Aoun_99.jpeg/1280px-Joseph_Aoun_99.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Marine_Le_Pen_2025_%283x4_cropped%29.jpg/1280px-Marine_Le_Pen_2025_%283x4_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://upload.wikimedia.org/wikipedia/commons/1/1e/Giorgia_Meloni_Official_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "https://upload.wikimedia.org/wikipedia/commons/1/1e/Giorgia_Meloni_Official_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Police_vehicle_by_the_roadside_in_Abuja.jpg/1920px-Police_vehicle_by_the_roadside_in_Abuja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -19314,7 +19372,6 @@
    }
   },
   "recent_ideas": [
-   "demonstrators with flags",
    "mi6 headquarters london",
    "courtroom",
    "judge gavel",
@@ -19325,24 +19382,10 @@
    "texas state capitol",
    "sydney skyline",
    "military vehicles",
-   "demonstrators with flags"
+   "demonstrators with flags",
+   "emergency services of that city"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Mike_Love_2018.jpg/1280px-Mike_Love_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Mike Love": {
-    "s": 10,
-    "w": "Mike Love singing",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg/1920px-Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|b72afd16": {
-    "s": 0,
-    "w": "gavel on pride flag",
-    "p": "AI-generated or staged concept image combining a gavel and a pride flag"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/SW_Main_Building_Pano_Taliesin_West_Mar23_R16_07189-90_Pano.jpg/1920px-SW_Main_Building_Pano_Taliesin_West_Mar23_R16_07189-90_Pano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|b72afd16": {
-    "s": 0,
-    "w": "Taliesin West building in Arizona",
-    "p": "Photo shows a building, but the story is about Supreme Court oral arguments."
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Supreme_Court_Building_Washington_DC.jpg/1920px-Supreme_Court_Building_Washington_DC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|b72afd16": {
     "s": 7,
     "w": "Supreme Court building",
@@ -21827,6 +21870,21 @@
     "s": 0,
     "w": "close up of a wheel hub",
     "p": "close-up of a wheel instead of politicians meeting"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Police_vehicle_by_the_roadside_in_Abuja.jpg/1920px-Police_vehicle_by_the_roadside_in_Abuja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|79dcf1fa": {
+    "s": 7,
+    "w": "Nigerian police patrol vehicle parked",
+    "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Red-cheeked_cordon-bleu_%28Uraeginthus_bengalus_bengalus%29_female.jpg/1920px-Red-cheeked_cordon-bleu_%28Uraeginthus_bengalus_bengalus%29_female.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|79dcf1fa": {
+    "s": 0,
+    "w": "blue-breasted bird on ground",
+    "p": "photo shows a bird instead of security forces or conflict"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Lincs_%26_Notts_Air_Ambulance_Crew.jpg/1920px-Lincs_%26_Notts_Air_Ambulance_Crew.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|79dcf1fa": {
+    "s": 0,
+    "w": "ambulance crew with helicopter",
+    "p": "wrong story action"
    }
   }
  },
@@ -21838,10 +21896,10 @@
   "2026-12-03": 30,
   "2026-12-04": 35,
   "2026-12-05": 20,
-  "2026-12-06": 7
+  "2026-12-06": 8
  },
- "last_auto_at": "2026-12-06T11:16:19.367544+00:00",
- "last_post_at": "2026-12-06T11:16:23.721259+00:00",
+ "last_auto_at": "2026-12-06T14:31:22.918609+00:00",
+ "last_post_at": "2026-12-06T14:31:28.643628+00:00",
  "reels_count": {
   "2026-11-30": 3,
   "2026-12-01": 3,
@@ -21849,7 +21907,7 @@
   "2026-12-03": 3,
   "2026-12-04": 3,
   "2026-12-05": 3,
-  "2026-12-06": 2
+  "2026-12-06": 3
  },
  "roundup": {
   "2026-11-28": {
