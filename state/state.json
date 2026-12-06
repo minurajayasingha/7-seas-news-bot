@@ -11142,11 +11142,100 @@
     "shares": 0
    },
    "stats_at": "2026-12-06T10:00:43.125961+00:00"
+  },
+  "b79f237cc3": {
+   "id": "b79f237cc3",
+   "headline": "US military carries out execution of Fort Hood attacker",
+   "summary": "The US military carried out the execution of Fort Hood shooter Nidal Hasan on Saturday. Two journalists witnessed the event, which the army said occurred at 1:17 pm. President Donald Trump described the execution as an act of justice.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "Two journalists attended the execution.",
+    "President Donald Trump called it an act of justice.",
+    "The army announced the death in a press release."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USMilitary",
+    "#FortHood",
+    "#WorldNews"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "Euronews"
+   ],
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/witnesses-describe-surreal-near-silent-execution-of-fort-hood-gunman?traffic_source=rss",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/video/newsfeed/2026/12/6/witnesses-describe-surreal-near-silent-execution-of-fort-hood-gunman?traffic_source=rss"
+    ],
+    [
+     "Euronews",
+     "https://www.euronews.com/2026/12/06/us-military-carries-out-execution-of-fort-hood-attacker-by-firing-squad"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/United_States_Military_Police_Ford_Police_Interceptor_Utility_K-9_unit.jpg/1920px-United_States_Military_Police_Ford_Police_Interceptor_Utility_K-9_unit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Raymond Wambsgans / Wikimedia Commons (CC BY 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 7,
+      "shows": "military police vehicle"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "US military carries out execution of Fort Hood attacker",
+    "people": [
+     "Nidal Hasan",
+     "Donald Trump"
+    ],
+    "image_query": "military base entrance",
+    "image_queries": [
+     "military barracks",
+     "US army base",
+     "military checkpoint",
+     "army headquarters"
+    ],
+    "image_style": "incident",
+    "location": "Fort Hood, US",
+    "nearby_city": "Killeen, Texas",
+    "event_query": "Fort Hood military base",
+    "topic_photo": "judge gavel",
+    "label": "WORLD",
+    "action_subject": "military personnel",
+    "news_time": "2026-12-06T06:51:13+00:00"
+   },
+   "created_at": "2026-12-06T10:16:05.561016+00:00",
+   "news_time": "2026-12-06T06:51:13+00:00",
+   "news_latest": "2026-12-06T09:03:59+00:00",
+   "importance": 8,
+   "caption": "US military carries out execution of Fort Hood attacker\n\nThe US military carried out the execution of Fort Hood shooter Nidal Hasan on Saturday. Two journalists witnessed the event, which the army said occurred at 1:17 pm. President Donald Trump described the execution as an act of justice.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USMilitary #FortHood #WorldNews #7SeasNews",
+   "photo_line": "📷 7/10 military police vehicle · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1331,
+   "tg_file_id": "AgACAgUAAxkDAAIFM2sVNec-9kUsC-GHxpGwOJxiieYmAAInFWsb1jqpVF30dKTE2avvAQADAgADdwADPQQ",
+   "queued_at": "2026-12-06T10:16:07.667545+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-06T10:16:07.667568+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122116849035548584",
+   "posted_at": "2026-12-06T10:16:07.953041+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 06 · 5:16 AM New York · 3:46 PM Sri Lanka\n\n<b>US military carries out execution of Fort Hood attacker</b>\n<i>Al Jazeera, Euronews</i>\n🟡 <b>Latest:</b> 2:33 PM Sri Lanka (1h 12m ago) · first reported 12:21 PM\n📷 7/10 military police vehicle · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122116849035548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1045,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122116849035548584_1681061980094591"
   }
  },
  "seen_links": [
-  "https://www.washingtonexaminer.com/news/campaigns/congressional/4809995/fetterman-considers-reelection-bid-as-he-fundraises/",
-  "https://thehill.com/homenews/senate/6233243-boyle-predicts-fetterman-primary-loss/",
   "https://www.theguardian.com/film/2026/nov/20/gerard-depardieu-michel-houellebecq-investigated-allegations",
   "https://www.france24.com/en/france/20261120-france-investigates-gerard-depardieu-writer-houellebecq-over-alleged-gang-rape",
   "https://thehill.com/policy/energy-environment/6233476-iowa-ammunition-plant-lead-suit/",
@@ -13144,7 +13233,9 @@
   "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
   "https://news.sky.com/story/thousands-to-gather-at-bondi-beach-on-one-year-anniversary-of-terror-attack-13620666",
   "https://www.independent.co.uk/news/world/europe/russia-ukraine-putin-war-russian-troops-losses-b3097468.html",
-  "https://kyivindependent.com/general-staff-russia-has-lost-1-670-117-troops-in-ukraine-since-feb-24-2022/"
+  "https://kyivindependent.com/general-staff-russia-has-lost-1-670-117-troops-in-ukraine-since-feb-24-2022/",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/6/witnesses-describe-surreal-near-silent-execution-of-fort-hood-gunman?traffic_source=rss",
+  "https://www.euronews.com/2026/12/06/us-military-carries-out-execution-of-fort-hood-attacker-by-firing-squad"
  ],
  "recent_topics": [
   [
@@ -16096,19 +16187,34 @@
     "war"
    ],
    "7e48f9beab"
+  ],
+  [
+   "2026-12-06T10:16:07.667413+00:00",
+   [
+    "attacker",
+    "carry",
+    "describ",
+    "execution",
+    "fir",
+    "fort",
+    "gunman",
+    "hood",
+    "military",
+    "near-silent",
+    "squad",
+    "surreal",
+    "witness"
+   ],
+   "b79f237cc3"
   ]
  ],
- "last_draft_at": "2026-12-06T10:01:34.855668+00:00",
+ "last_draft_at": "2026-12-06T10:15:36.847435+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-06T10:00:43.125961+00:00",
  "run_log": [
-  "12-06 07:46:05 run start",
-  "12-06 07:47:26 listening 10 min",
-  "12-06 07:57:31 listening done",
-  "12-06 07:57:31 run end after 685 s",
   "12-06 08:00:59 run start",
   "12-06 08:01:29 listening 11 min",
   "12-06 08:12:46 listening done",
@@ -16144,12 +16250,15 @@
   "12-06 10:00:42 run start",
   "12-06 10:01:54 listening 10 min",
   "12-06 10:12:22 listening done",
-  "12-06 10:12:22 run end after 699 s"
+  "12-06 10:12:22 run end after 699 s",
+  "12-06 10:15:36 run start",
+  "12-06 10:16:20 listening 11 min",
+  "12-06 10:27:14 listening done",
+  "12-06 10:27:14 run end after 697 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Skyline_of_Tehran_on_a_hot_summer_day_in_2015_-_02.jpg/1920px-Skyline_of_Tehran_on_a_hot_summer_day_in_2015_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/d/d9/Bill_Gates_at_the_European_Commission_-_P067383-987995_%28cropped%29_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/U.S._Service_members_pose_for_a_photo_after_ringing_the_closing_bell_at_the_New_York_Stock_Exchange_in_New_York_May_24%2C_2013_130524-O-ZZ999-002.jpg/1920px-U.S._Service_members_pose_for_a_photo_after_ringing_the_closing_bell_at_the_New_York_Stock_Exchange_in_New_York_May_24%2C_2013_130524-O-ZZ999-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Jensen_Huang_20231109.jpg/1280px-Jensen_Huang_20231109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -16188,7 +16297,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/PNC_Guatemala.JPG/1920px-PNC_Guatemala.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Texas_State_Capitol_and_Volunteer_Firemen_Monument_in_January_2023.jpg/1920px-Texas_State_Capitol_and_Volunteer_Firemen_Monument_in_January_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Michael_G._Waltz.jpg/1280px-Michael_G._Waltz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Sydney_skyline_2023.jpg/1920px-Sydney_skyline_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Sydney_skyline_2023.jpg/1920px-Sydney_skyline_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/United_States_Military_Police_Ford_Police_Interceptor_Utility_K-9_unit.jpg/1920px-United_States_Military_Police_Ford_Police_Interceptor_Utility_K-9_unit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -19722,7 +19832,6 @@
    }
   },
   "recent_ideas": [
-   "mi6 building",
    "soldiers",
    "demonstrators with flags",
    "mi6 headquarters london",
@@ -19733,24 +19842,10 @@
    "protest march",
    "police officers at work",
    "texas state capitol",
-   "sydney skyline"
+   "sydney skyline",
+   "military vehicles"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu.jpg/1920px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|5caaa928": {
-    "s": 4,
-    "w": "New York city skyline at dusk",
-    "p": "Photo shows city skyline instead of computer security breach"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/New_York_Central_Railroad_69th_Street_Transfer_Bridge_%2801590%29.jpg/1920px-New_York_Central_Railroad_69th_Street_Transfer_Bridge_%2801590%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|5caaa928": {
-    "s": 0,
-    "w": "abandoned pier structure in water",
-    "p": "Photo shows an old pier, unrelated to cyberattack or student financial aid"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Kimlau_Square%2C_Manhattan%2C_New_York%2C_US.jpg/1920px-Kimlau_Square%2C_Manhattan%2C_New_York%2C_US.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|5caaa928": {
-    "s": 0,
-    "w": "New York square street",
-    "p": "photo does not show cyberattack or financial aid info"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/At_New_York_City_2025_001_-_Hudson_Yards_skyline%2C_New_York%2C_at_night.jpg/1920px-At_New_York_City_2025_001_-_Hudson_Yards_skyline%2C_New_York%2C_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|5caaa928": {
     "s": 3,
     "w": "New York City skyline",
@@ -22235,6 +22330,21 @@
     "s": 4,
     "w": "Kyiv skyline at dawn",
     "p": "City skyline shown instead of troops"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/US_Army_soldier_welding_two_metal_pieces%2C_Fort_Gregg-Adams%2C_Virginia%2C_March_2025.jpg/1920px-US_Army_soldier_welding_two_metal_pieces%2C_Fort_Gregg-Adams%2C_Virginia%2C_March_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|52552b0b": {
+    "s": 0,
+    "w": "person welding with mask",
+    "p": "shows welder instead of army soldiers training"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/United_States_Military_Police_Ford_Police_Interceptor_Utility_K-9_unit.jpg/1920px-United_States_Military_Police_Ford_Police_Interceptor_Utility_K-9_unit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|52552b0b": {
+    "s": 7,
+    "w": "military police vehicle",
+    "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Mitsubishi_L200_in_Bruneian_military_police_service.jpg/1920px-Mitsubishi_L200_in_Bruneian_military_police_service.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|52552b0b": {
+    "s": 0,
+    "w": "Malaysian military police vehicle",
+    "p": "Shows a Malaysian military vehicle instead of US military."
    }
   }
  },
@@ -22246,10 +22356,10 @@
   "2026-12-03": 30,
   "2026-12-04": 35,
   "2026-12-05": 20,
-  "2026-12-06": 3
+  "2026-12-06": 4
  },
- "last_auto_at": "2026-12-06T09:16:36.119736+00:00",
- "last_post_at": "2026-12-06T09:16:41.111872+00:00",
+ "last_auto_at": "2026-12-06T10:16:07.953041+00:00",
+ "last_post_at": "2026-12-06T10:16:12.671846+00:00",
  "reels_count": {
   "2026-11-30": 3,
   "2026-12-01": 3,
