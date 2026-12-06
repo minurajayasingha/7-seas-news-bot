@@ -10706,11 +10706,6 @@
   }
  },
  "seen_links": [
-  "https://www.nytimes.com/2026/11/20/us/politics/nvidia-alice-huang-chips-china.html",
-  "https://www.theguardian.com/world/2026/nov/20/james-fergie-chambers-bail-spain",
-  "https://www.aljazeera.com/news/2026/11/20/spain-court-grants-bail-to-pro-palestinian-activist-james-fergie-chambers?traffic_source=rss",
-  "https://www.newsweek.com/melania-trump-russia-ukraine-ceasefire-donald-12748095",
-  "https://kyivindependent.com/eu-greenlights-1-billion-euros-in-military-support-for-ukraine-as-top-diplomat-says-russia-rejects-peace/",
   "https://www.washingtonexaminer.com/news/white-house/4810240/what-trump-work-on-with-democratic-congress-final-two-years/",
   "https://thehill.com/homenews/administration/6233986-trump-open-democrat-cooperation-healthcare/",
   "https://thehill.com/homenews/house/6234013-house-democrats-reup-support-lamonica-mciver/",
@@ -12705,7 +12700,12 @@
   "https://www.aljazeera.com/video/newsfeed/2026/12/6/fighting-flares-in-battle-for-control-of-somalias-southern-city-of-baidoa?traffic_source=rss",
   "https://abcnews.com/International/wireStory/fighting-control-somalias-baidoa-city-flares-wounds-8-138700671",
   "https://www.theguardian.com/us-news/2026/dec/06/fort-hood-execution-nidal-hasan-reactions",
-  "https://www.independent.co.uk/news/world/americas/crime/nidal-hasan-execution-fort-hood-witness-b3097506.html"
+  "https://www.independent.co.uk/news/world/americas/crime/nidal-hasan-execution-fort-hood-witness-b3097506.html",
+  "https://www.newsweek.com/trump-commerce-department-funding-threat-nvidia-scandal-lutnick-12798181",
+  "https://www.nbcnews.com/politics/congress/van-hollen-commerce-funding-nvidia-chips-lutnick-huang-rcna613074",
+  "https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080",
+  "https://www.nbcnews.com/meet-the-press/video/todd-blanche-says-he-doesn-t-believe-jensen-huang-nvidia-broke-laws-full-interview-274736709978",
+  "https://www.newsweek.com/entertainment/jensen-huang-snl-update-cold-mock-nvidia-ceo-testimony-paradox-12797894"
  ],
  "recent_topics": [
   [
@@ -15512,19 +15512,68 @@
     "witness"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-06T15:45:51.660461+00:00",
+   [
+    "chri",
+    "commerc",
+    "department",
+    "fac",
+    "fund",
+    "hes",
+    "hollen",
+    "nvidia",
+    "prepar",
+    "scandal",
+    "sen",
+    "threat",
+    "trump",
+    "van",
+    "withhold"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-06T15:46:00.336817+00:00",
+   [
+    "attorney",
+    "believ",
+    "blanch",
+    "brok",
+    "ceo",
+    "committ",
+    "congressional",
+    "crim",
+    "doesnt",
+    "evidenc",
+    "full",
+    "general",
+    "hasnt",
+    "hear",
+    "huang",
+    "interview",
+    "jensen",
+    "law",
+    "mock",
+    "nvidia",
+    "paradox",
+    "seen",
+    "snl",
+    "tens",
+    "testimony",
+    "todd"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-06T15:30:46.915517+00:00",
+ "last_draft_at": "2026-12-06T15:45:41.562044+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-06T15:00:42.741127+00:00",
  "run_log": [
-  "12-06 13:24:55 run start",
-  "12-06 13:25:04 listening 11 min",
-  "12-06 13:36:24 listening done",
-  "12-06 13:36:24 run end after 689 s",
   "12-06 13:36:52 run start",
   "12-06 13:37:11 listening 11 min",
   "12-06 13:48:30 listening done",
@@ -15560,7 +15609,11 @@
   "12-06 15:30:46 run start",
   "12-06 15:30:47 listening 11 min",
   "12-06 15:42:31 listening done",
-  "12-06 15:42:31 run end after 705 s"
+  "12-06 15:42:31 run end after 705 s",
+  "12-06 15:45:41 run start",
+  "12-06 15:46:00 listening 11 min",
+  "12-06 15:57:20 listening done",
+  "12-06 15:57:20 run end after 698 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
