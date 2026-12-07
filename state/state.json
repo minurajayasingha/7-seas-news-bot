@@ -11588,8 +11588,6 @@
   }
  },
  "seen_links": [
-  "https://www.cbsnews.com/news/trump-executive-order-federal-contractors-white-house-congress/",
-  "https://www.washingtonexaminer.com/in_focus/4810832/lame-duck-trump-what-xi-putin-wanted/",
   "https://www.cbsnews.com/video/trump-defends-putin-after-trilateral-with-xi/",
   "https://abcnews.com/Politics/wireStory/voters-oust-sheriffs-signed-pacts-trumps-immigration-enforcement-138344353",
   "https://www.independent.co.uk/news/world/americas/us-politics/sheriffs-trump-ice-midterms-alamance-b3089225.html",
@@ -13587,7 +13585,9 @@
   "https://www.axios.com/2026/12/07/tesla-spacex-musk-merger",
   "https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248",
   "https://www.nbcnews.com/news/us-news/new-york-grocery-store-gunman-faces-federal-death-penalty-trial-rcna613250",
-  "https://www.npr.org/2026/12/07/nx-s1-6067280/death-penalty-trial-for-gunman-in-buffalo-supermarket-mass-shooting-begins"
+  "https://www.npr.org/2026/12/07/nx-s1-6067280/death-penalty-trial-for-gunman-in-buffalo-supermarket-mass-shooting-begins",
+  "https://www.euronews.com/2026/12/07/russia-attacked-global-security-in-europe-and-middle-east-ukrainian-deputy-fm-tells-eurone",
+  "https://abcnews.com/International/wireStory/russia-plans-increase-hybrid-attacks-europe-zelenskyy-uk-138716574"
  ],
  "recent_topics": [
   [
@@ -16417,19 +16417,37 @@
     "survivor"
    ],
    "49f309c8f9"
+  ],
+  [
+   "2026-12-07T13:11:13.310707+00:00",
+   [
+    "attack",
+    "deputy",
+    "east",
+    "euronew",
+    "europ",
+    "global",
+    "hybrid",
+    "increas",
+    "middl",
+    "plan",
+    "russia",
+    "security",
+    "tell",
+    "ukrainian",
+    "visit",
+    "zelenskyy"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-07T12:59:38.915447+00:00",
+ "last_draft_at": "2026-12-07T13:11:03.247505+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-07T12:58:59.431259+00:00",
  "run_log": [
-  "12-07 10:45:36 run start",
-  "12-07 10:45:56 listening 11 min",
-  "12-07 10:57:14 listening done",
-  "12-07 10:57:14 run end after 697 s",
   "12-07 11:00:49 run start",
   "12-07 11:03:14 listening 9 min",
   "12-07 11:12:28 listening done",
@@ -16465,7 +16483,11 @@
   "12-07 12:58:55 run start",
   "12-07 12:59:55 listening 10 min",
   "12-07 13:10:25 listening done",
-  "12-07 13:10:25 run end after 689 s"
+  "12-07 13:10:25 run end after 689 s",
+  "12-07 13:11:02 run start",
+  "12-07 13:11:13 listening 11 min",
+  "12-07 13:22:31 listening done",
+  "12-07 13:22:31 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
