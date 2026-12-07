@@ -11400,8 +11400,6 @@
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/news/2026/11/21/russia-says-kaliningrad-bound-ship-struck-by-drones-in-gulf-of-finland?traffic_source=rss",
-  "https://www.france24.com/en/europe/20261121-drone-attack-sets-russian-cargo-ship-ablaze-in-gulf-of-finland",
   "https://abcnews.com/Politics/wireStory/democrats-swept-senate-promised-change-leadership-vote-testing-138342385",
   "https://www.theguardian.com/us-news/2026/nov/21/senate-democrats-chuck-schumer-chris-van-hollen",
   "https://www.independent.co.uk/news/world/americas/us-politics/stewart-rhodes-trump-oath-keepers-founder-jan-6-b3089169.html",
@@ -13399,7 +13397,9 @@
   "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes?traffic_source=rss",
   "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
   "https://www.newsweek.com/nyc-subway-attack-liang-jie-cai-jacky-gofundme-donald-trump-visas-12799178",
-  "https://www.washingtonexaminer.com/news/white-house/4824569/trump-mamdani-curb-crime-slew-incidents/"
+  "https://www.washingtonexaminer.com/news/white-house/4824569/trump-mamdani-curb-crime-slew-incidents/",
+  "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+  "https://www.cbsnews.com/news/israel-gadi-eisenkot-new-government-netanyahu/"
  ],
  "recent_topics": [
   [
@@ -16187,19 +16187,29 @@
     "visa"
    ],
    "e03ccd6789"
+  ],
+  [
+   "2026-12-07T08:45:46.565587+00:00",
+   [
+    "eisenkot",
+    "form",
+    "government",
+    "israeli",
+    "leader",
+    "netanyahu",
+    "opposition",
+    "replac"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-07T08:30:41.728629+00:00",
+ "last_draft_at": "2026-12-07T08:45:35.784418+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-07T08:01:08.248386+00:00",
  "run_log": [
-  "12-07 06:15:35 run start",
-  "12-07 06:15:45 listening 11 min",
-  "12-07 06:27:05 listening done",
-  "12-07 06:27:05 run end after 689 s",
   "12-07 06:30:47 run start",
   "12-07 06:30:57 listening 11 min",
   "12-07 06:42:17 listening done",
@@ -16235,7 +16245,11 @@
   "12-07 08:30:40 run start",
   "12-07 08:30:51 listening 11 min",
   "12-07 08:42:10 listening done",
-  "12-07 08:42:10 run end after 690 s"
+  "12-07 08:42:10 run end after 690 s",
+  "12-07 08:45:35 run start",
+  "12-07 08:45:46 listening 11 min",
+  "12-07 08:57:04 listening done",
+  "12-07 08:57:04 run end after 689 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
