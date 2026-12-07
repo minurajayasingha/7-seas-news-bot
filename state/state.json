@@ -11590,8 +11590,6 @@
   }
  },
  "seen_links": [
-  "https://www.washingtonpost.com/climate-environment/2026/11/22/cop31-negotiations-break-down-countries-fail-agree-climate-deal/",
-  "https://www.washingtonpost.com/world/2026/11/22/mark-carney-brings-trump-impersonator-onstage-joke-about-us-canada-ties/",
   "https://www.aljazeera.com/video/newsfeed/2026/11/22/canadas-pm-appears-next-to-trump-impersonator-at-press-dinner?traffic_source=rss",
   "https://thehill.com/policy/international/6235913-cop31-climate-talks-fail-consensus/",
   "https://www.upi.com/Top_News/World-News/2026/11/22/turkey-cop31-climate-talks/6281795357334/",
@@ -13589,7 +13587,9 @@
   "https://www.axios.com/local/phoenix/2026/12/07/turning-point-usa-phoenix-headquarters-expansion-plan",
   "https://www.nbcnews.com/video/golden-globes-nominations-announced-with-the-odyssey-leading-274777157644",
   "https://www.bbc.co.uk/news/articles/c6kg7wk2mwy3o?at_medium=RSS&at_campaign=rss",
-  "https://www.france24.com/en/culture/20261207-the-odyssey-the-invite-and-la-bola-negra-dominate-golden-globes-nominations"
+  "https://www.france24.com/en/culture/20261207-the-odyssey-the-invite-and-la-bola-negra-dominate-golden-globes-nominations",
+  "https://www.upi.com/Top_News/US/2026/12/07/soldier-van-dyke-trial-maduro-capture-polymarket-bets/2191796663383/",
+  "https://www.independent.co.uk/news/world/americas/gannon-soldier-maduro-polymarket-trial-b3098010.html"
  ],
  "recent_topics": [
   [
@@ -16317,19 +16317,35 @@
     "window"
    ],
    "5102a208bb"
+  ],
+  [
+   "2026-12-07T17:31:17.160792+00:00",
+   [
+    "accus",
+    "begin",
+    "bett",
+    "captur",
+    "confidential",
+    "forc",
+    "info",
+    "maduro",
+    "ouster",
+    "soldier",
+    "special",
+    "trial",
+    "using",
+    "win"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-07T17:19:29.507056+00:00",
+ "last_draft_at": "2026-12-07T17:30:56.263560+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-07T17:18:46.099562+00:00",
  "run_log": [
-  "12-07 15:08:43 run start",
-  "12-07 15:10:24 listening 10 min",
-  "12-07 15:20:28 listening done",
-  "12-07 15:20:28 run end after 704 s",
   "12-07 15:20:56 run start",
   "12-07 15:21:06 listening 11 min",
   "12-07 15:32:25 listening done",
@@ -16365,7 +16381,11 @@
   "12-07 17:18:45 run start",
   "12-07 17:19:52 listening 10 min",
   "12-07 17:30:21 listening done",
-  "12-07 17:30:21 run end after 695 s"
+  "12-07 17:30:21 run end after 695 s",
+  "12-07 17:30:55 run start",
+  "12-07 17:31:17 listening 11 min",
+  "12-07 17:42:37 listening done",
+  "12-07 17:42:37 run end after 702 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
