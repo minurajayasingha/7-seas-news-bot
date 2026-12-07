@@ -11667,8 +11667,6 @@
   }
  },
  "seen_links": [
-  "https://www.washingtonpost.com/world/2026/11/22/arson-attacks-by-israeli-settlers-west-bank-add-tense-political-debate/",
-  "https://www.aljazeera.com/news/2026/11/22/israeli-settlers-attack-several-palestinian-villages-in-occupied-west-bank?traffic_source=rss",
   "https://www.euronews.com/2026/11/22/emergency-workers-recover-at-least-six-body-bags-after-indonesian-factory-fire",
   "https://www.aljazeera.com/news/2026/11/22/indonesia-factory-fire-kills-three-36-missing?traffic_source=rss",
   "https://www.today.com/video/russia-strikes-ukraine-s-capital-days-after-trump-putin-meeting-273977413863",
@@ -13666,7 +13664,9 @@
   "https://www.washingtonexaminer.com/news/business/4824671/new-york-times-acquires-letterboxd-film-app/",
   "https://www.upi.com/Top_News/US/2026/12/07/new-york-times-acquiring-letterboxd-announcement/6441796657370/",
   "https://www.newsweek.com/new-york-tax-plan-childcare-families-12799656",
-  "https://www.foxnews.com/politics/hochul-defends-new-york-tax-hike-raise-billions-free-childcare-citing-trump-law-justification"
+  "https://www.foxnews.com/politics/hochul-defends-new-york-tax-hike-raise-billions-free-childcare-citing-trump-law-justification",
+  "https://www.independent.co.uk/news/world/americas/us-politics/trump-kennedy-center-name-court-order-b3098153.html",
+  "https://www.nbcnews.com/politics/trump-administration/trump-kennedy-center-honors-venue-closed-repairs-rcna613262"
  ],
  "recent_topics": [
   [
@@ -16473,17 +16473,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-07T15:48:05.751619+00:00",
+ "last_draft_at": "2026-12-07T16:00:51.238706+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-07T15:08:45.170073+00:00",
  "run_log": [
-  "12-07 13:35:13 run start",
-  "12-07 13:36:03 listening 11 min",
-  "12-07 13:46:57 listening done",
-  "12-07 13:46:57 run end after 703 s",
   "12-07 13:47:26 run start",
   "12-07 13:47:34 listening 11 min",
   "12-07 13:58:54 listening done",
@@ -16519,7 +16515,11 @@
   "12-07 15:48:05 run start",
   "12-07 15:51:20 listening 8 min",
   "12-07 15:59:44 listening done",
-  "12-07 15:59:44 run end after 699 s"
+  "12-07 15:59:44 run end after 699 s",
+  "12-07 16:00:50 run start",
+  "12-07 16:01:23 listening 11 min",
+  "12-07 16:12:17 listening done",
+  "12-07 16:12:17 run end after 686 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
