@@ -11017,9 +11017,6 @@
   }
  },
  "seen_links": [
-  "https://www.nbcnews.com/politics/justice-department/fbi-investigating-potential-breach-crime-database-rcna610536",
-  "https://www.france24.com/en/europe/20261121-unacceptable-eu-chief-condemns-alleged-russian-plot-to-kill-us-ukrainian-citizen",
-  "https://news.sky.com/story/denmark-says-it-thwarted-russian-plot-to-kill-us-ukrainian-rapper-kyivstoner-13614604",
   "https://www.aljazeera.com/news/2026/11/21/nations-agree-to-draft-rules-for-killer-robots-at-arms-control-summit?traffic_source=rss",
   "https://www.npr.org/2026/11/21/g-s1-154914/nations-at-un-talks-on-ai-killer-robots-agree-to-more-talks-but-no-firm-commitment-to-rein-them-in",
   "https://www.nytimes.com/2026/11/21/world/americas/mexico-el-chapo-isidro-captured-drugs.html",
@@ -13016,7 +13013,10 @@
   "https://thehill.com/homenews/administration/6262598-trump-blames-fed-housing-market/",
   "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
   "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
-  "https://kyivindependent.com/ukraine-now-shooting-down-80-of-russias-jet-powered-drones-drapatyi-says/"
+  "https://kyivindependent.com/ukraine-now-shooting-down-80-of-russias-jet-powered-drones-drapatyi-says/",
+  "https://www.cbsnews.com/news/chuck-schumer-retiring-2028-senate-democrats/",
+  "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retire-senate.html",
+  "https://www.foxnews.com/politics/singham-tied-socialist-groups-protest-schumer-dem-announces-retirement"
  ],
  "recent_topics": [
   [
@@ -15730,19 +15730,49 @@
     "ukrain"
    ],
    "f7ac200fc2"
+  ],
+  [
+   "2026-12-07T03:23:14.550016+00:00",
+   [
+    "announc",
+    "another",
+    "baton",
+    "chuck",
+    "dem",
+    "group",
+    "guid",
+    "hitchhiker",
+    "know",
+    "never",
+    "ocasio-cortez",
+    "pass",
+    "plan",
+    "prais",
+    "protest",
+    "really",
+    "red",
+    "retirement",
+    "schumer",
+    "scott",
+    "senator",
+    "singham-ti",
+    "socialist",
+    "ther",
+    "turn",
+    "upon",
+    "want",
+    "york"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-07T03:10:20.714999+00:00",
+ "last_draft_at": "2026-12-07T03:22:40.428882+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-07T02:57:29.576574+00:00",
  "run_log": [
-  "12-07 01:01:17 run start",
-  "12-07 01:01:51 listening 11 min",
-  "12-07 01:12:46 listening done",
-  "12-07 01:12:46 run end after 689 s",
   "12-07 01:15:44 run start",
   "12-07 01:15:54 listening 11 min",
   "12-07 01:27:25 listening done",
@@ -15778,7 +15808,11 @@
   "12-07 03:10:20 run start",
   "12-07 03:10:40 listening 11 min",
   "12-07 03:22:00 listening done",
-  "12-07 03:22:00 run end after 700 s"
+  "12-07 03:22:00 run end after 700 s",
+  "12-07 03:22:39 run start",
+  "12-07 03:23:14 listening 11 min",
+  "12-07 03:34:09 listening done",
+  "12-07 03:34:09 run end after 689 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
