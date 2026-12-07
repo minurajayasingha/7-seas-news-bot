@@ -11571,9 +11571,6 @@
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/americas/us-politics/trump-putin-friend-photo-truth-social-b3089292.html",
-  "https://www.independent.co.uk/news/world/americas/crime/new-jersey-van-drew-woman-indicted-faking-attack-b3089283.html",
-  "https://www.washingtonexaminer.com/news/crime/4811297/gop-staffer-indict-anti-trump-attack-hoax/",
   "https://thehill.com/homenews/state-watch/6235558-ferguson-condemns-ice-airport-detention/",
   "https://www.cbsnews.com/news/ice-arrest-alaska-airlines-flight-seattle/",
   "https://www.nbcnews.com/news/us-news/princeton-neuroscientist-eva-yi-xie-ice-detained-rcna610603",
@@ -13570,31 +13567,12 @@
   "https://www.aljazeera.com/news/2026/12/7/eisenkots-party-says-he-is-open-to-new-israeli-us-attack-on-iran?traffic_source=rss",
   "https://www.france24.com/en/video/20261207-what-would-an-eisenkot-government-mean-for-israeli-relations-with-us",
   "https://www.upi.com/Top_News/US/2026/12/07/US-Tesla-SpaceX-merger-negotiations-collapse/4951796649599/",
-  "https://thehill.com/policy/technology/6262976-tesla-spacex-merger-talks-end/"
+  "https://thehill.com/policy/technology/6262976-tesla-spacex-merger-talks-end/",
+  "https://www.cbsnews.com/news/murderer-escapes-prison-swaps-clothes-teen-daughter-belgium/",
+  "https://abcnews.com/International/wireStory/convicted-murderer-swaps-places-daughter-escape-belgian-prison-138720851",
+  "https://www.independent.co.uk/news/world/europe/belgium-prisoner-escapes-jessica-lancini-b3098075.html"
  ],
  "recent_topics": [
-  [
-   "2026-12-04T14:46:10.957062+00:00",
-   [
-    "affair",
-    "bipartisan",
-    "capitol",
-    "chip",
-    "clash",
-    "grill",
-    "hill",
-    "huang",
-    "jensen",
-    "lawmaker",
-    "nvidia",
-    "satellit",
-    "spac",
-    "spacex",
-    "system",
-    "tout"
-   ],
-   "e4aaedfbf5"
-  ],
   [
    "2026-12-04T15:16:10.391978+00:00",
    [
@@ -16394,19 +16372,32 @@
     "wouldv"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-07T14:47:42.920639+00:00",
+   [
+    "belgian",
+    "cloth",
+    "convict",
+    "daughter",
+    "escap",
+    "murderer",
+    "plac",
+    "prison",
+    "swap",
+    "swapp",
+    "teenag"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-07T14:32:25.018153+00:00",
+ "last_draft_at": "2026-12-07T14:47:08.059245+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-07T14:01:00.788212+00:00",
  "run_log": [
-  "12-07 12:31:00 run start",
-  "12-07 12:31:13 listening 11 min",
-  "12-07 12:42:31 listening done",
-  "12-07 12:42:31 run end after 691 s",
   "12-07 12:46:00 run start",
   "12-07 12:46:01 listening 11 min",
   "12-07 12:57:44 listening done",
@@ -16442,7 +16433,11 @@
   "12-07 14:32:24 run start",
   "12-07 14:32:49 listening 11 min",
   "12-07 14:44:08 listening done",
-  "12-07 14:44:08 run end after 703 s"
+  "12-07 14:44:08 run end after 703 s",
+  "12-07 14:47:07 run start",
+  "12-07 14:47:42 listening 11 min",
+  "12-07 14:58:36 listening done",
+  "12-07 14:58:36 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
