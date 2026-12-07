@@ -11487,8 +11487,6 @@
   }
  },
  "seen_links": [
-  "https://www.washingtonpost.com/politics/2026/11/21/trump-white-house-orders-contractors-limit-information-shared-with-congress/",
-  "https://www.axios.com/2026/11/21/trump-russia-fbi-hack",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-fbi-hack-fox-news-b3089188.html",
   "https://www.newsweek.com/cyberattacks-us-government-systems-fbi-breach-12751658",
   "https://www.cbsnews.com/news/catherine-princess-of-wales-heal-documentary-cancer-healing/",
@@ -13486,7 +13484,9 @@
   "https://www.independent.co.uk/news/world/europe/putin-zelensky-britain-markets-ukraine-war-russia-b3097784.html",
   "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
   "https://www.npr.org/2026/12/07/nx-s1-6065244/nvidia-ceo-faces-hearing-with-house-intelligence-committee",
-  "https://thehill.com/policy/technology/6262733-hugging-face-ceo-jensen-huang-scandal/"
+  "https://thehill.com/policy/technology/6262733-hugging-face-ceo-jensen-huang-scandal/",
+  "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkots-new-government-will-be-more-stable-than-people?traffic_source=rss"
  ],
  "recent_topics": [
   [
@@ -16319,19 +16319,36 @@
     "trial"
    ],
    "0e4166f3a6"
+  ],
+  [
+   "2026-12-07T10:15:48.148982+00:00",
+   [
+    "chanc",
+    "eisenkot",
+    "form",
+    "government",
+    "israel",
+    "israeli",
+    "liv",
+    "netanyahu",
+    "peopl",
+    "readjust",
+    "relationship",
+    "replac",
+    "schumer",
+    "stabl",
+    "think"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-07T10:02:12.850806+00:00",
+ "last_draft_at": "2026-12-07T10:15:37.652163+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-07T10:00:56.710374+00:00",
  "run_log": [
-  "12-07 07:45:34 run start",
-  "12-07 07:46:18 listening 11 min",
-  "12-07 07:57:11 listening done",
-  "12-07 07:57:11 run end after 697 s",
   "12-07 08:01:07 run start",
   "12-07 08:01:36 listening 11 min",
   "12-07 08:12:54 listening done",
@@ -16367,7 +16384,11 @@
   "12-07 10:00:56 run start",
   "12-07 10:02:31 listening 10 min",
   "12-07 10:12:35 listening done",
-  "12-07 10:12:35 run end after 698 s"
+  "12-07 10:12:35 run end after 698 s",
+  "12-07 10:15:37 run start",
+  "12-07 10:15:48 listening 11 min",
+  "12-07 10:27:07 listening done",
+  "12-07 10:27:07 run end after 690 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
