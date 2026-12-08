@@ -13004,19 +13004,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-05T03:02:33.242747+00:00",
-   [
-    "22",
-    "break",
-    "chines",
-    "fir",
-    "kill",
-    "traffic",
-    "tunnel"
-   ],
-   "fc0dd9e4ff"
-  ],
-  [
    "2026-12-05T03:46:36.314752+00:00",
    [
     "administration",
@@ -15755,17 +15742,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-08T02:45:36.593440+00:00",
+ "last_draft_at": "2026-12-08T02:57:45.720792+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-08T02:31:31.123396+00:00",
  "run_log": [
-  "12-08 00:30:43 run start",
-  "12-08 00:31:38 listening 11 min",
-  "12-08 00:42:08 listening done",
-  "12-08 00:42:08 run end after 685 s",
   "12-08 00:45:42 run start",
   "12-08 00:46:02 listening 11 min",
   "12-08 00:57:22 listening done",
@@ -15801,7 +15784,11 @@
   "12-08 02:45:36 run start",
   "12-08 02:46:01 listening 11 min",
   "12-08 02:57:20 listening done",
-  "12-08 02:57:20 run end after 704 s"
+  "12-08 02:57:20 run end after 704 s",
+  "12-08 02:57:45 run start",
+  "12-08 02:58:19 listening 11 min",
+  "12-08 03:09:13 listening done",
+  "12-08 03:09:13 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
