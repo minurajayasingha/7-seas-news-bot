@@ -11001,8 +11001,6 @@
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/video/newsfeed/2026/11/23/gaza-turned-into-toxic-wasteland-by-israels-war-says-new-report?traffic_source=rss",
-  "https://www.aljazeera.com/news/2026/11/23/environmental-crimes-israel-blamed-for-toxic-pollution-in-99-of-gaza?traffic_source=rss",
   "https://www.bbc.co.uk/news/articles/c6vg29g7dlyno?at_medium=RSS&at_campaign=rss",
   "https://www.npr.org/2026/11/23/g-s1-155021/up-first-newsletter-midterms-house-ai-stocks-poland-nato-cop31",
   "https://www.washingtonexaminer.com/news/white-house/4811734/part-of-maha-agenda-may-undermine-gop-appeal-young-working-men-poll/",
@@ -13000,7 +12998,9 @@
   "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
   "https://www.aljazeera.com/news/2026/12/7/what-does-chuck-schumers-retirement-in-2028-mean-for-democrats?traffic_source=rss",
   "https://www.washingtonexaminer.com/news/justice/4825735/doj-antitrust-lawyers-trump-immigration-detentions/",
-  "https://www.cbsnews.com/news/doj-stanley-woodward-antitrust-lawyers-immigration-detention-lawsuits/"
+  "https://www.cbsnews.com/news/doj-stanley-woodward-antitrust-lawyers-immigration-detention-lawsuits/",
+  "https://www.france24.com/en/technology/20261208-nvidia-agreed-undisclosed-chinese-conditions-secure-key-technology",
+  "https://www.independent.co.uk/news/world/americas/nvidia-donald-trump-chinese-china-jd-vance-b3098414.html"
  ],
  "recent_topics": [
   [
@@ -15742,19 +15742,35 @@
     "trump"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-08T02:01:15.064955+00:00",
+   [
+    "agr",
+    "china",
+    "chines",
+    "condition",
+    "get",
+    "key",
+    "non",
+    "nvidia",
+    "public",
+    "secur",
+    "show",
+    "technology",
+    "testimony",
+    "undisclos"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-08T01:45:42.548648+00:00",
+ "last_draft_at": "2026-12-08T02:00:43.657695+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-08T01:30:39.482572+00:00",
  "run_log": [
-  "12-07 23:30:40 run start",
-  "12-07 23:31:40 listening 11 min",
-  "12-07 23:42:09 listening done",
-  "12-07 23:42:09 run end after 689 s",
   "12-07 23:45:33 run start",
   "12-07 23:45:48 listening 11 min",
   "12-07 23:57:08 listening done",
@@ -15790,7 +15806,11 @@
   "12-08 01:45:42 run start",
   "12-08 01:46:00 listening 11 min",
   "12-08 01:57:23 listening done",
-  "12-08 01:57:23 run end after 701 s"
+  "12-08 01:57:23 run end after 701 s",
+  "12-08 02:00:43 run start",
+  "12-08 02:01:15 listening 11 min",
+  "12-08 02:12:08 listening done",
+  "12-08 02:12:08 run end after 685 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
