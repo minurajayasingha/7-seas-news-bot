@@ -11189,8 +11189,6 @@
   }
  },
  "seen_links": [
-  "https://www.newsweek.com/why-gen-z-moved-back-left-2026-12754054",
-  "https://www.bbc.co.uk/news/articles/c8r4gzzxvxl3o?at_medium=RSS&at_campaign=rss",
   "https://www.aljazeera.com/video/newsfeed/2026/11/23/gaza-turned-into-toxic-wasteland-by-israels-war-says-new-report?traffic_source=rss",
   "https://www.aljazeera.com/news/2026/11/23/environmental-crimes-israel-blamed-for-toxic-pollution-in-99-of-gaza?traffic_source=rss",
   "https://www.bbc.co.uk/news/articles/c6vg29g7dlyno?at_medium=RSS&at_campaign=rss",
@@ -13188,7 +13186,9 @@
   "https://www.independent.co.uk/news/world/americas/us-politics/haley-stevens-trump-meeting-lauren-boebert-podcast-b3098433.html",
   "https://www.nytimes.com/2026/12/07/us/politics/haley-stevens-trump-meeting.html",
   "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
-  "https://www.aljazeera.com/news/2026/12/7/what-does-chuck-schumers-retirement-in-2028-mean-for-democrats?traffic_source=rss"
+  "https://www.aljazeera.com/news/2026/12/7/what-does-chuck-schumers-retirement-in-2028-mean-for-democrats?traffic_source=rss",
+  "https://www.washingtonexaminer.com/news/justice/4825735/doj-antitrust-lawyers-trump-immigration-detentions/",
+  "https://www.cbsnews.com/news/doj-stanley-woodward-antitrust-lawyers-immigration-detention-lawsuits/"
  ],
  "recent_topics": [
   [
@@ -15909,19 +15909,36 @@
     "tax"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-08T01:00:51.068651+00:00",
+   [
+    "antitrust",
+    "await",
+    "defend",
+    "detention",
+    "division",
+    "doj",
+    "help",
+    "ice",
+    "immigration",
+    "lawsuit",
+    "lawyer",
+    "leadership",
+    "order",
+    "tap",
+    "trump"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-08T00:45:43.141414+00:00",
+ "last_draft_at": "2026-12-08T01:00:40.613202+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-08T00:30:43.509454+00:00",
  "run_log": [
-  "12-07 22:31:14 run start",
-  "12-07 22:32:00 listening 11 min",
-  "12-07 22:42:53 listening done",
-  "12-07 22:42:53 run end after 698 s",
   "12-07 22:45:50 run start",
   "12-07 22:46:30 listening 11 min",
   "12-07 22:57:23 listening done",
@@ -15957,7 +15974,11 @@
   "12-08 00:45:42 run start",
   "12-08 00:46:02 listening 11 min",
   "12-08 00:57:22 listening done",
-  "12-08 00:57:22 run end after 700 s"
+  "12-08 00:57:22 run end after 700 s",
+  "12-08 01:00:40 run start",
+  "12-08 01:00:51 listening 11 min",
+  "12-08 01:12:11 listening done",
+  "12-08 01:12:11 run end after 690 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
