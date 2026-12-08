@@ -10169,13 +10169,105 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122117885559548584_1176691648081082"
+  },
+  "1b690c0f2e": {
+   "id": "1b690c0f2e",
+   "headline": "House GOP releases funding bill to prevent government shutdown",
+   "summary": "House Republicans released a stopgap funding measure aimed at averting a government shutdown ahead of a Friday deadline. The legislation funds parts of the government through March 19, while lawmakers remain divided over funding strategies.",
+   "label": "US POLITICS",
+   "hook": "Will Congress pass this funding measure before Friday's deadline?",
+   "key_points": [
+    "The measure funds military construction and veterans affairs.",
+    "Sen. James Lankford called a holiday shutdown abhorrent.",
+    "House and Senate Republicans remain divided over strategy."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USPolitics",
+    "#GovernmentShutdown",
+    "#Congress"
+   ],
+   "sources": [
+    "Newsweek",
+    "The Hill",
+    "Washington Examiner"
+   ],
+   "link": "https://thehill.com/homenews/house/6266374-house-proposes-march-stopgap/",
+   "links": [
+    [
+     "The Hill",
+     "https://thehill.com/homenews/house/6266374-house-proposes-march-stopgap/"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/senate/6266364-james-lankford-senate-holiday-government-shutdown-threat/"
+    ],
+    [
+     "Washington Examiner",
+     "https://www.washingtonexaminer.com/news/house/4826582/house-gop-leaders-unveil-government-funding-bill/"
+    ],
+    [
+     "Newsweek",
+     "https://www.newsweek.com/government-shutdown-odds-mike-johnson-john-thune-standoff-12804702"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/US_Capitol_Dome_High_Res_Jan_2006.jpg",
+      "credit": "Diliff / Wikimedia Commons (CC BY-SA 3.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "US Capitol dome at night"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "House GOP releases funding bill to prevent government shutdown",
+    "people": [],
+    "image_query": "US Capitol building",
+    "image_queries": [
+     "Senate chamber",
+     "House of Representatives chamber",
+     "Capitol Hill",
+     "voting booth"
+    ],
+    "image_style": "scene",
+    "location": "Washington, D.C., US",
+    "nearby_city": "Washington, D.C.",
+    "event_query": "US Capitol funding bill",
+    "topic_photo": "judge gavel",
+    "label": "US POLITICS",
+    "action_subject": "",
+    "news_time": "2026-12-08T17:05:02+00:00"
+   },
+   "created_at": "2026-12-08T18:01:18.188075+00:00",
+   "news_time": "2026-12-08T17:05:02+00:00",
+   "news_latest": "2026-12-08T17:54:43+00:00",
+   "importance": 7,
+   "caption": "House GOP releases funding bill to prevent government shutdown\n\nHouse Republicans released a stopgap funding measure aimed at averting a government shutdown ahead of a Friday deadline. The legislation funds parts of the government through March 19, while lawmakers remain divided over funding strategies.\n\n💬 Will Congress pass this funding measure before Friday's deadline?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USPolitics #GovernmentShutdown #Congress #7SeasNews",
+   "photo_line": "📷 10/10 US Capitol dome at night",
+   "status": "posted",
+   "tg_message_id": 1418,
+   "tg_file_id": "AgACAgUAAxkDAAIFimsYRfA5ySPk94KTRlrZkLahbuIGAAIYFGsbabDJVBPPbmaboWS6AQADAgADdwADPQQ",
+   "queued_at": "2026-12-08T18:01:20.583866+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-08T18:01:20.583892+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122117891001548584",
+   "posted_at": "2026-12-08T18:01:20.911824+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 08 · 1:01 PM New York · 11:31 PM Sri Lanka\n\n<b>House GOP releases funding bill to prevent government shutdown</b>\n<i>Newsweek, The Hill, Washington Examiner</i>\n🟢 <b>Latest:</b> 11:24 PM Sri Lanka (6 min ago) · first reported 10:35 PM\n📷 10/10 US Capitol dome at night\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122117891001548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1134,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122117891001548584_1787727255667834"
   }
  },
  "seen_links": [
-  "https://www.nytimes.com/2026/11/23/world/jensen-huang-return-nvidia-ukraine.html",
-  "https://www.cbsnews.com/news/jensen-huang-congress-reinstatement-nvidia/",
-  "https://www.aljazeera.com/video/newsfeed/2026/11/23/jensen-huang-reinstated-as-nvidia-chief-how-did-we-get-here?traffic_source=rss",
-  "https://thehill.com/policy/technology/6238142-nvidia-reinstates-ceo-jensen-huang/",
   "https://www.washingtonpost.com/politics/2026/11/23/trump-pushes-huangs-reinstatement-despite-voters-demand-accountability/",
   "https://www.theguardian.com/us-news/live/2026/nov/23/donald-trump-democrats-republicans-presidential-primary-midterms-house-latest-news-updates",
   "https://www.bbc.co.uk/news/videos/ckp80d5nl586o?at_medium=RSS&at_campaign=rss",
@@ -12171,7 +12263,11 @@
   "https://www.washingtonexaminer.com/news/white-house/4826294/trump-praises-haley-stevens-very-good-democrat-meeting-rumors/",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-haley-stevens-meeting-white-house-b3098948.html",
   "https://thehill.com/newsletters/1230-report/6266329-ocasio-cortez-picks-senate-bid-over-presidency/",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/8/aoc-announces-senate-bid-forgoing-campaign-for-president?traffic_source=rss"
+  "https://www.aljazeera.com/video/newsfeed/2026/12/8/aoc-announces-senate-bid-forgoing-campaign-for-president?traffic_source=rss",
+  "https://thehill.com/homenews/house/6266374-house-proposes-march-stopgap/",
+  "https://thehill.com/homenews/senate/6266364-james-lankford-senate-holiday-government-shutdown-threat/",
+  "https://www.washingtonexaminer.com/news/house/4826582/house-gop-leaders-unveil-government-funding-bill/",
+  "https://www.newsweek.com/government-shutdown-odds-mike-johnson-john-thune-standoff-12804702"
  ],
  "recent_topics": [
   [
@@ -14960,19 +15056,47 @@
     "senat"
    ],
    "ef14699f2a"
+  ],
+  [
+   "2026-12-08T18:01:20.583718+00:00",
+   [
+    "abhorrent",
+    "ahead",
+    "avert",
+    "bill",
+    "deadlin",
+    "friday",
+    "fund",
+    "gop",
+    "government",
+    "holiday",
+    "hous",
+    "john",
+    "johnson",
+    "jump",
+    "leadership",
+    "mik",
+    "narrow",
+    "odd",
+    "plan",
+    "prevent",
+    "releas",
+    "senator",
+    "shutdown",
+    "standoff",
+    "thun",
+    "unveil"
+   ],
+   "1b690c0f2e"
   ]
  ],
- "last_draft_at": "2026-12-08T17:45:37.606135+00:00",
+ "last_draft_at": "2026-12-08T18:00:46.167397+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-08T17:32:46.723732+00:00",
  "run_log": [
-  "12-08 15:30:54 run start",
-  "12-08 15:31:59 listening 10 min",
-  "12-08 15:42:30 listening done",
-  "12-08 15:42:30 run end after 696 s",
   "12-08 15:45:49 run start",
   "12-08 15:46:30 listening 11 min",
   "12-08 15:57:26 listening done",
@@ -15008,12 +15132,15 @@
   "12-08 17:45:37 run start",
   "12-08 17:46:54 listening 10 min",
   "12-08 17:57:21 listening done",
-  "12-08 17:57:21 run end after 704 s"
+  "12-08 17:57:21 run end after 704 s",
+  "12-08 18:00:45 run start",
+  "12-08 18:01:34 listening 11 min",
+  "12-08 18:12:27 listening done",
+  "12-08 18:12:27 run end after 701 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Senate_Democratic_Leader_Chuck_Schumer_%2850520740736%29.jpg/1280px-Senate_Democratic_Leader_Chuck_Schumer_%2850520740736%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/DJI_-_Drohne_Mavic_Air_2.JPG/1920px-DJI_-_Drohne_Mavic_Air_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Capitol_Building_Full_View.jpg/1920px-Capitol_Building_Full_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg/1920px-Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -15052,7 +15179,8 @@
    "https://upload.wikimedia.org/wikipedia/commons/0/0a/Courtroom_at_the_United_States_Courthouse_in_Augusta%2C_GA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://upload.wikimedia.org/wikipedia/commons/8/8c/White_House_exterior_press_stands_001.jpeg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Skyline_of_Beijing_CBD_from_the_southeast_%2820210907094201%29.jpg/1920px-Skyline_of_Beijing_CBD_from_the_southeast_%2820210907094201%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Alexandria_Ocasio-Cortez_%2854402165486%29_%28cropped%29.jpg/1280px-Alexandria_Ocasio-Cortez_%2854402165486%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Alexandria_Ocasio-Cortez_%2854402165486%29_%28cropped%29.jpg/1280px-Alexandria_Ocasio-Cortez_%2854402165486%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://upload.wikimedia.org/wikipedia/commons/3/37/US_Capitol_Dome_High_Res_Jan_2006.jpg"
   ],
   "pools": {
    "donald trump": {
@@ -18724,7 +18852,6 @@
    }
   },
   "recent_ideas": [
-   "magdeburg, germany",
    "damascus street",
    "haifa",
    "soldiers",
@@ -18735,14 +18862,10 @@
    "united states",
    "courtroom",
    "white house exterior",
-   "beijing skyline"
+   "beijing skyline",
+   "us capitol dome"
   ],
   "checked": {
-   "https://upload.wikimedia.org/wikipedia/commons/0/0a/Courtroom_at_the_United_States_Courthouse_in_Augusta%2C_GA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|7f2cd8f8": {
-    "s": 7,
-    "w": "courtroom interior",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/A_courtroom_at_the_Cherokee_County_Courthouse_in_North_Carolina%2C_United_States_01.jpg/1920px-A_courtroom_at_the_Cherokee_County_Courthouse_in_North_Carolina%2C_United_States_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|7f2cd8f8": {
     "s": 6,
     "w": "empty courtroom",
@@ -21237,6 +21360,11 @@
     "s": 10,
     "w": "Alexandria Ocasio-Cortez speaking",
     "p": ""
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/3/37/US_Capitol_Dome_High_Res_Jan_2006.jpg|4fe860ce": {
+    "s": 10,
+    "w": "US Capitol dome at night",
+    "p": ""
    }
   }
  },
@@ -21248,10 +21376,10 @@
   "2026-12-05": 20,
   "2026-12-06": 29,
   "2026-12-07": 31,
-  "2026-12-08": 17
+  "2026-12-08": 18
  },
- "last_auto_at": "2026-12-08T17:46:35.708997+00:00",
- "last_post_at": "2026-12-08T17:46:41.037884+00:00",
+ "last_auto_at": "2026-12-08T18:01:20.911824+00:00",
+ "last_post_at": "2026-12-08T18:01:25.637682+00:00",
  "reels_count": {
   "2026-12-02": 1,
   "2026-12-03": 3,
