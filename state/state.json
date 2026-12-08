@@ -12199,26 +12199,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-05T13:02:05.417480+00:00",
-   [
-    "accus",
-    "arabia",
-    "attack",
-    "bomb",
-    "coalition",
-    "houthi",
-    "mideast",
-    "other",
-    "port",
-    "red",
-    "sanaa",
-    "saudi",
-    "sea",
-    "yemen"
-   ],
-   "6e2031cbf6"
-  ],
-  [
    "2026-12-05T13:16:04.644938+00:00",
    [
     "can",
@@ -14915,17 +14895,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-08T12:46:50.601711+00:00",
+ "last_draft_at": "2026-12-08T13:00:55.396908+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-08T12:31:36.210057+00:00",
  "run_log": [
-  "12-08 10:30:39 run start",
-  "12-08 10:33:21 listening 9 min",
-  "12-08 10:42:12 listening done",
-  "12-08 10:42:12 run end after 692 s",
   "12-08 10:45:40 run start",
   "12-08 10:45:59 listening 11 min",
   "12-08 10:57:17 listening done",
@@ -14961,7 +14937,11 @@
   "12-08 12:46:50 run start",
   "12-08 12:46:52 listening 11 min",
   "12-08 12:58:37 listening done",
-  "12-08 12:58:37 run end after 707 s"
+  "12-08 12:58:37 run end after 707 s",
+  "12-08 13:00:54 run start",
+  "12-08 13:01:04 listening 11 min",
+  "12-08 13:12:23 listening done",
+  "12-08 13:12:23 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -22876,7 +22856,11 @@
     "French media tycoon Vincent Bollore arrives at court for trial",
     "New York Times acquires film platform Letterboxd",
     "Vietnam announces plans for 86-story Trump Tower in Hanoi"
-   ]
+   ],
+   "done": {
+    "tt1": true,
+    "log1": true
+   }
   }
  },
  "run_once_done": [
