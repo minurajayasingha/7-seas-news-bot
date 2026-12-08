@@ -12765,30 +12765,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-05T23:47:37.325693+00:00",
-   [
-    "abbott",
-    "admin",
-    "billion",
-    "border",
-    "cornyn",
-    "cost",
-    "cruz",
-    "democrat",
-    "fund",
-    "hinojosa",
-    "join",
-    "press",
-    "push",
-    "recoup",
-    "talarico",
-    "ted",
-    "texa",
-    "trump"
-   ],
-   "2fbe272e6e"
-  ],
-  [
    "2026-12-06T00:46:21.159098+00:00",
    [
     "adviser",
@@ -15944,17 +15920,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-08T23:32:45.426145+00:00",
+ "last_draft_at": "2026-12-08T23:45:37.807091+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-08T23:32:05.749860+00:00",
  "run_log": [
-  "12-08 21:15:53 run start",
-  "12-08 21:16:12 listening 11 min",
-  "12-08 21:27:30 listening done",
-  "12-08 21:27:30 run end after 697 s",
   "12-08 21:30:52 run start",
   "12-08 21:32:20 listening 10 min",
   "12-08 21:42:23 listening done",
@@ -15990,7 +15962,11 @@
   "12-08 23:32:05 run start",
   "12-08 23:32:54 listening 11 min",
   "12-08 23:43:48 listening done",
-  "12-08 23:43:48 run end after 703 s"
+  "12-08 23:43:48 run end after 703 s",
+  "12-08 23:45:37 run start",
+  "12-08 23:45:46 listening 11 min",
+  "12-08 23:57:05 listening done",
+  "12-08 23:57:05 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
