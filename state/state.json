@@ -10005,13 +10005,184 @@
     "shares": 0
    },
    "stats_at": "2026-12-08T14:26:52.799781+00:00"
+  },
+  "29fbd45d29": {
+   "id": "29fbd45d29",
+   "headline": "Pentagon plans to remove Canadian military from joint exercises",
+   "summary": "The Pentagon plans to exclude Canadian military personnel from some United States-hosted joint military exercises and war games. Col. Alexandra Weiskopf confirmed the plans in an email, according to reports.",
+   "label": "DIPLOMACY",
+   "hook": "Will this decision impact future military cooperation between the two allies?",
+   "key_points": [
+    "Internal communications revealed a deepening rift between the militaries.",
+    "The change affects U.S.-hosted war games and joint exercises."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Pentagon",
+    "#Canada",
+    "#Military"
+   ],
+   "sources": [
+    "New York Times",
+    "Washington Examiner"
+   ],
+   "link": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
+   "links": [
+    [
+     "New York Times",
+     "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html"
+    ],
+    [
+     "Washington Examiner",
+     "https://www.washingtonexaminer.com/policy/defense/4826130/pentagon-plans-remove-canada-military-joint-exercises/"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/SSG_Desiree_Palacios_makes_final_settings_on_her_camera_before_a_sortie_in_a_F-16D_Fighting_Falcon.jpg/1920px-SSG_Desiree_Palacios_makes_final_settings_on_her_camera_before_a_sortie_in_a_F-16D_Fighting_Falcon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "U.S. Air Force photo/Lance Cheung / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 8,
+      "shows": "fighter pilot in cockpit"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "Pentagon plans to remove Canadian military from joint exercises",
+    "people": [],
+    "image_query": "Pentagon building",
+    "image_queries": [
+     "US military base",
+     "joint military exercise",
+     "American flag",
+     "Canadian flag"
+    ],
+    "image_style": "scene",
+    "location": "Washington, DC, US",
+    "nearby_city": "Washington, DC",
+    "event_query": "Pentagon press operations",
+    "topic_photo": "military base",
+    "label": "DIPLOMACY",
+    "action_subject": "military personnel",
+    "news_time": "2026-12-08T13:40:07+00:00"
+   },
+   "created_at": "2026-12-08T15:03:59.658265+00:00",
+   "news_time": "2026-12-08T13:40:07+00:00",
+   "news_latest": "2026-12-08T14:57:25+00:00",
+   "importance": 7,
+   "caption": "Pentagon plans to remove Canadian military from joint exercises\n\nThe Pentagon plans to exclude Canadian military personnel from some United States-hosted joint military exercises and war games. Col. Alexandra Weiskopf confirmed the plans in an email, according to reports.\n\n💬 Will this decision impact future military cooperation between the two allies?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Pentagon #Canada #Military #7SeasNews",
+   "photo_line": "📷 8/10 fighter pilot in cockpit · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1406,
+   "tg_file_id": "AgACAgUAAxkDAAIFfmsYHGHi9yCnbSFZtrzYYRE6iVcnAAL7F2sbabDBVIhIFirPYEN-AQADAgADdwADPQQ",
+   "queued_at": "2026-12-08T15:04:01.985718+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-08T15:04:01.985740+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122117808219548584",
+   "posted_at": "2026-12-08T15:04:25.942210+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 08 · 10:04 AM New York · 8:34 PM Sri Lanka\n\n<b>Pentagon plans to remove Canadian military from joint exercises</b>\n<i>New York Times, Washington Examiner</i>\n🟢 <b>Latest:</b> 8:27 PM Sri Lanka (7 min ago) · first reported 7:10 PM\n📷 8/10 fighter pilot in cockpit · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122117808219548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1121,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122117808219548584_4317459868546230"
+  },
+  "4ed1b29127": {
+   "id": "4ed1b29127",
+   "headline": "Australian police arrest man collecting spy dossiers for China",
+   "summary": "Australian federal police have arrested a man in Sydney for allegedly collecting information for China's Ministry of State Security. Meanwhile, U.S. intelligence reveals that multiple people at an Nvidia customer, Megaspeed, were in contact with the same Chinese spy agency.",
+   "label": "WORLD",
+   "hook": "Should tech companies face tighter security checks regarding foreign intelligence contacts?",
+   "key_points": [
+    "An arrest was made by Australian federal police in Sydney.",
+    "Intelligence shows multiple people at Megaspeed contacted Chinese intelligence.",
+    "The suspect is accused of compiling spy dossiers."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Australia",
+    "#China",
+    "#WorldNews"
+   ],
+   "sources": [
+    "ABC News",
+    "New York Times"
+   ],
+   "link": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+   "links": [
+    [
+     "New York Times",
+     "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/International/wireStory/australias-federal-police-arrest-man-accuse-compiling-spy-138741889"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Queensland_Police_officers_on_the_beat%2C_Brisbane%2C_2025.jpg/1920px-Queensland_Police_officers_on_the_beat%2C_Brisbane%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Chris Olszewski / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 7,
+      "shows": "police officers on bikes"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "Australian police arrest man collecting spy dossiers for China",
+    "people": [],
+    "image_query": "Sydney skyline",
+    "image_queries": [
+     "Australian Federal Police badge",
+     "Sydney Harbour Bridge",
+     "courtroom exterior",
+     "police station building"
+    ],
+    "image_style": "person",
+    "location": "Sydney, Australia",
+    "nearby_city": "Sydney, Australia",
+    "event_query": "Sydney police arrest",
+    "topic_photo": "police tape",
+    "label": "WORLD",
+    "action_subject": "police officers at work",
+    "news_time": "2026-12-08T09:06:14+00:00"
+   },
+   "created_at": "2026-12-08T15:04:23.658014+00:00",
+   "news_time": "2026-12-08T09:06:14+00:00",
+   "news_latest": "2026-12-08T14:48:19+00:00",
+   "importance": 7,
+   "caption": "Australian police arrest man collecting spy dossiers for China\n\nAustralian federal police have arrested a man in Sydney for allegedly collecting information for China's Ministry of State Security. Meanwhile, U.S. intelligence reveals that multiple people at an Nvidia customer, Megaspeed, were in contact with the same Chinese spy agency.\n\n💬 Should tech companies face tighter security checks regarding foreign intelligence contacts?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Australia #China #WorldNews #7SeasNews",
+   "photo_line": "📷 7/10 police officers on bikes · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1407,
+   "tg_file_id": "AgACAgUAAxkDAAIFf2sYHHnRo_rXBgT36OSKpWhluOUdAAL8F2sbabDBVIwITcsnEBvHAQADAgADdwADPQQ",
+   "queued_at": "2026-12-08T15:04:25.606325+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-08T15:04:25.606348+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122117808375548584",
+   "posted_at": "2026-12-08T15:04:25.942210+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 08 · 10:04 AM New York · 8:34 PM Sri Lanka\n\n<b>Australian police arrest man collecting spy dossiers for China</b>\n<i>ABC News, New York Times</i>\n🟢 <b>Latest:</b> 8:18 PM Sri Lanka (16 min ago) · first reported 2:36 PM\n📷 7/10 police officers on bikes · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122117808375548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1122,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122117808375548584_2450429649030482"
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/americas/us-politics/white-house-thanksgiving-turkeys-names-b3090196.html",
-  "https://www.washingtonexaminer.com/news/white-house/4812792/melania-trump-welcomes-white-house-christmas-tree/",
-  "https://www.bbc.co.uk/news/videos/c51k9vp48d2vo?at_medium=RSS&at_campaign=rss",
-  "https://www.upi.com/Top_News/US/2026/11/23/two-killed-in-columbus-crash/7141795463217/",
   "https://www.independent.co.uk/news/world/americas/ohio-columbus-b3090180.html",
   "https://www.newsweek.com/gavin-newsom-trump-california-death-row-commutations-12759172",
   "https://www.washingtonpost.com/politics/2026/11/23/trump-use-doj-speech-attack-newsom-potential-2028-contender/",
@@ -12007,7 +12178,11 @@
   "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
   "https://www.today.com/video/microsoft-calls-for-laws-on-most-dangerous-ai-capabilities-274849349767",
   "https://www.foxnews.com/politics/house-dem-backtracks-after-using-word-genocide-describe-israels-actions-gaza",
-  "https://www.aljazeera.com/features/2026/12/8/gazas-people-with-disabilities-fight-israels-genocide-through-art?traffic_source=rss"
+  "https://www.aljazeera.com/features/2026/12/8/gazas-people-with-disabilities-fight-israels-genocide-through-art?traffic_source=rss",
+  "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
+  "https://www.washingtonexaminer.com/policy/defense/4826130/pentagon-plans-remove-canada-military-joint-exercises/",
+  "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+  "https://abcnews.com/International/wireStory/australias-federal-police-arrest-man-accuse-compiling-spy-138741889"
  ],
  "recent_topics": [
   [
@@ -14609,19 +14784,52 @@
     "tribut"
    ],
    "667b7f9d57"
+  ],
+  [
+   "2026-12-08T15:04:01.985574+00:00",
+   [
+    "american-l",
+    "canadian",
+    "exercis",
+    "joint",
+    "key",
+    "military",
+    "oust",
+    "pentagon",
+    "plan",
+    "remov"
+   ],
+   "29fbd45d29"
+  ],
+  [
+   "2026-12-08T15:04:25.606183+00:00",
+   [
+    "accus",
+    "agency",
+    "arrest",
+    "australia",
+    "china",
+    "compil",
+    "contact",
+    "customer",
+    "dossier",
+    "executiv",
+    "federal",
+    "man",
+    "nvidia",
+    "polic",
+    "spy"
+   ],
+   "4ed1b29127"
   ]
  ],
- "last_draft_at": "2026-12-08T14:50:55.477314+00:00",
+ "last_draft_at": "2026-12-08T15:02:59.108227+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-08T14:26:52.799781+00:00",
  "run_log": [
-  "12-08 12:46:50 run start",
-  "12-08 12:46:52 listening 11 min",
-  "12-08 12:58:37 listening done",
-  "12-08 12:58:37 run end after 707 s",
   "12-08 13:00:54 run start",
   "12-08 13:01:04 listening 11 min",
   "12-08 13:12:23 listening done",
@@ -14657,12 +14865,15 @@
   "12-08 14:50:55 run start",
   "12-08 14:51:14 listening 11 min",
   "12-08 15:02:33 listening done",
-  "12-08 15:02:33 run end after 698 s"
+  "12-08 15:02:33 run end after 698 s",
+  "12-08 15:02:58 run start",
+  "12-08 15:04:50 listening 10 min",
+  "12-08 15:14:28 listening done",
+  "12-08 15:14:28 run end after 690 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://live.staticflickr.com/3237/2770838680_cd002e04a5_b.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Donald_Trump_official_portrait.jpg/1280px-Donald_Trump_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/2/27/Mykhailo_Drapatyi_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Lumut_Street_-_panoramio.jpg/1920px-Lumut_Street_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -14695,13 +14906,14 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Volodymyr_Zelensky_2019_presidential_inauguration_15.jpg/1280px-Volodymyr_Zelensky_2019_presidential_inauguration_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/A_courtroom_at_the_Cherokee_County_Courthouse_in_North_Carolina%2C_United_States_02.jpg/1920px-A_courtroom_at_the_Cherokee_County_Courthouse_in_North_Carolina%2C_United_States_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Gov._Tate_Reeves_Signs_House_Bill_1486_%28cropped%29_%282%29.jpg/1280px-Gov._Tate_Reeves_Signs_House_Bill_1486_%28cropped%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/SSG_Desiree_Palacios_makes_final_settings_on_her_camera_before_a_sortie_in_a_F-16D_Fighting_Falcon.jpg/1920px-SSG_Desiree_Palacios_makes_final_settings_on_her_camera_before_a_sortie_in_a_F-16D_Fighting_Falcon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Addis_Ababa_skyline.jpg/1920px-Addis_Ababa_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Time_Square_New_York_2014_photo_Don_Ramey_Logan.jpg/1920px-Time_Square_New_York_2014_photo_Don_Ramey_Logan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Dom_%28Magdeburg-Altstadt%29.T%C3%BCrme.ajb.jpg/1920px-Dom_%28Magdeburg-Altstadt%29.T%C3%BCrme.ajb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Damascus_straight_street_at_night.jpg/1920px-Damascus_straight_street_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/d/d5/Haifa_Shrine_and_Port.jpg",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Gadi_Eisenkot_2_%28cropped1%29.jpg/1280px-Gadi_Eisenkot_2_%28cropped1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Gadi_Eisenkot_2_%28cropped1%29.jpg/1280px-Gadi_Eisenkot_2_%28cropped1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/SSG_Desiree_Palacios_makes_final_settings_on_her_camera_before_a_sortie_in_a_F-16D_Fighting_Falcon.jpg/1920px-SSG_Desiree_Palacios_makes_final_settings_on_her_camera_before_a_sortie_in_a_F-16D_Fighting_Falcon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Queensland_Police_officers_on_the_beat%2C_Brisbane%2C_2025.jpg/1920px-Queensland_Police_officers_on_the_beat%2C_Brisbane%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -18254,8 +18466,6 @@
    }
   },
   "recent_ideas": [
-   "military vehicles",
-   "missile",
    "air defense system",
    "hanoi skyline",
    "somali soldiers",
@@ -18265,34 +18475,11 @@
    "soldiers",
    "magdeburg, germany",
    "damascus street",
-   "haifa"
+   "haifa",
+   "soldiers",
+   "police officers at work"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/San_Francisco_International_Airport_-_April_2018_%280465%29.jpg/1920px-San_Francisco_International_Airport_-_April_2018_%280465%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|b2748aba": {
-    "s": 6,
-    "w": "air traffic control tower",
-    "p": ""
-   },
-   "https://live.staticflickr.com/8147/7417143460_09d54cea44_b.jpg|b2748aba": {
-    "s": 6,
-    "w": "airport terminal",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Stugna_100mm_guided_missile_01.jpg/1920px-Stugna_100mm_guided_missile_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4f4cf60d": {
-    "s": 0,
-    "w": "missile close-up display sign",
-    "p": "close-up of a small object / missile"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Bolstering_Air_Defense_and_Ukraine%27s_Progress_Toward_NATO_Volodymyr_Zelenskyy_and_Jens_Stoltenberg_Met_with_Students_of_the_National_Defense_University._%2853689503498%29.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4f4cf60d": {
-    "s": 0,
-    "w": "Ukrainian soldier with medal",
-    "p": "shows a soldier rather than an air defense system"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Antelope_Air_Defense_System_Display_at_Tainan_Air_Froce_Base_Apron_20130810.jpg/1920px-Antelope_Air_Defense_System_Display_at_Tainan_Air_Froce_Base_Apron_20130810.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4f4cf60d": {
-    "s": 8,
-    "w": "air defense system vehicle",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Volodymyr_Zelensky_2019_presidential_inauguration_20.jpg/1280px-Volodymyr_Zelensky_2019_presidential_inauguration_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Volodymyr Zelensky": {
     "s": 7,
     "w": "Volodymyr Zelensky standing outside",
@@ -20767,6 +20954,31 @@
     "s": 0,
     "w": "skyline with skyscraper and bridge",
     "p": "photo is a generic city skyline, shows no people, police or subway station"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/US_Army_soldier_welding_two_metal_pieces%2C_Fort_Gregg-Adams%2C_Virginia%2C_March_2025.jpg/1920px-US_Army_soldier_welding_two_metal_pieces%2C_Fort_Gregg-Adams%2C_Virginia%2C_March_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|943b7985": {
+    "s": 0,
+    "w": "welder at work",
+    "p": "shows a welder instead of military personnel"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Soldiers_and_Sailors_Monument%2C_Boston_Common%2C_Boston%2C_Massachusetts_1.jpg/1920px-Soldiers_and_Sailors_Monument%2C_Boston_Common%2C_Boston%2C_Massachusetts_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|943b7985": {
+    "s": 0,
+    "w": "monument statue",
+    "p": "monument statue instead of soldiers"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/SSG_Desiree_Palacios_makes_final_settings_on_her_camera_before_a_sortie_in_a_F-16D_Fighting_Falcon.jpg/1920px-SSG_Desiree_Palacios_makes_final_settings_on_her_camera_before_a_sortie_in_a_F-16D_Fighting_Falcon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|943b7985": {
+    "s": 8,
+    "w": "fighter pilot in cockpit",
+    "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Queensland_Police_officers_on_the_beat%2C_Brisbane%2C_2025.jpg/1920px-Queensland_Police_officers_on_the_beat%2C_Brisbane%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|5a02bcbd": {
+    "s": 7,
+    "w": "police officers on bikes",
+    "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Bruneian_police_officer_in_Belait.jpg/1920px-Bruneian_police_officer_in_Belait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|5a02bcbd": {
+    "s": 0,
+    "w": "Brunei police officer in uniform",
+    "p": "Wrong police force and country for an Australian police story"
    }
   }
  },
@@ -20778,10 +20990,10 @@
   "2026-12-05": 20,
   "2026-12-06": 29,
   "2026-12-07": 31,
-  "2026-12-08": 6
+  "2026-12-08": 8
  },
- "last_auto_at": "2026-12-08T14:16:52.043009+00:00",
- "last_post_at": "2026-12-08T14:16:56.696664+00:00",
+ "last_auto_at": "2026-12-08T15:04:25.942210+00:00",
+ "last_post_at": "2026-12-08T15:04:42.705947+00:00",
  "reels_count": {
   "2026-12-01": 3,
   "2026-12-02": 1,
@@ -22575,7 +22787,9 @@
    ],
    "done": {
     "tt1": true,
-    "log1": true
+    "log1": true,
+    "tt2": true,
+    "log2": true
    }
   }
  },
