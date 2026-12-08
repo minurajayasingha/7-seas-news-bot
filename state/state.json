@@ -11001,8 +11001,6 @@
   }
  },
  "seen_links": [
-  "https://www.bbc.co.uk/news/articles/c6vg29g7dlyno?at_medium=RSS&at_campaign=rss",
-  "https://www.npr.org/2026/11/23/g-s1-155021/up-first-newsletter-midterms-house-ai-stocks-poland-nato-cop31",
   "https://www.washingtonexaminer.com/news/white-house/4811734/part-of-maha-agenda-may-undermine-gop-appeal-young-working-men-poll/",
   "https://thehill.com/homenews/house/6234454-house-funding-shutdown-risk/",
   "https://www.theguardian.com/books/2026/nov/23/pen-america-gaza-splinter-group",
@@ -13000,7 +12998,9 @@
   "https://www.washingtonexaminer.com/news/justice/4825735/doj-antitrust-lawyers-trump-immigration-detentions/",
   "https://www.cbsnews.com/news/doj-stanley-woodward-antitrust-lawyers-immigration-detention-lawsuits/",
   "https://www.france24.com/en/technology/20261208-nvidia-agreed-undisclosed-chinese-conditions-secure-key-technology",
-  "https://www.independent.co.uk/news/world/americas/nvidia-donald-trump-chinese-china-jd-vance-b3098414.html"
+  "https://www.independent.co.uk/news/world/americas/nvidia-donald-trump-chinese-china-jd-vance-b3098414.html",
+  "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
+  "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb"
  ],
  "recent_topics": [
   [
@@ -15733,19 +15733,35 @@
     "undisclos"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-08T02:46:00.981985+00:00",
+   [
+    "accountant",
+    "allegedly",
+    "arrest",
+    "australian",
+    "china",
+    "collect",
+    "compil",
+    "dossier",
+    "information",
+    "leader",
+    "spy",
+    "suspect",
+    "suspicion",
+    "sydney"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-08T02:32:01.516676+00:00",
+ "last_draft_at": "2026-12-08T02:45:36.593440+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-08T02:31:31.123396+00:00",
  "run_log": [
-  "12-08 00:15:40 run start",
-  "12-08 00:15:59 listening 11 min",
-  "12-08 00:27:18 listening done",
-  "12-08 00:27:18 run end after 698 s",
   "12-08 00:30:43 run start",
   "12-08 00:31:38 listening 11 min",
   "12-08 00:42:08 listening done",
@@ -15781,7 +15797,11 @@
   "12-08 02:31:30 run start",
   "12-08 02:32:02 listening 11 min",
   "12-08 02:42:57 listening done",
-  "12-08 02:42:57 run end after 686 s"
+  "12-08 02:42:57 run end after 686 s",
+  "12-08 02:45:36 run start",
+  "12-08 02:46:01 listening 11 min",
+  "12-08 02:57:20 listening done",
+  "12-08 02:57:20 run end after 704 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
