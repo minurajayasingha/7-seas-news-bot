@@ -10286,8 +10286,6 @@
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/news/2026/11/23/us-escalates-sanctions-on-iran-targets-shadow-banking-networks?traffic_source=rss",
-  "https://www.foxnews.com/politics/bessent-gave-iran-weeks-before-nothing-left-trade-new-sanctions-expose-what-survived",
   "https://www.nbcnews.com/politics/donald-trump/appeals-court-gives-another-chance-move-hush-money-case-federal-court-rcna610988",
   "https://www.washingtonexaminer.com/news/justice/4813069/2nd-circuit-revives-trump-bid-move-hush-money-case-federal-court/",
   "https://www.aljazeera.com/news/2026/11/23/tajikistan-moves-to-leave-icc-amid-us-push-against-court?traffic_source=rss",
@@ -12285,7 +12283,9 @@
   "https://thehill.com/homenews/campaign/6266721-rahm-emanuel-announces-book/",
   "https://www.washingtonpost.com/politics/2026/12/08/rahm-emanuel-exploring-2028-bid-announces-book-presidential-friendship/",
   "https://www.newsweek.com/nancy-pelosis-legacy-looms-over-house-democrats-next-era-12805769",
-  "https://www.axios.com/2026/12/08/aoc-house-district-dsa-mamdani-queens-nyc-2028"
+  "https://www.axios.com/2026/12/08/aoc-house-district-dsa-mamdani-queens-nyc-2028",
+  "https://thehill.com/homenews/administration/6266789-jd-vance-wsj-op-ed-economic-populism-message/",
+  "https://www.washingtonexaminer.com/news/campaigns/presidential/4826640/jd-vance-populist-message-2028-socialism-alabama-speech/"
  ],
  "recent_topics": [
   [
@@ -15159,17 +15159,13 @@
    "e54d8ef3b4"
   ]
  ],
- "last_draft_at": "2026-12-08T19:45:38.837174+00:00",
+ "last_draft_at": "2026-12-08T20:00:58.229135+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-08T19:30:43.708032+00:00",
  "run_log": [
-  "12-08 17:32:46 run start",
-  "12-08 17:35:43 listening 9 min",
-  "12-08 17:44:30 listening done",
-  "12-08 17:44:30 run end after 704 s",
   "12-08 17:45:37 run start",
   "12-08 17:46:54 listening 10 min",
   "12-08 17:57:21 listening done",
@@ -15205,7 +15201,11 @@
   "12-08 19:45:38 run start",
   "12-08 19:48:10 listening 9 min",
   "12-08 19:57:24 listening done",
-  "12-08 19:57:24 run end after 706 s"
+  "12-08 19:57:24 run end after 706 s",
+  "12-08 20:00:57 run start",
+  "12-08 20:01:30 listening 11 min",
+  "12-08 20:12:24 listening done",
+  "12-08 20:12:24 run end after 686 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
