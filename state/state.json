@@ -15856,17 +15856,13 @@
    "57c5480536"
   ]
  ],
- "last_draft_at": "2026-12-08T04:45:35.429752+00:00",
+ "last_draft_at": "2026-12-08T05:01:00.108897+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-08T04:30:39.443119+00:00",
  "run_log": [
-  "12-08 02:45:36 run start",
-  "12-08 02:46:01 listening 11 min",
-  "12-08 02:57:20 listening done",
-  "12-08 02:57:20 run end after 704 s",
   "12-08 02:57:45 run start",
   "12-08 02:58:19 listening 11 min",
   "12-08 03:09:13 listening done",
@@ -15902,7 +15898,11 @@
   "12-08 04:45:34 run start",
   "12-08 04:45:53 listening 11 min",
   "12-08 04:57:14 listening done",
-  "12-08 04:57:14 run end after 699 s"
+  "12-08 04:57:14 run end after 699 s",
+  "12-08 05:00:54 run start",
+  "12-08 05:01:08 listening 11 min",
+  "12-08 05:12:28 listening done",
+  "12-08 05:12:28 run end after 693 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -22037,137 +22037,6 @@
   "2026-12-07": 3
  },
  "roundup": {
-  "2026-11-29": {
-   "status": "built",
-   "plan": {
-    "parts": [
-     {
-      "name": "US NEWS",
-      "tag": "#usnews",
-      "stories": [
-       4,
-       7,
-       10,
-       12,
-       13,
-       1
-      ],
-      "hook": "Supreme Court sets cases. Nvidia CEO faces Hill.",
-      "title": "Supreme Court schedules cases and Nvidia CEO faces hearings",
-      "question": "Will Congress pass new tech regulations?",
-      "hashtags": [
-       "#supremecourt",
-       "#congress"
-      ],
-      "tags": [
-       "supreme court",
-       "senate leadership",
-       "nvidia hearings",
-       "us politics",
-       "iran war",
-       "congress"
-      ],
-      "of": 2
-     },
-     {
-      "name": "WORLD NEWS",
-      "tag": "#worldnews",
-      "stories": [
-       2,
-       3,
-       14,
-       9,
-       11,
-       5,
-       15,
-       6,
-       8
-      ],
-      "hook": "Duterte faces ICC trial. Mike Love dies at 85.",
-      "title": "Duterte faces ICC trial and Mike Love dies at 85",
-      "question": "",
-      "hashtags": [
-       "#worldnews",
-       "#breaking"
-      ],
-      "tags": [
-       "rodrigo duterte",
-       "mike love",
-       "alaska earthquake",
-       "spain election",
-       "kim jong un",
-       "world news"
-      ],
-      "of": 2
-     }
-    ],
-    "dropped": [],
-    "ids": [
-     "e42dd02d27",
-     "19d5c27e97",
-     "261af1af09",
-     "552dde0731",
-     "4408b6a6fa",
-     "8d756b5068",
-     "3daa73cd60",
-     "baa0e6f244",
-     "eef7045cce",
-     "2eb75e0e38",
-     "8a4c94fa0a",
-     "d7f455c713",
-     "c6cadb6d57",
-     "015443d7f9",
-     "a6e67d4fa1"
-    ]
-   },
-   "heads": [
-    "Iran uses Starlink terminals for attacks on US forces",
-    "Former Philippine President Rodrigo Duterte faces ICC trial in Netherlands",
-    "Beach Boys co-founder and singer Mike Love dies at 85",
-    "Supreme court schedules oral arguments in nine major cases",
-    "Swiss voters cast ballots in referendum on arms export restrictions",
-    "Benjamin Netanyahu and Gadi Eisenkot end talks without deal",
-    "Chris Van Hollen challenges Chuck Schumer for Senate leadership",
-    "Israel approves initial deployment of Gaza stabilisation force",
-    "Spain rightwing parties set to win majority",
-    "Nvidia CEO Jensen Huang faces Capitol Hill hearings in Washington",
-    "North Korean leader Kim Jong Un to visit China",
-    "Incoming Democratic veterans urge end to Iran war",
-    "US military strikes Iranian vessel in Strait of Hormuz",
-    "Earthquake strikes near Alaska triggering tsunami warning",
-    "Toronto police shut down event tied to designated terrorist group"
-   ],
-   "asked_at": "2026-11-30T05:00:49.380737+00:00",
-   "test": false,
-   "msg_id": 1113,
-   "approved_by": "auto",
-   "approved_at": "2026-11-30T08:00:50.930919+00:00",
-   "dispatch_at": "2026-11-30T08:00:50.930925+00:00",
-   "dispatch_tries": 1,
-   "headlines": [
-    "Supreme court schedules oral arguments in nine major cases",
-    "Chris Van Hollen challenges Chuck Schumer for Senate leadership",
-    "Nvidia CEO Jensen Huang faces Capitol Hill hearings in Washington",
-    "Incoming Democratic veterans urge end to Iran war",
-    "US military strikes Iranian vessel in Strait of Hormuz",
-    "Iran uses Starlink terminals for attacks on US forces",
-    "Former Philippine President Rodrigo Duterte faces ICC trial in Netherlands",
-    "Beach Boys co-founder and singer Mike Love dies at 85",
-    "Earthquake strikes near Alaska triggering tsunami warning",
-    "Spain rightwing parties set to win majority",
-    "North Korean leader Kim Jong Un to visit China",
-    "Swiss voters cast ballots in referendum on arms export restrictions",
-    "Toronto police shut down event tied to designated terrorist group",
-    "Benjamin Netanyahu and Gadi Eisenkot end talks without deal",
-    "Israel approves initial deployment of Gaza stabilisation force"
-   ],
-   "done": {
-    "tt1": true,
-    "log1": true,
-    "tt2": true,
-    "log2": true
-   }
-  },
   "2026-11-30": {
    "status": "built",
    "plan": {
@@ -23735,6 +23604,184 @@
     "tt3": true,
     "log3": true
    }
+  },
+  "2026-12-07": {
+   "status": "asked",
+   "plan": {
+    "parts": [
+     {
+      "name": "WAR & CONFLICT",
+      "tag": "#warnews",
+      "stories": [
+       2,
+       9,
+       22,
+       21,
+       1,
+       24
+      ],
+      "hook": "US aircraft shot down F-16. UK supplies Storm Shadow.",
+      "title": "US military confirms American aircraft shot down F-16",
+      "question": "How will this impact military operations?",
+      "hashtags": [
+       "#conflict",
+       "#ukraine"
+      ],
+      "tags": [
+       "military",
+       "conflict",
+       "ukraine",
+       "russia",
+       "missiles",
+       "somalia"
+      ],
+      "of": 3
+     },
+     {
+      "name": "US NEWS",
+      "tag": "#usnews",
+      "stories": [
+       8,
+       31,
+       26,
+       27,
+       7,
+       19,
+       20,
+       5,
+       15,
+       25,
+       29,
+       30
+      ],
+      "hook": "Schumer retires in 2028. Pentagon prepares cuts.",
+      "title": "Senator Chuck Schumer announces retirement from Congress in 2028",
+      "question": "What led to this decision?",
+      "hashtags": [
+       "#uspolitics",
+       "#congress"
+      ],
+      "tags": [
+       "us politics",
+       "congress",
+       "senate",
+       "trump",
+       "pentagon",
+       "supreme court"
+      ],
+      "of": 3
+     },
+     {
+      "name": "WORLD NEWS",
+      "tag": "#worldnews",
+      "stories": [
+       4,
+       13,
+       6,
+       14,
+       18,
+       3,
+       10,
+       11,
+       12,
+       16,
+       17,
+       23
+      ],
+      "hook": "MH370 search resumes. Pearl Harbor marked.",
+      "title": "Malaysia resumes search for missing flight MH370",
+      "question": "",
+      "hashtags": [
+       "#worldnews",
+       "#aviation"
+      ],
+      "tags": [
+       "world news",
+       "mh370",
+       "pearl harbor",
+       "zelenskyy",
+       "china",
+       "economy"
+      ],
+      "of": 3
+     }
+    ],
+    "dropped": [
+     {
+      "n": 28,
+      "why": "Duplicates diplomacy news already covered"
+     }
+    ],
+    "ids": [
+     "17ce28c2f6",
+     "78273725a8",
+     "019f33d5cc",
+     "6d80023c52",
+     "e03ccd6789",
+     "951d1feccd",
+     "0e4166f3a6",
+     "207cd59aa7",
+     "736825f73a",
+     "2ba258563d",
+     "a629aac48c",
+     "7367562562",
+     "49f309c8f9",
+     "be8fde3373",
+     "ff3f2948bd",
+     "2f176aa965",
+     "a4276b3566",
+     "5102a208bb",
+     "448c8091ec",
+     "ada40d6c31",
+     "980c54b531",
+     "f4ff3def24",
+     "407567f7d5",
+     "4db5bf013c",
+     "230a08d749",
+     "7c98128a7e",
+     "a482aa7139",
+     "0cb5fea615",
+     "35ec5b2867",
+     "1a9473ffe9",
+     "57c5480536"
+    ]
+   },
+   "heads": [
+    "Malaysia begins second round of migrant repatriations to Myanmar",
+    "US military confirms American aircraft shot down F-16",
+    "UN humanitarian agency launches 2027 funding appeal of billions",
+    "Malaysia resumes search for missing flight MH370",
+    "Trump grants visas to family of New York subway attack victim",
+    "Volodymyr Zelenskyy warns UK that Russia targets financial markets",
+    "Nvidia CEO Jensen Huang faces House Intelligence Committee hearing",
+    "US Senator Chuck Schumer announces retirement from Congress in 2028",
+    "German intelligence plans to help Ukraine target sites in Russia",
+    "Thomas Begay dies as one of last Navajo Code Talkers",
+    "Court sentences man to nine and a half years for cyber grooming",
+    "Bomb disposal team responds to suspicious package at UK barracks",
+    "Americans mark 85th anniversary of Pearl Harbor attack",
+    "China opens largest aerospace exhibition showcasing new military equipment",
+    "Andy Beshear and J.B. Pritzker clash at Democratic governors meeting",
+    "French media tycoon Vincent Bollore arrives at court for trial",
+    "New York Times acquires film platform Letterboxd",
+    "Notre-Dame Cathedral unveils six new contemporary stained-glass windows",
+    "Supreme Court hears cases involving federal power and minors",
+    "Congress negotiates farm bill authorizing year-round high-ethanol gas",
+    "Black Sea is a military theatre, Bulgarian minister says",
+    "UK supplies Ukraine with Storm Shadow missiles",
+    "Vietnam announces plans for 86-story Trump Tower in Hanoi",
+    "Clashes enter second day in southwestern Somalia",
+    "Federal prosecutors charge thirty-one people in health insurance fraud scheme",
+    "Trump states shutdown would force US troops home",
+    "Trump criticizes Congress over Ukraine aid and Iran war funding",
+    "Zelensky declines to call Trump a friend during interview",
+    "Chief Justice John Roberts questions lawyer in Washington state case",
+    "Mississippi Governor Tate Reeves calls special session for legislative redistricting",
+    "Pentagon prepares troop withdrawal and Ukraine aid suspension"
+   ],
+   "asked_at": "2026-12-08T05:00:59.758075+00:00",
+   "test": false,
+   "msg_id": 1396
   }
  },
  "run_once_done": [
