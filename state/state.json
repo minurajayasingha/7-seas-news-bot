@@ -11189,8 +11189,6 @@
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/europe/ukraine-kyiv-dymer-russian-strike-b3089574.html",
-  "https://www.washingtonexaminer.com/news/house/4809483/democrats-move-left-watch-13-issues/",
   "https://www.newsweek.com/why-gen-z-moved-back-left-2026-12754054",
   "https://www.bbc.co.uk/news/articles/c8r4gzzxvxl3o?at_medium=RSS&at_campaign=rss",
   "https://www.aljazeera.com/video/newsfeed/2026/11/23/gaza-turned-into-toxic-wasteland-by-israels-war-says-new-report?traffic_source=rss",
@@ -13188,7 +13186,9 @@
   "https://www.nytimes.com/2026/12/07/us/politics/congress-air-safety-deal.html",
   "https://www.upi.com/Top_News/US/2026/12/07/bipartisan-rotor-act-aviation-safety-bill/7271796671612/",
   "https://www.independent.co.uk/news/world/americas/us-politics/haley-stevens-trump-meeting-lauren-boebert-podcast-b3098433.html",
-  "https://www.nytimes.com/2026/12/07/us/politics/haley-stevens-trump-meeting.html"
+  "https://www.nytimes.com/2026/12/07/us/politics/haley-stevens-trump-meeting.html",
+  "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
+  "https://www.aljazeera.com/news/2026/12/7/what-does-chuck-schumers-retirement-in-2028-mean-for-democrats?traffic_source=rss"
  ],
  "recent_topics": [
   [
@@ -15947,19 +15947,38 @@
     "turncoat"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-08T00:02:39.098212+00:00",
+   [
+    "agenda",
+    "chuck",
+    "cod",
+    "congress",
+    "cut",
+    "democrat",
+    "doe",
+    "lay",
+    "mean",
+    "next",
+    "outlin",
+    "priority",
+    "retirement",
+    "rewrit",
+    "schumer",
+    "speech",
+    "tax"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-07T23:45:33.879731+00:00",
+ "last_draft_at": "2026-12-08T00:00:47.406325+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-07T23:30:41.390084+00:00",
  "run_log": [
-  "12-07 21:30:42 run start",
-  "12-07 21:32:12 listening 10 min",
-  "12-07 21:42:15 listening done",
-  "12-07 21:42:15 run end after 693 s",
   "12-07 21:46:57 run start",
   "12-07 21:47:17 listening 11 min",
   "12-07 21:58:35 listening done",
@@ -15995,7 +16014,11 @@
   "12-07 23:45:33 run start",
   "12-07 23:45:48 listening 11 min",
   "12-07 23:57:08 listening done",
-  "12-07 23:57:08 run end after 694 s"
+  "12-07 23:57:08 run end after 694 s",
+  "12-08 00:00:47 run start",
+  "12-08 00:02:39 listening 10 min",
+  "12-08 00:12:16 listening done",
+  "12-08 00:12:16 run end after 689 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
