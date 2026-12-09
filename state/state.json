@@ -10852,8 +10852,6 @@
   }
  },
  "seen_links": [
-  "https://www.cbsnews.com/news/pope-francis-devil-gates-of-hell-visions-diary/",
-  "https://www.washingtonexaminer.com/op-eds/4812795/byron-donalds-florida-affordability-agenda-make-amendment-3-homestead-exemption-work/",
   "https://www.newsweek.com/byron-donalds-ron-desantis-florida-governor-comparison-12750164",
   "https://www.nytimes.com/2026/11/24/world/asia/shanghai-party-leader-investigation-china-xi.html",
   "https://abcnews.com/International/wireStory/china-investigates-politburo-member-shanghai-party-chief-chen-138407145",
@@ -12851,7 +12849,9 @@
   "https://www.aljazeera.com/video/newsfeed/2026/12/9/syria-lights-night-sky-with-joy-two-years-after-assad-overthrow?traffic_source=rss",
   "https://www.nbcnews.com/world/syria/syria-joyful-crowds-mark-2-years-assads-fall-stubborn-economic-reality-rcna613580",
   "https://www.euronews.com/2026/12/08/celebrations-and-uncertainty-syria-two-years-after-assads-fall",
-  "https://www.france24.com/en/tv-shows/the-debate/20261208-how-to-rebuild-syria-still-all-to-do-two-years-after-the-fall-of-assad"
+  "https://www.france24.com/en/tv-shows/the-debate/20261208-how-to-rebuild-syria-still-all-to-do-two-years-after-the-fall-of-assad",
+  "https://www.washingtonexaminer.com/news/justice/4827303/doj-navarro-conviction-legal-gambit/",
+  "https://www.washingtonpost.com/national-security/2026/12/08/justice-dept-moves-wipe-peter-navarros-convictions-over-jan-6-subpoena/"
  ],
  "recent_topics": [
   [
@@ -16155,19 +16155,38 @@
     "uncertainty"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-09T01:45:52.759330+00:00",
+   [
+    "adviser",
+    "blow",
+    "conviction",
+    "dept",
+    "dismiss",
+    "doj",
+    "gambit",
+    "jan",
+    "justic",
+    "legal",
+    "mov",
+    "navarro",
+    "peter",
+    "seek",
+    "subpoena",
+    "trump",
+    "wip"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-09T01:33:14.524178+00:00",
+ "last_draft_at": "2026-12-09T01:45:32.906672+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-09T01:32:42.533569+00:00",
  "run_log": [
-  "12-08 23:32:05 run start",
-  "12-08 23:32:54 listening 11 min",
-  "12-08 23:43:48 listening done",
-  "12-08 23:43:48 run end after 703 s",
   "12-08 23:45:37 run start",
   "12-08 23:45:46 listening 11 min",
   "12-08 23:57:05 listening done",
@@ -16203,7 +16222,11 @@
   "12-09 01:32:42 run start",
   "12-09 01:33:48 listening 10 min",
   "12-09 01:44:17 listening done",
-  "12-09 01:44:17 run end after 695 s"
+  "12-09 01:44:17 run end after 695 s",
+  "12-09 01:45:32 run start",
+  "12-09 01:45:52 listening 11 min",
+  "12-09 01:57:11 listening done",
+  "12-09 01:57:11 run end after 698 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
