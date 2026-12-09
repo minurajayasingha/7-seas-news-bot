@@ -10755,10 +10755,6 @@
   }
  },
  "seen_links": [
-  "https://www.today.com/video/home-of-prince-william-and-kate-middleton-reportedly-broken-into-274084421858",
-  "https://www.independent.co.uk/news/world/africa/nigeria-fulani-killings-land-dispute-b3090680.html",
-  "https://abcnews.com/International/wireStory/dozens-killed-latest-land-dispute-attacks-nigerias-niger-138408925",
-  "https://www.independent.co.uk/news/world/americas/us-politics/rudy-guiliani-medal-of-freedom-trump-b3090629.html",
   "https://www.cbsnews.com/news/trump-rudy-giuliani-presidential-medal-of-freedom-white-house/",
   "https://www.nytimes.com/2026/11/24/world/europe/france-nahel-merzouk.html",
   "https://www.independent.co.uk/news/world/europe/france-police-officer-shot-teenager-b3090567.html",
@@ -12754,7 +12750,11 @@
   "https://www.upi.com/Top_News/US/2026/12/08/treasury-bessent-economic-pressure-iran/5841796767201/",
   "https://www.upi.com/Top_News/World-News/2026/12/08/ukraine-zelensky-US-military-russia/4621796773336/",
   "https://www.independent.co.uk/news/world/americas/us-politics/canada-us-military-exercise-exclusion-trump-b3099164.html",
-  "https://www.france24.com/en/ukraine-s-zelensky-urges-us-pressure-on-russia-as-trump-threatens-more-funding-cuts"
+  "https://www.france24.com/en/ukraine-s-zelensky-urges-us-pressure-on-russia-as-trump-threatens-more-funding-cuts",
+  "https://www.washingtonpost.com/national-security/2026/12/08/congress-rejects-trumps-department-war-rebrand-pentagon-policy-bill/",
+  "https://thehill.com/homenews/house/6267631-gop-defense-bill-war-department-renaming/",
+  "https://thehill.com/homenews/administration/6267717-eeoc-eliminates-workforce-diversity-reporting/",
+  "https://www.upi.com/Top_News/US/2026/12/08/eeoc-to-stop-collecting-employment-data/9021796777980/"
  ],
  "recent_topics": [
   [
@@ -16123,19 +16123,56 @@
     "warn"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-09T03:16:10.756451+00:00",
+   [
+    "bill",
+    "chang",
+    "congress",
+    "department",
+    "miss",
+    "nam",
+    "ndaa",
+    "pentagon",
+    "policy",
+    "provision",
+    "rebrand",
+    "reject",
+    "trump",
+    "war"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-09T03:16:14.683782+00:00",
+   [
+    "agency",
+    "commission",
+    "data",
+    "employer",
+    "employment",
+    "end",
+    "equal",
+    "info",
+    "opportunity",
+    "rac",
+    "requirement",
+    "sex",
+    "stop",
+    "track",
+    "worker"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-09T03:00:47.318863+00:00",
+ "last_draft_at": "2026-12-09T03:16:04.611287+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-09T02:30:38.635274+00:00",
  "run_log": [
-  "12-09 00:56:40 run start",
-  "12-09 00:57:12 listening 11 min",
-  "12-09 01:08:07 listening done",
-  "12-09 01:08:07 run end after 687 s",
   "12-09 01:08:39 run start",
   "12-09 01:09:12 listening 11 min",
   "12-09 01:20:06 listening done",
@@ -16171,7 +16208,11 @@
   "12-09 03:00:47 run start",
   "12-09 03:01:05 listening 11 min",
   "12-09 03:12:25 listening done",
-  "12-09 03:12:25 run end after 698 s"
+  "12-09 03:12:25 run end after 698 s",
+  "12-09 03:16:04 run start",
+  "12-09 03:16:14 listening 11 min",
+  "12-09 03:27:34 listening done",
+  "12-09 03:27:34 run end after 690 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
