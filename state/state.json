@@ -1,100 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "6e2031cbf6": {
-   "id": "6e2031cbf6",
-   "headline": "Saudi Arabia and Houthi rebels trade regional strikes",
-   "summary": "Saudi Arabia intercepted several drones launched toward the kingdom by Houthi rebels. The Saudi-led coalition also conducted a bombing in Sanaa.",
-   "label": "CONFLICT",
-   "hook": "",
-   "key_points": [
-    "Saudi Arabia accused Houthis of a port attack.",
-    "The Saudi-led coalition intercepted several drones.",
-    "Tensions escalate as both sides trade strikes."
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#WorldNews",
-    "#Yemen",
-    "#SaudiArabia"
-   ],
-   "sources": [
-    "ABC News",
-    "Al Jazeera"
-   ],
-   "link": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
-   "links": [
-    [
-     "Al Jazeera",
-     "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss"
-    ],
-    [
-     "ABC News",
-     "https://abcnews.com/International/wireStory/saudi-arabia-accuses-houthis-port-attack-mideast-news-138686983"
-    ]
-   ],
-   "bg": {
-    "type": "photo",
-    "photos": [
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Yemeni_soldiers_from_the_1st_Armoured_Division.JPG/1920px-Yemeni_soldiers_from_the_1st_Armoured_Division.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Ibrahem Qasim / Wikimedia Commons (CC BY-SA 3.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "score": 8,
-      "shows": "soldiers in Yemen"
-     }
-    ],
-    "file_photo": true
-   },
-   "img_post": {
-    "headline": "Saudi Arabia and Houthi rebels trade regional strikes",
-    "people": [],
-    "image_query": "Sanaa cityscape",
-    "image_queries": [
-     "Red Sea port",
-     "Sanaa skyline",
-     "military drone",
-     "Saudi Arabia border"
-    ],
-    "image_style": "incident",
-    "location": "Sanaa, Yemen",
-    "nearby_city": "Sanaa, Yemen",
-    "event_query": "Sanaa airstrike",
-    "topic_photo": "cargo ship",
-    "label": "CONFLICT",
-    "action_subject": "military drone",
-    "news_time": "2026-12-05T12:25:57+00:00"
-   },
-   "created_at": "2026-12-05T13:02:02.901872+00:00",
-   "news_time": "2026-12-05T12:25:57+00:00",
-   "news_latest": "2026-12-05T12:31:31+00:00",
-   "importance": 7,
-   "caption": "Saudi Arabia and Houthi rebels trade regional strikes\n\nSaudi Arabia intercepted several drones launched toward the kingdom by Houthi rebels. The Saudi-led coalition also conducted a bombing in Sanaa.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#WorldNews #Yemen #SaudiArabia #7SeasNews",
-   "photo_line": "📷 8/10 soldiers in Yemen · FILE PHOTO",
-   "status": "posted",
-   "tg_message_id": 1312,
-   "tg_file_id": "AgACAgUAAxkDAAIFIGsUC032rMNYMkR1j6vzrX09u7GtAAJBFmsb1jqhVHThA5JbSfjqAQADAgADdwADPQQ",
-   "queued_at": "2026-12-05T13:02:05.417715+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-05T13:02:05.417761+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122116499979548584",
-   "posted_at": "2026-12-05T13:02:06.140888+00:00",
-   "log_text": "✅ <b>Published</b> · Dec 05 · 8:02 AM New York · 6:32 PM Sri Lanka\n\n<b>Saudi Arabia and Houthi rebels trade regional strikes</b>\n<i>ABC News, Al Jazeera</i>\n🟢 <b>Latest:</b> 6:01 PM Sri Lanka (30 min ago) · first reported 5:55 PM\n📷 8/10 soldiers in Yemen · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122116499979548584\">Open on Facebook</a>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 1025,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122116499979548584_1844234803564502",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-08T12:31:36.210057+00:00"
-  },
   "9c862e6354": {
    "id": "9c862e6354",
    "headline": "Hezbollah supporters clash with police in Beirut over weapons case",
@@ -11141,11 +11047,96 @@
     "shares": 0
    },
    "stats_at": "2026-12-09T12:37:21.440978+00:00"
+  },
+  "98c450580c": {
+   "id": "98c450580c",
+   "headline": "Australian bank and supermarket targeted by AI-fuelled cyber attacks",
+   "summary": "Hackers utilizing artificial intelligence targeted a major bank and the largest supermarket in Australia. Additionally, Australia Post faces a government investigation regarding a delay in disclosing a cyber attack.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "Australia Post faces investigation over a four-day delay.",
+    "Five million customers affected by the postal service attack.",
+    "Attorney-general examines privacy notification requirements."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Australia",
+    "#CyberSecurity",
+    "#WorldNews"
+   ],
+   "sources": [
+    "Sky News",
+    "The Independent"
+   ],
+   "link": "https://news.sky.com/story/australian-bank-and-supermarket-latest-to-be-hit-in-ai-fuelled-cyber-attacks-13621856",
+   "links": [
+    [
+     "Sky News",
+     "https://news.sky.com/story/australian-bank-and-supermarket-latest-to-be-hit-in-ai-fuelled-cyber-attacks-13621856"
+    ],
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/australasia/australia-post-investigation-cyber-attack-b3099329.html"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Busy_Sydney_downtown_%28Unsplash%29.jpg/1920px-Busy_Sydney_downtown_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Seb Zurcher seb_zr / Wikimedia Commons (CC0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 5,
+      "shows": "Sydney downtown at night"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Australian bank and supermarket targeted by AI-fuelled cyber attacks",
+    "people": [],
+    "image_query": "Sydney skyline",
+    "image_queries": [
+     "Sydney office buildings",
+     "Melbourne skyline",
+     "computer server room",
+     "digital security data"
+    ],
+    "image_style": "incident",
+    "location": "Australia",
+    "nearby_city": "Sydney, Australia",
+    "event_query": "Australia cyber attack",
+    "topic_photo": "digital security",
+    "label": "WORLD",
+    "action_subject": "computer servers",
+    "news_time": "2026-12-09T09:52:46+00:00"
+   },
+   "created_at": "2026-12-09T13:04:40.757265+00:00",
+   "news_time": "2026-12-09T09:52:46+00:00",
+   "news_latest": "2026-12-09T11:06:00+00:00",
+   "importance": 7,
+   "caption": "Australian bank and supermarket targeted by AI-fuelled cyber attacks\n\nHackers utilizing artificial intelligence targeted a major bank and the largest supermarket in Australia. Additionally, Australia Post faces a government investigation regarding a delay in disclosing a cyber attack.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Australia #CyberSecurity #WorldNews #7SeasNews",
+   "photo_line": "📷 5/10 Sydney downtown at night",
+   "status": "posted",
+   "tg_message_id": 1448,
+   "tg_file_id": "AgACAgUAAxkDAAIFqGsZUepGqCbpRuS-3OfbODNaOvFdAAItFWsbabDRVDDzAhjJXdiFAQADAgADdwADPQQ",
+   "queued_at": "2026-12-09T13:04:42.852218+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-09T13:04:42.852239+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122118176085548584",
+   "posted_at": "2026-12-09T13:04:43.229345+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 09 · 8:04 AM New York · 6:34 PM Sri Lanka\n\n<b>Australian bank and supermarket targeted by AI-fuelled cyber attacks</b>\n<i>Sky News, The Independent</i>\n🟡 <b>Latest:</b> 4:36 PM Sri Lanka (1h 58m ago) · first reported 3:22 PM\n📷 5/10 Sydney downtown at night\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122118176085548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1167,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122118176085548584_1162522280094432"
   }
  },
  "seen_links": [
-  "https://www.euronews.com/2026/11/24/israeli-strike-kills-hamas-internal-security-chief-in-gaza-source-tells-afp",
-  "https://www.aljazeera.com/video/newsfeed/2026/11/24/after-libya-where-will-ukraine-strike-russia-next?traffic_source=rss",
   "https://abcnews.com/International/wireStory/south-africa-convicts-zimbabwean-travel-russia-fight-ukraine-138414152",
   "https://www.bbc.co.uk/news/articles/cmqj5qlj5yz9o?at_medium=RSS&at_campaign=rss",
   "https://www.france24.com/en/video/20261124-in-south-africa-parents-homemade-sensory-room-helps-children-with-adhd",
@@ -13143,7 +13134,9 @@
   "https://thehill.com/homenews/analysis/6267295-progressives-face-presidential-void-ocasio-cortez-senate/",
   "https://www.nytimes.com/2026/12/09/us/politics/left-wing-candidates-2028-election-aoc-senate.html",
   "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
-  "https://www.politico.com/video/2026/12/09/why-zelenskyy-doesnt-think-trump-wants-ukraine-to-win-2251490"
+  "https://www.politico.com/video/2026/12/09/why-zelenskyy-doesnt-think-trump-wants-ukraine-to-win-2251490",
+  "https://news.sky.com/story/australian-bank-and-supermarket-latest-to-be-hit-in-ai-fuelled-cyber-attacks-13621856",
+  "https://www.independent.co.uk/news/world/australasia/australia-post-investigation-cyber-attack-b3099329.html"
  ],
  "recent_topics": [
   [
@@ -16720,19 +16713,39 @@
     "zelenskyy"
    ],
    "6f206875d3"
+  ],
+  [
+   "2026-12-09T13:04:42.852071+00:00",
+   [
+    "affect",
+    "ai-fuell",
+    "attack",
+    "australia",
+    "australian",
+    "bank",
+    "customer",
+    "cyber",
+    "delay",
+    "fac",
+    "fiv",
+    "four-day",
+    "hit",
+    "investigation",
+    "million",
+    "post",
+    "reveal",
+    "supermarket"
+   ],
+   "98c450580c"
   ]
  ],
- "last_draft_at": "2026-12-09T12:49:33.238235+00:00",
+ "last_draft_at": "2026-12-09T13:01:57.702300+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-09T12:37:21.440978+00:00",
  "run_log": [
-  "12-09 10:46:02 run start",
-  "12-09 10:46:03 listening 11 min",
-  "12-09 10:57:46 listening done",
-  "12-09 10:57:46 run end after 704 s",
   "12-09 11:00:54 run start",
   "12-09 11:01:14 listening 11 min",
   "12-09 11:12:35 listening done",
@@ -16768,12 +16781,15 @@
   "12-09 12:49:32 run start",
   "12-09 12:49:42 listening 11 min",
   "12-09 13:01:00 listening done",
-  "12-09 13:01:00 run end after 688 s"
+  "12-09 13:01:00 run end after 688 s",
+  "12-09 13:01:56 run start",
+  "12-09 13:05:01 listening 8 min",
+  "12-09 13:13:23 listening done",
+  "12-09 13:13:23 run end after 686 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Damascus_straight_street_at_night.jpg/1920px-Damascus_straight_street_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/d/d5/Haifa_Shrine_and_Port.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Gadi_Eisenkot_2_%28cropped1%29.jpg/1280px-Gadi_Eisenkot_2_%28cropped1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/SSG_Desiree_Palacios_makes_final_settings_on_her_camera_before_a_sortie_in_a_F-16D_Fighting_Falcon.jpg/1920px-SSG_Desiree_Palacios_makes_final_settings_on_her_camera_before_a_sortie_in_a_F-16D_Fighting_Falcon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -16812,7 +16828,8 @@
    "https://upload.wikimedia.org/wikipedia/commons/1/1f/Icelandic_Landscape_near_Neskaupsta%C3%B0ur_July_2014.JPG",
    "https://upload.wikimedia.org/wikipedia/commons/d/df/Canary_Wharf_Skyline_2%2C_London_UK_-_Oct_2012.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Aerial_view_on_Kruhla_Square%2C_Poltava%2C_Ukraine_3.jpg/1920px-Aerial_view_on_Kruhla_Square%2C_Poltava%2C_Ukraine_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg/1280px-Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg/1280px-Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Busy_Sydney_downtown_%28Unsplash%29.jpg/1920px-Busy_Sydney_downtown_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -20344,26 +20361,6 @@
    "icelandic landscape"
   ],
   "checked": {
-   "https://upload.wikimedia.org/wikipedia/commons/7/7f/Delcy_Rodr%C3%ADguez_-_02_%2819-01-2026%29_%28cropped_2%29_%28b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|person: Delcy Rodriguez": {
-    "s": 10,
-    "w": "Delcy Rodriguez speaking",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Sediment_Sloshes_in_Solway_Firth.jpg/1920px-Sediment_Sloshes_in_Solway_Firth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|a19ece2d": {
-    "s": 0,
-    "w": "satellite image of river estuary",
-    "p": "not a satellite; shows an earthly river mouth/estuary from space"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Stained_Glass_in_Westminster_hall_%28UK_parliament_building%29_with_crest_visible.jpg/1920px-Stained_Glass_in_Westminster_hall_%28UK_parliament_building%29_with_crest_visible.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|a19ece2d": {
-    "s": 5,
-    "w": "stained glass windows",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%2C_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%92%D0%9C%D0%B5%D0%B4%D0%90_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%D0%B7%D0%B8%D0%BC%D0%BE%D0%B9.jpg/1920px-%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%2C_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%92%D0%9C%D0%B5%D0%B4%D0%90_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%D0%B7%D0%B8%D0%BC%D0%BE%D0%B9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4852ade4": {
-    "s": 0,
-    "w": "snowy city aerial view",
-    "p": "aerial view of a city, does not show a military drone"
-   },
    "https://upload.wikimedia.org/wikipedia/commons/0/0b/2018_Moscow_Victory_Day_Parade_55.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|4852ade4": {
     "s": 8,
     "w": "soldiers on military vehicles",
@@ -22843,6 +22840,26 @@
     "s": 5,
     "w": "aerial view of Ukrainian square",
     "p": "calm city view for attack"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Micron_MTC40F204681RC48BA1R_20240407_076.jpg/1920px-Micron_MTC40F204681RC48BA1R_20240407_076.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|fa0d5cd0": {
+    "s": 0,
+    "w": "RAM memory stick",
+    "p": "close-up of a small component rather than computer servers"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Downtown_Scene_with_Highrises_-_Sydney_-_Australia_-_01_%2811247603746%29.jpg/1920px-Downtown_Scene_with_Highrises_-_Sydney_-_Australia_-_01_%2811247603746%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|fa0d5cd0": {
+    "s": 3,
+    "w": "Sydney downtown street and buildings",
+    "p": "shows a general city street instead of computer servers"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Sydney_skyline_%2823700049033%29.jpg/1920px-Sydney_skyline_%2823700049033%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|fa0d5cd0": {
+    "s": 3,
+    "w": "Sydney skyline from afar",
+    "p": "city skyline when story is about cyber attacks"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Busy_Sydney_downtown_%28Unsplash%29.jpg/1920px-Busy_Sydney_downtown_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|fa0d5cd0": {
+    "s": 5,
+    "w": "Sydney downtown at night",
+    "p": "shows city skyline instead of cyber attack"
    }
   }
  },
@@ -22854,10 +22871,10 @@
   "2026-12-06": 29,
   "2026-12-07": 31,
   "2026-12-08": 31,
-  "2026-12-09": 13
+  "2026-12-09": 14
  },
- "last_auto_at": "2026-12-09T12:01:27.466187+00:00",
- "last_post_at": "2026-12-09T12:01:32.038836+00:00",
+ "last_auto_at": "2026-12-09T13:04:43.229345+00:00",
+ "last_post_at": "2026-12-09T13:04:49.514734+00:00",
  "reels_count": {
   "2026-12-03": 3,
   "2026-12-04": 3,
@@ -24632,7 +24649,11 @@
     "US epidemiology group calls on CDC to accept measles deaths",
     "Benjamin Netanyahu urges supporters to protest outside Knesset",
     "United Kingdom honors young girls for bravery in Southport attack"
-   ]
+   ],
+   "done": {
+    "tt1": true,
+    "log1": true
+   }
   }
  },
  "run_once_done": [
