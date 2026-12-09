@@ -10653,14 +10653,98 @@
     "shares": 0
    },
    "stats_at": "2026-12-09T04:30:46.820957+00:00"
+  },
+  "76c7adfd59": {
+   "id": "76c7adfd59",
+   "headline": "House Freedom Caucus elects Representative Andrew Clyde as new chairman",
+   "summary": "Representative Andrew Clyde of Georgia will lead the House Freedom Caucus in the 120th Congress. He was chosen during a Tuesday meeting, succeeding outgoing Chairman Andy Harris.",
+   "label": "US POLITICS",
+   "hook": "What priorities should the House Freedom Caucus pursue under its new leadership?",
+   "key_points": [
+    "Clyde defeated Eric Burlison and Clay Higgins for the role.",
+    "Outgoing chairman Andy Harris will serve as the House Freedom...",
+    "The bloc vows immigration enforcement, election integrity and spending cuts."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USPolitics",
+    "#HouseFreedomCaucus",
+    "#Congress"
+   ],
+   "sources": [
+    "Fox News",
+    "Washington Examiner"
+   ],
+   "link": "https://www.washingtonexaminer.com/news/house/4827631/andrew-clyde-lead-house-freedom-caucus-120th-congress/",
+   "links": [
+    [
+     "Washington Examiner",
+     "https://www.washingtonexaminer.com/news/house/4827631/andrew-clyde-lead-house-freedom-caucus-120th-congress/"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/house-freedom-caucus-elects-new-chairman-after-midterm-bloodbath"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://live.staticflickr.com/3640/3547624867_2601ab85a7_b.jpg",
+      "credit": "Bernt Rostad / Flickr (CC BY 2.0)",
+      "short": "FLICKR",
+      "score": 6,
+      "shows": "US Capitol building"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "House Freedom Caucus elects Representative Andrew Clyde as new chairman",
+    "people": [
+     "Andrew Clyde"
+    ],
+    "image_query": "US Capitol building",
+    "image_queries": [
+     "House of Representatives chamber",
+     "Capitol Hill",
+     "voting booth",
+     "US Capitol dome"
+    ],
+    "image_style": "person",
+    "location": "Washington, D.C., US",
+    "nearby_city": "Washington, D.C.",
+    "event_query": "House Freedom Caucus meeting",
+    "topic_photo": "judge gavel",
+    "label": "US POLITICS",
+    "action_subject": "",
+    "news_time": "2026-12-09T01:50:18+00:00"
+   },
+   "created_at": "2026-12-09T05:16:23.591340+00:00",
+   "news_time": "2026-12-09T01:50:18+00:00",
+   "news_latest": "2026-12-09T03:59:21+00:00",
+   "importance": 7,
+   "caption": "House Freedom Caucus elects Representative Andrew Clyde as new chairman\n\nRepresentative Andrew Clyde of Georgia will lead the House Freedom Caucus in the 120th Congress. He was chosen during a Tuesday meeting, succeeding outgoing Chairman Andy Harris.\n\n💬 What priorities should the House Freedom Caucus pursue under its new leadership?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USPolitics #HouseFreedomCaucus #Congress #7SeasNews",
+   "photo_line": "📷 6/10 US Capitol building",
+   "status": "posted",
+   "tg_message_id": 1433,
+   "tg_file_id": "AgACAgUAAxkDAAIFmWsY5CkCDozVUwn_Pz4YsBInPoe5AAJeFWsbabDJVLwTJ6a1gSQhAQADAgADdwADPQQ",
+   "queued_at": "2026-12-09T05:16:25.869156+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-09T05:16:25.869179+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122118047979548584",
+   "posted_at": "2026-12-09T05:16:27.360059+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 09 · 12:16 AM New York · 10:46 AM Sri Lanka\n\n<b>House Freedom Caucus elects Representative Andrew Clyde as new chairman</b>\n<i>Fox News, Washington Examiner</i>\n🟡 <b>Latest:</b> 9:29 AM Sri Lanka (1h 17m ago) · first reported 7:20 AM\n📷 6/10 US Capitol building\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122118047979548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1150,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122118047979548584_1225230536908427"
   }
  },
  "seen_links": [
-  "https://www.washingtonexaminer.com/op-eds/4812336/nvidia-chip-smuggling-china-congress-hearings/",
-  "https://www.foxnews.com/world/iran-flogs-female-singer-74-times-performing-without-hijab-viral-youtube-concert",
-  "https://www.nytimes.com/2026/11/24/world/middleeast/iran-singer-parastoo-ahmadi-flogging-lashes.html",
-  "https://www.theguardian.com/world/2026/nov/24/gaza-meningitis-epidemic-alert",
-  "https://www.aljazeera.com/news/2026/11/24/israeli-air-strikes-in-gaza-kill-7-as-doctors-warn-of-meningitis-outbreak?traffic_source=rss",
   "https://www.upi.com/Top_News/World-News/2026/11/24/warns-Estonia-over-border-closure/7231795527092/",
   "https://www.independent.co.uk/news/world/europe/russia-ukraine-war-tipping-point-b3090602.html",
   "https://www.independent.co.uk/news/world/europe/russia-arrest-andrei-chibi-governor-b3090743.html",
@@ -12655,7 +12739,12 @@
   "https://www.upi.com/Top_News/US/2026/12/08/two-girls-killed-Columbus-shooting/5491796785327/",
   "https://www.nbcnews.com/news/us-news/woman-fatally-shoots-girls-fighting-school-ohio-rcna613605",
   "https://www.nbcnews.com/politics/justice-department/doj-drops-grand-jury-subpoenas-fbi-employees-trump-mar-lago-search-rcna613626",
-  "https://www.nytimes.com/2026/12/08/us/politics/prosecutors-rescind-subpoenas-trump-grand-conspiracy-case.html"
+  "https://www.nytimes.com/2026/12/08/us/politics/prosecutors-rescind-subpoenas-trump-grand-conspiracy-case.html",
+  "https://www.washingtonexaminer.com/news/house/4827631/andrew-clyde-lead-house-freedom-caucus-120th-congress/",
+  "https://www.foxnews.com/politics/house-freedom-caucus-elects-new-chairman-after-midterm-bloodbath",
+  "https://www.washingtonexaminer.com/policy/finance-and-economy/4827639/mamdani-musk-bezos-new-york-tax-the-rich-plan/",
+  "https://www.newsweek.com/mamdani-pushes-8b-tax-the-rich-plan-at-brooklyn-rally-what-to-know-12806663",
+  "https://www.nbcnews.com/video/mamdani-talks-gov-hochul-s-tax-increase-proposal-criticizes-elon-musk-274922565567"
  ],
  "recent_topics": [
   [
@@ -16061,19 +16150,58 @@
     "witness"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-09T05:16:25.869009+00:00",
+   [
+    "andrew",
+    "bloodbath",
+    "caucu",
+    "chairman",
+    "clyd",
+    "congress",
+    "elect",
+    "fox",
+    "freedom",
+    "hous",
+    "lead",
+    "midterm"
+   ],
+   "76c7adfd59"
+  ],
+  [
+   "2026-12-09T05:16:27.360037+00:00",
+   [
+    "bezo",
+    "brooklyn",
+    "criticiz",
+    "elon",
+    "gov",
+    "hochul",
+    "increas",
+    "know",
+    "mamdani",
+    "musk",
+    "plan",
+    "proposal",
+    "push",
+    "rally",
+    "rich",
+    "talk",
+    "tax",
+    "terrifi",
+    "york"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-09T05:00:47.747088+00:00",
+ "last_draft_at": "2026-12-09T05:16:02.430290+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-09T04:30:46.820957+00:00",
  "run_log": [
-  "12-09 02:45:43 run start",
-  "12-09 02:46:02 listening 11 min",
-  "12-09 02:57:21 listening done",
-  "12-09 02:57:21 run end after 697 s",
   "12-09 03:00:47 run start",
   "12-09 03:01:05 listening 11 min",
   "12-09 03:12:25 listening done",
@@ -16109,12 +16237,15 @@
   "12-09 05:00:44 run start",
   "12-09 05:01:21 listening 11 min",
   "12-09 05:12:14 listening done",
-  "12-09 05:12:14 run end after 689 s"
+  "12-09 05:12:14 run end after 689 s",
+  "12-09 05:16:01 run start",
+  "12-09 05:16:41 listening 11 min",
+  "12-09 05:27:36 listening done",
+  "12-09 05:27:36 run end after 694 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Mitsubishi_L200_in_Bruneian_military_police_service.jpg/1920px-Mitsubishi_L200_in_Bruneian_military_police_service.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Antelope_Air_Defense_System_Display_at_Tainan_Air_Froce_Base_Apron_20130810.jpg/1920px-Antelope_Air_Defense_System_Display_at_Tainan_Air_Froce_Base_Apron_20130810.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Purple_haze_of_Hanoi_Skyline_%2822507027147%29.jpg/1920px-Purple_haze_of_Hanoi_Skyline_%2822507027147%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Soldiers_serving_under_the_African_Union_Mission_in_Somalia_stand_on_parade.jpg/1920px-Soldiers_serving_under_the_African_Union_Mission_in_Somalia_stand_on_parade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -16153,7 +16284,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/US_Navy_041102-N-5134H-001_Master_Chief_Aviation_Electronics_Mate_Edward_Betz_departs_a_voters_polling_place_at_Oak_Harbor_School_District_Administration_Building_201.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Alexandria_Ocasio-Cortez_%40_SXSW_2019_%2832411221097%29_%28cropped_2%29.jpg/1280px-Alexandria_Ocasio-Cortez_%40_SXSW_2019_%2832411221097%29_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/A_courtroom_at_the_Cherokee_County_Courthouse_in_North_Carolina%2C_United_States_03.jpg/1920px-A_courtroom_at_the_Cherokee_County_Courthouse_in_North_Carolina%2C_United_States_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Juliana_Stratton_2023_%28cropped%29.jpg/1280px-Juliana_Stratton_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Juliana_Stratton_2023_%28cropped%29.jpg/1280px-Juliana_Stratton_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://live.staticflickr.com/3640/3547624867_2601ab85a7_b.jpg"
   ],
   "pools": {
    "donald trump": {
@@ -16440,94 +16572,6 @@
       "credit": "Alexei Nikolsky, The Presidential Press and Information Offi / Wikimedia Commons (CC BY 4.0)",
       "short": "WIKIMEDIA COMMONS",
       "portrait": true,
-      "only": true
-     }
-    ],
-    "v": 2
-   },
-   "pete hegseth": {
-    "t": "2026-11-26T19:31:15.165240+00:00",
-    "photos": [
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Pete_Hegseth_Official_Portrait.jpg/1280px-Pete_Hegseth_Official_Portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "U.S. Department of Defense / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS"
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Pete_Hegseth_%282025%29_%28cropped%29.jpg/1280px-Pete_Hegseth_%282025%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "U.S. Secretary of Defense / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Pete_Hegseth_%2851330316180%29_%28cropped%29.jpg/1280px-Pete_Hegseth_%2851330316180%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Secretary_of_Defense_Pete_Hegseth_official_portrait_%28cropped%29.jpg/1280px-Secretary_of_Defense_Pete_Hegseth_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Chad McNeeley / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Pete_Hegseth_%2852941454126%29_%28cropped%29.jpg/1280px-Pete_Hegseth_%2852941454126%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Pete_Hegseth_%2852941918363%29.jpg/1280px-Pete_Hegseth_%2852941918363%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Pete_Hegseth_%2851328588022%29.jpg/1280px-Pete_Hegseth_%2851328588022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Pete_Hegseth_%2852941917583%29.jpg/1280px-Pete_Hegseth_%2852941917583%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Pete_Hegseth_%2851772585499%29.jpg/1280px-Pete_Hegseth_%2851772585499%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Pete_Hegseth_%2851772823750%29.jpg/1280px-Pete_Hegseth_%2851772823750%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Pete_Hegseth_%2852251945456%29.jpg/1280px-Pete_Hegseth_%2852251945456%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Pete_Hegseth_%2852251960853%29.jpg/1280px-Pete_Hegseth_%2852251960853%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
       "only": true
      }
     ],
@@ -19724,10 +19768,41 @@
      }
     ],
     "v": 2
+   },
+   "andrew clyde": {
+    "t": "2026-12-09T05:16:08.434740+00:00",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Rep._Andrew_Clyde_official_photo.jpg/1280px-Rep._Andrew_Clyde_official_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "United States Congress / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Rep._Andrew_Clyde_official_photo_%28cropped%29.jpg/1280px-Rep._Andrew_Clyde_official_photo_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "United States Congress / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Rep._Andrew_Clyde_official_photo.png/1280px-Rep._Andrew_Clyde_official_photo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "United States Congress / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Andrew_Clyde_117th_U.S_Congress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "House Creative Committee / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": false
+     }
+    ],
+    "v": 2
    }
   },
   "recent_ideas": [
-   "senate chamber",
    "united states",
    "courtroom",
    "white house exterior",
@@ -19738,29 +19813,10 @@
    "health officials meeting",
    "united states capitol rotunda",
    "voters at polling station",
-   "courtroom"
+   "courtroom",
+   "us capitol building"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Winter_storm_clouds%2C_Willamette_Valley%2C_Oregon.jpg/1920px-Winter_storm_clouds%2C_Willamette_Valley%2C_Oregon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|dcdc8be3": {
-    "s": 8,
-    "w": "storm clouds over field",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Cumulonimbus_Clouds.jpg/1920px-Cumulonimbus_Clouds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|dcdc8be3": {
-    "s": 9,
-    "w": "large storm clouds",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Yemeni_soldiers_from_the_1st_Armoured_Division.JPG/1920px-Yemeni_soldiers_from_the_1st_Armoured_Division.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|87c87390": {
-    "s": 8,
-    "w": "Yemeni soldiers on parade",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg/1920px-Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|9087868d": {
-    "s": 0,
-    "w": "gavel on rainbow flag",
-    "p": "conceptual stock image combining a gavel and an LGBT pride flag"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Chicago_September_2016-14.jpg/1920px-Chicago_September_2016-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|9087868d": {
     "s": 5,
     "w": "Chicago skyscrapers and clock tower",
@@ -22240,21 +22296,41 @@
     "s": 0,
     "w": "Vancouver skyline",
     "p": "Wrong city; Vancouver is far from Tumbler Ridge."
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Rep._Andrew_Clyde_official_photo_%28cropped%29.jpg/1280px-Rep._Andrew_Clyde_official_photo_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Andrew Clyde": {
+    "s": 0,
+    "w": "portrait of a man",
+    "p": "photo shows Nick LaLota instead of Andrew Clyde"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Rep._Andrew_Clyde_official_photo.jpg/1280px-Rep._Andrew_Clyde_official_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Andrew Clyde": {
+    "s": 0,
+    "w": "portrait of Andrew Clyde",
+    "p": "The photo shows Andrew Clyde, but the story is about the House Freedom Caucus el"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Rep._Andrew_Clyde_official_photo.png/1280px-Rep._Andrew_Clyde_official_photo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Andrew Clyde": {
+    "s": 0,
+    "w": "portrait of a man",
+    "p": "photo shows Representative Nick LaLota instead of Andrew Clyde"
+   },
+   "https://live.staticflickr.com/3640/3547624867_2601ab85a7_b.jpg|dcf38cf6": {
+    "s": 6,
+    "w": "US Capitol building",
+    "p": ""
    }
   }
  },
  "comment_perm_told": true,
  "auto_count": {
-  "2026-12-02": 32,
   "2026-12-03": 30,
   "2026-12-04": 35,
   "2026-12-05": 20,
   "2026-12-06": 29,
   "2026-12-07": 31,
-  "2026-12-08": 31
+  "2026-12-08": 31,
+  "2026-12-09": 1
  },
- "last_auto_at": "2026-12-09T00:45:25.323688+00:00",
- "last_post_at": "2026-12-09T00:45:30.494537+00:00",
+ "last_auto_at": "2026-12-09T05:16:27.360059+00:00",
+ "last_post_at": "2026-12-09T05:16:32.095571+00:00",
  "reels_count": {
   "2026-12-02": 1,
   "2026-12-03": 3,
