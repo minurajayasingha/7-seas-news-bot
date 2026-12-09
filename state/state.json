@@ -1,100 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "ec7b014d35": {
-   "id": "ec7b014d35",
-   "headline": "Three minors arrested following fatal New York subway attack",
-   "summary": "A Chinese immigrant chef died after an attack on a New York City subway platform. Three minors were arrested in connection with the incident following the assault.",
-   "label": "WORLD",
-   "hook": "",
-   "key_points": [
-    "The attack occurred the night before Thanksgiving",
-    "The victim was a Brooklyn chef",
-    "The victim died after being severely beaten"
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#NewYork",
-    "#SubwayAttack",
-    "#News"
-   ],
-   "sources": [
-    "The Independent",
-    "UPI"
-   ],
-   "link": "https://www.independent.co.uk/news/world/americas/chinese-nyc-chuck-schumer-zohran-mamdani-new-yorker-b3097230.html",
-   "links": [
-    [
-     "The Independent",
-     "https://www.independent.co.uk/news/world/americas/chinese-nyc-chuck-schumer-zohran-mamdani-new-yorker-b3097230.html"
-    ],
-    [
-     "UPI",
-     "https://www.upi.com/Top_News/US/2026/12/04/brooklyn-chef-subway-attack-NYC/8541796439756/"
-    ]
-   ],
-   "bg": {
-    "type": "photo",
-    "photos": [
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Police_Car_Patrolling_Central_Park.jpg/1920px-Police_Car_Patrolling_Central_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Fletcher6 / Wikimedia Commons (CC BY 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "score": 8,
-      "shows": "NYPD police car"
-     }
-    ],
-    "file_photo": true
-   },
-   "img_post": {
-    "headline": "Three minors arrested following fatal New York subway attack",
-    "people": [],
-    "image_query": "New York City subway station",
-    "image_queries": [
-     "New York subway entrance",
-     "Brooklyn street",
-     "police tape street",
-     "New York City transit"
-    ],
-    "image_style": "incident",
-    "location": "New York City, United States",
-    "nearby_city": "New York City, New York",
-    "event_query": "New York subway platform attack",
-    "topic_photo": "subway station",
-    "label": "WORLD",
-    "action_subject": "police officers at work",
-    "news_time": "2026-12-05T03:11:40+00:00"
-   },
-   "created_at": "2026-12-05T07:02:06.213603+00:00",
-   "news_time": "2026-12-05T03:11:40+00:00",
-   "news_latest": "2026-12-05T06:42:47+00:00",
-   "importance": 6,
-   "caption": "Three minors arrested following fatal New York subway attack\n\nA Chinese immigrant chef died after an attack on a New York City subway platform. Three minors were arrested in connection with the incident following the assault.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#NewYork #SubwayAttack #News #7SeasNews",
-   "photo_line": "📷 8/10 NYPD police car · FILE PHOTO",
-   "status": "posted",
-   "tg_message_id": 1302,
-   "tg_file_id": "AgACAgUAAxkDAAIFFmsTtvD54SLVIjfB0umPyapzXghCAAJNGGsbeV6hVEWgDTa7IkbsAQADAgADdwADPQQ",
-   "queued_at": "2026-12-05T07:02:09.125134+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-05T07:02:09.125163+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122116368021548584",
-   "posted_at": "2026-12-05T07:02:09.468708+00:00",
-   "log_text": "✅ <b>Published</b> · Dec 05 · 2:02 AM New York · 12:32 PM Sri Lanka\n\n<b>Three minors arrested following fatal New York subway attack</b>\n<i>The Independent, UPI</i>\n🟢 <b>Latest:</b> 12:12 PM Sri Lanka (19 min ago) · first reported 8:41 AM\n📷 8/10 NYPD police car · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122116368021548584\">Open on Facebook</a>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 1015,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122116368021548584_1843513136982177",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-08T06:30:39.392444+00:00"
-  },
   "403db0f37b": {
    "id": "403db0f37b",
    "headline": "UK and France accuse Russia of fake phone call transcript",
@@ -16201,17 +16107,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-09T06:45:36.961307+00:00",
+ "last_draft_at": "2026-12-09T07:00:44.483260+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-09T06:30:35.893810+00:00",
  "run_log": [
-  "12-09 04:30:46 run start",
-  "12-09 04:31:54 listening 10 min",
-  "12-09 04:42:23 listening done",
-  "12-09 04:42:23 run end after 697 s",
   "12-09 04:45:59 run start",
   "12-09 04:46:01 listening 11 min",
   "12-09 04:57:46 listening done",
@@ -16247,7 +16149,11 @@
   "12-09 06:45:36 run start",
   "12-09 06:46:10 listening 11 min",
   "12-09 06:57:03 listening done",
-  "12-09 06:57:03 run end after 687 s"
+  "12-09 06:57:03 run end after 687 s",
+  "12-09 07:00:44 run start",
+  "12-09 07:01:03 listening 11 min",
+  "12-09 07:12:21 listening done",
+  "12-09 07:12:21 run end after 697 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
