@@ -11128,12 +11128,6 @@
   }
  },
  "seen_links": [
-  "https://www.nbcnews.com/weather/storms/severe-thanksgiving-storms-threaten-millions-travelers-macys-parade-rcna611071",
-  "https://abcnews.com/International/wireStory/houthi-rebels-close-aden-yemeni-forces-dig-fortified-138404636",
-  "https://www.france24.com/en/middle-east/20261124-yemen-army-houthi-attack-aden",
-  "https://www.washingtonexaminer.com/news/world/4813814/zelensky-us-aligned-putin-criticizes-patriot-missile-delay/",
-  "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-nato-estonia-warship-casualties-map-b3090337.html",
-  "https://www.washingtonexaminer.com/news/world/4813982/china-shanghai-ccp-leader-investigation-corruption-purge/",
   "https://www.aljazeera.com/news/2026/11/24/xis-anti-corruption-campaign-targets-shanghai-party-chief-chen-jining?traffic_source=rss",
   "https://www.aljazeera.com/news/2026/11/24/putin-says-kyiv-hit-russian-oil-plants-despite-trump-plea-vows-retaliation?traffic_source=rss",
   "https://kyivindependent.com/reporters-notebook-inside-a-ukrainian-power-plant-caught-in-cycle-of-russian-destruction-2/",
@@ -13127,7 +13121,13 @@
   "https://www.aljazeera.com/sports/2026/12/9/dani-alvess-rape-conviction-reversal-confirmed-by-spanish-supreme-court?traffic_source=rss",
   "https://www.independent.co.uk/news/world/crime/dani-alves-sexual-assault-acquittal-spain-supreme-court-b3099642.html",
   "https://www.france24.com/en/video/20261209-israel-parliament-repeals-key-parts-of-netanyahu-s-judicial-overhaul",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-israel-knesset-repeals-netanyahu-judicial-selection-law?traffic_source=rss"
+  "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-israel-knesset-repeals-netanyahu-judicial-selection-law?traffic_source=rss",
+  "https://www.nytimes.com/2026/12/09/us/politics/justices-will-weigh-whether-trump-policy-violates-anti-torture-laws.html",
+  "https://www.independent.co.uk/news/world/americas/us-politics/congress-department-of-war-rebrand-hegseth-b3099409.html",
+  "https://www.independent.co.uk/news/world/americas/us-politics/trump-golf-course-dc-closing-judge-reyes-b3099744.html",
+  "https://thehill.com/policy/sports-gaming/6268403-donald-trump-east-potomac-park-renovations-4-years-national-park-service/",
+  "https://abcnews.com/International/wireStory/eu-rolls-economic-defenses-aimed-china-138786101",
+  "https://www.independent.co.uk/news/world/europe/china-beijing-viktor-orban-brussels-peter-magyar-b3099685.html"
  ],
  "recent_topics": [
   [
@@ -16680,19 +16680,40 @@
     "repeal"
    ],
    "406190ad6a"
+  ],
+  [
+   "2026-12-09T16:00:55.695211+00:00",
+   [
+    "anti-tortur",
+    "bill",
+    "blow",
+    "congress",
+    "department",
+    "embattl",
+    "hegseth",
+    "justic",
+    "law",
+    "pentagon",
+    "policy",
+    "rebrand",
+    "reject",
+    "secretary",
+    "trump",
+    "violat",
+    "war",
+    "weigh",
+    "whether"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-09T15:46:16.968808+00:00",
+ "last_draft_at": "2026-12-09T16:00:45.553536+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-09T15:45:37.190772+00:00",
  "run_log": [
-  "12-09 13:31:08 run start",
-  "12-09 13:31:42 listening 11 min",
-  "12-09 13:42:36 listening done",
-  "12-09 13:42:36 run end after 687 s",
   "12-09 13:45:48 run start",
   "12-09 13:46:37 listening 11 min",
   "12-09 13:57:40 listening done",
@@ -16728,7 +16749,11 @@
   "12-09 15:45:36 run start",
   "12-09 15:46:35 listening 11 min",
   "12-09 15:57:04 listening done",
-  "12-09 15:57:04 run end after 687 s"
+  "12-09 15:57:04 run end after 687 s",
+  "12-09 16:00:45 run start",
+  "12-09 16:02:53 listening 9 min",
+  "12-09 16:12:32 listening done",
+  "12-09 16:12:32 run end after 707 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
