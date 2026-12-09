@@ -11120,13 +11120,94 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122118254739548584_2116010552377047"
+  },
+  "e6d8377d1a": {
+   "id": "e6d8377d1a",
+   "headline": "Overnight storms kill at least eight people in Paraguay",
+   "summary": "Violent overnight storms have struck Paraguay, causing power outages and forcing residents to evacuate as rising rivers increase the flood risk. Reports indicate that at least eight to eleven people have died.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "Storms cut power across the area",
+    "Rising rivers forced residents to evacuate",
+    "Storms were fueled by El Niño"
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#Paraguay",
+    "#WorldNews",
+    "#Storm"
+   ],
+   "sources": [
+    "ABC News",
+    "UPI"
+   ],
+   "link": "https://www.upi.com/Top_News/World-News/2026/12/09/latam-paraguay-storm-deaths-flooding/1201796828157/",
+   "links": [
+    [
+     "UPI",
+     "https://www.upi.com/Top_News/World-News/2026/12/09/latam-paraguay-storm-deaths-flooding/1201796828157/"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/International/wireStory/storms-tear-paraguays-capital-killing-8-cutting-power-138789499"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Asuncion, Paraguay",
+    "lat": -25.28,
+    "lon": -57.63444444,
+    "country": "Paraguay",
+    "state": ""
+   },
+   "img_post": {
+    "headline": "Overnight storms kill at least eight people in Paraguay",
+    "people": [],
+    "image_query": "Asuncion skyline",
+    "image_queries": [
+     "Paraguay street flooding",
+     "damaged power lines",
+     "rising river banks",
+     "storm clouds over city"
+    ],
+    "image_style": "incident",
+    "location": "Asuncion, Paraguay",
+    "nearby_city": "Asuncion, Paraguay",
+    "event_query": "Paraguay storm flooding",
+    "topic_photo": "heavy rain",
+    "label": "WORLD",
+    "action_subject": "floodwater in city streets",
+    "news_time": "2026-12-09T16:25:05+00:00"
+   },
+   "created_at": "2026-12-09T17:33:13.049841+00:00",
+   "news_time": "2026-12-09T16:25:05+00:00",
+   "news_latest": "2026-12-09T17:19:04+00:00",
+   "importance": 7,
+   "caption": "🚨 BREAKING: Overnight storms kill at least eight people in Paraguay\n\nViolent overnight storms have struck Paraguay, causing power outages and forcing residents to evacuate as rising rivers increase the flood risk. Reports indicate that at least eight to eleven people have died.\n\nWhat we know so far:\n• Storms cut power across the area\n• Rising rivers forced residents to evacuate\n• Storms were fueled by El Niño\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Paraguay #WorldNews #Storm #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1457,
+   "tg_file_id": "AgACAgUAAxkDAAIFsWsZkNtiMoq6JLkUDPRqCHmFMp-kAAKiFWsbabDRVENUgYpmr4pRAQADAgADdwADPQQ",
+   "queued_at": "2026-12-09T17:33:15.713784+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-09T17:33:15.713817+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122118259341548584",
+   "posted_at": "2026-12-09T17:33:16.041638+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 09 · 12:33 PM New York · 11:03 PM Sri Lanka\n\n<b>Overnight storms kill at least eight people in Paraguay</b>\n<i>ABC News, UPI</i>\n🟢 <b>Latest:</b> 10:49 PM Sri Lanka (14 min ago) · first reported 9:55 PM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122118259341548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1176,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122118259341548584_1170890388670516",
+   "fb_story_id": "3417888315266692"
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/economy/2026/11/24/chinese-tech-giant-huawei-found-guilty-of-conspiracy-to-steal-trade-secrets?traffic_source=rss",
-  "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
-  "https://www.nbcnews.com/news/us-news/chinese-tech-company-huawei-convicted-federal-charges-rcna611189",
-  "https://www.newsweek.com/ground-stop-chicago-ohare-airport-third-thanksgiving-travel-12765115",
   "https://www.independent.co.uk/news/world/americas/chicago-ohare-ground-stop-outage-faa-b3091030.html",
   "https://thehill.com/policy/healthcare/6240970-hepatitis-b-vaccine-rates-drop/",
   "https://www.upi.com/Top_News/US/2026/11/24/study-shows-fewer-newborns-vaccinated-against-hepititis-b/7591795553122/",
@@ -13122,7 +13203,11 @@
   "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
   "https://www.france24.com/en/video/20261209-princess-diana-s-revenge-dress-goes-up-for-auction",
   "https://www.euronews.com/2026/12/09/faulty-switches-could-shut-down-engines-on-thousands-of-airbus-jets-investigators-warn",
-  "https://abcnews.com/International/wireStory/new-zealand-finds-design-problems-airbus-jet-switch-138787118"
+  "https://abcnews.com/International/wireStory/new-zealand-finds-design-problems-airbus-jet-switch-138787118",
+  "https://www.independent.co.uk/news/world/americas/us-politics/doj-epstein-files-trump-steve-bannon-b3099814.html",
+  "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
+  "https://www.upi.com/Top_News/World-News/2026/12/09/latam-paraguay-storm-deaths-flooding/1201796828157/",
+  "https://abcnews.com/International/wireStory/storms-tear-paraguays-capital-killing-8-cutting-power-138789499"
  ],
  "recent_topics": [
   [
@@ -16735,19 +16820,43 @@
     "watch"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-09T17:33:15.713618+00:00",
+   [
+    "11",
+    "across",
+    "capital",
+    "cutt",
+    "flood",
+    "grow",
+    "havoc",
+    "kill",
+    "least",
+    "mass",
+    "outag",
+    "paraguay",
+    "power",
+    "powerful",
+    "risk",
+    "storm",
+    "tear",
+    "through",
+    "trigger",
+    "violent",
+    "wind",
+    "wreak"
+   ],
+   "e6d8377d1a"
   ]
  ],
- "last_draft_at": "2026-12-09T17:16:09.756320+00:00",
+ "last_draft_at": "2026-12-09T17:30:42.178838+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-09T16:45:42.843033+00:00",
  "run_log": [
-  "12-09 15:03:47 run start",
-  "12-09 15:04:47 listening 10 min",
-  "12-09 15:15:15 listening done",
-  "12-09 15:15:15 run end after 688 s",
   "12-09 15:16:11 run start",
   "12-09 15:16:25 listening 11 min",
   "12-09 15:27:46 listening done",
@@ -16783,7 +16892,11 @@
   "12-09 17:16:09 run start",
   "12-09 17:17:15 listening 10 min",
   "12-09 17:27:43 listening done",
-  "12-09 17:27:43 run end after 694 s"
+  "12-09 17:27:43 run end after 694 s",
+  "12-09 17:30:41 run start",
+  "12-09 17:33:31 listening 9 min",
+  "12-09 17:42:19 listening done",
+  "12-09 17:42:19 run end after 697 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -20436,21 +20549,6 @@
    "voters at polling station"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Judge_seat_in_3rd_floor_courtroom_of_the_Conway_County_Courthouse_in_Morrilton%2C_AR.jpg/1920px-Judge_seat_in_3rd_floor_courtroom_of_the_Conway_County_Courthouse_in_Morrilton%2C_AR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|a140b104": {
-    "s": 8,
-    "w": "courtroom interior",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Inside_bakery.jpg/1920px-Inside_bakery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|413d3ca1": {
-    "s": 0,
-    "w": "snacks on a display rack",
-    "p": "close-up of a small grocery display instead of a bakery storefront"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/North_of_tehran.jpg/1920px-North_of_tehran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|413d3ca1": {
-    "s": 5,
-    "w": "Tehran skyline and mountains",
-    "p": "Cityscape is too broad for a bread purchase story"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Lebanese_Demonstrators_on_14_February.jpg/1920px-Lebanese_Demonstrators_on_14_February.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|152ffa4d": {
     "s": 8,
     "w": "demonstrators with flags",
@@ -22935,6 +23033,21 @@
     "s": 7,
     "w": "Mitch McConnell at podium",
     "p": "CPAC event, not Senate floor speech"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Vertis_North_Rain_Garden_as_floodwater_catchment_18Aug2026_02.jpg/1920px-Vertis_North_Rain_Garden_as_floodwater_catchment_18Aug2026_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|99a26382": {
+    "s": 3,
+    "w": "retention pond in park",
+    "p": "shows a decorative pond instead of floodwater in city streets"
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/5/5e/Downtown_Asuncion_134548.jpg|99a26382": {
+    "s": 3,
+    "w": "Asuncion city skyline",
+    "p": "shows calm city skyline instead of storm floodwater"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Downtown_Asuncion_134548.jpg/1920px-Downtown_Asuncion_134548.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|99a26382": {
+    "s": 3,
+    "w": "city skyline and buildings",
+    "p": "shows calm city skyline instead of floodwater or storm damage"
    }
   }
  },
@@ -22946,10 +23059,10 @@
   "2026-12-06": 29,
   "2026-12-07": 31,
   "2026-12-08": 31,
-  "2026-12-09": 20
+  "2026-12-09": 21
  },
- "last_auto_at": "2026-12-09T17:17:01.540728+00:00",
- "last_post_at": "2026-12-09T17:17:06.611064+00:00",
+ "last_auto_at": "2026-12-09T17:33:16.041638+00:00",
+ "last_post_at": "2026-12-09T17:33:19.727332+00:00",
  "reels_count": {
   "2026-12-03": 3,
   "2026-12-04": 3,
