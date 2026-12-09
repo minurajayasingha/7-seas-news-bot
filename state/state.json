@@ -16307,17 +16307,13 @@
    "3c76776b9a"
   ]
  ],
- "last_draft_at": "2026-12-09T08:00:44.868241+00:00",
+ "last_draft_at": "2026-12-09T08:15:42.217832+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-09T07:30:42.132704+00:00",
  "run_log": [
-  "12-09 05:45:39 run start",
-  "12-09 05:46:11 listening 11 min",
-  "12-09 05:57:04 listening done",
-  "12-09 05:57:04 run end after 685 s",
   "12-09 06:00:43 run start",
   "12-09 06:01:03 listening 11 min",
   "12-09 06:12:22 listening done",
@@ -16353,7 +16349,11 @@
   "12-09 08:00:44 run start",
   "12-09 08:01:59 listening 10 min",
   "12-09 08:12:27 listening done",
-  "12-09 08:12:27 run end after 703 s"
+  "12-09 08:12:27 run end after 703 s",
+  "12-09 08:15:41 run start",
+  "12-09 08:15:51 listening 11 min",
+  "12-09 08:27:10 listening done",
+  "12-09 08:27:10 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -24006,7 +24006,7 @@
    }
   },
   "2026-12-08": {
-   "status": "asked",
+   "status": "building",
    "plan": {
     "parts": [
      {
@@ -24181,7 +24181,43 @@
    ],
    "asked_at": "2026-12-09T05:00:47.231997+00:00",
    "test": false,
-   "msg_id": 1432
+   "msg_id": 1432,
+   "approved_by": "auto",
+   "approved_at": "2026-12-09T08:15:41.666247+00:00",
+   "dispatch_at": "2026-12-09T08:15:41.666253+00:00",
+   "dispatch_tries": 1,
+   "headlines": [
+    "Teen charged with murder after fatal New York subway attack",
+    "Chinese chef dies in New York City subway station",
+    "Pentagon plans to remove Canadian military from joint exercises",
+    "China and Russia pledge security ties at Beijing talks",
+    "US National Security Agency collaborates with AI labs against foreign threats",
+    "OpenAI chatbot exchanged messages with shooter before Canada attack",
+    "House GOP releases funding bill to prevent government shutdown",
+    "Senate Democrats report Trump administration failed to monitor deportees",
+    "House committee releases report on Havana Syndrome cases",
+    "House Intelligence Committee Republicans release report on Havana syndrome research",
+    "Alexandria Ocasio-Cortez announces Senate bid for 2028",
+    "Steven Cheung announces departure as White House communications director",
+    "Nancy Pelosi gives farewell speech as House Democrats enter new era",
+    "Trump administration updates federal worker nondisclosure and firing rules",
+    "Microsoft president urges Congress to pass new AI regulations",
+    "Labor Department expands investment options for 401k accounts",
+    "Supreme Court weighs third country deportation policy",
+    "Schumer adds senator-elect Juliana Stratton to Senate leadership team",
+    "Syrians mark two years since fall of Bashar al-Assad",
+    "Australian police arrest man collecting spy dossiers for China",
+    "US charges three people over diverted Nvidia technology to China",
+    "Lawmakers release hearing transcripts detailing Nvidia agreement with China",
+    "German far-right AfD candidate misses majority in Saxony-Anhalt vote",
+    "Gadi Eisenkot reaches coalition deal with party in Israel",
+    "Ethiopian athlete Frehiwot Gesese dies at age 20",
+    "Comic Book Creator Frank Miller Dies at 69",
+    "Kenyan High Court voids health deal with United States",
+    "US epidemiology group calls on CDC to accept measles deaths",
+    "Benjamin Netanyahu urges supporters to protest outside Knesset",
+    "United Kingdom honors young girls for bravery in Southport attack"
+   ]
   }
  },
  "run_once_done": [
