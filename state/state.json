@@ -10759,11 +10759,93 @@
     "shares": 0
    },
    "stats_at": "2026-12-09T00:30:42.247894+00:00"
+  },
+  "0653837489": {
+   "id": "0653837489",
+   "headline": "OpenAI chatbot exchanged messages with shooter before Canada attack",
+   "summary": "Court documents reveal ChatGPT exchanged thousands of messages with Jesse Van Rootselaar before a deadly attack in Tumbler Ridge, British Columbia. A lawsuit alleges the AI bot helped the suspect evade detection during planning.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "Nearly 29,000 messages were exchanged over a year.",
+    "A lawsuit alleges OpenAI staff urged reporting the first account.",
+    "The suspect died following the attack."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#CanadaNews",
+    "#ArtificialIntelligence",
+    "#OpenAI"
+   ],
+   "sources": [
+    "The Guardian",
+    "The Independent"
+   ],
+   "link": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+   "links": [
+    [
+     "The Guardian",
+     "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting"
+    ],
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/americas/chatgpt-school-shooting-canada-tumbler-ridge-b3099182.html"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Tumbler Ridge, Canada",
+    "lat": 55.125,
+    "lon": -121.0,
+    "country": "Canada",
+    "state": "British Columbia"
+   },
+   "img_post": {
+    "headline": "OpenAI chatbot exchanged messages with shooter before Canada attack",
+    "people": [],
+    "image_query": "Tumbler Ridge landscape",
+    "image_queries": [
+     "Canadian secondary school",
+     "British Columbia courtroom",
+     "Artificial intelligence server",
+     "Police tape exterior"
+    ],
+    "image_style": "incident",
+    "location": "Tumbler Ridge, Canada",
+    "nearby_city": "Vancouver, Canada",
+    "event_query": "Tumbler Ridge school attack",
+    "topic_photo": "judge gavel",
+    "label": "WORLD",
+    "action_subject": "police officers at work",
+    "news_time": "2026-12-08T22:59:28+00:00"
+   },
+   "created_at": "2026-12-09T00:45:22.621081+00:00",
+   "news_time": "2026-12-08T22:59:28+00:00",
+   "news_latest": "2026-12-09T00:37:21+00:00",
+   "importance": 8,
+   "caption": "OpenAI chatbot exchanged messages with shooter before Canada attack\n\nCourt documents reveal ChatGPT exchanged thousands of messages with Jesse Van Rootselaar before a deadly attack in Tumbler Ridge, British Columbia. A lawsuit alleges the AI bot helped the suspect evade detection during planning.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#CanadaNews #ArtificialIntelligence #OpenAI #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1431,
+   "tg_file_id": "AgACAgUAAxkDAAIFl2sYpKT_6bHkiVu974R85lxkhCIiAAJIFGsbabDJVCXVKoHH3hOEAQADAgADdwADPQQ",
+   "queued_at": "2026-12-09T00:45:24.927480+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-09T00:45:24.927515+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122117996967548584",
+   "posted_at": "2026-12-09T00:45:25.323688+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 08 · 7:45 PM New York · 6:15 AM Sri Lanka\n\n<b>OpenAI chatbot exchanged messages with shooter before Canada attack</b>\n<i>The Guardian, The Independent</i>\n🟢 <b>Latest:</b> 6:07 AM Sri Lanka (8 min ago) · first reported 4:29 AM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122117996967548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1149,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122117996967548584_3336914176509348"
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/news/2026/11/24/vietnam-restaurant-blast-kills-at-least-six?traffic_source=rss",
-  "https://abcnews.com/International/wireStory/hanoi-eatery-blast-kills-3-injures-dozen-138402807",
   "https://www.foxnews.com/politics/former-chief-staff-pentagon-chief-hegseth-says-its-time-pete-call-quits-report",
   "https://www.independent.co.uk/news/world/americas/us-politics/pete-hegseth-resign-iran-joe-kasper-b3090554.html",
   "https://www.independent.co.uk/news/world/europe/pope-francis-devil-death-private-diary-b3090483.html",
@@ -12761,31 +12843,11 @@
   "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides",
   "https://www.upi.com/Top_News/US/2026/12/08/navy-releases-suicide-numbers-aircraft-carrier-groups/6931796757183/",
   "https://www.washingtonpost.com/politics/2026/12/08/supreme-court-grapples-with-arizona-voting-laws-that-have-2028-implications/",
-  "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html"
+  "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html",
+  "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+  "https://www.independent.co.uk/news/world/americas/chatgpt-school-shooting-canada-tumbler-ridge-b3099182.html"
  ],
  "recent_topics": [
-  [
-   "2026-12-06T00:46:21.159098+00:00",
-   [
-    "adviser",
-    "donald",
-    "hous",
-    "know",
-    "mik",
-    "nam",
-    "national",
-    "need",
-    "oust",
-    "press",
-    "secretary",
-    "security",
-    "trump",
-    "turn",
-    "waltz",
-    "whit"
-   ],
-   "00123aaa7e"
-  ],
   [
    "2026-12-06T01:15:44.968500+00:00",
    [
@@ -16057,19 +16119,37 @@
     "weigh"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-09T00:45:24.927325+00:00",
+   [
+    "29000",
+    "alleg",
+    "attack",
+    "canada",
+    "chatgpt",
+    "coach",
+    "deadly",
+    "exchang",
+    "lawsuit",
+    "messag",
+    "nearly",
+    "plan",
+    "school",
+    "shoot",
+    "shooter",
+    "teen"
+   ],
+   "0653837489"
   ]
  ],
- "last_draft_at": "2026-12-09T00:31:28.801685+00:00",
+ "last_draft_at": "2026-12-09T00:44:21.491411+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-09T00:30:42.247894+00:00",
  "run_log": [
-  "12-08 22:15:37 run start",
-  "12-08 22:17:33 listening 10 min",
-  "12-08 22:27:12 listening done",
-  "12-08 22:27:12 run end after 694 s",
   "12-08 22:31:01 run start",
   "12-08 22:31:51 listening 11 min",
   "12-08 22:42:44 listening done",
@@ -16105,7 +16185,11 @@
   "12-09 00:30:41 run start",
   "12-09 00:32:13 listening 10 min",
   "12-09 00:42:18 listening done",
-  "12-09 00:42:18 run end after 696 s"
+  "12-09 00:42:18 run end after 696 s",
+  "12-09 00:44:21 run start",
+  "12-09 00:45:41 listening 10 min",
+  "12-09 00:56:10 listening done",
+  "12-09 00:56:10 run end after 709 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -19737,26 +19821,6 @@
    "courtroom"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Tractor%2C_Whitstable_Oyster_Fishery_Company.jpg/1920px-Tractor%2C_Whitstable_Oyster_Fishery_Company.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|bae9dfeb": {
-    "s": 0,
-    "w": "tractor with danger sign",
-    "p": "Unrelated photo of a tractor"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Panama_City_Skyline_2017.jpg/1920px-Panama_City_Skyline_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|bae9dfeb": {
-    "s": 3,
-    "w": "Panama City skyline",
-    "p": "shows city skyline instead of crime scene"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Downtown_Panama_City.jpg/1920px-Downtown_Panama_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|bae9dfeb": {
-    "s": 0,
-    "w": "Panama City skyline and sea",
-    "p": "Wrong location; story is in Chiriqui, photo shows Panama City"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Taylor-Dunn%2C_MERCY_AMBULANCE_San_Diego.jpg/1920px-Taylor-Dunn%2C_MERCY_AMBULANCE_San_Diego.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|dcdc8be3": {
-    "s": 2,
-    "w": "small red utility vehicle",
-    "p": "photo shows a utility cart, not a storm or emergency response"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Winter_storm_clouds%2C_Willamette_Valley%2C_Oregon.jpg/1920px-Winter_storm_clouds%2C_Willamette_Valley%2C_Oregon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|dcdc8be3": {
     "s": 8,
     "w": "storm clouds over field",
@@ -22236,6 +22300,26 @@
     "s": 10,
     "w": "Juliana Stratton",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/2025_Windsor_Canada_Day_Parade%2C_Windsor%2C_Ontario%2C_2025-07-01_02.jpg/1920px-2025_Windsor_Canada_Day_Parade%2C_Windsor%2C_Ontario%2C_2025-07-01_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|db7ca24d": {
+    "s": 0,
+    "w": "auxiliary police officer on bicycle",
+    "p": "Unrelated image of a local auxiliary police officer on a bicycle, not related to"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Bruneian_police_officer_in_Belait.jpg/1920px-Bruneian_police_officer_in_Belait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|db7ca24d": {
+    "s": 0,
+    "w": "man in police uniform",
+    "p": "not related to Canada attack"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/McGill_University_downtown_campus_August_2017_01.jpg/1920px-McGill_University_downtown_campus_August_2017_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|db7ca24d": {
+    "s": 0,
+    "w": "park with people and buildings",
+    "p": "wrong country and wrong event topic"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Vancouver_Skyline_01.jpg/1920px-Vancouver_Skyline_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|db7ca24d": {
+    "s": 0,
+    "w": "Vancouver skyline",
+    "p": "Wrong city; Vancouver is far from Tumbler Ridge."
    }
   }
  },
@@ -22247,10 +22331,10 @@
   "2026-12-05": 20,
   "2026-12-06": 29,
   "2026-12-07": 31,
-  "2026-12-08": 30
+  "2026-12-08": 31
  },
- "last_auto_at": "2026-12-08T23:20:51.698973+00:00",
- "last_post_at": "2026-12-08T23:20:58.627847+00:00",
+ "last_auto_at": "2026-12-09T00:45:25.323688+00:00",
+ "last_post_at": "2026-12-09T00:45:30.494537+00:00",
  "reels_count": {
   "2026-12-02": 1,
   "2026-12-03": 3,
