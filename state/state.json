@@ -11226,8 +11226,6 @@
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/americas/chicago-ohare-ground-stop-outage-faa-b3091030.html",
-  "https://thehill.com/policy/healthcare/6240970-hepatitis-b-vaccine-rates-drop/",
   "https://www.upi.com/Top_News/US/2026/11/24/study-shows-fewer-newborns-vaccinated-against-hepititis-b/7591795553122/",
   "https://www.nbcnews.com/meet-the-press/video/nvidia-will-comply-with-investigations-one-way-or-the-other-says-california-ag-274117701755",
   "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss",
@@ -13225,7 +13223,9 @@
   "https://www.independent.co.uk/news/world/americas/us-politics/doj-epstein-files-trump-steve-bannon-b3099814.html",
   "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
   "https://www.upi.com/Top_News/World-News/2026/12/09/latam-paraguay-storm-deaths-flooding/1201796828157/",
-  "https://abcnews.com/International/wireStory/storms-tear-paraguays-capital-killing-8-cutting-power-138789499"
+  "https://abcnews.com/International/wireStory/storms-tear-paraguays-capital-killing-8-cutting-power-138789499",
+  "https://www.washingtonexaminer.com/news/white-house/4828109/report-suggests-zohran-mamdani-urges-stress-test-for-legal-avenue-to-2028-bid/",
+  "https://www.independent.co.uk/news/world/americas/us-politics/mamdani-2028-presidential-election-aoc-b3099754.html"
  ],
  "recent_topics": [
   [
@@ -16868,17 +16868,13 @@
    "e6d8377d1a"
   ]
  ],
- "last_draft_at": "2026-12-09T18:01:03.005055+00:00",
+ "last_draft_at": "2026-12-09T18:18:25.152867+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-09T17:46:45.633134+00:00",
  "run_log": [
-  "12-09 15:45:36 run start",
-  "12-09 15:46:35 listening 11 min",
-  "12-09 15:57:04 listening done",
-  "12-09 15:57:04 run end after 687 s",
   "12-09 16:00:45 run start",
   "12-09 16:02:53 listening 9 min",
   "12-09 16:12:32 listening done",
@@ -16914,7 +16910,11 @@
   "12-09 18:01:02 run start",
   "12-09 18:01:11 listening 11 min",
   "12-09 18:12:31 listening done",
-  "12-09 18:12:31 run end after 689 s"
+  "12-09 18:12:31 run end after 689 s",
+  "12-09 18:18:24 run start",
+  "12-09 18:21:54 listening 8 min",
+  "12-09 18:29:52 listening done",
+  "12-09 18:29:52 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
