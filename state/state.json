@@ -11901,13 +11901,100 @@
     "shares": 0
    },
    "stats_at": "2026-12-09T22:45:33.150244+00:00"
+  },
+  "95c6691b96": {
+   "id": "95c6691b96",
+   "headline": "Colombian president says drone attack targeted his helicopter",
+   "summary": "President Abelardo De La Espriella says a drone targeted his helicopter, resulting in one death blocks away. Reports state the incident left a woman dead near the landing pad.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Abelardo de la Espriella reported the drone incident.",
+    "A woman was killed several blocks away.",
+    "The drone was intended for the president's helicopter."
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#Colombia",
+    "#WorldNews",
+    "#BreakingNews"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "New York Times"
+   ],
+   "link": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss"
+    ],
+    [
+     "New York Times",
+     "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Searching_for_drugs_-_Colombia_police_%2852417488564%29.jpg/1920px-Searching_for_drugs_-_Colombia_police_%2852417488564%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Mussi Katz from Israel / Wikimedia Commons (CC0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "armed police officers in Colombia"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "Colombian president says drone attack targeted his helicopter",
+    "people": [
+     "Abelardo de la Espriella"
+    ],
+    "image_query": "Colombia presidential palace",
+    "image_queries": [
+     "Bogota city",
+     "Colombian flag",
+     "helicopters landing pad",
+     "street in Colombia"
+    ],
+    "image_style": "incident",
+    "location": "Colombia",
+    "nearby_city": "Bogota, Colombia",
+    "event_query": "Colombia drone attack",
+    "topic_photo": "police tape",
+    "label": "CONFLICT",
+    "action_subject": "police officers at work",
+    "news_time": "2026-12-09T21:38:48+00:00"
+   },
+   "created_at": "2026-12-09T23:01:14.611061+00:00",
+   "news_time": "2026-12-09T21:38:48+00:00",
+   "news_latest": "2026-12-09T22:26:58+00:00",
+   "importance": 9,
+   "caption": "🚨 BREAKING: Colombian president says drone attack targeted his helicopter\n\nPresident Abelardo De La Espriella says a drone targeted his helicopter, resulting in one death blocks away. Reports state the incident left a woman dead near the landing pad.\n\nWhat we know so far:\n• Abelardo de la Espriella reported the drone incident.\n• A woman was killed several blocks away.\n• The drone was intended for the president's helicopter.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Colombia #WorldNews #BreakingNews #7SeasNews",
+   "photo_line": "📷 10/10 armed police officers in Colombia · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1467,
+   "tg_file_id": "AgACAgUAAxkDAAIFu2sZ3bzuRwsb6z0htzu6zo2z1DruAALRFWsbabDRVJwi9ir7gy6TAQADAgADdwADPQQ",
+   "queued_at": "2026-12-09T23:01:16.570197+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-09T23:01:16.570236+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122118348279548584",
+   "posted_at": "2026-12-09T23:01:22.682658+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 09 · 6:01 PM New York · 4:31 AM Sri Lanka\n\n<b>Colombian president says drone attack targeted his helicopter</b>\n<i>Al Jazeera, New York Times</i>\n🟢 <b>Latest:</b> 3:56 AM Sri Lanka (34 min ago) · first reported 3:08 AM\n📷 10/10 armed police officers in Colombia · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122118348279548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1186,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122118348279548584_27834117892953378",
+   "fb_story_id": "1786302733495686"
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/americas/us-politics/trump-tariffs-china-eu-trade-b3091177.html",
-  "https://news.sky.com/story/donald-trump-set-to-raise-tariffs-on-16-major-economies-13616253",
-  "https://www.theguardian.com/world/2026/nov/25/hostages-freed-colombia-security-forces-storm-cartagena-supermarket",
-  "https://www.euronews.com/2026/11/25/colombia-security-forces-storm-supermarket-where-hostages-are-being-held",
   "https://www.foxnews.com/politics/senate-gop-takes-risky-bet-dems-holiday-shutdown-deadline-looms-its-gamble",
   "https://www.newsweek.com/democrats-take-state-doctrine-into-2028-elections-12763924",
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -13903,40 +13990,13 @@
   "https://www.nbcnews.com/business/corporations/nvidia-cuts-jensen-huangs-salary-1-acknowledges-probes-rcna613779",
   "https://www.washingtonpost.com/politics/2026/12/09/mike-pence-says-jensen-huang-should-have-stayed-gone-lambastes-trump-over-nvidia/",
   "https://www.newsweek.com/trump-blames-sanctuary-policy-police-chief-killed-what-data-shows-12806263",
-  "https://www.independent.co.uk/news/world/americas/crime/police-chief-craig-bell-shooting-suspect-funeral-b3099984.html"
+  "https://www.independent.co.uk/news/world/americas/crime/police-chief-craig-bell-shooting-suspect-funeral-b3099984.html",
+  "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
+  "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+  "https://www.nbcnews.com/meet-the-press/video/rubio-100-confident-state-department-accurately-informed-government-on-ai-chip-dangers-274980933903",
+  "https://www.foxnews.com/politics/rubio-when-asked-he-stay-state-department-2028-presidential-race-looms-says-i-love-job"
  ],
  "recent_topics": [
-  [
-   "2026-12-06T23:02:27.809232+00:00",
-   [
-    "commend",
-    "contender",
-    "dilemma",
-    "draw",
-    "guid",
-    "head",
-    "hitchhiker",
-    "hol",
-    "job",
-    "ocasio-cortez",
-    "president",
-    "really",
-    "red",
-    "retirement",
-    "run",
-    "schumer",
-    "scott",
-    "senat",
-    "sharpen",
-    "speculation",
-    "succ",
-    "turn",
-    "want",
-    "warner",
-    "york"
-   ],
-   "22824ccd70"
-  ],
   [
    "2026-12-06T23:30:59.195189+00:00",
    [
@@ -17634,19 +17694,52 @@
     "trump"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-09T23:01:16.570026+00:00",
+   [
+    "attack",
+    "colombia",
+    "colombian",
+    "dron",
+    "him",
+    "kill",
+    "president",
+    "target"
+   ],
+   "95c6691b96"
+  ],
+  [
+   "2026-12-09T23:01:22.682642+00:00",
+   [
+    "100",
+    "accurately",
+    "ask",
+    "chip",
+    "confident",
+    "danger",
+    "department",
+    "government",
+    "inform",
+    "job",
+    "loom",
+    "lov",
+    "presidential",
+    "rac",
+    "rubio",
+    "stat",
+    "stay"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-09T22:46:07.751029+00:00",
+ "last_draft_at": "2026-12-09T23:00:47.942304+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-09T22:45:33.150244+00:00",
  "run_log": [
-  "12-09 20:30:57 run start",
-  "12-09 20:32:05 listening 10 min",
-  "12-09 20:42:35 listening done",
-  "12-09 20:42:35 run end after 697 s",
   "12-09 20:45:44 run start",
   "12-09 20:47:00 listening 10 min",
   "12-09 20:57:29 listening done",
@@ -17682,12 +17775,15 @@
   "12-09 22:45:32 run start",
   "12-09 22:46:41 listening 10 min",
   "12-09 22:57:09 listening done",
-  "12-09 22:57:09 run end after 697 s"
+  "12-09 22:57:09 run end after 697 s",
+  "12-09 23:00:47 run start",
+  "12-09 23:01:41 listening 11 min",
+  "12-09 23:12:34 listening done",
+  "12-09 23:12:34 run end after 707 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://upload.wikimedia.org/wikipedia/commons/f/f0/Steven_Cheung_addresses_press_outside_Trump_trial_in_New_York_05-28-24_A_%28cropped_3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://upload.wikimedia.org/wikipedia/commons/8/85/Nancy_Pelosi_at_the_Italian_Parliament_during_the_2021_P20_Summit_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Director_Petraeus_rings_opening_bell_at_NY_Stock_Exchange_-_Flickr_-_The_Central_Intelligence_Agency.jpg/1920px-Director_Petraeus_rings_opening_bell_at_NY_Stock_Exchange_-_Flickr_-_The_Central_Intelligence_Agency.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Nairobi_skyline_P1000021.jpg/1920px-Nairobi_skyline_P1000021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -17726,7 +17822,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Scioto_through_Downtown_Columbus_1.jpg/1920px-Scioto_through_Downtown_Columbus_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Andrew_Tate_-_James_Tamim_Upload_%28Cropped_Wide%29.png/1280px-Andrew_Tate_-_James_Tamim_Upload_%28Cropped_Wide%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/WikimediaServersOct07_2.JPG/1920px-WikimediaServersOct07_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg/1920px-Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg/1920px-Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Searching_for_drugs_-_Colombia_police_%2852417488564%29.jpg/1920px-Searching_for_drugs_-_Colombia_police_%2852417488564%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -21375,8 +21472,6 @@
    }
   },
   "recent_ideas": [
-   "house chamber, united states capitol",
-   "fighter jet",
    "icelandic landscape",
    "senate chamber",
    "rome skyline",
@@ -21386,19 +21481,11 @@
    "us capitol building",
    "senate chamber, united states capitol",
    "computer servers",
-   "judge gavel"
+   "judge gavel",
+   "emergency services of that city",
+   "police officers at work"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Acting_Administrator_Sean_Duffy_Tours_Orion_Facility_%28NHQ202507300008%29.jpg/1280px-Acting_Administrator_Sean_Duffy_Tours_Orion_Facility_%28NHQ202507300008%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Sean Duffy": {
-    "s": 0,
-    "w": "tour group viewing spacecraft model",
-    "p": "Sean Duffy is not in the photo"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Secretary_Sean_Duffy_signs_memorandum_to_reduce_restrictive_fuel_standards%2C_2025.jpg/1280px-Secretary_Sean_Duffy_signs_memorandum_to_reduce_restrictive_fuel_standards%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Sean Duffy": {
-    "s": 7,
-    "w": "Sean Duffy signing document",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Sanders_presidential_campaign_kickoff%2C_May_2015_Bernie_Sanders_%2824829828852%29.jpg/1280px-Sanders_presidential_campaign_kickoff%2C_May_2015_Bernie_Sanders_%2824829828852%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Bernie Sanders": {
     "s": 0,
     "w": "crowd of people outdoors",
@@ -23888,6 +23975,16 @@
     "s": 0,
     "w": "rubble and rescue workers",
     "p": "shows earthquake aftermath instead of security force operations in Carrefour"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Police_vehicle_--_Cartagena%2C_Colombia_street_scenes_%2824564166175%29.jpg/1920px-Police_vehicle_--_Cartagena%2C_Colombia_street_scenes_%2824564166175%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|863a5ea4": {
+    "s": 7,
+    "w": "Colombian police pickup truck",
+    "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Searching_for_drugs_-_Colombia_police_%2852417488564%29.jpg/1920px-Searching_for_drugs_-_Colombia_police_%2852417488564%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|863a5ea4": {
+    "s": 10,
+    "w": "armed police officers in Colombia",
+    "p": ""
    }
   }
  },
@@ -23899,10 +23996,10 @@
   "2026-12-06": 29,
   "2026-12-07": 31,
   "2026-12-08": 31,
-  "2026-12-09": 30
+  "2026-12-09": 31
  },
- "last_auto_at": "2026-12-09T22:31:27.318752+00:00",
- "last_post_at": "2026-12-09T22:31:31.475561+00:00",
+ "last_auto_at": "2026-12-09T23:01:22.682658+00:00",
+ "last_post_at": "2026-12-09T23:01:28.238129+00:00",
  "reels_count": {
   "2026-12-03": 3,
   "2026-12-04": 3,
