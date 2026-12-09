@@ -10656,8 +10656,6 @@
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/europe/france-police-officer-shot-teenager-b3090567.html",
-  "https://www.cbsnews.com/video/cbs-news-went-to-singapore-and-malaysia-to-see-how-china-may-be-accessing-nvidia-chips/",
   "https://www.washingtonexaminer.com/op-eds/4812336/nvidia-chip-smuggling-china-congress-hearings/",
   "https://www.foxnews.com/world/iran-flogs-female-singer-74-times-performing-without-hijab-viral-youtube-concert",
   "https://www.nytimes.com/2026/11/24/world/middleeast/iran-singer-parastoo-ahmadi-flogging-lashes.html",
@@ -12655,7 +12653,9 @@
   "https://thehill.com/homenews/administration/6267717-eeoc-eliminates-workforce-diversity-reporting/",
   "https://www.upi.com/Top_News/US/2026/12/08/eeoc-to-stop-collecting-employment-data/9021796777980/",
   "https://www.upi.com/Top_News/US/2026/12/08/two-girls-killed-Columbus-shooting/5491796785327/",
-  "https://www.nbcnews.com/news/us-news/woman-fatally-shoots-girls-fighting-school-ohio-rcna613605"
+  "https://www.nbcnews.com/news/us-news/woman-fatally-shoots-girls-fighting-school-ohio-rcna613605",
+  "https://www.nbcnews.com/politics/justice-department/doj-drops-grand-jury-subpoenas-fbi-employees-trump-mar-lago-search-rcna613626",
+  "https://www.nytimes.com/2026/12/08/us/politics/prosecutors-rescind-subpoenas-trump-grand-conspiracy-case.html"
  ],
  "recent_topics": [
   [
@@ -16057,19 +16057,38 @@
     "woman"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-09T04:16:09.177608+00:00",
+   [
+    "cas",
+    "conspiracy",
+    "doj",
+    "drop",
+    "employe",
+    "fbi",
+    "grand",
+    "involv",
+    "jury",
+    "key",
+    "mar-a-lago",
+    "prosecutor",
+    "rescind",
+    "search",
+    "subpoena",
+    "trump",
+    "witness"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-09T04:00:46.184359+00:00",
+ "last_draft_at": "2026-12-09T04:15:45.342134+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-09T03:30:52.725369+00:00",
  "run_log": [
-  "12-09 01:45:32 run start",
-  "12-09 01:45:52 listening 11 min",
-  "12-09 01:57:11 listening done",
-  "12-09 01:57:11 run end after 698 s",
   "12-09 02:00:48 run start",
   "12-09 02:01:15 listening 11 min",
   "12-09 02:12:35 listening done",
@@ -16105,7 +16124,11 @@
   "12-09 04:00:45 run start",
   "12-09 04:00:55 listening 11 min",
   "12-09 04:12:14 listening done",
-  "12-09 04:12:14 run end after 688 s"
+  "12-09 04:12:14 run end after 688 s",
+  "12-09 04:15:44 run start",
+  "12-09 04:16:09 listening 11 min",
+  "12-09 04:27:28 listening done",
+  "12-09 04:27:28 run end after 703 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
