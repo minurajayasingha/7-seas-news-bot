@@ -11115,8 +11115,6 @@
   }
  },
  "seen_links": [
-  "https://www.theguardian.com/uk-news/2026/nov/24/two-arrested-after-suspected-burglary-prince-princess-of-wales-sandringham",
-  "https://abcnews.com/International/wireStory/armed-men-hostages-cartagena-colombias-top-tourist-destinations-138416557",
   "https://www.theguardian.com/world/2026/nov/24/cartagena-colombia-hostages-supermarket",
   "https://www.france24.com/en/americas/20261124-hostages-supermarket-colombia-cartagena-flights",
   "https://www.newsweek.com/map-shows-where-thanksgiving-storm-king-tides-could-spoil-celebrations-12764293",
@@ -13114,7 +13112,9 @@
   "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch",
   "https://www.aljazeera.com/news/2026/12/9/eus-trade-kill-switch-a-deterrent-or-a-step-towards-a-trade-war?traffic_source=rss",
   "https://www.washingtonpost.com/politics/2026/12/09/white-house-nods-apprentice-display-about-trumps-successor/",
-  "https://www.independent.co.uk/news/world/americas/us-politics/white-hosue-trump-ai-cybersecurity-opm-b3099563.html"
+  "https://www.independent.co.uk/news/world/americas/us-politics/white-hosue-trump-ai-cybersecurity-opm-b3099563.html",
+  "https://www.independent.co.uk/news/world/americas/paraguay-storm-asuncion-death-toll-b3099689.html",
+  "https://www.euronews.com/2026/12/09/violent-storm-kills-at-least-11-as-winds-wreak-havoc-across-paraguay"
  ],
  "recent_topics": [
   [
@@ -16704,17 +16704,13 @@
    "67029538d0"
   ]
  ],
- "last_draft_at": "2026-12-09T15:03:48.175492+00:00",
+ "last_draft_at": "2026-12-09T15:16:12.043984+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-09T14:45:47.493354+00:00",
  "run_log": [
-  "12-09 12:49:32 run start",
-  "12-09 12:49:42 listening 11 min",
-  "12-09 13:01:00 listening done",
-  "12-09 13:01:00 run end after 688 s",
   "12-09 13:01:56 run start",
   "12-09 13:05:01 listening 8 min",
   "12-09 13:13:23 listening done",
@@ -16750,7 +16746,11 @@
   "12-09 15:03:47 run start",
   "12-09 15:04:47 listening 10 min",
   "12-09 15:15:15 listening done",
-  "12-09 15:15:15 run end after 688 s"
+  "12-09 15:15:15 run end after 688 s",
+  "12-09 15:16:11 run start",
+  "12-09 15:16:25 listening 11 min",
+  "12-09 15:27:46 listening done",
+  "12-09 15:27:46 run end after 694 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
