@@ -10762,13 +10762,6 @@
   }
  },
  "seen_links": [
-  "https://abcnews.com/International/wireStory/meet-major-players-spains-general-election-138400692",
-  "https://thehill.com/policy/defense/6238111-trump-china-russia-nuclear-dialogue-hurdles/",
-  "https://www.washingtonexaminer.com/op-eds/4811910/trump-putin-xi-summit-diplomacy-isolating-moscow-has-driven-china-russia-closer/",
-  "https://www.foxnews.com/politics/turkey-farmer-dishes-preparing-birds-trumps-thanksgiving-presidential-pardon",
-  "https://www.newsweek.com/the-weirdness-of-the-white-house-thanksgiving-turkey-pardon-explained-12760599",
-  "https://abcnews.com/International/wireStory/malaysia-repatriate-6803-myanmar-nationals-despite-icj-genocide-138404157",
-  "https://www.independent.co.uk/news/world/europe/myanmar-anwar-ibrahim-malaysia-kuala-lumpur-min-aung-hlaing-b3090485.html",
   "https://www.theguardian.com/world/2026/nov/24/malaysia-to-send-thousands-of-migrants-back-to-myanmar",
   "https://www.cbsnews.com/news/istanbul-lioness-never-existed-turkish-officials-say-after-24-hour-search-for-her/",
   "https://abcnews.com/International/wireStory/turkish-officials-backtrack-after-24-hour-hunt-istanbul-138404359",
@@ -12761,7 +12754,14 @@
   "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss",
   "https://thehill.com/homenews/senate/6266139-senate-blocks-saudi-nuclear-deal/",
   "https://www.axios.com/2026/12/08/house-democrats-committee-term-limits-jeffries",
-  "https://thehill.com/homenews/house/6267345-jeffries-committee-chair-term-limits-support/"
+  "https://thehill.com/homenews/house/6267345-jeffries-committee-chair-term-limits-support/",
+  "https://www.nbcnews.com/nightly-news/video/lawmakers-scramble-to-avoid-federal-government-shutdown-274906693561",
+  "https://www.independent.co.uk/news/world/americas/us-politics/christmas-travel-government-shutdown-airports-b3099031.html",
+  "https://www.washingtonexaminer.com/news/house/4827483/brandon-gill-lead-republicans-house-oversight-committee/",
+  "https://www.washingtonexaminer.com/news/house/4827377/republicans-top-committee-members-120th-congress/",
+  "https://thehill.com/homenews/house/6267369-gop-selects-lee-gill-leadership/",
+  "https://www.washingtonexaminer.com/news/house/4826873/nancy-pelosi-working-families-final-house-speech/",
+  "https://www.newsweek.com/how-nancy-pelosis-net-worth-changed-during-her-time-in-congress-12806232"
  ],
  "recent_topics": [
   [
@@ -15935,19 +15935,89 @@
     "vot"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-09T00:15:44.878526+00:00",
+   [
+    "air",
+    "avoid",
+    "christma",
+    "controller",
+    "federal",
+    "government",
+    "hang",
+    "holiday",
+    "lawmaker",
+    "left",
+    "peril",
+    "scrambl",
+    "shutdown",
+    "threat",
+    "traffic",
+    "travel",
+    "tsa"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-09T00:15:53.737768+00:00",
+   [
+    "brandon",
+    "center",
+    "committe",
+    "congress",
+    "democratic",
+    "firestorm",
+    "gill",
+    "gop",
+    "hous",
+    "investigation",
+    "lead",
+    "lee",
+    "member",
+    "oversight",
+    "panel",
+    "pick",
+    "rep",
+    "republican",
+    "serv",
+    "tap",
+    "tapp"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-09T00:15:56.781170+00:00",
+   [
+    "address",
+    "cas",
+    "chang",
+    "congress",
+    "family",
+    "farewell",
+    "final",
+    "floor",
+    "giv",
+    "hous",
+    "mak",
+    "nancy",
+    "net",
+    "pelosi",
+    "speech",
+    "tim",
+    "work",
+    "worth"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-09T00:00:49.020164+00:00",
+ "last_draft_at": "2026-12-09T00:15:33.811835+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-08T23:32:05.749860+00:00",
  "run_log": [
-  "12-08 21:46:48 run start",
-  "12-08 21:47:08 listening 11 min",
-  "12-08 21:58:26 listening done",
-  "12-08 21:58:26 run end after 697 s",
   "12-08 22:00:59 run start",
   "12-08 22:01:19 listening 11 min",
   "12-08 22:12:39 listening done",
@@ -15983,7 +16053,11 @@
   "12-09 00:00:48 run start",
   "12-09 00:02:24 listening 10 min",
   "12-09 00:12:28 listening done",
-  "12-09 00:12:28 run end after 700 s"
+  "12-09 00:12:28 run end after 700 s",
+  "12-09 00:15:33 run start",
+  "12-09 00:15:56 listening 11 min",
+  "12-09 00:27:15 listening done",
+  "12-09 00:27:15 run end after 701 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
