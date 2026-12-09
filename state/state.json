@@ -16063,17 +16063,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-09T04:46:00.171300+00:00",
+ "last_draft_at": "2026-12-09T05:00:47.747088+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-09T04:30:46.820957+00:00",
  "run_log": [
-  "12-09 02:30:38 run start",
-  "12-09 02:32:53 listening 9 min",
-  "12-09 02:42:07 listening done",
-  "12-09 02:42:07 run end after 688 s",
   "12-09 02:45:43 run start",
   "12-09 02:46:02 listening 11 min",
   "12-09 02:57:21 listening done",
@@ -16109,7 +16105,11 @@
   "12-09 04:45:59 run start",
   "12-09 04:46:01 listening 11 min",
   "12-09 04:57:46 listening done",
-  "12-09 04:57:46 run end after 706 s"
+  "12-09 04:57:46 run end after 706 s",
+  "12-09 05:00:44 run start",
+  "12-09 05:01:21 listening 11 min",
+  "12-09 05:12:14 listening done",
+  "12-09 05:12:14 run end after 689 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -22265,244 +22265,6 @@
   "2026-12-08": 3
  },
  "roundup": {
-  "2026-11-30": {
-   "status": "built",
-   "plan": {
-    "parts": [
-     {
-      "name": "WAR & CONFLICT",
-      "tag": "#warnews",
-      "stories": [
-       16,
-       20,
-       19,
-       21,
-       25,
-       22,
-       32
-      ],
-      "hook": "Zelenskyy ready for peace. Ukrainian forces repel attack.",
-      "title": "Ukraine ready for compromise as military repels assault",
-      "question": "Will Ukraine's compromise lead to peace negotiations?",
-      "hashtags": [
-       "#ukraine",
-       "#conflict"
-      ],
-      "tags": [
-       "ukraine war",
-       "zelenskyy",
-       "russia conflict",
-       "military strike",
-       "middle east",
-       "caribbean attack"
-      ],
-      "of": 3
-     },
-     {
-      "name": "US NEWS",
-      "tag": "#usnews",
-      "stories": [
-       11,
-       9,
-       31,
-       23,
-       6,
-       24,
-       18,
-       30,
-       12
-      ],
-      "hook": "Supreme Court hears cases. Senate passes reform bill.",
-      "title": "Supreme Court hears cases as Senate passes reform bill",
-      "question": "How will the new Supreme Court cases impact employment?",
-      "hashtags": [
-       "#supremecourt",
-       "#uspolitics"
-      ],
-      "tags": [
-       "supreme court",
-       "us senate",
-       "fda chief",
-       "cia report",
-       "us economy",
-       "congressional hearing"
-      ],
-      "of": 3
-     },
-     {
-      "name": "WORLD NEWS",
-      "tag": "#worldnews",
-      "stories": [
-       13,
-       15,
-       26,
-       1,
-       3,
-       4,
-       7,
-       17,
-       28,
-       29,
-       27,
-       33
-      ],
-      "hook": "Sweden approves premier. Estonia closes borders.",
-      "title": "Sweden approves prime minister and Estonia closes borders",
-      "question": "What led to Estonia closing its borders with Russia?",
-      "hashtags": [
-       "#sweden",
-       "#worldnews"
-      ],
-      "tags": [
-       "sweden politics",
-       "estonia russia",
-       "myanmar crash",
-       "california earthquake",
-       "colombia explosion",
-       "canada cyberattack"
-      ],
-      "of": 3
-     }
-    ],
-    "dropped": [
-     {
-      "n": 2,
-      "why": "regional election gains"
-     },
-     {
-      "n": 5,
-      "why": "local crime incident"
-     },
-     {
-      "n": 8,
-      "why": "annual diplomatic meeting"
-     },
-     {
-      "n": 10,
-      "why": "opinion and advice"
-     },
-     {
-      "n": 14,
-      "why": "court conviction"
-     }
-    ],
-    "ids": [
-     "0dd3290d4e",
-     "02bf4848e6",
-     "f63331c1bb",
-     "535c151ccd",
-     "afbd6e06e2",
-     "b22e9aaed6",
-     "1ef197385d",
-     "f053cad21f",
-     "964edf28e9",
-     "ed17aa83d1",
-     "be8ef554f9",
-     "6a192d7d9d",
-     "f94439f37e",
-     "23ba6c3a06",
-     "b13a817f61",
-     "31bfac31c9",
-     "03328189c9",
-     "7fc2c6b78e",
-     "65a0983813",
-     "f1359ff90d",
-     "5d106cb73d",
-     "bb44c33c69",
-     "93be081264",
-     "2a43bf0ebe",
-     "31fb8d81d1",
-     "a7d1589250",
-     "10bd0a3a31",
-     "9bb08a4a46",
-     "135d911516",
-     "07affb4683",
-     "7c5de772bc",
-     "1f855e896b",
-     "04711686eb"
-    ]
-   },
-   "heads": [
-    "Paris court rules on Nicolas Sarkozy appeal over Libyan financing",
-    "Spain Popular Party and Vox celebrate election gains in Madrid",
-    "Indonesian President Prabowo accuses former police chief of plot",
-    "Bus crash in Myanmar ravine kills twenty four people",
-    "Teenagers arrested after alleged attack on boy in Queensland",
-    "Fort Hood gunman Nidal Hasan seeks execution delay in court",
-    "Over one hundred aftershocks hit Southern California following earthquake",
-    "International Criminal Court holds annual meeting after relocation from Washington sanctions",
-    "Senate passes BAAJA permitting reform bill with little debate",
-    "Trump states Israel should form government before striking Iran",
-    "Supreme Court hears cases on gun laws and employment",
-    "US oil and gas corporations report billions in profits",
-    "Sweden parliament approves Ulf Kristersson for another term as prime minister",
-    "French politician convicted of glorifying terrorism in Paris court",
-    "Estonia prepares to close land border crossings with Russia",
-    "Ukraine President Volodymyr Zelenskyy says he is ready for compromise",
-    "Powerful earthquake strikes southern Mexico after recent California activity",
-    "Nvidia tightens export controls before congressional hearings",
-    "Iran addresses seized Starlink internet gear in war",
-    "Ukrainian military repels Russian mechanized assault in Zaporizhzhia Oblast",
-    "Lebanon arrests former Syrian general Bassam al-Hassan",
-    "El Salvador deploys armed robot dogs and troops to Haiti",
-    "House oversight report says CIA misled investigators about Lee Harvey Oswald",
-    "Mississippi governor calls special session to redraw Supreme Court map",
-    "Germany and Italy caution Ukraine against expanding war",
-    "Estonia closes road and pedestrian border crossings with Russia",
-    "Iran Supreme Court upholds death sentence for Sevda Ebrahimi",
-    "Los Angeles prepares for winter storm and flash floods",
-    "Cargo ship explosion in Colombia injures 15 and leaves six missing",
-    "US issues warning over China business investment climate risks",
-    "RFK Jr. names Sara Brenner as acting FDA chief",
-    "US military boat strike in Caribbean kills six people",
-    "Canada warns public websites may go offline after cyberattacks"
-   ],
-   "asked_at": "2026-12-01T05:01:12.762206+00:00",
-   "test": false,
-   "msg_id": 1150,
-   "approved_by": "auto",
-   "approved_at": "2026-12-01T08:01:30.818749+00:00",
-   "dispatch_at": "2026-12-01T08:01:30.818756+00:00",
-   "dispatch_tries": 1,
-   "headlines": [
-    "Ukraine President Volodymyr Zelenskyy says he is ready for compromise",
-    "Ukrainian military repels Russian mechanized assault in Zaporizhzhia Oblast",
-    "Iran addresses seized Starlink internet gear in war",
-    "Lebanon arrests former Syrian general Bassam al-Hassan",
-    "Germany and Italy caution Ukraine against expanding war",
-    "El Salvador deploys armed robot dogs and troops to Haiti",
-    "US military boat strike in Caribbean kills six people",
-    "Supreme Court hears cases on gun laws and employment",
-    "Senate passes BAAJA permitting reform bill with little debate",
-    "RFK Jr. names Sara Brenner as acting FDA chief",
-    "House oversight report says CIA misled investigators about Lee Harvey Oswald",
-    "Fort Hood gunman Nidal Hasan seeks execution delay in court",
-    "Mississippi governor calls special session to redraw Supreme Court map",
-    "Nvidia tightens export controls before congressional hearings",
-    "US issues warning over China business investment climate risks",
-    "US oil and gas corporations report billions in profits",
-    "Sweden parliament approves Ulf Kristersson for another term as prime minister",
-    "Estonia prepares to close land border crossings with Russia",
-    "Estonia closes road and pedestrian border crossings with Russia",
-    "Paris court rules on Nicolas Sarkozy appeal over Libyan financing",
-    "Indonesian President Prabowo accuses former police chief of plot",
-    "Bus crash in Myanmar ravine kills twenty four people",
-    "Over one hundred aftershocks hit Southern California following earthquake",
-    "Powerful earthquake strikes southern Mexico after recent California activity",
-    "Los Angeles prepares for winter storm and flash floods",
-    "Cargo ship explosion in Colombia injures 15 and leaves six missing",
-    "Iran Supreme Court upholds death sentence for Sevda Ebrahimi",
-    "Canada warns public websites may go offline after cyberattacks"
-   ],
-   "done": {
-    "tt1": true,
-    "log1": true,
-    "tt2": true,
-    "log2": true,
-    "tt3": true,
-    "log3": true
-   }
-  },
   "2026-12-01": {
    "status": "built",
    "plan": {
@@ -24054,6 +23816,184 @@
     "tt3": true,
     "log3": true
    }
+  },
+  "2026-12-08": {
+   "status": "asked",
+   "plan": {
+    "parts": [
+     {
+      "name": "WAR & CONFLICT",
+      "tag": "#warnews",
+      "stories": [
+       2,
+       6,
+       7,
+       16,
+       19,
+       31
+      ],
+      "hook": "New York subway attack. China security ties.",
+      "title": "Subway attack suspect charged and security ties pledged",
+      "question": "What measures can improve transit safety?",
+      "hashtags": [
+       "#security",
+       "#defense"
+      ],
+      "tags": [
+       "subway attack",
+       "pentagon",
+       "china security",
+       "nsa ai",
+       "military exercises",
+       "canada attack"
+      ],
+      "of": 3
+     },
+     {
+      "name": "US NEWS",
+      "tag": "#usnews",
+      "stories": [
+       18,
+       10,
+       9,
+       25,
+       17,
+       20,
+       21,
+       15,
+       11,
+       22,
+       29,
+       30
+      ],
+      "hook": "House GOP funding bill. Senate report released.",
+      "title": "GOP releases funding bill and Senate reports on Havana Syndrome",
+      "question": "Will Congress pass the new funding bill?",
+      "hashtags": [
+       "#congress",
+       "#uspollitics"
+      ],
+      "tags": [
+       "house gop",
+       "funding bill",
+       "havana syndrome",
+       "senate democrats",
+       "supreme court",
+       "white house"
+      ],
+      "of": 3
+     },
+     {
+      "name": "WORLD NEWS",
+      "tag": "#worldnews",
+      "stories": [
+       4,
+       8,
+       12,
+       14,
+       3,
+       5,
+       1,
+       13,
+       23,
+       24,
+       26,
+       28
+      ],
+      "hook": "Syrians mark Assad fall. Australian arrest.",
+      "title": "Syrians mark Assad's fall and Australia arrests spy suspect",
+      "question": "",
+      "hashtags": [
+       "#worldnews",
+       "#geopolitics"
+      ],
+      "tags": [
+       "syria",
+       "china spy",
+       "nvidia tech",
+       "germany vote",
+       "frank miller",
+       "israel politics"
+      ],
+      "of": 3
+     }
+    ],
+    "dropped": [
+     {
+      "n": 27,
+      "why": "Duplicate of story number 17"
+     }
+    ],
+    "ids": [
+     "84cae1dbd5",
+     "8a68d7d219",
+     "89ba919a5d",
+     "8d1d76907f",
+     "c5e5880e46",
+     "667b7f9d57",
+     "29fbd45d29",
+     "4ed1b29127",
+     "eb2ba09f95",
+     "a6495954ec",
+     "8488ba2b7d",
+     "633d8d1028",
+     "eec16c5660",
+     "8288532232",
+     "ed5ea8c909",
+     "c95c9b9ab4",
+     "ef14699f2a",
+     "1b690c0f2e",
+     "7ef43b4ae9",
+     "de937954ed",
+     "e54d8ef3b4",
+     "bfc5f105e7",
+     "f0dc0fb526",
+     "de3b8d0c9c",
+     "ff9f2ea752",
+     "77b8222856",
+     "43a9b4d767",
+     "3957933a6b",
+     "40cf05a2f3",
+     "ece001b266",
+     "0653837489"
+    ]
+   },
+   "heads": [
+    "Ethiopian athlete Frehiwot Gesese dies at age 20",
+    "Teen charged with murder after fatal New York subway attack",
+    "German far-right AfD candidate misses majority in Saxony-Anhalt vote",
+    "Syrians mark two years since fall of Bashar al-Assad",
+    "Gadi Eisenkot reaches coalition deal with party in Israel",
+    "Chinese chef dies in New York City subway station",
+    "Pentagon plans to remove Canadian military from joint exercises",
+    "Australian police arrest man collecting spy dossiers for China",
+    "House committee releases report on Havana Syndrome cases",
+    "Senate Democrats report Trump administration failed to monitor deportees",
+    "Microsoft president urges Congress to pass new AI regulations",
+    "US charges three people over diverted Nvidia technology to China",
+    "Comic Book Creator Frank Miller Dies at 69",
+    "Lawmakers release hearing transcripts detailing Nvidia agreement with China",
+    "Trump administration updates federal worker nondisclosure and firing rules",
+    "China and Russia pledge security ties at Beijing talks",
+    "Alexandria Ocasio-Cortez announces Senate bid for 2028",
+    "House GOP releases funding bill to prevent government shutdown",
+    "US National Security Agency collaborates with AI labs against foreign threats",
+    "Steven Cheung announces departure as White House communications director",
+    "Nancy Pelosi gives farewell speech as House Democrats enter new era",
+    "Labor Department expands investment options for 401k accounts",
+    "Kenyan High Court voids health deal with United States",
+    "US epidemiology group calls on CDC to accept measles deaths",
+    "House Intelligence Committee Republicans release report on Havana syndrome research",
+    "Benjamin Netanyahu urges supporters to protest outside Knesset",
+    "Alexandria Ocasio-Cortez announces run for Senate in 2028",
+    "United Kingdom honors young girls for bravery in Southport attack",
+    "Supreme Court weighs third country deportation policy",
+    "Schumer adds senator-elect Juliana Stratton to Senate leadership team",
+    "OpenAI chatbot exchanged messages with shooter before Canada attack"
+   ],
+   "asked_at": "2026-12-09T05:00:47.231997+00:00",
+   "test": false,
+   "msg_id": 1432
   }
  },
  "run_once_done": [
