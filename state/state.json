@@ -1,99 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "ea79a741b6": {
-   "id": "ea79a741b6",
-   "headline": "Ukrainian soldier loses eyes and hands in drone attack",
-   "summary": "Oleksandr Sasha Pylypets lost both eyes, both hands, and much of his face in a Russian drone attack. His wife, Irina Pylypets, asks the public to see her husband to understand the cost of war.",
-   "label": "CONFLICT",
-   "hook": "",
-   "key_points": [
-    "The soldier was injured by a drone attack last fall.",
-    "His wife wants people not to look away."
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#Ukraine",
-    "#Conflict",
-    "#WorldNews"
-   ],
-   "sources": [
-    "ABC News",
-    "The Independent"
-   ],
-   "link": "https://www.independent.co.uk/news/world/europe/ukraine-soldier-blind-sasha-pylypets-b3097263.html",
-   "links": [
-    [
-     "The Independent",
-     "https://www.independent.co.uk/news/world/europe/ukraine-soldier-blind-sasha-pylypets-b3097263.html"
-    ],
-    [
-     "ABC News",
-     "https://abcnews.com/International/wireStory/ukrainian-soldier-lost-eyes-hands-face-wife-world-138685125"
-    ]
-   ],
-   "bg": {
-    "type": "photo",
-    "photos": [
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Police_car_Vinnytsia_2016_G1.jpg/1920px-Police_car_Vinnytsia_2016_G1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "George Chernilevsky / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "score": 7,
-      "shows": "Ukrainian police car"
-     }
-    ],
-    "file_photo": true
-   },
-   "img_post": {
-    "headline": "Ukrainian soldier loses eyes and hands in drone attack",
-    "people": [],
-    "image_query": "Kyiv city",
-    "image_queries": [
-     "Ukrainian flag",
-     "military hospital",
-     "destroyed building",
-     "city street"
-    ],
-    "image_style": "incident",
-    "location": "Ukraine",
-    "nearby_city": "Kyiv, Ukraine",
-    "event_query": "Kyiv drone attack",
-    "topic_photo": "hospital corridor",
-    "label": "CONFLICT",
-    "action_subject": "Ukrainian soldiers",
-    "news_time": "2026-12-05T06:51:45+00:00"
-   },
-   "created_at": "2026-12-05T11:16:17.777022+00:00",
-   "news_time": "2026-12-05T06:51:45+00:00",
-   "news_latest": "2026-12-05T10:52:40+00:00",
-   "importance": 7,
-   "caption": "Ukrainian soldier loses eyes and hands in drone attack\n\nOleksandr Sasha Pylypets lost both eyes, both hands, and much of his face in a Russian drone attack. His wife, Irina Pylypets, asks the public to see her husband to understand the cost of war.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Ukraine #Conflict #WorldNews #7SeasNews",
-   "photo_line": "📷 7/10 Ukrainian police car · FILE PHOTO",
-   "status": "posted",
-   "tg_message_id": 1308,
-   "tg_file_id": "AgACAgUAAxkDAAIFHGsT8oMxsR5HMN2IiX3GMlCJrH2oAAKuGGsbeV6hVEQmiu8t889DAQADAgADdwADPQQ",
-   "queued_at": "2026-12-05T11:16:19.865588+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-05T11:16:19.865614+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122116460319548584",
-   "posted_at": "2026-12-05T11:16:20.182462+00:00",
-   "log_text": "✅ <b>Published</b> · Dec 05 · 6:16 AM New York · 4:46 PM Sri Lanka\n\n<b>Ukrainian soldier loses eyes and hands in drone attack</b>\n<i>ABC News, The Independent</i>\n🟢 <b>Latest:</b> 4:22 PM Sri Lanka (23 min ago) · first reported 12:21 PM\n📷 7/10 Ukrainian police car · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122116460319548584\">Open on Facebook</a>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 1021,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122116460319548584_1098906049868783",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-08T10:30:39.653134+00:00"
-  },
   "34ff9fbce4": {
    "id": "34ff9fbce4",
    "headline": "Jensen Huang appears at Washington artificial intelligence conference",
@@ -10854,17 +10761,277 @@
     "shares": 0
    },
    "stats_at": "2026-12-09T10:30:44.927200+00:00"
+  },
+  "5f9c659eee": {
+   "id": "5f9c659eee",
+   "headline": "Alexandria Ocasio-Cortez assumes Democratic frontrunner status in New York Senate race",
+   "summary": "Rep. Alexandria Ocasio-Cortez assumed Democratic frontrunner status in the race for the New York Senate seat left open by Senate Majority Leader Chuck Schumer. The reports note questions regarding the path forward for the GOP in a state that has not elected a Republican to the upper chamber in over three decades.",
+   "label": "ELECTIONS",
+   "hook": "Can Republicans win a New York Senate seat against Alexandria Ocasio-Cortez?",
+   "key_points": [
+    "Chuck Schumer left the New York Senate seat open.",
+    "Alexandria Ocasio-Cortez assumed Democratic frontrunner status on Tuesday.",
+    "No Republican has been elected to the upper chamber in New York in over three decades."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#NewYork",
+    "#USPolitics",
+    "#SenateRace"
+   ],
+   "sources": [
+    "The Hill",
+    "Washington Examiner"
+   ],
+   "link": "https://thehill.com/homenews/campaign/6267771-aoc-declares-ny-senate-bid/",
+   "links": [
+    [
+     "The Hill",
+     "https://thehill.com/homenews/campaign/6267771-aoc-declares-ny-senate-bid/"
+    ],
+    [
+     "Washington Examiner",
+     "https://www.washingtonexaminer.com/in_focus/4827184/aoc-resume-empty-coast-to-senate-anyway/"
+    ]
+   ],
+   "bg": {
+    "type": "people",
+    "photos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Alexandria_Ocasio-Cortez_%40_SXSW_2019_%2847353185231%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "nrkbeta / Wikimedia Commons (CC BY-SA 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "Alexandria Ocasio-Cortez portrait smilin"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Alexandria Ocasio-Cortez assumes Democratic frontrunner status in New York Senate race",
+    "people": [
+     "Alexandria Ocasio-Cortez"
+    ],
+    "image_query": "US Capitol building",
+    "image_queries": [
+     "Senate chamber",
+     "Capitol Hill",
+     "voting booth",
+     "New York City skyline"
+    ],
+    "image_style": "person",
+    "location": "New York, US",
+    "nearby_city": "New York City, New York",
+    "event_query": "",
+    "topic_photo": "ballot box",
+    "label": "ELECTIONS",
+    "action_subject": "",
+    "news_time": "2026-12-09T11:00:00+00:00"
+   },
+   "created_at": "2026-12-09T11:16:16.058129+00:00",
+   "news_time": "2026-12-09T11:00:00+00:00",
+   "news_latest": "2026-12-09T11:00:00+00:00",
+   "importance": 6,
+   "caption": "Alexandria Ocasio-Cortez assumes Democratic frontrunner status in New York Senate race\n\nRep. Alexandria Ocasio-Cortez assumed Democratic frontrunner status in the race for the New York Senate seat left open by Senate Majority Leader Chuck Schumer. The reports note questions regarding the path forward for the GOP in a state that has not elected a Republican to the upper chamber in over three decades.\n\n💬 Can Republicans win a New York Senate seat against Alexandria Ocasio-Cortez?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#NewYork #USPolitics #SenateRace #7SeasNews",
+   "photo_line": "📷 10/10 Alexandria Ocasio-Cortez portrait smilin",
+   "status": "posted",
+   "tg_message_id": 1441,
+   "tg_file_id": "AgACAgUAAxkDAAIFoWsZOIEOq3OyPoaW5X22BBxRMVHmAAJEFmsbabDJVM8bsdgXbiGiAQADAgADdwADPQQ",
+   "queued_at": "2026-12-09T11:16:18.288155+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_label": "🤖 Auto-posting",
+   "post_at": "2026-12-09T11:19:26.403058+00:00",
+   "fb_post_id": "1413030521900096_122118144213548584",
+   "posted_at": "2026-12-09T11:19:21.036333+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 09 · 6:20 AM New York · 4:50 PM Sri Lanka\n\n<b>Alexandria Ocasio-Cortez assumes Democratic frontrunner status in New York Senate race</b>\n<i>The Hill, Washington Examiner</i>\n🟢 <b>Latest:</b> 4:30 PM Sri Lanka (20 min ago)\n📷 10/10 Alexandria Ocasio-Cortez portrait smilin\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122118144213548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “Alexandria Ocasio-Cortez announces Senate bid for 2028”. Tap 🗑 Delete if it's the same news.</i>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1161,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122118144213548584_1149772204100520"
+  },
+  "f5566ab620": {
+   "id": "f5566ab620",
+   "headline": "Poland deploys fighter jets following fresh Russian attacks on Ukraine",
+   "summary": "Polish forces deployed necessary assets in response to new Russian attacks on Ukraine. Meanwhile, reports examine the stories of victims from previous deadly strikes.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Necessary forces were deployed by the Polish government.",
+    "The BBC traced stories of people killed in earlier strikes.",
+    "Attacks targeted Ukraine in a fresh escalation."
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#WorldNews",
+    "#Ukraine",
+    "#Poland"
+   ],
+   "sources": [
+    "BBC",
+    "Newsweek"
+   ],
+   "link": "https://www.newsweek.com/nato-fighter-jets-scrambled-russia-ukraine-attack-12807555",
+   "links": [
+    [
+     "Newsweek",
+     "https://www.newsweek.com/nato-fighter-jets-scrambled-russia-ukraine-attack-12807555"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Decommissioned_jet_fighter_%2823449021489%29.jpg/1920px-Decommissioned_jet_fighter_%2823449021489%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Thomas Quine / Wikimedia Commons (CC BY 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 8,
+      "shows": "old fighter jets on display"
+     }
+    ],
+    "file_photo": true,
+    "_loaded": 1
+   },
+   "img_post": {
+    "headline": "Poland deploys fighter jets following fresh Russian attacks on Ukraine",
+    "people": [],
+    "image_query": "Warsaw city",
+    "image_queries": [
+     "Polish flag",
+     "military jet",
+     "Kyiv city",
+     "border checkpoint"
+    ],
+    "image_style": "incident",
+    "location": "Warsaw, Poland",
+    "nearby_city": "Warsaw, Poland",
+    "event_query": "Ukraine military conflict",
+    "topic_photo": "fighter jet",
+    "label": "CONFLICT",
+    "action_subject": "military jet",
+    "news_time": "2026-12-09T09:31:05+00:00"
+   },
+   "created_at": "2026-12-09T11:17:35.063007+00:00",
+   "news_time": "2026-12-09T09:31:05+00:00",
+   "news_latest": "2026-12-09T11:12:54+00:00",
+   "importance": 9,
+   "caption": "🚨 BREAKING: Poland deploys fighter jets following fresh Russian attacks on Ukraine\n\nPolish forces deployed necessary assets in response to new Russian attacks on Ukraine. Meanwhile, reports examine the stories of victims from previous deadly strikes.\n\nWhat we know so far:\n• Necessary forces were deployed by the Polish government.\n• The BBC traced stories of people killed in earlier strikes.\n• Attacks targeted Ukraine in a fresh escalation.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#WorldNews #Ukraine #Poland #7SeasNews",
+   "photo_line": "📷 8/10 old fighter jets on display · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1442,
+   "tg_file_id": "AgACAgUAAxkDAAIFomsZONHM4lXFWszn2c-lOUaZA7eGAAJGFmsbabDJVGwE_QczlU9UAQADAgADdwADPQQ",
+   "queued_at": "2026-12-09T11:17:37.445195+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-09T11:17:37.445233+00:00",
+   "post_label": "🤖 Auto-posting + Reel",
+   "fb_post_id": "1413030521900096_122118143769548584",
+   "posted_at": "2026-12-09T11:19:21.036333+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 09 · 6:19 AM New York · 4:49 PM Sri Lanka\n\n<b>Poland deploys fighter jets following fresh Russian attacks on Ukraine</b>\n<i>BBC, Newsweek</i>\n🟢 <b>Latest:</b> 4:42 PM Sri Lanka (6 min ago) · first reported 3:01 PM\n📷 8/10 old fighter jets on display · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122118143769548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1159,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122118143769548584_29577501168551238",
+   "fb_story_id": "1135852732407200",
+   "fb_reel_id": "1846566453230572",
+   "reel_status": "live"
+  },
+  "6237e25e00": {
+   "id": "6237e25e00",
+   "headline": "Iceland climate minister warns of Atlantic current collapse",
+   "summary": "Iceland's climate minister stated that the collapse of the Atlantic meridional overturning circulation poses an existential threat. The minister urged other governments to take the weakening current seriously because it regulates climate across Europe, Africa, and the Americas.",
+   "label": "WORLD",
+   "hook": "Should governments take stronger action to protect the Atlantic ocean currents?",
+   "key_points": [
+    "The current warms western Europe.",
+    "A shutdown would bring brutal winter cold.",
+    "Countries affected include the UK, Ireland, and the Netherlands."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#ClimateChange",
+    "#Iceland",
+    "#Environment"
+   ],
+   "sources": [
+    "The Guardian",
+    "The Independent"
+   ],
+   "link": "https://www.independent.co.uk/climate-change/atlantic-current-europe-iceland-climate-minister-b3099403.html",
+   "links": [
+    [
+     "The Independent",
+     "https://www.independent.co.uk/climate-change/atlantic-current-europe-iceland-climate-minister-b3099403.html"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Icelandic_Landscape_near_Neskaupsta%C3%B0ur_July_2014.JPG",
+      "credit": "Martin Falbisoner / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 7,
+      "shows": "Icelandic landscape overlooking fjord"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Iceland climate minister warns of Atlantic current collapse",
+    "people": [],
+    "image_query": "Reykjavik city",
+    "image_queries": [
+     "Atlantic ocean waves",
+     "Icelandic landscape",
+     "ocean research vessel",
+     "weather map"
+    ],
+    "image_style": "person",
+    "location": "Reykjavik, Iceland",
+    "nearby_city": "Reykjavik, Iceland",
+    "event_query": "",
+    "topic_photo": "ocean waves",
+    "label": "WORLD",
+    "action_subject": "",
+    "news_time": "2026-12-09T06:00:02+00:00"
+   },
+   "created_at": "2026-12-09T11:19:13.542784+00:00",
+   "news_time": "2026-12-09T06:00:02+00:00",
+   "news_latest": "2026-12-09T11:06:24+00:00",
+   "importance": 6,
+   "caption": "Iceland climate minister warns of Atlantic current collapse\n\nIceland's climate minister stated that the collapse of the Atlantic meridional overturning circulation poses an existential threat. The minister urged other governments to take the weakening current seriously because it regulates climate across Europe, Africa, and the Americas.\n\n💬 Should governments take stronger action to protect the Atlantic ocean currents?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#ClimateChange #Iceland #Environment #7SeasNews",
+   "photo_line": "📷 7/10 Icelandic landscape overlooking fjord",
+   "status": "posted",
+   "tg_message_id": 1443,
+   "tg_file_id": "AgACAgUAAxkDAAIFo2sZOTQUwcLe6k3cquZonYSFRjeaAAJHFmsbabDJVA2TfNiq6lZKAQADAgADdwADPQQ",
+   "queued_at": "2026-12-09T11:19:16.568123+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_label": "🤖 Auto-posting",
+   "post_at": "2026-12-09T11:19:26.699390+00:00",
+   "fb_post_id": "1413030521900096_122118144471548584",
+   "posted_at": "2026-12-09T11:19:21.036333+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 09 · 6:20 AM New York · 4:50 PM Sri Lanka\n\n<b>Iceland climate minister warns of Atlantic current collapse</b>\n<i>The Guardian, The Independent</i>\n🟢 <b>Latest:</b> 4:36 PM Sri Lanka (14 min ago) · first reported 11:30 AM\n📷 7/10 Icelandic landscape overlooking fjord\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122118144471548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1162,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122118144471548584_1715963220108617"
   }
  },
  "seen_links": [
-  "https://www.axios.com/2026/11/24/the-axios-show-bob-woodwards-memoir-spills-50-years-of-secrets",
-  "https://www.upi.com/Top_News/World-News/2026/11/24/japan-takaichi-increased-support-international-criminal-court/8091795535955/",
-  "https://www.nytimes.com/2026/11/24/world/asia/japan-international-criminal-court-takaichi-trump.html",
-  "https://kyivindependent.com/norway-to-provide-ukraine-with-at-least-7-billion-of-aid-in-2027-expand-air-defense-cooperation/",
-  "https://www.dw.com/en/ukraine-s-bid-for-nato-membership-and-more-air-defense-remain-controversial/a-80029852?maca=en-rss-en-world-4025-rdf",
-  "https://abcnews.com/International/wireStory/russia-backs-tax-rises-2027-budget-sees-military-138414749",
-  "https://www.dw.com/en/is-north-korea-holding-back-on-sending-russia-more-troops/a-80033025?maca=en-rss-en-world-4025-rdf",
-  "https://abcnews.com/International/wireStory/car-bomb-central-colombian-city-injures-23-violence-138412492",
   "https://www.bbc.co.uk/news/articles/cjqlq2n4np7do?at_medium=RSS&at_campaign=rss",
   "https://www.france24.com/en/video/20261124-senegal-reinstated-as-2025-africa-cup-of-nations-winners",
   "https://www.euronews.com/2026/11/24/cas-awards-senegal-afcon-title-after-successful-appeal",
@@ -12856,28 +13023,17 @@
   "https://www.nytimes.com/2026/12/09/us/politics/alexandria-ocasio-cortez-women-2028-president.html",
   "https://abcnews.com/Politics/wireStory/women-ocasio-cortez-pass-running-president-2028-field-138776788",
   "https://www.independent.co.uk/news/world/americas/gerardo-hernandez-arkansas-republicans-detained-b3099432.html",
-  "https://www.nbcnews.com/news/us-news/arkansas-county-ardent-trump-supporters-join-efforts-release-man-detai-rcna613637"
+  "https://www.nbcnews.com/news/us-news/arkansas-county-ardent-trump-supporters-join-efforts-release-man-detai-rcna613637",
+  "https://thehill.com/homenews/campaign/6267771-aoc-declares-ny-senate-bid/",
+  "https://www.washingtonexaminer.com/in_focus/4827184/aoc-resume-empty-coast-to-senate-anyway/",
+  "https://www.newsweek.com/nato-fighter-jets-scrambled-russia-ukraine-attack-12807555",
+  "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+  "https://www.independent.co.uk/climate-change/atlantic-current-europe-iceland-climate-minister-b3099403.html",
+  "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate",
+  "https://www.newsweek.com/putin-questions-annual-press-conference-12803353",
+  "https://www.euronews.com/2026/12/09/putins-direct-line-annual-television-qa-advertised-in-new-yorks-times-square"
  ],
  "recent_topics": [
-  [
-   "2026-12-06T11:16:19.057184+00:00",
-   [
-    "allianc",
-    "europ",
-    "european",
-    "eye",
-    "far-right",
-    "franc",
-    "italy",
-    "meet",
-    "meloni",
-    "party",
-    "pen",
-    "ris",
-    "rom"
-   ],
-   "e4dafc7d72"
-  ],
   [
    "2026-12-06T12:02:14.114799+00:00",
    [
@@ -16315,19 +16471,96 @@
     "unit"
    ],
    "8941ab5730"
+  ],
+  [
+   "2026-12-09T11:16:18.287983+00:00",
+   [
+    "ahead",
+    "anyway",
+    "aoc",
+    "climb",
+    "coast",
+    "empty",
+    "rac",
+    "republican",
+    "resum",
+    "see",
+    "senat",
+    "shell",
+    "uphill",
+    "york"
+   ],
+   "5f9c659eee"
+  ],
+  [
+   "2026-12-09T11:17:37.445036+00:00",
+   [
+    "attack",
+    "deadliest",
+    "dozen",
+    "fighter",
+    "fresh",
+    "jet",
+    "kill",
+    "launch",
+    "librarian",
+    "nato",
+    "nurs",
+    "rescuer",
+    "russia",
+    "russian",
+    "scrambl",
+    "trac",
+    "ukrain",
+    "victim"
+   ],
+   "f5566ab620"
+  ],
+  [
+   "2026-12-09T11:19:16.567950+00:00",
+   [
+    "atlantic",
+    "climat",
+    "collaps",
+    "current",
+    "existential",
+    "iceland",
+    "key",
+    "minister",
+    "threat",
+    "vital",
+    "warn"
+   ],
+   "6237e25e00"
+  ],
+  [
+   "2026-12-09T11:19:21.036305+00:00",
+   [
+    "advertis",
+    "annual",
+    "ask",
+    "conferenc",
+    "direct",
+    "fiv",
+    "lin",
+    "press",
+    "putin",
+    "squar",
+    "television",
+    "thing",
+    "tim",
+    "york"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-09T11:00:55.246891+00:00",
+ "last_draft_at": "2026-12-09T11:15:37.665566+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-09T10:30:44.927200+00:00",
  "run_log": [
-  "12-09 08:45:31 run start",
-  "12-09 08:45:50 listening 11 min",
-  "12-09 08:57:09 listening done",
-  "12-09 08:57:09 run end after 697 s",
   "12-09 09:00:47 run start",
   "12-09 09:01:07 listening 11 min",
   "12-09 09:12:26 listening done",
@@ -16363,14 +16596,15 @@
   "12-09 11:00:54 run start",
   "12-09 11:01:14 listening 11 min",
   "12-09 11:12:35 listening done",
-  "12-09 11:12:35 run end after 700 s"
+  "12-09 11:12:35 run end after 700 s",
+  "12-09 11:15:37 run start",
+  "12-09 11:20:36 listening 7 min",
+  "12-09 11:27:18 listening done",
+  "12-09 11:27:18 run end after 701 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Volodymyr_Zelensky_2019_presidential_inauguration_15.jpg/1280px-Volodymyr_Zelensky_2019_presidential_inauguration_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/A_courtroom_at_the_Cherokee_County_Courthouse_in_North_Carolina%2C_United_States_02.jpg/1920px-A_courtroom_at_the_Cherokee_County_Courthouse_in_North_Carolina%2C_United_States_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Gov._Tate_Reeves_Signs_House_Bill_1486_%28cropped%29_%282%29.jpg/1280px-Gov._Tate_Reeves_Signs_House_Bill_1486_%28cropped%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Addis_Ababa_skyline.jpg/1920px-Addis_Ababa_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Time_Square_New_York_2014_photo_Don_Ramey_Logan.jpg/1920px-Time_Square_New_York_2014_photo_Don_Ramey_Logan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Dom_%28Magdeburg-Altstadt%29.T%C3%BCrme.ajb.jpg/1920px-Dom_%28Magdeburg-Altstadt%29.T%C3%BCrme.ajb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -16407,7 +16641,10 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/2018-09-26_Iran%2C_Tehran%2C_Azadi_Tower_%283%29.jpg/1920px-2018-09-26_Iran%2C_Tehran%2C_Azadi_Tower_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://live.staticflickr.com/4090/5064306545_47db1bfd80_b.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Beirut_-_Downtown_-_clock_tower_4.JPG/1920px-Beirut_-_Downtown_-_clock_tower_4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Tennessee_State_Capitol_house_chamber_gallery.jpg/1920px-Tennessee_State_Capitol_house_chamber_gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Tennessee_State_Capitol_house_chamber_gallery.jpg/1920px-Tennessee_State_Capitol_house_chamber_gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://upload.wikimedia.org/wikipedia/commons/2/2d/Alexandria_Ocasio-Cortez_%40_SXSW_2019_%2847353185231%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Decommissioned_jet_fighter_%2823449021489%29.jpg/1920px-Decommissioned_jet_fighter_%2823449021489%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://upload.wikimedia.org/wikipedia/commons/1/1f/Icelandic_Landscape_near_Neskaupsta%C3%B0ur_July_2014.JPG"
   ],
   "pools": {
    "donald trump": {
@@ -19925,8 +20162,6 @@
    }
   },
   "recent_ideas": [
-   "computer servers",
-   "stock exchange trading floor",
    "health officials meeting",
    "united states capitol rotunda",
    "voters at polling station",
@@ -19936,29 +20171,11 @@
    "missile launch",
    "azadi tower",
    "police station",
-   "house chamber, united states capitol"
+   "house chamber, united states capitol",
+   "fighter jet",
+   "icelandic landscape"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Architecture_Classroom_in_the_Carnegie_Mellon_College_of_Fine_Arts.jpg/1920px-Architecture_Classroom_in_the_Carnegie_Mellon_College_of_Fine_Arts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|5ca1e549": {
-    "s": 0,
-    "w": "office workspace",
-    "p": "photo does not show JD Vance or Samford University"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/January_2025_Official_Vice_Presidential_Portrait_of_JD_Vance.jpg/1280px-January_2025_Official_Vice_Presidential_Portrait_of_JD_Vance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: JD Vance": {
-    "s": 7,
-    "w": "JD Vance portrait",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Bruneian_police_officer_in_Belait.jpg/1920px-Bruneian_police_officer_in_Belait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|828eae47": {
-    "s": 0,
-    "w": "police officer in uniform",
-    "p": "wrong country"
-   },
-   "https://upload.wikimedia.org/wikipedia/commons/2/29/Leticia_Ocampos_in_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|person: Leticia Ocampos": {
-    "s": 10,
-    "w": "Leticia Ocampos portrait",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Thomas_Edison_stock_ticker_NMAH-JN2014-3625.jpg/1920px-Thomas_Edison_stock_ticker_NMAH-JN2014-3625.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|b3c799a8": {
     "s": 8,
     "w": "historical stock ticker device",
@@ -22438,6 +22655,26 @@
     "s": 6,
     "w": "interior of government building chamber",
     "p": ""
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/2/2d/Alexandria_Ocasio-Cortez_%40_SXSW_2019_%2847353185231%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|person: Alexandria Ocasio-Cortez": {
+    "s": 10,
+    "w": "Alexandria Ocasio-Cortez portrait smilin",
+    "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/20181208_Kawasaki_C-2_landing_Naha_Air_Show_2018-2.jpg/1920px-20181208_Kawasaki_C-2_landing_Naha_Air_Show_2018-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|f8407d95": {
+    "s": 5,
+    "w": "military transport aircraft on runway",
+    "p": "photo shows a transport aircraft, not fighter jets as mentioned in headline"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Decommissioned_jet_fighter_%2823449021489%29.jpg/1920px-Decommissioned_jet_fighter_%2823449021489%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|f8407d95": {
+    "s": 8,
+    "w": "old fighter jets on display",
+    "p": ""
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/1/1f/Icelandic_Landscape_near_Neskaupsta%C3%B0ur_July_2014.JPG|6cc6bbf5": {
+    "s": 7,
+    "w": "Icelandic landscape overlooking fjord",
+    "p": ""
    }
   }
  },
@@ -22449,10 +22686,10 @@
   "2026-12-06": 29,
   "2026-12-07": 31,
   "2026-12-08": 31,
-  "2026-12-09": 7
+  "2026-12-09": 10
  },
- "last_auto_at": "2026-12-09T10:17:14.402704+00:00",
- "last_post_at": "2026-12-09T10:17:18.762662+00:00",
+ "last_auto_at": "2026-12-09T11:19:21.036333+00:00",
+ "last_post_at": "2026-12-09T11:20:27.912062+00:00",
  "reels_count": {
   "2026-12-03": 3,
   "2026-12-04": 3,
@@ -22460,7 +22697,7 @@
   "2026-12-06": 3,
   "2026-12-07": 3,
   "2026-12-08": 3,
-  "2026-12-09": 2
+  "2026-12-09": 3
  },
  "roundup": {
   "2026-12-01": {
