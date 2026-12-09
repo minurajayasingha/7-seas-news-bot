@@ -12659,25 +12659,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-06T04:48:34.349718+00:00",
-   [
-    "attack",
-    "australia",
-    "coast",
-    "found",
-    "human",
-    "miss",
-    "nsw",
-    "remain",
-    "search",
-    "shark",
-    "south",
-    "surfer",
-    "suspect"
-   ],
-   "1fa817af85"
-  ],
-  [
    "2026-12-06T07:46:37.252122+00:00",
    [
     "attack",
@@ -16082,17 +16063,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-09T04:31:45.887075+00:00",
+ "last_draft_at": "2026-12-09T04:46:00.171300+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-09T04:30:46.820957+00:00",
  "run_log": [
-  "12-09 02:15:36 run start",
-  "12-09 02:15:46 listening 11 min",
-  "12-09 02:27:04 listening done",
-  "12-09 02:27:04 run end after 688 s",
   "12-09 02:30:38 run start",
   "12-09 02:32:53 listening 9 min",
   "12-09 02:42:07 listening done",
@@ -16128,7 +16105,11 @@
   "12-09 04:30:46 run start",
   "12-09 04:31:54 listening 10 min",
   "12-09 04:42:23 listening done",
-  "12-09 04:42:23 run end after 697 s"
+  "12-09 04:42:23 run end after 697 s",
+  "12-09 04:45:59 run start",
+  "12-09 04:46:01 listening 11 min",
+  "12-09 04:57:46 listening done",
+  "12-09 04:57:46 run end after 706 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
