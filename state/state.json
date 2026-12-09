@@ -11115,8 +11115,6 @@
   }
  },
  "seen_links": [
-  "https://www.washingtonpost.com/the-seven/2026/11/24/two-men-arrested-possible-burglary-home-prince-william-princess-kate/",
-  "https://www.nbcnews.com/video/two-arrested-over-suspected-burglary-at-prince-william-and-princess-kate-s-norfolk-estate-274094661657",
   "https://www.theguardian.com/uk-news/2026/nov/24/two-arrested-after-suspected-burglary-prince-princess-of-wales-sandringham",
   "https://abcnews.com/International/wireStory/armed-men-hostages-cartagena-colombias-top-tourist-destinations-138416557",
   "https://www.theguardian.com/world/2026/nov/24/cartagena-colombia-hostages-supermarket",
@@ -13114,32 +13112,11 @@
   "https://www.newsweek.com/nasa-reveals-plans-for-new-base-on-the-moon-12808119",
   "https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal",
   "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch",
-  "https://www.aljazeera.com/news/2026/12/9/eus-trade-kill-switch-a-deterrent-or-a-step-towards-a-trade-war?traffic_source=rss"
+  "https://www.aljazeera.com/news/2026/12/9/eus-trade-kill-switch-a-deterrent-or-a-step-towards-a-trade-war?traffic_source=rss",
+  "https://www.washingtonpost.com/politics/2026/12/09/white-house-nods-apprentice-display-about-trumps-successor/",
+  "https://www.independent.co.uk/news/world/americas/us-politics/white-hosue-trump-ai-cybersecurity-opm-b3099563.html"
  ],
  "recent_topics": [
-  [
-   "2026-12-06T15:01:53.627621+00:00",
-   [
-    "barbaric",
-    "describ",
-    "execution",
-    "firing-squad",
-    "fort",
-    "gunman",
-    "hasan",
-    "hood",
-    "near-silent",
-    "nidal",
-    "noth",
-    "outcry",
-    "politiciz",
-    "prepar",
-    "saw",
-    "surreal",
-    "witness"
-   ],
-   "skipped"
-  ],
   [
    "2026-12-06T15:45:51.660461+00:00",
    [
@@ -16727,17 +16704,13 @@
    "67029538d0"
   ]
  ],
- "last_draft_at": "2026-12-09T14:46:38.942653+00:00",
+ "last_draft_at": "2026-12-09T15:03:48.175492+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-09T14:45:47.493354+00:00",
  "run_log": [
-  "12-09 12:37:20 run start",
-  "12-09 12:38:10 listening 11 min",
-  "12-09 12:49:04 listening done",
-  "12-09 12:49:04 run end after 703 s",
   "12-09 12:49:32 run start",
   "12-09 12:49:42 listening 11 min",
   "12-09 13:01:00 listening done",
@@ -16773,7 +16746,11 @@
   "12-09 14:45:46 run start",
   "12-09 14:50:26 listening 7 min",
   "12-09 14:57:34 listening done",
-  "12-09 14:57:34 run end after 707 s"
+  "12-09 14:57:34 run end after 707 s",
+  "12-09 15:03:47 run start",
+  "12-09 15:04:47 listening 10 min",
+  "12-09 15:15:15 listening done",
+  "12-09 15:15:15 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -24640,7 +24617,9 @@
    ],
    "done": {
     "tt1": true,
-    "log1": true
+    "log1": true,
+    "tt2": true,
+    "log2": true
    }
   }
  },
