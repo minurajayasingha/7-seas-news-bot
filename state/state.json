@@ -12373,11 +12373,6 @@
   }
  },
  "seen_links": [
-  "https://www.theguardian.com/education/2026/nov/25/house-democrats-harvard-boycott-strike",
-  "https://www.npr.org/2026/11/25/g-s1-155518/senate-democrats-freshman-leadership-schumer-van-hollen",
-  "https://www.washingtonexaminer.com/news/house/4815080/house-democrats-hakeem-jeffries-spending-cuts-tax-hikes-new-programs/",
-  "https://www.axios.com/2026/11/25/kushner-presses-netanyahu-gaza-peace-plan",
-  "https://www.washingtonexaminer.com/news/world/4815056/israel-high-court-charges-netanyahu-fail/",
   "https://www.washingtonpost.com/politics/2026/11/25/trump-says-he-will-meet-el-sayed-over-trumpcare/",
   "https://www.aljazeera.com/news/2026/11/25/trump-to-meet-abdul-el-sayed-will-he-agree-to-a-renamed-medicare-for-all?traffic_source=rss",
   "https://thehill.com/homenews/senate/6243237-troy-jackson-chris-van-hollen-support-senate-leadership-race/",
@@ -14372,33 +14367,14 @@
   "https://www.washingtonexaminer.com/policy/finance-and-economy/4828967/inflation-november-affordability-consumer-price-index/",
   "https://thehill.com/business/6269913-november-cpi-inflation-data-fed-rate-hike/",
   "https://www.washingtonexaminer.com/news/white-house/4829323/trump-deeply-attracted-maga-radio-host-sid-rosenberg/",
-  "https://www.independent.co.uk/news/world/americas/us-politics/trump-maga-sid-rosenberg-attracted-b3100150.html"
+  "https://www.independent.co.uk/news/world/americas/us-politics/trump-maga-sid-rosenberg-attracted-b3100150.html",
+  "https://www.axios.com/2026/12/10/cpi-inflation-november-fed",
+  "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+  "https://www.nbcnews.com/business/economy/november-cpi-inflation-cooled-slightly-rcna613373",
+  "https://www.independent.co.uk/news/world/europe/nobel-peace-prize-winner-navi-pillay-trump-b3100450.html",
+  "https://www.aljazeera.com/sports/2026/12/10/fifa-peace-prize-wont-be-awarded-this-year-amid-uncertain-future-reports?traffic_source=rss"
  ],
  "recent_topics": [
-  [
-   "2026-12-07T14:16:19.451637+00:00",
-   [
-    "accus",
-    "announc",
-    "attack",
-    "defenc",
-    "eisenkot",
-    "government",
-    "iran",
-    "israeli",
-    "israeli-u",
-    "liv",
-    "lying",
-    "mean",
-    "minister",
-    "open",
-    "party",
-    "relation",
-    "stop",
-    "us-israeli"
-   ],
-   "skipped"
-  ],
   [
    "2026-12-07T14:32:49.706649+00:00",
    [
@@ -18124,19 +18100,65 @@
     "very"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-10T14:16:01.129299+00:00",
+   [
+    "cool",
+    "declin",
+    "despit",
+    "dipp",
+    "drop",
+    "due",
+    "energy",
+    "expectation",
+    "gasolin",
+    "happen",
+    "held",
+    "inflation",
+    "lin",
+    "littl",
+    "november",
+    "percent",
+    "pric",
+    "sharply",
+    "slightly",
+    "steady"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-10T14:16:02.669439+00:00",
+   [
+    "africa",
+    "award",
+    "claim",
+    "fifa",
+    "futur",
+    "navi",
+    "nobel",
+    "peac",
+    "pillay",
+    "priz",
+    "receiv",
+    "see",
+    "south",
+    "trump",
+    "uncertain",
+    "victory",
+    "winner",
+    "wont"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-10T14:00:55.418275+00:00",
+ "last_draft_at": "2026-12-10T14:15:41.820046+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-10T13:45:36.120143+00:00",
  "run_log": [
-  "12-10 11:45:34 run start",
-  "12-10 11:47:27 listening 10 min",
-  "12-10 11:57:06 listening done",
-  "12-10 11:57:06 run end after 691 s",
   "12-10 12:00:56 run start",
   "12-10 12:02:19 listening 10 min",
   "12-10 12:12:23 listening done",
@@ -18172,7 +18194,11 @@
   "12-10 14:00:55 run start",
   "12-10 14:01:05 listening 11 min",
   "12-10 14:12:24 listening done",
-  "12-10 14:12:24 run end after 689 s"
+  "12-10 14:12:24 run end after 689 s",
+  "12-10 14:15:41 run start",
+  "12-10 14:16:02 listening 11 min",
+  "12-10 14:27:23 listening done",
+  "12-10 14:27:23 run end after 702 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
