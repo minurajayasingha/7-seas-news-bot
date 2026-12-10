@@ -12014,8 +12014,6 @@
   }
  },
  "seen_links": [
-  "https://www.newsweek.com/iowa-lead-detonation-america-food-supply-12767064",
-  "https://www.washingtonexaminer.com/policy/defense/4814838/army-release-final-fallout-map-toxic-lead-detonation/",
   "https://www.nytimes.com/2026/11/25/us/politics/why-arent-the-midterms-over-in-louisiana-ask-the-supreme-court.html",
   "https://thehill.com/opinion/judiciary/6241372-supreme-court-second-amendment/",
   "https://www.upi.com/Top_News/US/2026/11/25/proposes-new-tariffs-for-14-trading-partners/5941795613850/",
@@ -14013,28 +14011,11 @@
   "https://www.newsweek.com/jacky-liang-subway-killing-fuels-calls-for-public-safety-reform-12811203",
   "https://www.independent.co.uk/news/world/europe/napoleon-bonaparte-sword-saber-france-auction-sothebys-b3100131.html",
   "https://www.npr.org/2026/12/10/nx-s1-6071489/napoleon-sword-auction-paris",
-  "https://abcnews.com/International/wireStory/napoleons-sword-outlived-empire-now-fetch-millions-stay-138807371"
+  "https://abcnews.com/International/wireStory/napoleons-sword-outlived-empire-now-fetch-millions-stay-138807371",
+  "https://www.upi.com/Top_News/US/2026/12/10/Mamdani-NYPD-Angel-Loiang-hate-crime/3221796889995/",
+  "https://www.nbcnews.com/news/us-news/attack-chinese-nail-salon-owner-nyc-was-hate-crime-mayor-says-rcna613776"
  ],
  "recent_topics": [
-  [
-   "2026-12-07T09:01:34.490346+00:00",
-   [
-    "accus",
-    "ben-gvir",
-    "eisenkot",
-    "government",
-    "irresponsibl",
-    "join",
-    "minority",
-    "netanyahu",
-    "propos",
-    "rhetoric",
-    "supporter",
-    "terror",
-    "treason"
-   ],
-   "skipped"
-  ],
   [
    "2026-12-07T09:31:07.554169+00:00",
    [
@@ -17824,19 +17805,33 @@
     "sword"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-10T09:00:57.044455+00:00",
+   [
+    "attack",
+    "chines",
+    "classify",
+    "crim",
+    "hat",
+    "mamdani",
+    "nail",
+    "nyc",
+    "nypd",
+    "official",
+    "owner",
+    "salon"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-10T08:46:09.348206+00:00",
+ "last_draft_at": "2026-12-10T09:00:46.003863+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-10T08:45:34.949711+00:00",
  "run_log": [
-  "12-10 06:30:53 run start",
-  "12-10 06:31:03 listening 11 min",
-  "12-10 06:42:21 listening done",
-  "12-10 06:42:21 run end after 688 s",
   "12-10 06:45:41 run start",
   "12-10 06:47:12 listening 10 min",
   "12-10 06:57:15 listening done",
@@ -17872,7 +17867,11 @@
   "12-10 08:45:34 run start",
   "12-10 08:46:42 listening 10 min",
   "12-10 08:57:11 listening done",
-  "12-10 08:57:11 run end after 696 s"
+  "12-10 08:57:11 run end after 696 s",
+  "12-10 09:00:45 run start",
+  "12-10 09:00:57 listening 11 min",
+  "12-10 09:12:17 listening done",
+  "12-10 09:12:17 run end after 691 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
