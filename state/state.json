@@ -11999,8 +11999,6 @@
   }
  },
  "seen_links": [
-  "https://thehill.com/homenews/senate/6242018-democrats-target-60-seats-2028/",
-  "https://www.newsweek.com/map-democrats-path-60-senate-seats-2028-12766866",
   "https://www.newsweek.com/john-fettermans-election-senate-democrats-12766758",
   "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon",
   "https://www.independent.co.uk/news/world/africa/british-tourist-gored-elephant-cameroon-b3091203.html",
@@ -13998,7 +13996,9 @@
   "https://www.foxnews.com/politics/trump-honors-heroic-israeli-plumber-helped-save-174-lives-touching-hanukkah-celebration",
   "https://www.nytimes.com/2026/12/09/us/politics/trump-pardons-clemency.html",
   "https://www.washingtonpost.com/politics/2026/12/09/trump-installs-second-george-washington-statue-rose-garden/",
-  "https://www.france24.com/en/federal-reserve-defies-trump-with-second-rate-hike"
+  "https://www.france24.com/en/federal-reserve-defies-trump-with-second-rate-hike",
+  "https://www.foxnews.com/politics/congressional-democrats-approve-term-limits-committee-leadership-status-quo-not-working",
+  "https://thehill.com/homenews/senate/6270534-senate-democrats-term-limits-committee-leaders/"
  ],
  "recent_topics": [
   [
@@ -17805,19 +17805,39 @@
     "washington"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-10T04:30:52.251385+00:00",
+   [
+    "agre",
+    "approv",
+    "chair",
+    "committe",
+    "congressional",
+    "dem",
+    "democrat",
+    "generation",
+    "leadership",
+    "limit",
+    "nod",
+    "quo",
+    "senat",
+    "statu",
+    "term",
+    "tim",
+    "vot",
+    "work"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-10T04:15:58.327996+00:00",
+ "last_draft_at": "2026-12-10T04:30:37.567990+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-10T03:48:51.155456+00:00",
  "run_log": [
-  "12-10 02:15:52 run start",
-  "12-10 02:16:24 listening 11 min",
-  "12-10 02:27:19 listening done",
-  "12-10 02:27:19 run end after 687 s",
   "12-10 02:30:45 run start",
   "12-10 02:30:53 listening 11 min",
   "12-10 02:42:12 listening done",
@@ -17853,7 +17873,11 @@
   "12-10 04:15:57 run start",
   "12-10 04:15:59 listening 11 min",
   "12-10 04:27:44 listening done",
-  "12-10 04:27:44 run end after 706 s"
+  "12-10 04:27:44 run end after 706 s",
+  "12-10 04:30:37 run start",
+  "12-10 04:30:52 listening 11 min",
+  "12-10 04:42:11 listening done",
+  "12-10 04:42:11 run end after 693 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
