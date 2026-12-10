@@ -17741,17 +17741,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-10T04:46:36.704460+00:00",
+ "last_draft_at": "2026-12-10T05:02:43.698061+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-10T04:46:00.533275+00:00",
  "run_log": [
-  "12-10 02:45:38 run start",
-  "12-10 02:47:00 listening 10 min",
-  "12-10 02:57:03 listening done",
-  "12-10 02:57:03 run end after 685 s",
   "12-10 03:00:47 run start",
   "12-10 03:01:21 listening 11 min",
   "12-10 03:12:17 listening done",
@@ -17787,7 +17783,11 @@
   "12-10 04:46:00 run start",
   "12-10 04:46:37 listening 11 min",
   "12-10 04:57:30 listening done",
-  "12-10 04:57:30 run end after 690 s"
+  "12-10 04:57:30 run end after 690 s",
+  "12-10 05:01:00 run start",
+  "12-10 05:02:44 listening 10 min",
+  "12-10 05:12:47 listening done",
+  "12-10 05:12:47 run end after 707 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -23941,246 +23941,6 @@
   "2026-12-09": 3
  },
  "roundup": {
-  "2026-12-01": {
-   "status": "built",
-   "plan": {
-    "parts": [
-     {
-      "name": "WAR & CONFLICT",
-      "tag": "#warnews",
-      "stories": [
-       3,
-       8,
-       22,
-       6,
-       7,
-       18,
-       4,
-       29,
-       33
-      ],
-      "hook": "Zelensky warns of strikes. Yemen attack kills 60.",
-      "title": "Zelensky warns of strikes as Houthi attack kills 60",
-      "question": "What is the next step for Qatar in US-Iran talks?",
-      "hashtags": [
-       "#ukraine",
-       "#conflict"
-      ],
-      "tags": [
-       "ukraine war",
-       "yemen attack",
-       "middle east conflict",
-       "russia ukraine",
-       "israel lebanon",
-       "international diplomacy"
-      ],
-      "of": 3
-     },
-     {
-      "name": "US NEWS",
-      "tag": "#usnews",
-      "stories": [
-       2,
-       15,
-       9,
-       12,
-       11,
-       23,
-       26,
-       24,
-       30
-      ],
-      "hook": "Router issue grounds US. House eyes Epstein files.",
-      "title": "Router issue grounds US flights as House eyes Epstein files",
-      "question": "Will the DOJ release the Epstein files?",
-      "hashtags": [
-       "#uspolitics",
-       "#congress"
-      ],
-      "tags": [
-       "us politics",
-       "supreme court",
-       "house vote",
-       "congressional hearing",
-       "us news",
-       "donald trump"
-      ],
-      "of": 3
-     },
-     {
-      "name": "WORLD NEWS",
-      "tag": "#worldnews",
-      "stories": [
-       32,
-       21,
-       16,
-       27,
-       14,
-       17,
-       13,
-       1,
-       19,
-       20,
-       31,
-       34
-      ],
-      "hook": "Warren Buffett dies at 96. Storm hits California.",
-      "title": "Warren Buffett dies at 96 as storm hits California",
-      "question": "How will Berkshire Hathaway adapt after Warren Buffett?",
-      "hashtags": [
-       "#worldnews",
-       "#economy"
-      ],
-      "tags": [
-       "warren buffett",
-       "california storm",
-       "world news",
-       "global economy",
-       "ford germany",
-       "international news"
-      ],
-      "of": 3
-     }
-    ],
-    "dropped": [
-     {
-      "n": 5,
-      "why": "Discusses peace plan talks"
-     },
-     {
-      "n": 10,
-      "why": "Duplicates Eisenkot diplomatic contact"
-     },
-     {
-      "n": 25,
-      "why": "Minor entertainment news"
-     },
-     {
-      "n": 28,
-      "why": "Duplicates Eisenkot diplomatic contact"
-     }
-    ],
-    "ids": [
-     "6ec3aa797d",
-     "67f6eb23d4",
-     "1fdf028e10",
-     "2418b72072",
-     "7d6aaf2df5",
-     "79b8e97234",
-     "59798494d3",
-     "952bda2624",
-     "9458389d69",
-     "97aa989837",
-     "ad79050899",
-     "05492d2774",
-     "2e711b6756",
-     "bb415fa0dd",
-     "0c806fc896",
-     "b23a63fbe7",
-     "6b1efff581",
-     "ca46dca750",
-     "09cd53a280",
-     "896a6bd0fa",
-     "26592c7376",
-     "1db5d06770",
-     "5f2867dc9c",
-     "82d4abd4c5",
-     "650ef77461",
-     "ed6749854a",
-     "5eaea193aa",
-     "0df8e455c2",
-     "0dab1032f6",
-     "1446073cd0",
-     "842d683719",
-     "d206118e9a",
-     "19f8638363",
-     "a01afeab03"
-    ]
-   },
-   "heads": [
-    "Greens become official opposition in Australian state of Victoria",
-    "Contractor says incompatible routers caused nationwide US ground stop",
-    "Zelensky warns Moscow preparing for large-scale strikes in Ukraine",
-    "French President Emmanuel Macron warns US President Donald Trump against interference",
-    "Trump Board of Peace discusses Gaza peace plan talks",
-    "Israeli settlers target churches in occupied West Bank villages",
-    "UN investigation finds Israel committed war crimes in Lebanon",
-    "Russian attacks kill 6 and injure 49 across Ukraine",
-    "Supreme Court hears arguments over state seizure of pilot plane",
-    "Gadi Eisenkot reaches coalition deal with Israeli party leaders",
-    "President Trump nominates former House Republican for US attorney post",
-    "Nvidia CEO Jensen Huang faces closed-door congressional hearing",
-    "UN and Global Fund report progress and funding drops on World AIDS Day",
-    "Migrant boat capsizes off Mauritania en route to Spain",
-    "House to vote on compelling DOJ to release Epstein files",
-    "Ford ends car production in Germany and cuts 2,300 jobs",
-    "Ebola vaccine testing begins in Congo after over 6,000 deaths",
-    "Qatar works to revive US and Iran talks",
-    "Alberto Nunez Feijoo vows to govern Spain following election",
-    "Two US women killed execution style in Panama",
-    "Powerful storm hits California prompting evacuation warnings and closures",
-    "Houthi missile attack kills 60 Yemeni soldiers near Saudi border",
-    "Trump withdraws Texas judge nomination and selects Cornyn candidate",
-    "House Democratic leader Hakeem Jeffries raises concerns over permitting bill",
-    "Oscar-winning British actor Michael Caine dies at 93",
-    "Senate panel advances Eric Ueland for federal watchdog role",
-    "US population faces first decline in over a century",
-    "Donald Trump and Gadi Eisenkot speak by phone",
-    "Trump says Turkiye will return Russian defense systems",
-    "Vice President JD Vance speaks at Samford University in Alabama",
-    "Paraguay arrests former first lady Leticia Ocampos in bank probe",
-    "Berkshire Hathaway announces death of former CEO Warren Buffett at 96",
-    "Trump removes long-term sanctions and restrictions on Azerbaijan",
-    "Delcy Rodriguez announces Venezuela pardons for protest participants"
-   ],
-   "asked_at": "2026-12-02T05:00:48.767602+00:00",
-   "test": false,
-   "msg_id": 1189,
-   "approved_by": "auto",
-   "approved_at": "2026-12-02T08:00:51.756142+00:00",
-   "dispatch_at": "2026-12-02T08:00:51.756146+00:00",
-   "dispatch_tries": 1,
-   "headlines": [
-    "Zelensky warns Moscow preparing for large-scale strikes in Ukraine",
-    "Russian attacks kill 6 and injure 49 across Ukraine",
-    "Houthi missile attack kills 60 Yemeni soldiers near Saudi border",
-    "Israeli settlers target churches in occupied West Bank villages",
-    "UN investigation finds Israel committed war crimes in Lebanon",
-    "Qatar works to revive US and Iran talks",
-    "French President Emmanuel Macron warns US President Donald Trump against interference",
-    "Trump says Turkiye will return Russian defense systems",
-    "Trump removes long-term sanctions and restrictions on Azerbaijan",
-    "Contractor says incompatible routers caused nationwide US ground stop",
-    "House to vote on compelling DOJ to release Epstein files",
-    "Supreme Court hears arguments over state seizure of pilot plane",
-    "Nvidia CEO Jensen Huang faces closed-door congressional hearing",
-    "President Trump nominates former House Republican for US attorney post",
-    "Trump withdraws Texas judge nomination and selects Cornyn candidate",
-    "Senate panel advances Eric Ueland for federal watchdog role",
-    "House Democratic leader Hakeem Jeffries raises concerns over permitting bill",
-    "Vice President JD Vance speaks at Samford University in Alabama",
-    "Berkshire Hathaway announces death of former CEO Warren Buffett at 96",
-    "Powerful storm hits California prompting evacuation warnings and closures",
-    "Ford ends car production in Germany and cuts 2,300 jobs",
-    "US population faces first decline in over a century",
-    "Migrant boat capsizes off Mauritania en route to Spain",
-    "Ebola vaccine testing begins in Congo after over 6,000 deaths",
-    "UN and Global Fund report progress and funding drops on World AIDS Day",
-    "Greens become official opposition in Australian state of Victoria",
-    "Alberto Nunez Feijoo vows to govern Spain following election",
-    "Two US women killed execution style in Panama",
-    "Paraguay arrests former first lady Leticia Ocampos in bank probe",
-    "Delcy Rodriguez announces Venezuela pardons for protest participants"
-   ],
-   "done": {
-    "tt1": true,
-    "log1": true,
-    "tt2": true,
-    "log2": true,
-    "tt3": true,
-    "log3": true
-   }
-  },
   "2026-12-02": {
    "status": "built",
    "plan": {
@@ -25714,6 +25474,155 @@
     "tt3": true,
     "log3": true
    }
+  },
+  "2026-12-09": {
+   "status": "asked",
+   "plan": {
+    "parts": [
+     {
+      "name": "WAR & CONFLICT",
+      "tag": "#warnews",
+      "stories": [
+       2,
+       3,
+       9,
+       12,
+       13,
+       24,
+       30,
+       31
+      ],
+      "hook": "Estonia warns Russia. North Korea fires missile.",
+      "title": "Estonian defense minister warns Europe could withstand Russi",
+      "question": "",
+      "hashtags": [],
+      "tags": [],
+      "of": 3
+     },
+     {
+      "name": "US NEWS",
+      "tag": "#usnews",
+      "stories": [
+       1,
+       7,
+       8,
+       15,
+       19,
+       20,
+       23,
+       25,
+       29,
+       33
+      ],
+      "hook": "Clyde leads Freedom Caucus. Arkansas GOP rallies.",
+      "title": "House Freedom Caucus elects Representative Andrew Clyde as n",
+      "question": "",
+      "hashtags": [],
+      "tags": [],
+      "of": 3
+     },
+     {
+      "name": "WORLD NEWS",
+      "tag": "#worldnews",
+      "stories": [
+       4,
+       5,
+       6,
+       10,
+       11,
+       14,
+       16,
+       17,
+       18,
+       21,
+       22,
+       26,
+       27,
+       28
+      ],
+      "hook": "Iran shuts public offices. Man charged in UK.",
+      "title": "Iran announces emergency public shutdown due to flu and fuel",
+      "question": "",
+      "hashtags": [],
+      "tags": [],
+      "of": 3
+     }
+    ],
+    "dropped": [],
+    "ids": [
+     "76c7adfd59",
+     "26067bad67",
+     "3c76776b9a",
+     "32522e4d78",
+     "f8d14498bb",
+     "db762092f9",
+     "8941ab5730",
+     "5f9c659eee",
+     "f5566ab620",
+     "6237e25e00",
+     "2cf4642e20",
+     "4445e122f2",
+     "6f206875d3",
+     "98c450580c",
+     "353358c1cd",
+     "79ad41a707",
+     "67029538d0",
+     "406190ad6a",
+     "739a7c587c",
+     "0724e43ab6",
+     "e6d8377d1a",
+     "7f2419edf3",
+     "aa2e04f51a",
+     "44c337dd44",
+     "6f3055f1ac",
+     "a47b4b3879",
+     "564cf39d45",
+     "421d5455b4",
+     "f707f66905",
+     "0fb5ceb2cc",
+     "95c6691b96",
+     "7cba6f19e4",
+     "24641b9a33"
+    ]
+   },
+   "heads": [
+    "House Freedom Caucus elects Representative Andrew Clyde as new chairman",
+    "Estonian defense minister warns Europe could withstand Russian air attacks",
+    "North Korea fires unidentified projectile into Sea of Japan",
+    "Iran announces emergency public shutdown due to flu and fuel shortages",
+    "British-Iranian man charged with surveillance in London court",
+    "Lebanese army reopens roads blocked by Hezbollah supporters",
+    "Arkansas Republicans rally for release of detained local resident",
+    "Alexandria Ocasio-Cortez assumes Democratic frontrunner status in New York Senate race",
+    "Poland deploys fighter jets following fresh Russian attacks on Ukraine",
+    "Iceland climate minister warns of Atlantic current collapse",
+    "UK government says Iranian state actors likely carried out cyberattack",
+    "Russia targets two Ukrainian regions during overnight air attack",
+    "Zelenskyy suggests White House does not want Ukraine to win",
+    "Australian bank and supermarket targeted by AI-fuelled cyber attacks",
+    "House Republican criticizes administration warning over Ukraine aid",
+    "NASA and Italy sign agreement to build moon habitat",
+    "European Commission reveals rapid-action trade war tools",
+    "Israel parliament repeals key parts of judicial reform",
+    "Alexandria Ocasio-Cortez raises two million dollars for Senate campaign",
+    "Mitch McConnell delivers first Senate floor speech in months",
+    "Overnight storms kill at least eight people in Paraguay",
+    "FBI director Kash Patel travels to Moscow",
+    "Senators Sanders and Wyden introduce Medicare for All bill in US",
+    "Russian military claims capture of Orikhiv",
+    "US lawmakers urge funding cuts to Israel at Capitol screening",
+    "Woman charged with murder after two girls shot in Columbus",
+    "Britain files new sex offence charges against Andrew Tate",
+    "China expresses serious concern over US intelligence sharing with AI firms",
+    "Supreme Court unanimously rules on internet privacy lawsuit",
+    "Hundreds flee Carrefour community in Haiti amid security force operations",
+    "Colombian president says drone attack targeted his helicopter",
+    "French Holocaust survivor Ginette Kolinka dies at 101",
+    "Education Department ends American Bar Association law school accreditation status"
+   ],
+   "asked_at": "2026-12-10T05:02:43.393467+00:00",
+   "test": false,
+   "msg_id": 1470
   }
  },
  "run_once_done": [
