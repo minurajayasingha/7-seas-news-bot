@@ -12382,8 +12382,6 @@
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-putin-zelensky-oil-refineries-casualties-map-b3091150.html",
-  "https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway",
   "https://www.nytimes.com/2026/11/25/world/middleeast/road-fire-near-cairo-kills-dozens-after-petroleum-laden-truck-crashes.html",
   "https://www.newsweek.com/anthropic-dario-amodei-ai-human-free-will-warning-12769117",
   "https://www.axios.com/2026/11/25/anthropic-dario-amodei-ai-free-will-contro-axios",
@@ -14381,7 +14379,9 @@
   "https://www.washingtonpost.com/national-security/2026/12/10/top-democrat-says-he-will-call-rubio-testify-before-house-committee/",
   "https://thehill.com/homenews/house/6272471-boebert-ethics-cleared-misconduct/",
   "https://www.upi.com/Top_News/US/2026/12/10/maxine-waters-elected-chair-financial-committee/9981796925644/",
-  "https://www.foxnews.com/politics/lauren-boebert-cleared-ethics-committee-over-sexual-misconduct-allegations"
+  "https://www.foxnews.com/politics/lauren-boebert-cleared-ethics-committee-over-sexual-misconduct-allegations",
+  "https://www.washingtonexaminer.com/news/entertainment/4829682/hollywood-lobby-congress-federal-film-tax-credit/",
+  "https://www.newsweek.com/new-bill-would-raise-federal-minimum-wage-25-hour-12813447"
  ],
  "recent_topics": [
   [
@@ -18163,19 +18163,36 @@
     "water"
    ],
    "79a4fd7fbe"
+  ],
+  [
+   "2026-12-10T20:01:24.864196+00:00",
+   [
+    "25",
+    "bill",
+    "congress",
+    "credit",
+    "federal",
+    "film",
+    "heavyweight",
+    "hollywood",
+    "hour",
+    "lobby",
+    "minimum",
+    "rais",
+    "stall",
+    "tax",
+    "wag"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-10T19:46:55.682095+00:00",
+ "last_draft_at": "2026-12-10T20:00:56.721284+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-10T19:45:35.978193+00:00",
  "run_log": [
-  "12-10 17:45:43 run start",
-  "12-10 17:47:16 listening 10 min",
-  "12-10 17:57:19 listening done",
-  "12-10 17:57:19 run end after 696 s",
   "12-10 18:03:35 run start",
   "12-10 18:04:06 listening 11 min",
   "12-10 18:15:24 listening done",
@@ -18211,7 +18228,11 @@
   "12-10 19:45:35 run start",
   "12-10 19:47:28 listening 10 min",
   "12-10 19:57:08 listening done",
-  "12-10 19:57:08 run end after 692 s"
+  "12-10 19:57:08 run end after 692 s",
+  "12-10 20:00:56 run start",
+  "12-10 20:01:24 listening 11 min",
+  "12-10 20:12:43 listening done",
+  "12-10 20:12:43 run end after 707 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
