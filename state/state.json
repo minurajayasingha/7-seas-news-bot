@@ -12006,11 +12006,98 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122118485079548584_2407576963390665"
+  },
+  "f00cb5fa4f": {
+   "id": "f00cb5fa4f",
+   "headline": "Vladimir Putin holds year-end news conference in Russia",
+   "summary": "Russian President Vladimir Putin is holding his year-end news conference. The nationally televised event features a carefully stage-managed question-and-answer session taking questions from journalists and ordinary citizens.",
+   "label": "WORLD",
+   "hook": "What signals will Vladimir Putin send regarding his military strategy?",
+   "key_points": [
+    "The event is broadcast nationally.",
+    "Questions come from journalists and ordinary Russians.",
+    "The FBI chief's Moscow visit was revealed."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#WorldNews",
+    "#Russia",
+    "#VladimirPutin"
+   ],
+   "sources": [
+    "France 24",
+    "The Independent"
+   ],
+   "link": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-zelensky-putin-uk-nato-b3100060.html",
+   "links": [
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-zelensky-putin-uk-nato-b3100060.html"
+    ],
+    [
+     "France 24",
+     "https://www.france24.com/en/europe/20261210-putin-holds-annual-year-end-news-conference-amid-ukraine-conflict"
+    ]
+   ],
+   "bg": {
+    "type": "people",
+    "photos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Kremlin.ru / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "Vladimir Putin"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Vladimir Putin holds year-end news conference in Russia",
+    "people": [
+     "Vladimir Putin"
+    ],
+    "image_query": "Moscow city skyline",
+    "image_queries": [
+     "Moscow cityscape",
+     "Kremlin walls",
+     "Russian television studio",
+     "Moscow street view"
+    ],
+    "image_style": "person",
+    "location": "Moscow, Russia",
+    "nearby_city": "Moscow, Russia",
+    "event_query": "Putin press conference",
+    "topic_photo": "microphone",
+    "label": "WORLD",
+    "action_subject": "",
+    "news_time": "2026-12-10T01:51:28+00:00"
+   },
+   "created_at": "2026-12-10T07:16:29.014721+00:00",
+   "news_time": "2026-12-10T01:51:28+00:00",
+   "news_latest": "2026-12-10T07:11:09+00:00",
+   "importance": 6,
+   "caption": "Vladimir Putin holds year-end news conference in Russia\n\nRussian President Vladimir Putin is holding his year-end news conference. The nationally televised event features a carefully stage-managed question-and-answer session taking questions from journalists and ordinary citizens.\n\n💬 What signals will Vladimir Putin send regarding his military strategy?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#WorldNews #Russia #VladimirPutin #7SeasNews",
+   "photo_line": "📷 10/10 Vladimir Putin",
+   "status": "posted",
+   "tg_message_id": 1472,
+   "tg_file_id": "AgACAgUAAxkDAAIFwGsaUc_mWPVMQPKye8gjgw0EJQsrAAKtE2sbJ-rRVLticAgn5MoHAQADAgADdwADPQQ",
+   "queued_at": "2026-12-10T07:16:31.378434+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-10T07:16:31.378457+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122118492201548584",
+   "posted_at": "2026-12-10T07:16:31.730048+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 10 · 2:16 AM New York · 12:46 PM Sri Lanka\n\n<b>Vladimir Putin holds year-end news conference in Russia</b>\n<i>France 24, The Independent</i>\n🟢 <b>Latest:</b> 12:41 PM Sri Lanka (5 min ago) · first reported 7:21 AM\n📷 10/10 Vladimir Putin\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122118492201548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1190,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122118492201548584_1523538716306025"
   }
  },
  "seen_links": [
-  "https://www.theguardian.com/uk-news/2026/nov/25/two-charged-burglary-trespass-prince-princess-wales-home-norfolk",
-  "https://www.today.com/video/new-details-emerge-on-break-in-at-william-and-kate-s-home-274155589878",
   "https://www.nbcnews.com/world/united-kingdom/prince-william-princess-kate-break-in-sandringham-estate-charges-rcna611159",
   "https://thehill.com/policy/international/6242020-kilmar-abrego-garcia-self-deport-spain-arrival/",
   "https://www.upi.com/Top_News/US/2026/11/25/Abrego-Garcia-leaves-US-for-Spain/2891795607503/",
@@ -14008,7 +14095,9 @@
   "https://thehill.com/homenews/administration/6270666-trump-rejects-iran-troop-withdrawal/",
   "https://www.nbcnews.com/video/sen-bill-cassidy-calls-vote-to-convict-trump-the-best-of-his-life-275002437850",
   "https://www.nbcnews.com/politics/congress/parting-shot-cassidy-calls-vote-convict-trump-best-life-rcna613826",
-  "https://www.theguardian.com/us-news/2026/dec/09/bill-cassidy-trump-impeachment-vote-farewell-speech"
+  "https://www.theguardian.com/us-news/2026/dec/09/bill-cassidy-trump-impeachment-vote-farewell-speech",
+  "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-zelensky-putin-uk-nato-b3100060.html",
+  "https://www.france24.com/en/europe/20261210-putin-holds-annual-year-end-news-conference-amid-ukraine-conflict"
  ],
  "recent_topics": [
   [
@@ -17815,19 +17904,37 @@
     "vot"
    ],
    "317cae3134"
+  ],
+  [
+   "2026-12-10T07:16:31.378290+00:00",
+   [
+    "annual",
+    "chief",
+    "conferenc",
+    "conflict",
+    "fbi",
+    "hold",
+    "hours-long",
+    "moscow",
+    "putin",
+    "reveal",
+    "set",
+    "ukrain",
+    "ukraine-russia",
+    "visit",
+    "war",
+    "year-end"
+   ],
+   "f00cb5fa4f"
   ]
  ],
- "last_draft_at": "2026-12-10T07:00:48.020505+00:00",
+ "last_draft_at": "2026-12-10T07:16:17.320690+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-10T06:45:41.824055+00:00",
  "run_log": [
-  "12-10 04:46:00 run start",
-  "12-10 04:46:37 listening 11 min",
-  "12-10 04:57:30 listening done",
-  "12-10 04:57:30 run end after 690 s",
   "12-10 05:01:00 run start",
   "12-10 05:02:44 listening 10 min",
   "12-10 05:12:47 listening done",
@@ -17863,12 +17970,15 @@
   "12-10 07:00:47 run start",
   "12-10 07:00:57 listening 11 min",
   "12-10 07:12:15 listening done",
-  "12-10 07:12:15 run end after 688 s"
+  "12-10 07:12:15 run end after 688 s",
+  "12-10 07:16:10 run start",
+  "12-10 07:16:46 listening 11 min",
+  "12-10 07:27:40 listening done",
+  "12-10 07:27:40 run end after 689 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Health-connector-board-meeting_25192590940_o.jpg/1920px-Health-connector-board-meeting_25192590940_o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Tourists_in_the_rotunda%2C_United_States_Capitol%2C_Washington%2C_D.C.%2C_2007.jpg/1920px-Tourists_in_the_rotunda%2C_United_States_Capitol%2C_Washington%2C_D.C.%2C_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Visita_del_Primer_Ministro_de_Israel%2C_Benjam%C3%ADn_Netanyahu_2017_39.jpg/1280px-Visita_del_Primer_Ministro_de_Israel%2C_Benjam%C3%ADn_Netanyahu_2017_39.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/US_Navy_041102-N-5134H-001_Master_Chief_Aviation_Electronics_Mate_Edward_Betz_departs_a_voters_polling_place_at_Oak_Harbor_School_District_Administration_Building_201.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -17907,7 +18017,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Searching_for_drugs_-_Colombia_police_%2852417488564%29.jpg/1920px-Searching_for_drugs_-_Colombia_police_%2852417488564%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Ginette_Kolinka_lors_d%E2%80%99un_t%C3%A9moigne_devant_des_lyc%C3%A9ens_%C3%A0_Dunkerque%2C_le_21_mai_2019.jpg/1280px-Ginette_Kolinka_lors_d%E2%80%99un_t%C3%A9moigne_devant_des_lyc%C3%A9ens_%C3%A0_Dunkerque%2C_le_21_mai_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/UDC_School_of_Law_-_Around_UDC-DCSL_%2823595298115%29.jpg/1920px-UDC_School_of_Law_-_Around_UDC-DCSL_%2823595298115%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Voters_receive_ballots_at_a_polling_station_in_Washington_DC%2C_5_Nov._2024.jpg/1920px-Voters_receive_ballots_at_a_polling_station_in_Washington_DC%2C_5_Nov._2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Voters_receive_ballots_at_a_polling_station_in_Washington_DC%2C_5_Nov._2024.jpg/1920px-Voters_receive_ballots_at_a_polling_station_in_Washington_DC%2C_5_Nov._2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   ],
   "pools": {
    "donald trump": {
@@ -21493,11 +21604,6 @@
    "voters at polling station"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Bruneian_police_officer_in_Belait.jpg/1920px-Bruneian_police_officer_in_Belait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|8da65b8b": {
-    "s": 6,
-    "w": "police officer in uniform",
-    "p": "Generic photo of a police officer, not related to the specific New Jersey incide"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Cordon_%286368536%29.jpg/1920px-Cordon_%286368536%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|8da65b8b": {
     "s": 0,
     "w": "soldiers and military vehicles",
@@ -23992,6 +24098,11 @@
     "s": 0,
     "w": "ballot drop box",
     "p": "not a Senate farewell speech"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Vladimir_Putin_on_gala_match_%282014-05-10%29.jpg/1280px-Vladimir_Putin_on_gala_match_%282014-05-10%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Vladimir Putin": {
+    "s": 0,
+    "w": "Putin playing ice hockey",
+    "p": "shows ice hockey instead of news conference"
    }
   }
  },
@@ -24003,10 +24114,10 @@
   "2026-12-07": 31,
   "2026-12-08": 31,
   "2026-12-09": 33,
-  "2026-12-10": 1
+  "2026-12-10": 2
  },
- "last_auto_at": "2026-12-10T06:46:58.878205+00:00",
- "last_post_at": "2026-12-10T06:47:03.998275+00:00",
+ "last_auto_at": "2026-12-10T07:16:31.730048+00:00",
+ "last_post_at": "2026-12-10T07:16:36.999008+00:00",
  "reels_count": {
   "2026-12-03": 3,
   "2026-12-04": 3,
