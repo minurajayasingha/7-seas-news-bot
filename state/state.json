@@ -12636,12 +12636,6 @@
   }
  },
  "seen_links": [
-  "https://www.bbc.co.uk/news/articles/ckn806qq760po?at_medium=RSS&at_campaign=rss",
-  "https://www.aljazeera.com/video/newsfeed/2026/11/25/king-tides-and-big-waves-batter-coastal-california?traffic_source=rss",
-  "https://www.independent.co.uk/news/world/americas/pacifica-pier-collapse-king-tides-california-b3091784.html",
-  "https://www.aljazeera.com/news/2026/11/26/ukraine-attacks-russian-military-base-says-five-planes-struck?traffic_source=rss",
-  "https://www.independent.co.uk/news/world/europe/savasleyka-air-base-russia-ukraine-strike-b3091788.html",
-  "https://www.newsweek.com/jared-kushner-draws-criticism-for-calling-putin-a-grandmaster-of-politics-12769372",
   "https://thehill.com/policy/international/6244109-kushner-calls-putin-grandmaster/",
   "https://thehill.com/regulation/court-battles/6244298-judge-blocks-fcc-from-early-renewal-of-abc-licenses/",
   "https://www.nbcnews.com/business/media/judge-blocks-fcc-review-abc-station-licenses-now-rcna601892",
@@ -14635,7 +14629,13 @@
   "https://www.newsweek.com/entertainment/don-mclean-american-pie-singer-dead-cardiac-arrest-12814423",
   "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss",
   "https://www.newsweek.com/college-sports-act-blocked-list-of-house-republicans-who-voted-against-it-12814012",
-  "https://www.nytimes.com/2026/12/10/us/politics/college-sports-bill-congress.html"
+  "https://www.nytimes.com/2026/12/10/us/politics/college-sports-bill-congress.html",
+  "https://www.npr.org/2026/12/10/nx-s1-6071867/sharp-questions-from-lawmakers-on-early-iranian-attack-that-killed-6-u-s-soldiers",
+  "https://www.washingtonpost.com/national-security/2026/12/10/iranian-attack-that-killed-us-troops-left-more-wounded-than-previously-known/",
+  "https://www.nytimes.com/2026/12/10/us/politics/republicans-restrictions-loans-trump-family-ties.html",
+  "https://www.washingtonpost.com/politics/2026/12/10/defense-bill-would-limit-federal-lending-businesses-tied-trumps-family/",
+  "https://www.independent.co.uk/news/world/americas/us-politics/mike-johnson-retire-congress-b3100742.html",
+  "https://www.axios.com/2026/12/10/mike-johnson-house-republicans-revolt-college-sports-fisa"
  ],
  "recent_topics": [
   [
@@ -18372,19 +18372,70 @@
     "vot"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-10T23:16:35.446722+00:00",
+   [
+    "attack",
+    "early",
+    "iranian",
+    "kill",
+    "known",
+    "lawmaker",
+    "previously",
+    "question",
+    "sharp",
+    "soldier",
+    "wound"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-10T23:16:40.574589+00:00",
+   [
+    "bill",
+    "business",
+    "company",
+    "defens",
+    "family",
+    "federal",
+    "led",
+    "lend",
+    "limit",
+    "loan",
+    "restrict",
+    "som",
+    "tie",
+    "tied",
+    "trump"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-10T23:16:44.631037+00:00",
+   [
+    "call",
+    "final",
+    "gop",
+    "johnson",
+    "legislativ",
+    "mik",
+    "push",
+    "quit",
+    "revolt",
+    "stymy",
+    "want"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-10T23:00:54.316404+00:00",
+ "last_draft_at": "2026-12-10T23:15:41.762941+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-10T22:45:41.250161+00:00",
  "run_log": [
-  "12-10 20:45:37 run start",
-  "12-10 20:47:40 listening 9 min",
-  "12-10 20:57:18 listening done",
-  "12-10 20:57:18 run end after 701 s",
   "12-10 21:00:46 run start",
   "12-10 21:00:56 listening 11 min",
   "12-10 21:12:15 listening done",
@@ -18420,7 +18471,11 @@
   "12-10 23:00:53 run start",
   "12-10 23:06:28 listening 6 min",
   "12-10 23:12:21 listening done",
-  "12-10 23:12:21 run end after 687 s"
+  "12-10 23:12:21 run end after 687 s",
+  "12-10 23:15:41 run start",
+  "12-10 23:16:44 listening 10 min",
+  "12-10 23:27:13 listening done",
+  "12-10 23:27:13 run end after 692 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
