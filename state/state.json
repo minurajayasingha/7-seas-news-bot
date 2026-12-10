@@ -12274,11 +12274,6 @@
   }
  },
  "seen_links": [
-  "https://www.newsweek.com/federal-judge-blocks-trump-birthright-citizenship-lawsuit-12768697",
-  "https://www.washingtonexaminer.com/news/justice/4815151/jamee-comans-mahmoud-khalil-promotion-immigration/",
-  "https://www.newsweek.com/jd-vance-nvidia-key-role-controlling-chip-sales-china-12768618",
-  "https://www.independent.co.uk/news/world/americas/us-politics/howard-lutnick-agents-security-detail-b3091630.html",
-  "https://www.euronews.com/2026/11/25/at-least-30-killed-in-highway-fire-in-cairo-district",
   "https://www.aljazeera.com/video/newsfeed/2026/11/25/aje-onl-nf_dozens-killed-in-egypt-vehicle-fire-251126?traffic_source=rss",
   "https://www.aljazeera.com/video/newsfeed/2026/11/25/ukrainian-laser-downs-russian-jet-powered-drone-in-world-first?traffic_source=rss",
   "https://kyivindependent.com/ukrainian-journalists-outnumbered-30-to-1-by-russian-propagandists-during-oleshky-evacuation-reporter-says/",
@@ -14273,7 +14268,12 @@
   "https://www.nbcnews.com/video/house-passes-bill-to-ban-stock-purchases-by-lawmakers-275030597708",
   "https://www.france24.com/en/video/20261210-us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing",
   "https://www.independent.co.uk/news/world/americas/howard-lutnick-china-donald-trump-chinese-house-intelligence-committee-b3100355.html",
-  "https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/"
+  "https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/",
+  "https://www.independent.co.uk/news/world/americas/us-politics/trump-aoc-comment-bartenders-b3100513.html",
+  "https://www.washingtonexaminer.com/news/white-house/4829637/trump-gives-aoc-credit-bartender-to-likely-new-york-senator/",
+  "https://www.upi.com/Top_News/US/2026/12/10/Nvidia-Huang-pay-cut/1951796904216/",
+  "https://www.washingtonexaminer.com/policy/technology/4829388/nvidia-slashes-jensen-huang-salary-forgoing-cash-bonuses-forfeited-awards-unvested/",
+  "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
  ],
  "recent_topics": [
   [
@@ -17981,19 +17981,33 @@
     "vot"
    ],
    "74f5f3c5bb"
+  ],
+  [
+   "2026-12-10T16:01:19.192679+00:00",
+   [
+    "america",
+    "aoc",
+    "bartender",
+    "credit",
+    "giv",
+    "gush",
+    "likely",
+    "lov",
+    "ris",
+    "senator",
+    "trump",
+    "york"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-10T15:46:11.974654+00:00",
+ "last_draft_at": "2026-12-10T16:00:49.288083+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-10T15:45:37.693817+00:00",
  "run_log": [
-  "12-10 13:31:11 run start",
-  "12-10 13:31:21 listening 11 min",
-  "12-10 13:42:39 listening done",
-  "12-10 13:42:39 run end after 688 s",
   "12-10 13:45:35 run start",
   "12-10 13:47:45 listening 9 min",
   "12-10 13:57:23 listening done",
@@ -18029,7 +18043,11 @@
   "12-10 15:45:37 run start",
   "12-10 15:47:28 listening 10 min",
   "12-10 15:57:07 listening done",
-  "12-10 15:57:07 run end after 689 s"
+  "12-10 15:57:07 run end after 689 s",
+  "12-10 16:00:48 run start",
+  "12-10 16:01:55 listening 10 min",
+  "12-10 16:12:24 listening done",
+  "12-10 16:12:24 run end after 695 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
