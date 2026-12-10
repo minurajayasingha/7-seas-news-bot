@@ -12469,8 +12469,6 @@
   }
  },
  "seen_links": [
-  "https://www.upi.com/Top_News/World-News/2026/11/25/france-esa-hera-spacecraft-nasa-asteroid/2221795636348/",
-  "https://news.sky.com/story/stadium-sized-crater-left-in-asteroid-after-nasas-planetary-protection-test-13616510",
   "https://www.bbc.co.uk/news/articles/cw8dv112r5gmo?at_medium=RSS&at_campaign=rss",
   "https://www.france24.com/en/poland-says-will-create-no-fly-zone-at-ukraine-border-after-repeated-airspace-violations",
   "https://kyivindependent.com/ukraine-war-latest-poland-plans-no-fly-zone-near-ukraine-border-asks-nato-to-intercept-russian-missiles-over-ukraine/",
@@ -14468,7 +14466,9 @@
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-files-transparency-act-b3100568.html",
   "https://www.washingtonexaminer.com/news/white-house/4829857/trump-better-things-to-do-sign-epstein-bill/",
   "https://www.euronews.com/2026/12/10/video-shows-crocodiles-gang-allegedly-used-to-disappear-victims-in-ecuador",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/10/crocodiles-used-to-disappear-victims-recovered-in-ecuador?traffic_source=rss"
+  "https://www.aljazeera.com/video/newsfeed/2026/12/10/crocodiles-used-to-disappear-victims-recovered-in-ecuador?traffic_source=rss",
+  "https://www.foxnews.com/politics/biden-won-more-votes-than-any-us-president-gets-rejected-library-picked-host-his-legacy",
+  "https://www.washingtonpost.com/politics/2026/12/10/joe-biden-presidential-center-plans-hit-snag-library-says-it-wasnt-consulted/"
  ],
  "recent_topics": [
   [
@@ -18234,19 +18234,42 @@
     "video"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-10T18:04:06.455394+00:00",
+   [
+    "any",
+    "back",
+    "biden",
+    "center",
+    "consult",
+    "get",
+    "hit",
+    "host",
+    "legacy",
+    "library",
+    "pick",
+    "plan",
+    "president",
+    "presidential",
+    "push",
+    "reject",
+    "snag",
+    "vot",
+    "wasnt",
+    "wilmington",
+    "won"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-10T17:46:20.160004+00:00",
+ "last_draft_at": "2026-12-10T18:03:35.721659+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-10T17:45:43.840264+00:00",
  "run_log": [
-  "12-10 15:15:41 run start",
-  "12-10 15:16:13 listening 11 min",
-  "12-10 15:27:07 listening done",
-  "12-10 15:27:07 run end after 686 s",
   "12-10 15:30:44 run start",
   "12-10 15:31:03 listening 11 min",
   "12-10 15:42:23 listening done",
@@ -18282,7 +18305,11 @@
   "12-10 17:45:43 run start",
   "12-10 17:47:16 listening 10 min",
   "12-10 17:57:19 listening done",
-  "12-10 17:57:19 run end after 696 s"
+  "12-10 17:57:19 run end after 696 s",
+  "12-10 18:03:35 run start",
+  "12-10 18:04:06 listening 11 min",
+  "12-10 18:15:24 listening done",
+  "12-10 18:15:24 run end after 709 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
