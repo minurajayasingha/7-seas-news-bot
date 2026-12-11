@@ -12086,11 +12086,96 @@
     "shares": 0
    },
    "stats_at": "2026-12-11T04:46:03.806154+00:00"
+  },
+  "5f0d6a9d36": {
+   "id": "5f0d6a9d36",
+   "headline": "Australian prime minister reassures public after cyber-attacks target government and supermarkets",
+   "summary": "Prime Minister Anthony Albanese stated that the government was prepared for ongoing cyber-attacks. Officials report that hundreds of criminal cyber actors are involved in attacks affecting supermarkets and a federal government department.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "Major supermarket chain Woolworths remained offline for a fourth day",
+    "Attacks spread to a federal government department",
+    "Intelligence agency boss reported hundreds of criminal cyber actors involved"
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Australia",
+    "#CyberSecurity",
+    "#WorldNews"
+   ],
+   "sources": [
+    "BBC",
+    "The Guardian"
+   ],
+   "link": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+   "links": [
+    [
+     "The Guardian",
+     "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Perth_CBD_skyline%2C_Western_Australia%2C_2022%2C_14.jpg/1920px-Perth_CBD_skyline%2C_Western_Australia%2C_2022%2C_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Kgbo / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 5,
+      "shows": "Perth city skyline Australia"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Australian prime minister reassures public after cyber-attacks target government and supermarkets",
+    "people": [],
+    "image_query": "Australian Parliament House",
+    "image_queries": [
+     "supermarket exterior",
+     "computer server room",
+     "federal government building",
+     "digital security concept"
+    ],
+    "image_style": "person",
+    "location": "Australia",
+    "nearby_city": "Canberra, Australia",
+    "event_query": "Australia cyber attacks press conference",
+    "topic_photo": "computer server room",
+    "label": "WORLD",
+    "action_subject": "",
+    "news_time": "2026-12-11T03:11:04+00:00"
+   },
+   "created_at": "2026-12-11T05:02:52.718754+00:00",
+   "news_time": "2026-12-11T03:11:04+00:00",
+   "news_latest": "2026-12-11T03:40:49+00:00",
+   "importance": 6,
+   "caption": "Australian prime minister reassures public after cyber-attacks target government and supermarkets\n\nPrime Minister Anthony Albanese stated that the government was prepared for ongoing cyber-attacks. Officials report that hundreds of criminal cyber actors are involved in attacks affecting supermarkets and a federal government department.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Australia #CyberSecurity #WorldNews #7SeasNews",
+   "photo_line": "📷 5/10 Perth city skyline Australia",
+   "status": "posted",
+   "tg_message_id": 1507,
+   "tg_file_id": "AgACAgUAAxkDAAIF42sbg__XM5oP1pDsCib9FKtNomZaAAK5EmsbJ-rZVEHtboajEiphAQADAgADdwADPQQ",
+   "queued_at": "2026-12-11T05:02:55.559789+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-11T05:02:55.559821+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122118838125548584",
+   "posted_at": "2026-12-11T05:02:55.895402+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 11 · 12:03 AM New York · 10:33 AM Sri Lanka\n\n<b>Australian prime minister reassures public after cyber-attacks target government and supermarkets</b>\n<i>BBC, The Guardian</i>\n🟡 <b>Latest:</b> 9:10 AM Sri Lanka (1h 22m ago) · first reported 8:41 AM\n📷 5/10 Perth city skyline Australia\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122118838125548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “Australian bank and supermarket targeted by AI-fuelled cyber attacks”. Tap 🗑 Delete if it's the same news.</i>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1226,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122118838125548584_1700052628435843"
   }
  },
  "seen_links": [
-  "https://www.euronews.com/2026/11/26/north-koreas-kim-vows-to-build-more-nuclear-weapons-after-ignoring-trumps-overture",
-  "https://www.aljazeera.com/news/2026/11/26/kim-jong-un-says-north-korea-should-widen-deployment-of-tactical-nukes?traffic_source=rss",
   "https://www.upi.com/Top_News/US/2026/11/26/Miami-International-Airport-FedEx/5521795672514/",
   "https://www.bbc.co.uk/news/articles/ckm2mz3prq77o?at_medium=RSS&at_campaign=rss",
   "https://www.washingtonexaminer.com/policy/infrastructure/4816086/ground-stop-miami-airport-fedex-plane-overshoots-runway/",
@@ -14088,7 +14173,9 @@
   "https://www.washingtonexaminer.com/news/house/4830843/haley-stevens-el-sayed-book-deal/",
   "https://www.foxnews.com/politics/rep-haley-stevens-declares-long-live-capital-markets-calls-el-sayed-book-deal-slap-face",
   "https://www.newsweek.com/texas-republican-challenges-trump-border-wall-as-contractors-damage-land-12815057",
-  "https://thehill.com/policy/energy-environment/6273416-texas-big-bend-border-construction-eminent-domain/"
+  "https://thehill.com/policy/energy-environment/6273416-texas-big-bend-border-construction-eminent-domain/",
+  "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+  "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss"
  ],
  "recent_topics": [
   [
@@ -17836,19 +17923,38 @@
     "wall"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-11T05:02:55.559614+00:00",
+   [
+    "attack",
+    "australian",
+    "behind",
+    "criminal",
+    "cyber-attack",
+    "gang",
+    "giant",
+    "government",
+    "hack",
+    "hand",
+    "offlin",
+    "reassur",
+    "retail",
+    "servic",
+    "stay",
+    "supermarket",
+    "target"
+   ],
+   "5f0d6a9d36"
   ]
  ],
- "last_draft_at": "2026-12-11T04:46:44.005157+00:00",
+ "last_draft_at": "2026-12-11T05:00:54.268625+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-11T04:46:03.806154+00:00",
  "run_log": [
-  "12-11 02:30:42 run start",
-  "12-11 02:30:52 listening 11 min",
-  "12-11 02:42:12 listening done",
-  "12-11 02:42:12 run end after 689 s",
   "12-11 02:45:38 run start",
   "12-11 02:46:57 listening 10 min",
   "12-11 02:57:25 listening done",
@@ -17884,12 +17990,15 @@
   "12-11 04:46:03 run start",
   "12-11 04:46:50 listening 11 min",
   "12-11 04:57:45 listening done",
-  "12-11 04:57:45 run end after 702 s"
+  "12-11 04:57:45 run end after 702 s",
+  "12-11 05:00:50 run start",
+  "12-11 05:03:11 listening 9 min",
+  "12-11 05:12:25 listening done",
+  "12-11 05:12:25 run end after 694 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Door_to_Senate_Chamber_MN_State_Capitol.jpg/1920px-Door_to_Senate_Chamber_MN_State_Capitol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Scioto_through_Downtown_Columbus_1.jpg/1920px-Scioto_through_Downtown_Columbus_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Andrew_Tate_-_James_Tamim_Upload_%28Cropped_Wide%29.png/1280px-Andrew_Tate_-_James_Tamim_Upload_%28Cropped_Wide%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/WikimediaServersOct07_2.JPG/1920px-WikimediaServersOct07_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -17928,7 +18037,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/US_Capitol_west_side_at_dusk.JPG/1920px-US_Capitol_west_side_at_dusk.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/e/e9/Indiana_State_Senate_Chamber%2C_Indiana_Statehouse%2C_Indianapolis%2C_Indiana.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Don_McLean_%2855419181318%29.jpg/1280px-Don_McLean_%2855419181318%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://upload.wikimedia.org/wikipedia/commons/0/0b/Gadi_Eisenkot_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "https://upload.wikimedia.org/wikipedia/commons/0/0b/Gadi_Eisenkot_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Perth_CBD_skyline%2C_Western_Australia%2C_2022%2C_14.jpg/1920px-Perth_CBD_skyline%2C_Western_Australia%2C_2022%2C_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -21619,16 +21729,6 @@
    "senate chamber"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/US_Navy_050217-F-7203T-022_Secretary_of_Defense_Donald_H._Rumsfeld%2C_meets_with_U.S._Sen._Edward_Kennedy_%28D-MA%29%2C_center%2C_and_Sen._Carl_Levin_%28D-MI%29_prior_to_the_start_of_the_Senate_Armed_Services_Committee_hearing_in_the_Hart_Se.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|9bfbc288": {
-    "s": 6,
-    "w": "senate committee hearing room",
-    "p": "generic file photo of senate committee"
-   },
-   "https://upload.wikimedia.org/wikipedia/commons/a/aa/Howard_Lutnick_interviewed_in_Nothing_Left_Unsaid_Podcast_%282024%29_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|person: Howard Lutnick": {
-    "s": 0,
-    "w": "person",
-    "p": "Person pictured is not Howard Lutnick."
-   },
    "https://upload.wikimedia.org/wikipedia/commons/d/de/Howard_Lutnick_interviewed_in_Nothing_Left_Unsaid_Podcast_%282024%29_02.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|person: Howard Lutnick": {
     "s": 0,
     "w": "Howard Lutnick portrait",
@@ -24118,21 +24218,31 @@
     "s": 10,
     "w": "Gadi Eisenkot",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Lake_MacKay_Australia.jpg/1920px-Lake_MacKay_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|00306f8b": {
+    "s": 0,
+    "w": "satellite image of landscape",
+    "p": "satellite photo instead of cyber-attack story"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Perth_CBD_skyline%2C_Western_Australia%2C_2022%2C_14.jpg/1920px-Perth_CBD_skyline%2C_Western_Australia%2C_2022%2C_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|00306f8b": {
+    "s": 5,
+    "w": "Perth city skyline Australia",
+    "p": ""
    }
   }
  },
  "comment_perm_told": true,
  "auto_count": {
-  "2026-12-04": 35,
   "2026-12-05": 20,
   "2026-12-06": 29,
   "2026-12-07": 31,
   "2026-12-08": 31,
   "2026-12-09": 33,
-  "2026-12-10": 31
+  "2026-12-10": 31,
+  "2026-12-11": 1
  },
- "last_auto_at": "2026-12-11T01:01:24.675656+00:00",
- "last_post_at": "2026-12-11T01:01:29.735853+00:00",
+ "last_auto_at": "2026-12-11T05:02:55.895402+00:00",
+ "last_post_at": "2026-12-11T05:03:01.719022+00:00",
  "reels_count": {
   "2026-12-04": 3,
   "2026-12-05": 3,
@@ -24143,232 +24253,6 @@
   "2026-12-10": 3
  },
  "roundup": {
-  "2026-12-02": {
-   "status": "built",
-   "plan": {
-    "parts": [
-     {
-      "name": "WAR & CONFLICT",
-      "tag": "#warnews",
-      "stories": [
-       32,
-       2,
-       1,
-       10,
-       5,
-       12,
-       16,
-       31,
-       4,
-       9
-      ],
-      "hook": "Russian strikes kill ten. Attacks hit churches.",
-      "title": "Russian strikes kill ten in Kyiv as conflicts escalate globally",
-      "question": "",
-      "hashtags": [
-       "#conflict",
-       "#ukraine"
-      ],
-      "tags": [
-       "ukraine war",
-       "russia strikes",
-       "middle east",
-       "pentagon",
-       "defense",
-       "world news"
-      ],
-      "of": 3
-     },
-     {
-      "name": "US NEWS",
-      "tag": "#usnews",
-      "stories": [
-       11,
-       7,
-       23,
-       20,
-       19,
-       26,
-       18,
-       22,
-       30,
-       27,
-       29
-      ],
-      "hook": "House passes new bill. Supreme Court hears case.",
-      "title": "House passes Affordability Act and Supreme Court hears AR-15 ban argum",
-      "question": "Will the Supreme Court uphold bans on AR-15 rifles?",
-      "hashtags": [
-       "#uspolitics",
-       "#congress"
-      ],
-      "tags": [
-       "us politics",
-       "supreme court",
-       "congress",
-       "us news",
-       "legislation",
-       "government"
-      ],
-      "of": 3
-     },
-     {
-      "name": "WORLD NEWS",
-      "tag": "#worldnews",
-      "stories": [
-       6,
-       14,
-       15,
-       8,
-       17,
-       21,
-       25,
-       28,
-       13,
-       3
-      ],
-      "hook": "Nvidia CEO testifies. Ford recalls SUVs.",
-      "title": "Nvidia CEO testifies before US lawmakers and Ford recalls 700,000 SUVs",
-      "question": "How will Nvidia respond to lawmakers over chip sales?",
-      "hashtags": [
-       "#economy",
-       "#worldnews"
-      ],
-      "tags": [
-       "nvidia",
-       "economy",
-       "ford recall",
-       "business",
-       "nato",
-       "international"
-      ],
-      "of": 3
-     }
-    ],
-    "dropped": [
-     {
-      "n": 24,
-      "why": "Minor political disagreement"
-     }
-    ],
-    "ids": [
-     "adc067131d",
-     "19aeb24638",
-     "ca87987f41",
-     "e745a7747b",
-     "908d2854ba",
-     "11c5749e6a",
-     "e084a359d1",
-     "6d4c8e3ad6",
-     "6351f2bf03",
-     "c4a513d19d",
-     "8061ff3b3c",
-     "94e4f154e2",
-     "333a6fa63d",
-     "f6ec15b8b4",
-     "651f3d9cd0",
-     "2686df4392",
-     "bfc182180d",
-     "8f679227c8",
-     "7effd9d746",
-     "007cdd337c",
-     "3b7673d0c7",
-     "e75d1fafb8",
-     "128718969f",
-     "750abd957d",
-     "1b2c1fc393",
-     "f59474fe8b",
-     "0cc25325ce",
-     "49a65b2b4c",
-     "9a2e990c3b",
-     "b57f701122",
-     "21dfd3fb31",
-     "97c42aedb7"
-    ]
-   },
-   "heads": [
-    "UK targets Russian satellite system with new sanctions",
-    "Drone attack kills three people in Bryansk region",
-    "NATO foreign ministers meet in Brussels amid growing tensions",
-    "Trump states US does not need deal with Iran",
-    "Army inquiry says Iranian drone evaded US defenses in Kuwait",
-    "Nvidia CEO Jensen Huang testifies before lawmakers in US",
-    "US Supreme Court hears arguments on AR-15 rifle bans",
-    "Iran plans to cap bread purchases amid economic pressure",
-    "Lebanon cabinet refers Hezbollah explosives case to judicial body",
-    "Pentagon accuses China of testing a space weapon",
-    "House passes American Affordability and Jobs Act of 2026",
-    "Attacks on churches in the Holy Land threaten Christian survival",
-    "Several injured in building fire housing US-deported migrants",
-    "US lawmakers question Nvidia chief over chip sales to China",
-    "Ford recalls over 700000 SUVs following carbon monoxide deaths",
-    "Heavy rain floods tents of displaced Palestinian families in Gaza",
-    "Norway governing party removes chair of Nobel Peace Prize committee",
-    "House Republicans face division over proposed stock trading ban vote",
-    "Transportation Secretary Sean Duffy testifies before Senate panel on FAA outage",
-    "Bernie Sanders declares AI national emergency in US Senate",
-    "New Jersey man kills two children and police officer",
-    "House Republicans adopt rule changes for member discipline",
-    "US Congress passes legislation to release more Epstein documents",
-    "Marco Rubio warns Democratic war funding amendment puts US troops in danger",
-    "Haiti opens new public hospital in Port-au-Prince",
-    "Military judge orders release of Air Force officer Maj Jason Watson",
-    "Trump administration proposes definition of ultraprocessed food and school meal changes",
-    "Democrat David Fournier wins Ohio state House seat after uncounted ballots found",
-    "Trump contacts Schumer following majority leader election",
-    "ICE arrests nearly 139000 immigrants with DUI charges",
-    "Trump decides Syria is eligible for US military assistance",
-    "Russian strikes kill ten people and injure dozens in Kyiv"
-   ],
-   "asked_at": "2026-12-03T05:00:52.155890+00:00",
-   "test": false,
-   "msg_id": 1226,
-   "approved_by": "auto",
-   "approved_at": "2026-12-03T08:01:03.930532+00:00",
-   "dispatch_at": "2026-12-03T08:01:03.930537+00:00",
-   "dispatch_tries": 1,
-   "headlines": [
-    "Russian strikes kill ten people and injure dozens in Kyiv",
-    "Drone attack kills three people in Bryansk region",
-    "UK targets Russian satellite system with new sanctions",
-    "Pentagon accuses China of testing a space weapon",
-    "Army inquiry says Iranian drone evaded US defenses in Kuwait",
-    "Attacks on churches in the Holy Land threaten Christian survival",
-    "Heavy rain floods tents of displaced Palestinian families in Gaza",
-    "Trump decides Syria is eligible for US military assistance",
-    "Trump states US does not need deal with Iran",
-    "Lebanon cabinet refers Hezbollah explosives case to judicial body",
-    "House passes American Affordability and Jobs Act of 2026",
-    "US Supreme Court hears arguments on AR-15 rifle bans",
-    "US Congress passes legislation to release more Epstein documents",
-    "Bernie Sanders declares AI national emergency in US Senate",
-    "Transportation Secretary Sean Duffy testifies before Senate panel on FAA outage",
-    "Military judge orders release of Air Force officer Maj Jason Watson",
-    "House Republicans face division over proposed stock trading ban vote",
-    "House Republicans adopt rule changes for member discipline",
-    "ICE arrests nearly 139000 immigrants with DUI charges",
-    "Trump administration proposes definition of ultraprocessed food and school meal changes",
-    "Trump contacts Schumer following majority leader election",
-    "Nvidia CEO Jensen Huang testifies before lawmakers in US",
-    "US lawmakers question Nvidia chief over chip sales to China",
-    "Ford recalls over 700000 SUVs following carbon monoxide deaths",
-    "Iran plans to cap bread purchases amid economic pressure",
-    "Norway governing party removes chair of Nobel Peace Prize committee",
-    "New Jersey man kills two children and police officer",
-    "Haiti opens new public hospital in Port-au-Prince",
-    "Democrat David Fournier wins Ohio state House seat after uncounted ballots found",
-    "Several injured in building fire housing US-deported migrants",
-    "NATO foreign ministers meet in Brussels amid growing tensions"
-   ],
-   "done": {
-    "tt1": true,
-    "log1": true,
-    "tt2": true,
-    "log2": true,
-    "tt3": true,
-    "log3": true
-   }
-  },
   "2026-12-03": {
    "status": "built",
    "plan": {
@@ -25871,6 +25755,184 @@
     "tt3": true,
     "log3": true
    }
+  },
+  "2026-12-10": {
+   "status": "asked",
+   "plan": {
+    "parts": [
+     {
+      "name": "WAR & CONFLICT",
+      "tag": "#warnews",
+      "stories": [
+       5,
+       7,
+       23,
+       27,
+       28
+      ],
+      "hook": "UN warns of war spillovers. Russia plans Kaliningrad build.",
+      "title": "UN warns of war spillovers as Russia plans Kaliningrad buildup",
+      "question": "Will Congress successfully limit presidential power on Iran war?",
+      "hashtags": [
+       "#conflict",
+       "#security"
+      ],
+      "tags": [
+       "un warning",
+       "russia military",
+       "iran war",
+       "kaliningrad",
+       "middle east",
+       "defense news"
+      ],
+      "of": 3
+     },
+     {
+      "name": "US NEWS",
+      "tag": "#usnews",
+      "stories": [
+       10,
+       12,
+       4,
+       1,
+       6,
+       13,
+       15,
+       16,
+       18,
+       21,
+       22,
+       25,
+       26,
+       29
+      ],
+      "hook": "Fed raises interest rates. November inflation hits 3.7%.",
+      "title": "Federal Reserve raises interest rates as inflation hits 3.7 percent",
+      "question": "Should lawmakers be banned from purchasing stock?",
+      "hashtags": [
+       "#economy",
+       "#uspolitics"
+      ],
+      "tags": [
+       "federal reserve",
+       "inflation rate",
+       "us politics",
+       "trump administration",
+       "congress",
+       "economy news"
+      ],
+      "of": 3
+     },
+     {
+      "name": "WORLD NEWS",
+      "tag": "#worldnews",
+      "stories": [
+       2,
+       8,
+       30,
+       3,
+       11,
+       14,
+       17,
+       19,
+       20,
+       24,
+       31
+      ],
+      "hook": "Putin holds conference. Israel votes on new government.",
+      "title": "Putin holds news conference as Israel votes on new government",
+      "question": "How will Nvidia's overseas chip sales overhaul impact markets?",
+      "hashtags": [
+       "#worldnews",
+       "#global"
+      ],
+      "tags": [
+       "vladimir putin",
+       "israel government",
+       "south korea",
+       "nvidia chips",
+       "canada intelligence",
+       "world news"
+      ],
+      "of": 3
+     }
+    ],
+    "dropped": [
+     {
+      "n": 9,
+      "why": "Local court trial decision"
+     }
+    ],
+    "ids": [
+     "317cae3134",
+     "f00cb5fa4f",
+     "40019aebaa",
+     "66807a8cd0",
+     "2df8e74dc5",
+     "d3db68ece0",
+     "632caf6879",
+     "24cb58dd2b",
+     "b446b15bba",
+     "425fd5a30e",
+     "5ecf194d09",
+     "1966640f48",
+     "74f5f3c5bb",
+     "17d220b144",
+     "ba311fff0d",
+     "a372c71828",
+     "09eea68bc4",
+     "7eb3e6931c",
+     "c8a34b567d",
+     "2d48d464cf",
+     "eb3407b0e0",
+     "79a4fd7fbe",
+     "5c709dc8ac",
+     "e0d9ddcbfd",
+     "1ca49d9a9b",
+     "929e145eb1",
+     "fc9290f0e2",
+     "05e29f788f",
+     "272d3176d1",
+     "b3e64f3356",
+     "3dd14c9368"
+    ]
+   },
+   "heads": [
+    "Republican Senator Bill Cassidy defends vote to convict Donald Trump",
+    "Vladimir Putin holds year-end news conference in Russia",
+    "Stars and officials speak out after Chef Jacky Liang subway killing",
+    "Jamie Raskin accuses Kash Patel of cover-up after cyberattack",
+    "UN Libya envoy warns of potential war spillovers",
+    "Trump hosts Democratic lawmakers as White House turnover intensifies",
+    "Top commander warns White House of Iran strike risks",
+    "Israel parliament votes on new government to replace Netanyahu",
+    "New York judge decides whether Luigi Mangione faces second murder trial",
+    "Federal Reserve raises interest rates despite pressure from President Trump",
+    "South Korea parliament votes to impeach Supreme Court chief justice",
+    "Bureau of Labor Statistics reports November inflation reached 3.7 percent",
+    "House passes legislation to ban stock purchases by lawmakers",
+    "Canada plans to create foreign intelligence agency",
+    "Michigan Governor Gretchen Whitmer rules out 2028 presidential run",
+    "Senate plans vote on House stopgap funding bill",
+    "Trump extends US trade truce with China before G20 meeting",
+    "Donald Trump expresses frustration over Epstein Files Transparency Act",
+    "United Kingdom bans travel visas for Eritreans over deportation dispute",
+    "Time names Anthropic CEO Dario Amodei 2026 Person of the Year",
+    "Trump signs crime executive order for US cities",
+    "House Ethics Committee clears Lauren Boebert of sexual misconduct allegations",
+    "Zelenskyy says Russia plans military buildup in Kaliningrad",
+    "Jensen Huang announces Nvidia will overhaul overseas chip sales model",
+    "US Homeland Security terminates temporary protected status for Lebanon",
+    "Trump administration asks Supreme Court to review Venezuela TPS ruling",
+    "House passes measure to limit presidential power on Iran war",
+    "House measure regarding Iran war clears with four Republican votes",
+    "House Republican leaders face floor blockade and negotiate concessions",
+    "American Pie singer Don McLean dies at age 81",
+    "Gadi Eisenkot prepares to lead Israel after Netanyahu ouster"
+   ],
+   "asked_at": "2026-12-11T05:00:53.714241+00:00",
+   "test": false,
+   "msg_id": 1506
   }
  },
  "run_once_done": [
