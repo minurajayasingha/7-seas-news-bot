@@ -12089,8 +12089,6 @@
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/news/2026/11/26/brazil-blasts-unacceptable-new-us-tariff-proposals?traffic_source=rss",
-  "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat",
   "https://www.aljazeera.com/news/2026/11/26/puerto-ricos-supreme-court-cancels-major-power-contract?traffic_source=rss",
   "https://abcnews.com/International/wireStory/puerto-ricos-supreme-court-cancels-key-power-contract-138448039",
   "https://www.euronews.com/2026/11/26/north-koreas-kim-vows-to-build-more-nuclear-weapons-after-ignoring-trumps-overture",
@@ -14088,32 +14086,11 @@
   "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss",
   "https://www.cbsnews.com/video/eisenkot-promises-new-chapter-israel-after-netanyahus-ouster/",
   "https://www.nbcnews.com/nightly-news/video/state-unemployment-sites-hacked-275069509997",
-  "https://www.independent.co.uk/us/money/state-unemployment-systems-ai-attacks-paychecks-b3100730.html"
+  "https://www.independent.co.uk/us/money/state-unemployment-systems-ai-attacks-paychecks-b3100730.html",
+  "https://www.washingtonexaminer.com/news/house/4830843/haley-stevens-el-sayed-book-deal/",
+  "https://www.foxnews.com/politics/rep-haley-stevens-declares-long-live-capital-markets-calls-el-sayed-book-deal-slap-face"
  ],
  "recent_topics": [
-  [
-   "2026-12-08T04:32:05.817537+00:00",
-   [
-    "aid",
-    "all",
-    "down",
-    "europ",
-    "government",
-    "halt",
-    "hegseth",
-    "memo",
-    "pentagon",
-    "prepar",
-    "pull",
-    "ready",
-    "shut",
-    "support",
-    "suspend",
-    "troop",
-    "ukrain"
-   ],
-   "57c5480536"
-  ],
   [
    "2026-12-08T08:17:46.519232+00:00",
    [
@@ -17815,19 +17792,36 @@
     "unemployment"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-11T04:31:06.407291+00:00",
+   [
+    "book",
+    "call",
+    "capital",
+    "deal",
+    "declar",
+    "el-say",
+    "fac",
+    "haley",
+    "liv",
+    "long",
+    "market",
+    "peopl",
+    "rep",
+    "slap",
+    "steven"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-11T04:15:37.121147+00:00",
+ "last_draft_at": "2026-12-11T04:30:45.609498+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-11T03:45:38.147722+00:00",
  "run_log": [
-  "12-11 02:01:00 run start",
-  "12-11 02:01:02 listening 11 min",
-  "12-11 02:12:45 listening done",
-  "12-11 02:12:45 run end after 704 s",
   "12-11 02:15:35 run start",
   "12-11 02:15:54 listening 11 min",
   "12-11 02:27:13 listening done",
@@ -17863,7 +17857,11 @@
   "12-11 04:15:36 run start",
   "12-11 04:15:46 listening 11 min",
   "12-11 04:27:11 listening done",
-  "12-11 04:27:11 run end after 695 s"
+  "12-11 04:27:11 run end after 695 s",
+  "12-11 04:30:45 run start",
+  "12-11 04:31:06 listening 11 min",
+  "12-11 04:42:26 listening done",
+  "12-11 04:42:26 run end after 701 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
