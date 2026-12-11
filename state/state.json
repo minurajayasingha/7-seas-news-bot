@@ -11298,9 +11298,6 @@
   }
  },
  "seen_links": [
-  "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss",
-  "https://www.euronews.com/2026/11/26/civilian-flights-diverted-as-kuwait-army-intercepts-iranian-drone-attack",
-  "https://www.newsweek.com/haley-stevens-and-abdul-el-sayeds-thanksgiving-posts-compared-12771205",
   "https://www.independent.co.uk/news/world/americas/us-politics/haley-stevens-thanksgiving-post-democrat-b3092236.html",
   "https://www.dw.com/en/protests-in-iraqi-kurdistan-at-plans-for-government-in-baghdad-to-take-over-oil-border-crossings/a-80065994?maca=en-rss-en-world-4025-rdf",
   "https://www.aljazeera.com/news/2026/11/26/how-an-oil-feud-is-deepening-rift-between-baghdad-and-iraqs-kurdish-region?traffic_source=rss",
@@ -13297,44 +13294,12 @@
   "https://www.newsweek.com/un-nuclear-watchdog-denies-chief-said-iran-war-a-waste-of-time-12815942",
   "https://www.nytimes.com/2026/12/10/us/politics/rafael-grossi-iran-war-nuclear-weapons.html",
   "https://www.france24.com/en/americas/20261211-us-senators-to-probe-trump-s-use-of-300-million-tiktok-settlement-for-vanity-projects",
-  "https://www.nytimes.com/2026/12/11/us/politics/senate-democrats-300-million-tiktok.html"
+  "https://www.nytimes.com/2026/12/11/us/politics/senate-democrats-300-million-tiktok.html",
+  "https://www.axios.com/2026/12/11/mark-kelly-hegseth-punish-court",
+  "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html",
+  "https://www.cbsnews.com/news/appeals-court-sen-mark-kelly-pentagon-downgrade-rank-pay/"
  ],
  "recent_topics": [
-  [
-   "2026-12-08T16:16:25.680589+00:00",
-   [
-    "advanc",
-    "call",
-    "increas",
-    "lik",
-    "microsoft",
-    "nuclear",
-    "president",
-    "regulat",
-    "regulation",
-    "safety",
-    "technology"
-   ],
-   "8488ba2b7d"
-  ],
-  [
-   "2026-12-08T16:17:07.923955+00:00",
-   [
-    "37",
-    "arrest",
-    "bronx",
-    "city",
-    "die",
-    "fac",
-    "man",
-    "stabb",
-    "struck",
-    "subway",
-    "year-old",
-    "york"
-   ],
-   "skipped"
-  ],
   [
    "2026-12-08T17:02:41.812292+00:00",
    [
@@ -17100,17 +17065,13 @@
    "01137d469c"
   ]
  ],
- "last_draft_at": "2026-12-11T16:02:08.884696+00:00",
+ "last_draft_at": "2026-12-11T16:15:44.251798+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-11T16:00:42.903630+00:00",
  "run_log": [
-  "12-11 13:45:55 run start",
-  "12-11 13:45:56 listening 11 min",
-  "12-11 13:57:40 listening done",
-  "12-11 13:57:40 run end after 704 s",
   "12-11 14:00:49 run start",
   "12-11 14:03:22 listening 9 min",
   "12-11 14:12:35 listening done",
@@ -17146,7 +17107,11 @@
   "12-11 16:00:42 run start",
   "12-11 16:03:05 listening 9 min",
   "12-11 16:12:18 listening done",
-  "12-11 16:12:18 run end after 695 s"
+  "12-11 16:12:18 run end after 695 s",
+  "12-11 16:15:43 run start",
+  "12-11 16:16:18 listening 11 min",
+  "12-11 16:27:11 listening done",
+  "12-11 16:27:11 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
