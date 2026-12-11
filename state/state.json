@@ -11324,8 +11324,6 @@
   }
  },
  "seen_links": [
-  "https://www.washingtonexaminer.com/policy/energy-and-environment/4816392/nearly-900k-customers-without-power-thanksgiving-evening/",
-  "https://www.nbcnews.com/nightly-news/video/monster-east-coast-storm-leaves-hundreds-of-thousands-without-power-274244677776",
   "https://www.bbc.co.uk/news/videos/cm9w9y8947xqo?at_medium=RSS&at_campaign=rss",
   "https://abcnews.com/International/wireStory/main-issues-driving-spains-national-election-matter-europe-138476510",
   "https://www.newsweek.com/trump-pays-tribute-to-florida-police-detective-killed-on-thanksgiving-alan-smith-12772458",
@@ -13323,28 +13321,11 @@
   "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html",
   "https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments/",
   "https://thehill.com/regulation/court-battles/6275866-supreme-court-trump-administration-us-attorneys/",
-  "https://www.nbcnews.com/politics/supreme-court/supreme-court-hear-trump-appeal-us-attorney-appointments-rcna610290"
+  "https://www.nbcnews.com/politics/supreme-court/supreme-court-hear-trump-appeal-us-attorney-appointments-rcna610290",
+  "https://www.newsweek.com/republican-congressman-tells-reporter-drop-dead-after-iran-war-question-12818404",
+  "https://thehill.com/homenews/house/6275562-rep-meuser-tells-reporter-drop-dead/"
  ],
  "recent_topics": [
-  [
-   "2026-12-08T22:31:51.550619+00:00",
-   [
-    "aoc",
-    "bid",
-    "endors",
-    "him",
-    "lan",
-    "populist",
-    "prais",
-    "replac",
-    "schumer",
-    "senat",
-    "short",
-    "stak",
-    "stop"
-   ],
-   "skipped"
-  ],
   [
    "2026-12-08T22:46:17.840110+00:00",
    [
@@ -17008,19 +16989,32 @@
     "workaround"
    ],
    "e522503621"
+  ],
+  [
+   "2026-12-11T22:30:53.640741+00:00",
+   [
+    "congressman",
+    "dead",
+    "drop",
+    "gop",
+    "iran",
+    "question",
+    "rep",
+    "reporter",
+    "republican",
+    "tell",
+    "war"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-11T22:15:36.391398+00:00",
+ "last_draft_at": "2026-12-11T22:30:39.194236+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-11T22:00:46.348434+00:00",
  "run_log": [
-  "12-11 20:00:46 run start",
-  "12-11 20:02:18 listening 10 min",
-  "12-11 20:12:21 listening done",
-  "12-11 20:12:21 run end after 695 s",
   "12-11 20:15:37 run start",
   "12-11 20:16:47 listening 10 min",
   "12-11 20:27:17 listening done",
@@ -17056,7 +17050,11 @@
   "12-11 22:15:35 run start",
   "12-11 22:16:12 listening 11 min",
   "12-11 22:27:05 listening done",
-  "12-11 22:27:05 run end after 689 s"
+  "12-11 22:27:05 run end after 689 s",
+  "12-11 22:30:38 run start",
+  "12-11 22:30:53 listening 11 min",
+  "12-11 22:42:12 listening done",
+  "12-11 22:42:12 run end after 693 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
