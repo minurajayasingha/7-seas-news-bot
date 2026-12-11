@@ -11110,11 +11110,97 @@
    "fb_story_id": "1849367496003859",
    "fb_reel_id": "1814658422935426",
    "reel_status": "live"
+  },
+  "c07e02a792": {
+   "id": "c07e02a792",
+   "headline": "Senate advances spending plan to fund government into January",
+   "summary": "The Senate advanced a House spending plan in an 85-14 vote to fund the government into January and avert a shutdown. The measure places no restrictions on the war with Iran.",
+   "label": "US POLITICS",
+   "hook": "Should Congress include major policy priorities in short-term spending measures?",
+   "key_points": [
+    "Eleven Democrats and three Republicans voted no.",
+    "Speaker Mike Johnson passed the measure Wednesday.",
+    "Majority Leader John Thune attempted to attach other priorities."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USPolitics",
+    "#Senate",
+    "#GovernmentShutdown"
+   ],
+   "sources": [
+    "Axios",
+    "New York Times"
+   ],
+   "link": "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html",
+   "links": [
+    [
+     "New York Times",
+     "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html"
+    ],
+    [
+     "Axios",
+     "https://www.axios.com/2026/12/11/government-shutdown-senate-congress-midnight-deadline"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Voting_session_%2847628808341%29.jpg/1920px-Voting_session_%2847628808341%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "European Parliament from EU / Wikimedia Commons (CC BY 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 7,
+      "shows": "politicians voting in parliament"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "Senate advances spending plan to fund government into January",
+    "people": [],
+    "image_query": "US Capitol building",
+    "image_queries": [
+     "Senate chamber",
+     "Capitol Hill",
+     "voting booth",
+     "US Congress"
+    ],
+    "image_style": "scene",
+    "location": "Washington, United States",
+    "nearby_city": "Washington, D.C.",
+    "event_query": "Senate vote government funding",
+    "topic_photo": "ballot box",
+    "label": "US POLITICS",
+    "action_subject": "voting session",
+    "news_time": "2026-12-11T18:07:37+00:00"
+   },
+   "created_at": "2026-12-11T18:47:14.728072+00:00",
+   "news_time": "2026-12-11T18:07:37+00:00",
+   "news_latest": "2026-12-11T18:29:38+00:00",
+   "importance": 7,
+   "caption": "Senate advances spending plan to fund government into January\n\nThe Senate advanced a House spending plan in an 85-14 vote to fund the government into January and avert a shutdown. The measure places no restrictions on the war with Iran.\n\n💬 Should Congress include major policy priorities in short-term spending measures?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USPolitics #Senate #GovernmentShutdown #7SeasNews",
+   "photo_line": "📷 7/10 politicians voting in parliament · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1523,
+   "tg_file_id": "AgACAgUAAxkDAAIF82scRTTa_gcf23JNIDfZpCfNMHH-AAKeFWsby0bgVIS-AeqqCxFDAQADAgADdwADPQQ",
+   "queued_at": "2026-12-11T18:47:16.852134+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-11T18:47:16.852154+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122119061097548584",
+   "posted_at": "2026-12-11T18:47:17.204810+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 11 · 1:47 PM New York · 12:17 AM Sri Lanka\n\n<b>Senate advances spending plan to fund government into January</b>\n<i>Axios, New York Times</i>\n🟢 <b>Latest:</b> 11:59 PM Sri Lanka (17 min ago) · first reported 11:37 PM\n📷 7/10 politicians voting in parliament · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122119061097548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “Senate plans vote on House stopgap funding bill”. Tap 🗑 Delete if it's the same news.</i>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1243,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122119061097548584_4152600858382812"
   }
  },
  "seen_links": [
-  "https://www.nytimes.com/2026/11/26/world/americas/brazil-soldier-ukraine-war.html",
-  "https://www.nytimes.com/2026/11/26/world/americas/brazil-recruiting-russia-army.html",
   "https://kyivindependent.com/ukraine-receives-remains-of-250-people-returns-22-russian-soldiers-remains-in-repatriation-2/",
   "https://www.newsweek.com/pentagon-denies-pete-hegseth-floated-wartime-law-to-pressure-nvidia-12770979",
   "https://www.independent.co.uk/news/world/americas/us-politics/pete-hegseth-jensen-huang-nvidia-b3092097.html",
@@ -13112,7 +13198,9 @@
   "https://www.cbsnews.com/news/us-military-strikes-narco-sub-eastern-pacific-killing-2/",
   "https://www.euronews.com/2026/12/11/us-military-kills-two-in-pacific-strike-on-suspected-drug-boat",
   "https://www.newsweek.com/anthropic-warns-catastrophic-ai-risks-have-grown-12816917",
-  "https://thehill.com/policy/technology/6275068-anthropic-catastrophic-ai-risk-assessment/"
+  "https://thehill.com/policy/technology/6275068-anthropic-catastrophic-ai-risk-assessment/",
+  "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html",
+  "https://www.axios.com/2026/12/11/government-shutdown-senate-congress-midnight-deadline"
  ],
  "recent_topics": [
   [
@@ -16824,19 +16912,32 @@
     "warn"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-11T18:47:16.852016+00:00",
+   [
+    "avert",
+    "bill",
+    "clear",
+    "government",
+    "hurdl",
+    "key",
+    "mov",
+    "senat",
+    "shutdown",
+    "spend",
+    "toward"
+   ],
+   "c07e02a792"
   ]
  ],
- "last_draft_at": "2026-12-11T18:31:04.857117+00:00",
+ "last_draft_at": "2026-12-11T18:45:31.754845+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-11T18:00:45.120933+00:00",
  "run_log": [
-  "12-11 16:15:43 run start",
-  "12-11 16:16:18 listening 11 min",
-  "12-11 16:27:11 listening done",
-  "12-11 16:27:11 run end after 687 s",
   "12-11 16:30:44 run start",
   "12-11 16:31:06 listening 11 min",
   "12-11 16:42:26 listening done",
@@ -16872,12 +16973,15 @@
   "12-11 18:31:04 run start",
   "12-11 18:32:55 listening 10 min",
   "12-11 18:42:34 listening done",
-  "12-11 18:42:34 run end after 690 s"
+  "12-11 18:42:34 run end after 690 s",
+  "12-11 18:45:31 run start",
+  "12-11 18:47:32 listening 9 min",
+  "12-11 18:57:10 listening done",
+  "12-11 18:57:10 run end after 699 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Uruba_Road_Benghazi_Libya.jpg/1920px-Uruba_Road_Benghazi_Libya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg/1280px-January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://images.rawpixel.com/image_1300/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA1L2ZsNTAwODI3MDQ2MDMtaW1hZ2Uta3VjY2cxMWouanBn.jpg",
    "https://upload.wikimedia.org/wikipedia/commons/6/60/151404_rishon_lezion_-_elections_PikiWiki_Israel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -16916,7 +17020,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/%2804-06-21%29_The_NYS_Senate_Finance_Committee_holds_a_Finance_Meeting.jpg/1920px-%2804-06-21%29_The_NYS_Senate_Finance_Committee_holds_a_Finance_Meeting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Clay_County_Courthouse_courtroom_in_2007.jpg/1920px-The_Clay_County_Courthouse_courtroom_in_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Lebanese_Demonstrators_on_14_February.jpg/1920px-Lebanese_Demonstrators_on_14_February.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/A_US_Navy_aircraft_carrier_in_Norfolk%2C_VA.jpg/1920px-A_US_Navy_aircraft_carrier_in_Norfolk%2C_VA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/A_US_Navy_aircraft_carrier_in_Norfolk%2C_VA.jpg/1920px-A_US_Navy_aircraft_carrier_in_Norfolk%2C_VA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Voting_session_%2847628808341%29.jpg/1920px-Voting_session_%2847628808341%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -20572,7 +20677,6 @@
    }
   },
   "recent_ideas": [
-   "us capitol building",
    "senate chamber",
    "courtroom",
    "courtroom",
@@ -20583,19 +20687,10 @@
    "senate committee meeting",
    "courtroom",
    "demonstrators with flags",
-   "aircraft carrier"
+   "aircraft carrier",
+   "voting session"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Texas_Workforce_Commission_Office_-_Austin_%2847967374396%29.jpg/1920px-Texas_Workforce_Commission_Office_-_Austin_%2847967374396%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|db7c62a8": {
-    "s": 10,
-    "w": "Texas Workforce Commission building",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Chuck_Schumer_official_photo.jpg/1280px-Chuck_Schumer_official_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Chuck Schumer": {
-    "s": 10,
-    "w": "Chuck Schumer portrait",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/WI_Crowd_in_Madison_around_noon_on_12_March._%285521175823%29.jpg/1920px-WI_Crowd_in_Madison_around_noon_on_12_March._%285521175823%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|e3728024": {
     "s": 8,
     "w": "protest crowd with signs",
@@ -23085,6 +23180,16 @@
     "s": 7,
     "w": "aircraft carrier in shipyard",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/CFP2006_Voting_Databases_Concurrent_Session_%28146450368%29.jpg/1920px-CFP2006_Voting_Databases_Concurrent_Session_%28146450368%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|c9fcc578": {
+    "s": 0,
+    "w": "people at conference table",
+    "p": "not a voting session or Senate"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Voting_session_%2847628808341%29.jpg/1920px-Voting_session_%2847628808341%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|c9fcc578": {
+    "s": 7,
+    "w": "politicians voting in parliament",
+    "p": ""
    }
   }
  },
@@ -23096,10 +23201,10 @@
   "2026-12-08": 31,
   "2026-12-09": 33,
   "2026-12-10": 31,
-  "2026-12-11": 12
+  "2026-12-11": 13
  },
- "last_auto_at": "2026-12-11T18:32:11.705878+00:00",
- "last_post_at": "2026-12-11T18:32:17.525089+00:00",
+ "last_auto_at": "2026-12-11T18:47:17.204810+00:00",
+ "last_post_at": "2026-12-11T18:47:21.892505+00:00",
  "reels_count": {
   "2026-12-05": 3,
   "2026-12-06": 3,
