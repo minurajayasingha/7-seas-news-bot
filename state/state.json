@@ -11409,8 +11409,6 @@
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/news/2026/11/26/at-least-13-dead-in-indonesia-gold-mine-flood-as-rescue-efforts-intensify?traffic_source=rss",
-  "https://www.euronews.com/2026/11/26/indonesia-rescuers-race-to-find-13-miners-trapped-in-flooded-illegal-gold-mine",
   "https://www.aljazeera.com/news/2026/11/26/explosion-occurs-at-oil-facility-in-thailands-bangkok?traffic_source=rss",
   "https://www.france24.com/en/asia-pacific/20261126-huge-explosion-at-oil-depot-in-bangkok-sends-fireball-into-sky",
   "https://www.newsweek.com/map-donald-trump-approval-rating-state-thanksgiving-12767239",
@@ -13408,7 +13406,9 @@
   "https://www.france24.com/en/france/20261211-french-pm-faces-confidence-vote-amid-a-bid-to-ram-through-2027-budget",
   "https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html",
   "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
-  "https://www.newsweek.com/punch-the-monkey-who-went-viral-with-stuffed-toy-best-friend-dies-12815477"
+  "https://www.newsweek.com/punch-the-monkey-who-went-viral-with-stuffed-toy-best-friend-dies-12815477",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/11/sections-of-huge-medieval-church-are-unearthed-in-sudan?traffic_source=rss",
+  "https://www.france24.com/en/video/20261211-huge-medieval-church-unearthed-in-sudan-after-centuries"
  ],
  "recent_topics": [
   [
@@ -17148,19 +17148,28 @@
     "won"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-11T11:45:52.909560+00:00",
+   [
+    "century",
+    "church",
+    "hug",
+    "medieval",
+    "section",
+    "sudan",
+    "unearth"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-11T11:30:46.574109+00:00",
+ "last_draft_at": "2026-12-11T11:45:33.289015+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-11T11:00:52.161462+00:00",
  "run_log": [
-  "12-11 09:27:51 run start",
-  "12-11 09:28:01 listening 11 min",
-  "12-11 09:39:19 listening done",
-  "12-11 09:39:19 run end after 687 s",
   "12-11 09:39:41 run start",
   "12-11 09:39:52 listening 11 min",
   "12-11 09:51:11 listening done",
@@ -17196,7 +17205,11 @@
   "12-11 11:30:46 run start",
   "12-11 11:30:55 listening 11 min",
   "12-11 11:42:15 listening done",
-  "12-11 11:42:15 run end after 689 s"
+  "12-11 11:42:15 run end after 689 s",
+  "12-11 11:45:32 run start",
+  "12-11 11:45:52 listening 11 min",
+  "12-11 11:57:11 listening done",
+  "12-11 11:57:11 run end after 698 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
