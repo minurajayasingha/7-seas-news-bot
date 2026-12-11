@@ -1,99 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "be8fde3373": {
-   "id": "be8fde3373",
-   "headline": "China opens largest aerospace exhibition showcasing new military equipment",
-   "summary": "China has opened its largest aerospace exhibition, showcasing military aircraft, drones, and stealth fighter jets. US officials attended the week-long event in southeastern China.",
-   "label": "WORLD",
-   "hook": "Will these new aerospace technologies affect regional security?",
-   "key_points": [
-    "The exhibition highlights Beijing's latest technological leaps.",
-    "US officials attended the week-long event."
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#China",
-    "#Military",
-    "#WorldNews"
-   ],
-   "sources": [
-    "ABC News",
-    "Newsweek"
-   ],
-   "link": "https://abcnews.com/International/wireStory/china-displays-growing-military-capabilities-largest-air-show-138716208",
-   "links": [
-    [
-     "ABC News",
-     "https://abcnews.com/International/wireStory/china-displays-growing-military-capabilities-largest-air-show-138716208"
-    ],
-    [
-     "Newsweek",
-     "https://www.newsweek.com/china-displays-military-strength-in-air-show-attended-by-us-officials-12799446"
-    ]
-   ],
-   "bg": {
-    "type": "photo",
-    "photos": [
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Military_aircraft_-_Huangpu_Military_Academy%2C_Guangzhou.jpg/1920px-Military_aircraft_-_Huangpu_Military_Academy%2C_Guangzhou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Eduardo Mariz / Wikimedia Commons (CC BY 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "score": 8,
-      "shows": "military aircraft"
-     }
-    ],
-    "file_photo": true
-   },
-   "img_post": {
-    "headline": "China opens largest aerospace exhibition showcasing new military equipment",
-    "people": [],
-    "image_query": "air show exhibition hall",
-    "image_queries": [
-     "military aircraft display",
-     "stealth fighter jet",
-     "aviation exhibition",
-     "military drones"
-    ],
-    "image_style": "scene",
-    "location": "China",
-    "nearby_city": "Beijing, China",
-    "event_query": "China aerospace exhibition",
-    "topic_photo": "air show",
-    "label": "WORLD",
-    "action_subject": "military aircraft",
-    "news_time": "2026-12-07T12:48:32+00:00"
-   },
-   "created_at": "2026-12-07T13:24:22.253152+00:00",
-   "news_time": "2026-12-07T12:48:32+00:00",
-   "news_latest": "2026-12-07T13:17:45+00:00",
-   "importance": 7,
-   "caption": "China opens largest aerospace exhibition showcasing new military equipment\n\nChina has opened its largest aerospace exhibition, showcasing military aircraft, drones, and stealth fighter jets. US officials attended the week-long event in southeastern China.\n\n💬 Will these new aerospace technologies affect regional security?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#China #Military #WorldNews #7SeasNews",
-   "photo_line": "📷 8/10 military aircraft · FILE PHOTO",
-   "status": "posted",
-   "tg_message_id": 1376,
-   "tg_file_id": "AgACAgUAAxkDAAIFYGsWs4gyrXVQUv9J-6KK4ICgUGYwAAJPFmsbusC4VPRaeONPJ_jkAQADAgADdwADPQQ",
-   "queued_at": "2026-12-07T13:24:25.079390+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-07T13:24:25.079416+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122117348313548584",
-   "posted_at": "2026-12-07T13:24:25.462088+00:00",
-   "log_text": "✅ <b>Published</b> · Dec 07 · 8:24 AM New York · 6:54 PM Sri Lanka\n\n<b>China opens largest aerospace exhibition showcasing new military equipment</b>\n<i>ABC News, Newsweek</i>\n🟢 <b>Latest:</b> 6:47 PM Sri Lanka (6 min ago) · first reported 6:18 PM\n📷 8/10 military aircraft · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122117348313548584\">Open on Facebook</a>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 1092,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122117348313548584_1435271318362843",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-10T12:45:41.139190+00:00"
-  },
   "ff3f2948bd": {
    "id": "ff3f2948bd",
    "headline": "Andy Beshear and J.B. Pritzker clash at Democratic governors meeting",
@@ -11125,16 +11032,101 @@
     "shares": 0
    },
    "stats_at": "2026-12-11T13:00:49.515928+00:00"
+  },
+  "c619cfe51b": {
+   "id": "c619cfe51b",
+   "headline": "Researcher reports immigration systems expose passport details of royals and leaders",
+   "summary": "An independent security researcher states he accessed immigration systems across six nations. The reported flaws exposed passport and visa records for figures including Prince Harry, Meghan, and former UK prime ministers.",
+   "label": "WORLD",
+   "hook": "Should immigration systems face stricter security standards?",
+   "key_points": [
+    "Six nations' immigration systems had security flaws.",
+    "The UK government is urgently investigating the claims.",
+    "Records for business leaders and royals were exposed."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#PassportHack",
+    "#CyberSecurity",
+    "#WorldNews"
+   ],
+   "sources": [
+    "CBS News",
+    "Newsweek",
+    "The Guardian"
+   ],
+   "link": "https://www.newsweek.com/entertainment/celebrity-news/prince-harry-meghan-bill-gates-passports-appear-to-be-exposed-in-hack-12815828",
+   "links": [
+    [
+     "Newsweek",
+     "https://www.newsweek.com/entertainment/celebrity-news/prince-harry-meghan-bill-gates-passports-appear-to-be-exposed-in-hack-12815828"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/passport-hack-harry-world-leaders-nigeria/"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Liverpool_Passport_Office.jpg/1920px-Liverpool_Passport_Office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Rodhullandemu / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 9,
+      "shows": "passport office building in london"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Researcher reports immigration systems expose passport details of royals and leaders",
+    "people": [],
+    "image_query": "UK government building",
+    "image_queries": [
+     "passport office",
+     "computer server room",
+     "British passport",
+     "government security"
+    ],
+    "image_style": "person",
+    "location": "London, United Kingdom",
+    "nearby_city": "London, United Kingdom",
+    "event_query": "",
+    "topic_photo": "computer server",
+    "label": "WORLD",
+    "action_subject": "",
+    "news_time": "2026-12-11T12:42:33+00:00"
+   },
+   "created_at": "2026-12-11T13:18:37.724979+00:00",
+   "news_time": "2026-12-11T12:42:33+00:00",
+   "news_latest": "2026-12-11T13:11:55+00:00",
+   "importance": 6,
+   "caption": "Researcher reports immigration systems expose passport details of royals and leaders\n\nAn independent security researcher states he accessed immigration systems across six nations. The reported flaws exposed passport and visa records for figures including Prince Harry, Meghan, and former UK prime ministers.\n\n💬 Should immigration systems face stricter security standards?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#PassportHack #CyberSecurity #WorldNews #7SeasNews",
+   "photo_line": "📷 9/10 passport office building in london",
+   "status": "posted",
+   "tg_message_id": 1512,
+   "tg_file_id": "AgACAgUAAxkDAAIF6Gsb-DHqaIT1UEWSPxkoSEcXYzi8AAIbFWsby0bgVCORGe5M0m_sAQADAgADdwADPQQ",
+   "queued_at": "2026-12-11T13:18:42.023520+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-11T13:18:42.023543+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122118962139548584",
+   "posted_at": "2026-12-11T13:18:43.533894+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 11 · 8:18 AM New York · 6:48 PM Sri Lanka\n\n<b>Researcher reports immigration systems expose passport details of royals and leaders</b>\n<i>CBS News, Newsweek, The Guardian</i>\n🟢 <b>Latest:</b> 6:41 PM Sri Lanka (6 min ago) · first reported 6:12 PM\n📷 9/10 passport office building in london\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122118962139548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1230,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122118962139548584_1137979809076326"
   }
  },
  "seen_links": [
-  "https://www.newsweek.com/map-shows-airports-hit-by-thanksgiving-delays-cancelations-for-travelers-12769912",
-  "https://www.nytimes.com/2026/11/26/world/europe/uk-net-migration-data.html",
-  "https://www.theguardian.com/politics/live/2026/nov/26/uk-eu-food-deal-farage-penalty-compensation-reform-net-migration-latest-news-updates",
-  "https://www.theguardian.com/uk-news/2026/nov/26/net-migration-to-uk-falls-to-lowest-level-since-1997-excluding-pandemic",
-  "https://abcnews.com/International/wireStory/us-backed-ebola-quarantine-center-violated-constitution-kenyan-138465843",
-  "https://www.aljazeera.com/news/2026/11/26/kenya-govt-violated-constitution-with-ebola-quarantine-site-court-says?traffic_source=rss",
-  "https://thehill.com/homenews/administration/6244532-trump-obama-cnn-army-iowa-lead-azide-detonation/",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-iowa-governor-army-detonation-lead-azide-b3091974.html",
   "https://www.independent.co.uk/news/world/europe/russia-ukraine-war-live-putin-drones-nuclear-weapons-casualties-b3091880.html",
   "https://thehill.com/opinion/national-security/6240190-trump-colby-nato-security-strategy/",
@@ -13127,44 +13119,16 @@
   "https://thehill.com/opinion/campaign/6272478-ossoff-mark-kelly-ticket/",
   "https://www.foxnews.com/politics/dc-leaders-urge-incoming-dem-governors-pull-national-guard-troops-white-house-touts-20000-arrests",
   "https://www.newsweek.com/will-eisenkot-implement-trumps-peace-plan-for-gaza-12815415",
-  "https://www.independent.co.uk/news/world/europe/ireland-judge-israel-new-government-b3101033.html"
+  "https://www.independent.co.uk/news/world/europe/ireland-judge-israel-new-government-b3101033.html",
+  "https://www.aljazeera.com/news/2026/12/11/china-shows-armed-humanoid-robots-are-these-the-soldiers-of-tomorrow?traffic_source=rss",
+  "https://www.independent.co.uk/news/world/americas/us-politics/china-zhuhai-airshow-us-military-b3100947.html",
+  "https://www.newsweek.com/entertainment/celebrity-news/prince-harry-meghan-bill-gates-passports-appear-to-be-exposed-in-hack-12815828",
+  "https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed",
+  "https://www.cbsnews.com/news/passport-hack-harry-world-leaders-nigeria/",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/11/free-palestine-gaming-award-winner-calls-for-xbox-boycott?traffic_source=rss",
+  "https://www.newsweek.com/entertainment/video-games/game-awards-winner-uses-victory-speech-to-call-for-xbox-boycott-over-israel-12815552"
  ],
  "recent_topics": [
-  [
-   "2026-12-08T13:16:53.051750+00:00",
-   [
-    "announc",
-    "coalition",
-    "conscription",
-    "deal",
-    "depend",
-    "divis",
-    "eisenkot",
-    "exemption",
-    "futur",
-    "government",
-    "hold",
-    "israel",
-    "israeli",
-    "issu",
-    "keep",
-    "key",
-    "leader",
-    "military",
-    "palestin",
-    "party",
-    "pogrom",
-    "reach",
-    "remain",
-    "settler",
-    "spotlight",
-    "striv",
-    "together",
-    "ultra-orthodox",
-    "weekly"
-   ],
-   "c5e5880e46"
-  ],
   [
    "2026-12-08T14:16:51.618897+00:00",
    [
@@ -16882,19 +16846,58 @@
     "warn"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-11T13:18:42.023368+00:00",
+   [
+    "among",
+    "apparently",
+    "appear",
+    "bill",
+    "caught",
+    "claim",
+    "detail",
+    "ex-pm",
+    "expos",
+    "gat",
+    "hack",
+    "harry",
+    "investigat",
+    "meghan",
+    "million",
+    "passport",
+    "princ",
+    "royal",
+    "urgently"
+   ],
+   "c619cfe51b"
+  ],
+  [
+   "2026-12-11T13:18:43.533875+00:00",
+   [
+    "award",
+    "boycott",
+    "call",
+    "fre",
+    "gam",
+    "israel",
+    "palestin",
+    "speech",
+    "use",
+    "victory",
+    "winner",
+    "xbox"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-11T13:01:36.758542+00:00",
+ "last_draft_at": "2026-12-11T13:15:41.997776+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-11T13:00:49.515928+00:00",
  "run_log": [
-  "12-11 10:45:36 run start",
-  "12-11 10:45:46 listening 11 min",
-  "12-11 10:57:04 listening done",
-  "12-11 10:57:04 run end after 688 s",
   "12-11 11:00:51 run start",
   "12-11 11:02:10 listening 10 min",
   "12-11 11:12:39 listening done",
@@ -16930,12 +16933,15 @@
   "12-11 13:00:46 run start",
   "12-11 13:02:10 listening 10 min",
   "12-11 13:12:35 listening done",
-  "12-11 13:12:35 run end after 709 s"
+  "12-11 13:12:35 run end after 709 s",
+  "12-11 13:15:41 run start",
+  "12-11 13:18:59 listening 8 min",
+  "12-11 13:27:22 listening done",
+  "12-11 13:27:22 run end after 700 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/WikimediaServersOct07_2.JPG/1920px-WikimediaServersOct07_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Searching_for_drugs_-_Colombia_police_%2852417488564%29.jpg/1920px-Searching_for_drugs_-_Colombia_police_%2852417488564%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Ginette_Kolinka_lors_d%E2%80%99un_t%C3%A9moigne_devant_des_lyc%C3%A9ens_%C3%A0_Dunkerque%2C_le_21_mai_2019.jpg/1280px-Ginette_Kolinka_lors_d%E2%80%99un_t%C3%A9moigne_devant_des_lyc%C3%A9ens_%C3%A0_Dunkerque%2C_le_21_mai_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/UDC_School_of_Law_-_Around_UDC-DCSL_%2823595298115%29.jpg/1920px-UDC_School_of_Law_-_Around_UDC-DCSL_%2823595298115%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -16974,7 +16980,8 @@
    "https://upload.wikimedia.org/wikipedia/commons/0/0b/Gadi_Eisenkot_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Perth_CBD_skyline%2C_Western_Australia%2C_2022%2C_14.jpg/1920px-Perth_CBD_skyline%2C_Western_Australia%2C_2022%2C_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Judge_seat_in_3rd_floor_courtroom_of_the_Conway_County_Courthouse_in_Morrilton%2C_AR.jpg/1920px-Judge_seat_in_3rd_floor_courtroom_of_the_Conway_County_Courthouse_in_Morrilton%2C_AR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/French_Election-_voters_exit_a_polling_station_in_the_5th_arrondissement%2C_Paris_%2834420287361%29.jpg/1920px-French_Election-_voters_exit_a_polling_station_in_the_5th_arrondissement%2C_Paris_%2834420287361%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/French_Election-_voters_exit_a_polling_station_in_the_5th_arrondissement%2C_Paris_%2834420287361%29.jpg/1920px-French_Election-_voters_exit_a_polling_station_in_the_5th_arrondissement%2C_Paris_%2834420287361%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Liverpool_Passport_Office.jpg/1920px-Liverpool_Passport_Office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -20630,7 +20637,6 @@
    }
   },
   "recent_ideas": [
-   "london heathrow airport",
    "white house, washington",
    "government building",
    "washington dc skyline",
@@ -20641,14 +20647,10 @@
    "senate chamber",
    "courtroom",
    "courtroom",
-   "voters at polling station"
+   "voters at polling station",
+   "passport office"
   ],
   "checked": {
-   "https://upload.wikimedia.org/wikipedia/commons/5/53/2018_Gaza_border_protest_XI.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|7b833b80": {
-    "s": 0,
-    "w": "fire at border fence",
-    "p": "shows a fire/conflict scene instead of international military troops"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/A_building_boom_in_Ethiopia_%288757865314%29.jpg/1920px-A_building_boom_in_Ethiopia_%288757865314%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|7359feb9": {
     "s": 0,
     "w": "man carrying metal bars",
@@ -23143,6 +23145,11 @@
     "s": 7,
     "w": "voters outside a polling station",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Liverpool_Passport_Office.jpg/1920px-Liverpool_Passport_Office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|bb17beff": {
+    "s": 9,
+    "w": "passport office building in london",
+    "p": ""
    }
   }
  },
@@ -23154,10 +23161,10 @@
   "2026-12-08": 31,
   "2026-12-09": 33,
   "2026-12-10": 31,
-  "2026-12-11": 3
+  "2026-12-11": 4
  },
- "last_auto_at": "2026-12-11T09:53:12.344895+00:00",
- "last_post_at": "2026-12-11T09:53:17.694315+00:00",
+ "last_auto_at": "2026-12-11T13:18:43.533894+00:00",
+ "last_post_at": "2026-12-11T13:18:48.818015+00:00",
  "reels_count": {
   "2026-12-04": 3,
   "2026-12-05": 3,
