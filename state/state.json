@@ -12177,8 +12177,6 @@
   }
  },
  "seen_links": [
-  "https://thehill.com/regulation/court-battles/6244361-judge-denies-dnc-ad-challenge/",
-  "https://www.cbsnews.com/news/judge-declines-long-term-ban-pro-trump-ads/",
   "https://www.aljazeera.com/news/2026/11/26/brazil-blasts-unacceptable-new-us-tariff-proposals?traffic_source=rss",
   "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat",
   "https://www.aljazeera.com/news/2026/11/26/puerto-ricos-supreme-court-cancels-major-power-contract?traffic_source=rss",
@@ -14176,7 +14174,9 @@
   "https://www.bbc.co.uk/news/articles/c6lymen0034zo?at_medium=RSS&at_campaign=rss",
   "https://www.theguardian.com/us-news/2026/dec/10/thomas-markle-meghan-plea",
   "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss",
-  "https://www.cbsnews.com/video/eisenkot-promises-new-chapter-israel-after-netanyahus-ouster/"
+  "https://www.cbsnews.com/video/eisenkot-promises-new-chapter-israel-after-netanyahus-ouster/",
+  "https://www.nbcnews.com/nightly-news/video/state-unemployment-sites-hacked-275069509997",
+  "https://www.independent.co.uk/us/money/state-unemployment-systems-ai-attacks-paychecks-b3100730.html"
  ],
  "recent_topics": [
   [
@@ -17944,19 +17944,33 @@
     "world"
    ],
    "3dd14c9368"
+  ],
+  [
+   "2026-12-11T01:15:54.409009+00:00",
+   [
+    "17",
+    "american",
+    "benefit",
+    "cyberattack",
+    "delay",
+    "due",
+    "hack",
+    "paycheck",
+    "risk",
+    "sit",
+    "stat",
+    "unemployment"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-11T01:01:09.992809+00:00",
+ "last_draft_at": "2026-12-11T01:15:43.868518+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-11T00:45:48.594205+00:00",
  "run_log": [
-  "12-10 22:45:40 run start",
-  "12-10 22:46:55 listening 10 min",
-  "12-10 22:57:23 listening done",
-  "12-10 22:57:23 run end after 702 s",
   "12-10 23:00:53 run start",
   "12-10 23:06:28 listening 6 min",
   "12-10 23:12:21 listening done",
@@ -17992,7 +18006,11 @@
   "12-11 01:01:09 run start",
   "12-11 01:01:43 listening 11 min",
   "12-11 01:12:46 listening done",
-  "12-11 01:12:46 run end after 696 s"
+  "12-11 01:12:46 run end after 696 s",
+  "12-11 01:15:43 run start",
+  "12-11 01:15:54 listening 11 min",
+  "12-11 01:27:13 listening done",
+  "12-11 01:27:13 run end after 690 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
