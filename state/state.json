@@ -1,99 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "f4ff3def24": {
-   "id": "f4ff3def24",
-   "headline": "UK supplies Ukraine with Storm Shadow missiles",
-   "summary": "The UK announced it will supply Ukraine with new Storm Shadow missiles. Ukrainian President Volodymyr Zelensky visited the UK ahead of a Crimea summit.",
-   "label": "CONFLICT",
-   "hook": "How will these new missile supplies impact the conflict in Ukraine?",
-   "key_points": [
-    "Zelensky is visiting the UK for two days.",
-    "The package underlines enduring support for Ukraine."
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#Ukraine",
-    "#UK",
-    "#WorldNews"
-   ],
-   "sources": [
-    "Kyiv Independent",
-    "The Independent"
-   ],
-   "link": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-cia-uk-b3097731.html",
-   "links": [
-    [
-     "The Independent",
-     "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-cia-uk-b3097731.html"
-    ],
-    [
-     "Kyiv Independent",
-     "https://kyivindependent.com/uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/"
-    ]
-   ],
-   "bg": {
-    "type": "photo",
-    "photos": [
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Antelope_Air_Defense_System_Display_at_Tainan_Air_Froce_Base_Apron_20130810.jpg/1920px-Antelope_Air_Defense_System_Display_at_Tainan_Air_Froce_Base_Apron_20130810.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "玄史生 / Wikimedia Commons (CC0)",
-      "short": "WIKIMEDIA COMMONS",
-      "score": 8,
-      "shows": "air defense missile system truck"
-     }
-    ],
-    "file_photo": true
-   },
-   "img_post": {
-    "headline": "UK supplies Ukraine with Storm Shadow missiles",
-    "people": [],
-    "image_query": "London city skyline",
-    "image_queries": [
-     "British parliament building",
-     "Kyiv city",
-     "military equipment",
-     "government building"
-    ],
-    "image_style": "scene",
-    "location": "London, United Kingdom",
-    "nearby_city": "London, United Kingdom",
-    "event_query": "Ukraine Russia war",
-    "topic_photo": "missile launch",
-    "label": "CONFLICT",
-    "action_subject": "missile",
-    "news_time": "2026-12-07T15:02:43+00:00"
-   },
-   "created_at": "2026-12-07T18:31:24.899871+00:00",
-   "news_time": "2026-12-07T15:02:43+00:00",
-   "news_latest": "2026-12-07T17:14:59+00:00",
-   "importance": 8,
-   "caption": "UK supplies Ukraine with Storm Shadow missiles\n\nThe UK announced it will supply Ukraine with new Storm Shadow missiles. Ukrainian President Volodymyr Zelensky visited the UK ahead of a Crimea summit.\n\n💬 How will these new missile supplies impact the conflict in Ukraine?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Ukraine #UK #WorldNews #7SeasNews",
-   "photo_line": "📷 8/10 air defense missile system truck · FILE PHOTO",
-   "status": "posted",
-   "tg_message_id": 1386,
-   "tg_file_id": "AgACAgUAAxkDAAIFamsW-37c2-jCU93EdOlWBuuGQC5hAALuFmsbusC4VOwkWT_kxGUUAQADAgADdwADPQQ",
-   "queued_at": "2026-12-07T18:31:27.225253+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-07T18:31:27.225282+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122117446347548584",
-   "posted_at": "2026-12-07T18:31:27.557827+00:00",
-   "log_text": "✅ <b>Published</b> · Dec 07 · 1:31 PM New York · 12:01 AM Sri Lanka\n\n<b>UK supplies Ukraine with Storm Shadow missiles</b>\n<i>Kyiv Independent, The Independent</i>\n🟡 <b>Latest:</b> 10:44 PM Sri Lanka (1h 16m ago) · first reported 8:32 PM\n📷 8/10 air defense missile system truck · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122117446347548584\">Open on Facebook</a>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 1103,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122117446347548584_1146526281342914",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-10T17:45:43.840264+00:00"
-  },
   "407567f7d5": {
    "id": "407567f7d5",
    "headline": "Vietnam announces plans for 86-story Trump Tower in Hanoi",
@@ -11106,14 +11013,106 @@
     "shares": 0
    },
    "stats_at": "2026-12-11T18:00:45.120933+00:00"
+  },
+  "293995225e": {
+   "id": "293995225e",
+   "headline": "US military strikes vessel in Eastern Pacific and kills two",
+   "summary": "According to the U.S. Southern Command, the U.S. military conducted a strike on a vessel in the Eastern Pacific, resulting in two deaths. Reports noted this followed another incident involving a trafficking vessel in the Caribbean.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "The strike targeted a low-profile vessel on Friday.",
+    "Those killed were described as alleged narco-terrorists.",
+    "Euronews reported the campaign death toll has reached at least 250."
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#USMilitary",
+    "#Pacific",
+    "#WorldNews"
+   ],
+   "sources": [
+    "CBS News",
+    "Euronews",
+    "Fox News"
+   ],
+   "link": "https://www.foxnews.com/politics/us-military-strikes-vessel-eastern-pacific-kills-two-alleged-narco-terrorists",
+   "links": [
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/us-military-strikes-vessel-eastern-pacific-kills-two-alleged-narco-terrorists"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/us-military-strikes-narco-sub-eastern-pacific-killing-2/"
+    ],
+    [
+     "Euronews",
+     "https://www.euronews.com/2026/12/11/us-military-kills-two-in-pacific-strike-on-suspected-drug-boat"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/A_US_Navy_aircraft_carrier_in_Norfolk%2C_VA.jpg/1920px-A_US_Navy_aircraft_carrier_in_Norfolk%2C_VA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Bruce Emmerling / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 7,
+      "shows": "aircraft carrier in shipyard"
+     }
+    ],
+    "file_photo": true,
+    "_loaded": 1
+   },
+   "img_post": {
+    "headline": "US military strikes vessel in Eastern Pacific and kills two",
+    "people": [],
+    "image_query": "Eastern Pacific Ocean",
+    "image_queries": [
+     "US Southern Command",
+     "naval ocean water",
+     "patrol boat",
+     "ocean horizon"
+    ],
+    "image_style": "incident",
+    "location": "Eastern Pacific",
+    "nearby_city": "",
+    "event_query": "Pacific military strike",
+    "topic_photo": "cargo ship",
+    "label": "CONFLICT",
+    "action_subject": "warship",
+    "news_time": "2026-12-11T17:14:46+00:00"
+   },
+   "created_at": "2026-12-11T18:31:51.582380+00:00",
+   "news_time": "2026-12-11T17:14:46+00:00",
+   "news_latest": "2026-12-11T18:23:39+00:00",
+   "importance": 7,
+   "caption": "🚨 BREAKING: US military strikes vessel in Eastern Pacific and kills two\n\nAccording to the U.S. Southern Command, the U.S. military conducted a strike on a vessel in the Eastern Pacific, resulting in two deaths. Reports noted this followed another incident involving a trafficking vessel in the Caribbean.\n\nWhat we know so far:\n• The strike targeted a low-profile vessel on Friday.\n• Those killed were described as alleged narco-terrorists.\n• Euronews reported the campaign death toll has reached at least 250.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USMilitary #Pacific #WorldNews #7SeasNews",
+   "photo_line": "📷 7/10 aircraft carrier in shipyard · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1522,
+   "tg_file_id": "AgACAgUAAxkDAAIF8mscQZnPDLMeVZR5DG6g5DF6A18vAAKbFWsby0bgVPiMAR3-7pW-AQADAgADdwADPQQ",
+   "queued_at": "2026-12-11T18:31:54.297709+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-11T18:31:54.297738+00:00",
+   "post_label": "🤖 Auto-posting + Reel",
+   "fb_post_id": "1413030521900096_122119057365548584",
+   "posted_at": "2026-12-11T18:32:11.705878+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 11 · 1:32 PM New York · 12:02 AM Sri Lanka\n\n<b>US military strikes vessel in Eastern Pacific and kills two</b>\n<i>CBS News, Euronews, Fox News</i>\n🟢 <b>Latest:</b> 11:53 PM Sri Lanka (8 min ago) · first reported 10:44 PM\n📷 7/10 aircraft carrier in shipyard · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122119057365548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1241,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122119057365548584_1039222562558680",
+   "fb_story_id": "1849367496003859",
+   "fb_reel_id": "1814658422935426",
+   "reel_status": "live"
   }
  },
  "seen_links": [
-  "https://thehill.com/policy/technology/6244786-fifa-cyberattack-personal-data/",
-  "https://www.dw.com/en/fifa-says-a-cyberattack-against-it-targeted-a-limited-set-of-personal-and-business-information/a-80062660?maca=en-rss-en-world-4025-rdf",
-  "https://abcnews.com/International/wireStory/schizophrenic-man-found-guilty-attempted-murders-14-people-138470756",
-  "https://www.theguardian.com/uk-news/2026/nov/26/anthony-williams-guilty-attempted-murder-lner-train",
-  "https://kyivindependent.com/ukraine-war-latest-north-korea-halts-military-aid-to-russia-ukrainian-intelligence-says/",
   "https://www.nytimes.com/2026/11/26/world/americas/brazil-soldier-ukraine-war.html",
   "https://www.nytimes.com/2026/11/26/world/americas/brazil-recruiting-russia-army.html",
   "https://kyivindependent.com/ukraine-receives-remains-of-250-people-returns-22-russian-soldiers-remains-in-repatriation-2/",
@@ -13108,7 +13107,12 @@
   "https://www.aljazeera.com/video/the-bottom-line/2026/12/11/russias-lavrov-west-has-been-absolutely-hypocritical-on-ukraine?traffic_source=rss",
   "https://thehill.com/homenews/house/6275285-gop-scrambles-pass-ndaa-spying-bill/",
   "https://thehill.com/policy/sports-gaming/6275161-jeffries-blasts-dickert-michigan/",
-  "https://www.newsweek.com/sports/ncaa/wake-forest-jake-dickert-rose-bowl-update-michigan-12817429"
+  "https://www.newsweek.com/sports/ncaa/wake-forest-jake-dickert-rose-bowl-update-michigan-12817429",
+  "https://www.foxnews.com/politics/us-military-strikes-vessel-eastern-pacific-kills-two-alleged-narco-terrorists",
+  "https://www.cbsnews.com/news/us-military-strikes-narco-sub-eastern-pacific-killing-2/",
+  "https://www.euronews.com/2026/12/11/us-military-kills-two-in-pacific-strike-on-suspected-drug-boat",
+  "https://www.newsweek.com/anthropic-warns-catastrophic-ai-risks-have-grown-12816917",
+  "https://thehill.com/policy/technology/6275068-anthropic-catastrophic-ai-risk-assessment/"
  ],
  "recent_topics": [
   [
@@ -16786,19 +16790,49 @@
     "without"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-11T18:31:54.297543+00:00",
+   [
+    "alleg",
+    "boat",
+    "destroy",
+    "drug",
+    "eastern",
+    "kill",
+    "military",
+    "narco",
+    "narco-terrorist",
+    "pacific",
+    "peopl",
+    "strik",
+    "sub",
+    "suspect",
+    "vessel"
+   ],
+   "293995225e"
+  ],
+  [
+   "2026-12-11T18:32:11.705858+00:00",
+   [
+    "anthropic",
+    "assessment",
+    "catastrophic",
+    "grown",
+    "rais",
+    "risk",
+    "warn"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-11T18:15:38.649311+00:00",
+ "last_draft_at": "2026-12-11T18:31:04.857117+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-11T18:00:45.120933+00:00",
  "run_log": [
-  "12-11 16:00:42 run start",
-  "12-11 16:03:05 listening 9 min",
-  "12-11 16:12:18 listening done",
-  "12-11 16:12:18 run end after 695 s",
   "12-11 16:15:43 run start",
   "12-11 16:16:18 listening 11 min",
   "12-11 16:27:11 listening done",
@@ -16834,12 +16868,15 @@
   "12-11 18:15:38 run start",
   "12-11 18:15:47 listening 11 min",
   "12-11 18:27:06 listening done",
-  "12-11 18:27:06 run end after 688 s"
+  "12-11 18:27:06 run end after 688 s",
+  "12-11 18:31:04 run start",
+  "12-11 18:32:55 listening 10 min",
+  "12-11 18:42:34 listening done",
+  "12-11 18:42:34 run end after 690 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg/1920px-FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Uruba_Road_Benghazi_Libya.jpg/1920px-Uruba_Road_Benghazi_Libya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg/1280px-January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://images.rawpixel.com/image_1300/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA1L2ZsNTAwODI3MDQ2MDMtaW1hZ2Uta3VjY2cxMWouanBn.jpg",
@@ -16878,7 +16915,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Azadi_Tower_by_Amir_Mehnati_1.jpg/1920px-Azadi_Tower_by_Amir_Mehnati_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/%2804-06-21%29_The_NYS_Senate_Finance_Committee_holds_a_Finance_Meeting.jpg/1920px-%2804-06-21%29_The_NYS_Senate_Finance_Committee_holds_a_Finance_Meeting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Clay_County_Courthouse_courtroom_in_2007.jpg/1920px-The_Clay_County_Courthouse_courtroom_in_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Lebanese_Demonstrators_on_14_February.jpg/1920px-Lebanese_Demonstrators_on_14_February.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Lebanese_Demonstrators_on_14_February.jpg/1920px-Lebanese_Demonstrators_on_14_February.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/A_US_Navy_aircraft_carrier_in_Norfolk%2C_VA.jpg/1920px-A_US_Navy_aircraft_carrier_in_Norfolk%2C_VA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -20534,7 +20572,6 @@
    }
   },
   "recent_ideas": [
-   "voting booth",
    "us capitol building",
    "senate chamber",
    "courtroom",
@@ -20545,24 +20582,10 @@
    "azadi tower",
    "senate committee meeting",
    "courtroom",
-   "demonstrators with flags"
+   "demonstrators with flags",
+   "aircraft carrier"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Amman_skyline_under_clouds%2C_Jordan%2C_2023.jpg/1920px-Amman_skyline_under_clouds%2C_Jordan%2C_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|d9172f98": {
-    "s": 5,
-    "w": "Jordan city skyline",
-    "p": "shows calm cityscape instead of the military vehicle accident"
-   },
-   "https://upload.wikimedia.org/wikipedia/commons/3/3b/U.S._Department_of_Justice_headquarters%2C_August_12%2C_2006.jpg|fd787685": {
-    "s": 7,
-    "w": "Department of Justice building",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/P121710CK-0399_%285385056817%29.jpg/1920px-P121710CK-0399_%285385056817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|db7c62a8": {
-    "s": 0,
-    "w": "politicians signing a bill",
-    "p": "photo is of politicians signing a bill, not an unemployment office building"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Texas_Workforce_Commission_Office_-_Austin_%2847967374396%29.jpg/1920px-Texas_Workforce_Commission_Office_-_Austin_%2847967374396%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|db7c62a8": {
     "s": 10,
     "w": "Texas Workforce Commission building",
@@ -23047,6 +23070,21 @@
     "s": 8,
     "w": "demonstrators with flags",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/24th_MEU_Marine_runs_MCM_aboard_warship_at_sea_141026-M-XX999-001.jpg/1920px-24th_MEU_Marine_runs_MCM_aboard_warship_at_sea_141026-M-XX999-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|2d104faa": {
+    "s": 0,
+    "w": "man holding paper near sign",
+    "p": "photo is a portrait of a person, not a warship"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/US_Navy_030606-N-0000X-002_Artist%27s_concept_of_the_210-meter_%28689_feet%29_DD%28X%29_destroyer_design_by_a_Northrop_Grumman_Corporation-led_team_selected_by_the_U.S._Navy_to_complete_the_system_design_for_the_Navy%27s_advanced%2C_21.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|2d104faa": {
+    "s": 0,
+    "w": "3D render of navy destroyer",
+    "p": "3d render or ai-generated image"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/A_US_Navy_aircraft_carrier_in_Norfolk%2C_VA.jpg/1920px-A_US_Navy_aircraft_carrier_in_Norfolk%2C_VA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|2d104faa": {
+    "s": 7,
+    "w": "aircraft carrier in shipyard",
+    "p": ""
    }
   }
  },
@@ -23058,10 +23096,10 @@
   "2026-12-08": 31,
   "2026-12-09": 33,
   "2026-12-10": 31,
-  "2026-12-11": 11
+  "2026-12-11": 12
  },
- "last_auto_at": "2026-12-11T17:16:55.891216+00:00",
- "last_post_at": "2026-12-11T17:17:00.322409+00:00",
+ "last_auto_at": "2026-12-11T18:32:11.705878+00:00",
+ "last_post_at": "2026-12-11T18:32:17.525089+00:00",
  "reels_count": {
   "2026-12-05": 3,
   "2026-12-06": 3,
@@ -23069,7 +23107,7 @@
   "2026-12-08": 3,
   "2026-12-09": 3,
   "2026-12-10": 3,
-  "2026-12-11": 1
+  "2026-12-11": 2
  },
  "roundup": {
   "2026-12-03": {
