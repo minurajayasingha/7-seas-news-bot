@@ -11208,8 +11208,6 @@
   }
  },
  "seen_links": [
-  "https://www.newsweek.com/zelensky-rips-trump-over-putin-embrace-compares-it-to-befriending-hitler-12772292",
-  "https://www.washingtonexaminer.com/news/world/4816353/trump-putin-g20-florida/",
   "https://www.washingtonexaminer.com/news/white-house/4816347/trum-florida-disaster-relief-thanksgiving/",
   "https://www.washingtonexaminer.com/news/white-house/4816348/trump-favorite-thanksgiving-day-dessert/",
   "https://www.washingtonexaminer.com/news/campaigns/presidential/4816378/cenk-uygur-ro-khanna-president-2028/",
@@ -13207,7 +13205,9 @@
   "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-sv-brazil-2027-womens-world-cup-draw?traffic_source=rss",
   "https://www.aljazeera.com/sports/2026/12/11/usa-draw-rivals-sweden-at-fifa-womens-world-cup-2027?traffic_source=rss",
   "https://www.nytimes.com/2026/12/11/us/politics/mississippi-redistricting-map-state-legislature-republicans.html",
-  "https://www.washingtonexaminer.com/news/campaigns/state/4831403/mississippi-republicans-pass-new-district-map/"
+  "https://www.washingtonexaminer.com/news/campaigns/state/4831403/mississippi-republicans-pass-new-district-map/",
+  "https://www.nytimes.com/2026/12/11/us/politics/trump-administration-california-highway-funds.html",
+  "https://www.washingtonexaminer.com/news/justice/4831171/fourth-circuit-trump-order-funds-hospital-transgender/"
  ],
  "recent_topics": [
   [
@@ -16888,17 +16888,13 @@
    "f808213a9d"
   ]
  ],
- "last_draft_at": "2026-12-11T21:30:37.637441+00:00",
+ "last_draft_at": "2026-12-11T21:45:43.903715+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-11T21:00:55.816135+00:00",
  "run_log": [
-  "12-11 19:16:00 run start",
-  "12-11 19:16:01 listening 11 min",
-  "12-11 19:27:45 listening done",
-  "12-11 19:27:45 run end after 704 s",
   "12-11 19:30:50 run start",
   "12-11 19:30:59 listening 11 min",
   "12-11 19:42:19 listening done",
@@ -16934,7 +16930,11 @@
   "12-11 21:30:37 run start",
   "12-11 21:31:41 listening 10 min",
   "12-11 21:42:09 listening done",
-  "12-11 21:42:09 run end after 692 s"
+  "12-11 21:42:09 run end after 692 s",
+  "12-11 21:45:43 run start",
+  "12-11 21:46:51 listening 10 min",
+  "12-11 21:57:20 listening done",
+  "12-11 21:57:20 run end after 696 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
