@@ -12084,8 +12084,6 @@
   }
  },
  "seen_links": [
-  "https://www.upi.com/Top_News/US/2026/11/26/Miami-International-Airport-FedEx/5521795672514/",
-  "https://www.bbc.co.uk/news/articles/ckm2mz3prq77o?at_medium=RSS&at_campaign=rss",
   "https://www.washingtonexaminer.com/policy/infrastructure/4816086/ground-stop-miami-airport-fedex-plane-overshoots-runway/",
   "https://www.france24.com/en/europe/20261126-eu-leaders-face-showdown-over-ukraine-funding-as-divisions-deepen",
   "https://abcnews.com/International/wireStory/eu-leaders-seek-bridge-differences-agree-budget-deal-138463077",
@@ -14083,7 +14081,9 @@
   "https://www.newsweek.com/texas-republican-challenges-trump-border-wall-as-contractors-damage-land-12815057",
   "https://thehill.com/policy/energy-environment/6273416-texas-big-bend-border-construction-eminent-domain/",
   "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
-  "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
+  "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
+  "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss"
  ],
  "recent_topics": [
   [
@@ -17854,19 +17854,33 @@
     "target"
    ],
    "5f0d6a9d36"
+  ],
+  [
+   "2026-12-11T06:00:55.610913+00:00",
+   [
+    "chang",
+    "country",
+    "cours",
+    "eisenkot",
+    "fast",
+    "gadi",
+    "hell",
+    "israel",
+    "need",
+    "plan",
+    "sharp",
+    "work"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-11T05:46:28.735160+00:00",
+ "last_draft_at": "2026-12-11T06:00:45.512936+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-11T05:46:00.595996+00:00",
  "run_log": [
-  "12-11 03:30:46 run start",
-  "12-11 03:31:06 listening 11 min",
-  "12-11 03:42:26 listening done",
-  "12-11 03:42:26 run end after 699 s",
   "12-11 03:45:37 run start",
   "12-11 03:46:47 listening 10 min",
   "12-11 03:57:15 listening done",
@@ -17902,7 +17916,11 @@
   "12-11 05:46:00 run start",
   "12-11 05:46:29 listening 11 min",
   "12-11 05:57:47 listening done",
-  "12-11 05:57:47 run end after 707 s"
+  "12-11 05:57:47 run end after 707 s",
+  "12-11 06:00:45 run start",
+  "12-11 06:00:55 listening 11 min",
+  "12-11 06:12:13 listening done",
+  "12-11 06:12:13 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
