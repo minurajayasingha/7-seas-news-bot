@@ -11021,12 +11021,11 @@
    "importance": 6,
    "caption": "Airlines and companies hit by latest cyber-attacks\n\nRyanair, Jet2, Premier Inn, Gumtree and Wizz Air have been hit by data breaches. Ryanair reported that data for about 500,000 passengers was compromised, while Jet2 said 75,000 customers were affected. Experts warn that artificial intelligence is making these attacks more frequent.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#CyberSecurity #DataBreach #WorldNews #7SeasNews",
    "photo_line": "📷 no fitting photo (brand design)",
-   "status": "pending",
+   "status": "expired",
    "tg_message_id": 1550,
    "tg_file_id": "AgACAgUAAxkDAAIGDmsdNDHuWAb3mY49DTYTvjXcz2YXAAI2FWsby0boVAuCir71tDjMAQADAgADdwADPQQ",
-   "extra_msgs": [
-    1551
-   ]
+   "extra_msgs": [],
+   "cleared": true
   },
   "8c7e05a40e": {
    "id": "8c7e05a40e",
@@ -13321,59 +13320,6 @@
   "https://www.theguardian.com/world/2026/dec/12/uk-seeks-trump-backing-for-major-debt-deal-for-poorer-countries"
  ],
  "recent_topics": [
-  [
-   "2026-12-09T19:19:09.747780+00:00",
-   [
-    "all",
-    "american",
-    "bill",
-    "ceo",
-    "company",
-    "competitiv",
-    "democrat",
-    "fellow",
-    "hear",
-    "incremental",
-    "insuranc",
-    "introduc",
-    "keep",
-    "let",
-    "medicar",
-    "next",
-    "plan",
-    "sander",
-    "senat",
-    "step",
-    "unit",
-    "want",
-    "wyden"
-   ],
-   "aa2e04f51a"
-  ],
-  [
-   "2026-12-09T19:19:41.186657+00:00",
-   [
-    "captur",
-    "claim",
-    "general",
-    "get",
-    "key",
-    "military",
-    "mock",
-    "orikhiv",
-    "plann",
-    "putin",
-    "russia",
-    "russian",
-    "staff",
-    "storm",
-    "target",
-    "ukrain",
-    "war",
-    "zaporizhzhia"
-   ],
-   "44c337dd44"
-  ],
   [
    "2026-12-09T19:47:38.271303+00:00",
    [
@@ -16367,17 +16313,13 @@
    "d5be3771d2"
   ]
  ],
- "last_draft_at": "2026-12-12T19:01:28.337695+00:00",
+ "last_draft_at": "2026-12-12T19:16:07.068015+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-12T19:00:48.351963+00:00",
  "run_log": [
-  "12-12 17:00:42 run start",
-  "12-12 17:01:46 listening 10 min",
-  "12-12 17:12:17 listening done",
-  "12-12 17:12:17 run end after 694 s",
   "12-12 17:15:37 run start",
   "12-12 17:15:56 listening 11 min",
   "12-12 17:27:15 listening done",
@@ -16413,7 +16355,11 @@
   "12-12 19:00:47 run start",
   "12-12 19:02:06 listening 10 min",
   "12-12 19:12:37 listening done",
-  "12-12 19:12:37 run end after 709 s"
+  "12-12 19:12:37 run end after 709 s",
+  "12-12 19:16:00 run start",
+  "12-12 19:16:25 listening 11 min",
+  "12-12 19:27:46 listening done",
+  "12-12 19:27:46 run end after 705 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
