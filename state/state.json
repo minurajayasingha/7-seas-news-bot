@@ -13808,27 +13808,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-09T02:32:37.465094+00:00",
-   [
-    "acceleration",
-    "announc",
-    "bessent",
-    "collaps",
-    "economic",
-    "increas",
-    "iran",
-    "phas",
-    "pressur",
-    "reckon",
-    "sanction",
-    "scott",
-    "secretary",
-    "treasury",
-    "warn"
-   ],
-   "skipped"
-  ],
-  [
    "2026-12-09T03:16:10.756451+00:00",
    [
     "bill",
@@ -17253,17 +17232,13 @@
    "84d1a5ab30"
   ]
  ],
- "last_draft_at": "2026-12-12T02:15:53.784025+00:00",
+ "last_draft_at": "2026-12-12T02:30:38.166867+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-12T02:00:59.795656+00:00",
  "run_log": [
-  "12-12 00:00:47 run start",
-  "12-12 00:01:52 listening 10 min",
-  "12-12 00:12:22 listening done",
-  "12-12 00:12:22 run end after 694 s",
   "12-12 00:15:41 run start",
   "12-12 00:16:30 listening 11 min",
   "12-12 00:27:23 listening done",
@@ -17299,7 +17274,11 @@
   "12-12 02:15:53 run start",
   "12-12 02:15:54 listening 11 min",
   "12-12 02:27:40 listening done",
-  "12-12 02:27:40 run end after 707 s"
+  "12-12 02:27:40 run end after 707 s",
+  "12-12 02:30:37 run start",
+  "12-12 02:30:46 listening 11 min",
+  "12-12 02:42:05 listening done",
+  "12-12 02:42:05 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
