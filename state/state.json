@@ -13901,29 +13901,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-09T04:16:09.177608+00:00",
-   [
-    "cas",
-    "conspiracy",
-    "doj",
-    "drop",
-    "employe",
-    "fbi",
-    "grand",
-    "involv",
-    "jury",
-    "key",
-    "mar-a-lago",
-    "prosecutor",
-    "rescind",
-    "search",
-    "subpoena",
-    "trump",
-    "witness"
-   ],
-   "skipped"
-  ],
-  [
    "2026-12-09T05:16:25.869009+00:00",
    [
     "andrew",
@@ -17281,17 +17258,13 @@
    "3e8860749e"
   ]
  ],
- "last_draft_at": "2026-12-12T04:01:35.028668+00:00",
+ "last_draft_at": "2026-12-12T04:15:36.956048+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-12T04:01:02.867233+00:00",
  "run_log": [
-  "12-12 02:00:59 run start",
-  "12-12 02:02:02 listening 10 min",
-  "12-12 02:12:32 listening done",
-  "12-12 02:12:32 run end after 692 s",
   "12-12 02:15:53 run start",
   "12-12 02:15:54 listening 11 min",
   "12-12 02:27:40 listening done",
@@ -17327,7 +17300,11 @@
   "12-12 04:01:02 run start",
   "12-12 04:01:44 listening 11 min",
   "12-12 04:12:37 listening done",
-  "12-12 04:12:37 run end after 695 s"
+  "12-12 04:12:37 run end after 695 s",
+  "12-12 04:15:36 run start",
+  "12-12 04:15:46 listening 11 min",
+  "12-12 04:27:05 listening done",
+  "12-12 04:27:05 run end after 689 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
