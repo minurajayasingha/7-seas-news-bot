@@ -13808,27 +13808,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-09T02:15:46.295898+00:00",
-   [
-    "aoc",
-    "decision",
-    "fetterman",
-    "high-stak",
-    "john",
-    "mad",
-    "media",
-    "midterm",
-    "moderat",
-    "mus",
-    "president",
-    "run",
-    "senat",
-    "shar",
-    "social"
-   ],
-   "skipped"
-  ],
-  [
    "2026-12-09T02:32:37.465094+00:00",
    [
     "acceleration",
@@ -17274,17 +17253,13 @@
    "84d1a5ab30"
   ]
  ],
- "last_draft_at": "2026-12-12T02:02:01.509466+00:00",
+ "last_draft_at": "2026-12-12T02:15:53.784025+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-12T02:00:59.795656+00:00",
  "run_log": [
-  "12-11 23:45:56 run start",
-  "12-11 23:45:58 listening 11 min",
-  "12-11 23:57:43 listening done",
-  "12-11 23:57:43 run end after 706 s",
   "12-12 00:00:47 run start",
   "12-12 00:01:52 listening 10 min",
   "12-12 00:12:22 listening done",
@@ -17320,7 +17295,11 @@
   "12-12 02:00:59 run start",
   "12-12 02:02:02 listening 10 min",
   "12-12 02:12:32 listening done",
-  "12-12 02:12:32 run end after 692 s"
+  "12-12 02:12:32 run end after 692 s",
+  "12-12 02:15:53 run start",
+  "12-12 02:15:54 listening 11 min",
+  "12-12 02:27:40 listening done",
+  "12-12 02:27:40 run end after 707 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
