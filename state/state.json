@@ -11911,14 +11911,97 @@
     "shares": 0
    },
    "stats_at": "2026-12-12T11:00:42.385693+00:00"
+  },
+  "6710893158": {
+   "id": "6710893158",
+   "headline": "Louisiana holds final House runoffs of the year",
+   "summary": "Louisiana is holding the final two House races of the year on Saturday. Republicans are aiming to retain seats in two reliably red districts.",
+   "label": "ELECTIONS",
+   "hook": "Can Republicans keep both House seats in Louisiana?",
+   "key_points": [
+    "Seats are represented by Sen.-elect Julia Letlow and Rep. Cleo Fields.",
+    "The contests mark the final House races of the 2026 midterms.",
+    "Republicans are looking to avoid additional losses."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Louisiana",
+    "#HouseRunoffs",
+    "#USPolitics"
+   ],
+   "sources": [
+    "NBC News",
+    "The Hill"
+   ],
+   "link": "https://thehill.com/homenews/campaign/6275927-louisiana-house-runoff-election/",
+   "links": [
+    [
+     "The Hill",
+     "https://thehill.com/homenews/campaign/6275927-louisiana-house-runoff-election/"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/politics/2026-election/two-runoffs-deep-red-louisiana-districts-cap-2026-elections-rcna613911"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Voting_booth_at_the_Madison_Parish_Courthouse.jpg/1920px-Voting_booth_at_the_Madison_Parish_Courthouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Ktkvtsh / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "voting booth"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "Louisiana holds final House runoffs of the year",
+    "people": [],
+    "image_query": "Louisiana State Capitol",
+    "image_queries": [
+     "voting booth",
+     "ballot box",
+     "US Capitol building",
+     "election sign"
+    ],
+    "image_style": "scene",
+    "location": "Louisiana, US",
+    "nearby_city": "Baton Rouge, Louisiana",
+    "event_query": "Louisiana House runoffs election",
+    "topic_photo": "ballot box",
+    "label": "ELECTIONS",
+    "action_subject": "voters at polling place",
+    "news_time": "2026-12-12T10:30:00+00:00"
+   },
+   "created_at": "2026-12-12T11:16:10.206862+00:00",
+   "news_time": "2026-12-12T10:30:00+00:00",
+   "news_latest": "2026-12-12T11:00:00+00:00",
+   "importance": 7,
+   "caption": "Louisiana holds final House runoffs of the year\n\nLouisiana is holding the final two House races of the year on Saturday. Republicans are aiming to retain seats in two reliably red districts.\n\n💬 Can Republicans keep both House seats in Louisiana?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Louisiana #HouseRunoffs #USPolitics #7SeasNews",
+   "photo_line": "📷 10/10 voting booth · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1546,
+   "tg_file_id": "AgACAgUAAxkDAAIGCmsdLPu9Hk_Guhgza1-sx8e0_bHQAAIsFWsby0boVNny7esrlJv3AQADAgADdwADPQQ",
+   "queued_at": "2026-12-12T11:16:12.301083+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-12T11:16:12.301138+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122119316541548584",
+   "posted_at": "2026-12-12T11:16:14.327413+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 12 · 6:16 AM New York · 4:46 PM Sri Lanka\n\n<b>Louisiana holds final House runoffs of the year</b>\n<i>NBC News, The Hill</i>\n🟢 <b>Latest:</b> 4:30 PM Sri Lanka (16 min ago) · first reported 4:00 PM\n📷 10/10 voting booth · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122119316541548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “Donald Trump endorses candidates in Louisiana House runoffs”. Tap 🗑 Delete if it's the same news.</i>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1267,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122119316541548584_1900985444595561"
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/economy/2026/11/27/us-shoppers-get-ready-for-black-friday-and-cyber-monday?traffic_source=rss",
-  "https://kyivindependent.com/russian-sabotage-attacks-across-europe-fall-short-of-strategic-goals-threats-remain-report-says/",
-  "https://www.independent.co.uk/news/world/europe/russia-hybrid-attacks-europe-mass-casualty-b3092617.html",
-  "https://www.aljazeera.com/news/2026/11/27/saudi-strike-kills-11-civilians-in-yemens-taiz-houthi-media?traffic_source=rss",
-  "https://abcnews.com/International/wireStory/houthis-report-11-killed-including-children-airstrike-mideast-138478032",
   "https://www.newsweek.com/putin-war-machine-starting-eat-itself-12770903",
   "https://kyivindependent.com/threatened-by-wagner-this-nigerian-journalist-uncovered-russias-war-machine-in-africa/",
   "https://www.washingtonexaminer.com/policy/defense/4816440/hackers-breach-air-force-cloud-platform/",
@@ -13913,90 +13996,14 @@
   "https://www.newsweek.com/louisiana-runoff-elections-donald-trump-final-midterm-test-12818544",
   "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile",
   "https://www.france24.com/en/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nearly-a-decade-in-exile",
-  "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-world-4025-rdf"
+  "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-world-4025-rdf",
+  "https://thehill.com/homenews/campaign/6275927-louisiana-house-runoff-election/",
+  "https://www.nbcnews.com/politics/2026-election/two-runoffs-deep-red-louisiana-districts-cap-2026-elections-rcna613911",
+  "https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan?traffic_source=rss",
+  "https://abcnews.com/International/wireStory/tearful-fans-pray-japanese-zoo-after-punch-orphaned-138867322",
+  "https://www.france24.com/en/asia-pacific/20261212-rest-in-peace-punch-japan-bids-tearful-adieu-to-beloved-baby-monkey"
  ],
  "recent_topics": [
-  [
-   "2026-12-09T11:16:18.287983+00:00",
-   [
-    "ahead",
-    "anyway",
-    "aoc",
-    "climb",
-    "coast",
-    "empty",
-    "rac",
-    "republican",
-    "resum",
-    "see",
-    "senat",
-    "shell",
-    "uphill",
-    "york"
-   ],
-   "5f9c659eee"
-  ],
-  [
-   "2026-12-09T11:17:37.445036+00:00",
-   [
-    "attack",
-    "deadliest",
-    "dozen",
-    "fighter",
-    "fresh",
-    "jet",
-    "kill",
-    "launch",
-    "librarian",
-    "nato",
-    "nurs",
-    "rescuer",
-    "russia",
-    "russian",
-    "scrambl",
-    "trac",
-    "ukrain",
-    "victim"
-   ],
-   "f5566ab620"
-  ],
-  [
-   "2026-12-09T11:19:16.567950+00:00",
-   [
-    "atlantic",
-    "climat",
-    "collaps",
-    "current",
-    "existential",
-    "iceland",
-    "key",
-    "minister",
-    "threat",
-    "vital",
-    "warn"
-   ],
-   "6237e25e00"
-  ],
-  [
-   "2026-12-09T11:19:21.036305+00:00",
-   [
-    "advertis",
-    "annual",
-    "ask",
-    "conferenc",
-    "direct",
-    "fiv",
-    "lin",
-    "press",
-    "putin",
-    "squar",
-    "television",
-    "thing",
-    "tim",
-    "york"
-   ],
-   "skipped"
-  ],
   [
    "2026-12-09T11:32:12.060982+00:00",
    [
@@ -17234,19 +17241,60 @@
     "spain"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-12T11:16:12.300871+00:00",
+   [
+    "blu",
+    "cap",
+    "deep-r",
+    "district",
+    "election",
+    "gop",
+    "hous",
+    "look",
+    "louisiana",
+    "runoff",
+    "stav",
+    "wav"
+   ],
+   "6710893158"
+  ],
+  [
+   "2026-12-12T11:16:14.327393+00:00",
+   [
+    "adieu",
+    "baby",
+    "belov",
+    "bid",
+    "die",
+    "fan",
+    "japan",
+    "japanes",
+    "lonely",
+    "monkey",
+    "mourner",
+    "orphan",
+    "pay",
+    "peac",
+    "pray",
+    "punch",
+    "rest",
+    "suddenly",
+    "tearful",
+    "tribut",
+    "zoo"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-12T11:01:12.583335+00:00",
+ "last_draft_at": "2026-12-12T11:15:43.477821+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-12T11:00:42.385693+00:00",
  "run_log": [
-  "12-12 08:45:42 run start",
-  "12-12 08:46:48 listening 10 min",
-  "12-12 08:57:16 listening done",
-  "12-12 08:57:16 run end after 694 s",
   "12-12 09:00:36 run start",
   "12-12 09:01:28 listening 11 min",
   "12-12 09:12:22 listening done",
@@ -17282,14 +17330,17 @@
   "12-12 11:00:42 run start",
   "12-12 11:01:21 listening 11 min",
   "12-12 11:12:15 listening done",
-  "12-12 11:12:15 run end after 693 s"
+  "12-12 11:12:15 run end after 693 s",
+  "12-12 11:15:43 run start",
+  "12-12 11:16:30 listening 11 min",
+  "12-12 11:27:23 listening done",
+  "12-12 11:27:23 run end after 700 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
    "https://upload.wikimedia.org/wikipedia/commons/4/4d/Washington_DC_Skyline.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1920px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Voting_booth_at_the_Madison_Parish_Courthouse.jpg/1920px-Voting_booth_at_the_Madison_Parish_Courthouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/US_Capitol_west_side_at_dusk.JPG/1920px-US_Capitol_west_side_at_dusk.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/e/e9/Indiana_State_Senate_Chamber%2C_Indiana_Statehouse%2C_Indianapolis%2C_Indiana.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Don_McLean_%2855419181318%29.jpg/1280px-Don_McLean_%2855419181318%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -17326,7 +17377,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/One_of_the_more_modern_railcars_%2811931531035%29.jpg/1920px-One_of_the_more_modern_railcars_%2811931531035%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/6/66/Rumah_Terbuka_Tahun_Baru_Cina_MCA_2026_20260217_102120%280%29_%28Anwar_Ibrahim%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Ballot_box_in_Denver%2C_October_2020.jpg/1920px-Ballot_box_in_Denver%2C_October_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Donald_Trump_official_portrait.jpg/1280px-Donald_Trump_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Donald_Trump_official_portrait.jpg/1280px-Donald_Trump_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Voting_booth_at_the_Madison_Parish_Courthouse.jpg/1920px-Voting_booth_at_the_Madison_Parish_Courthouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -21005,7 +21057,6 @@
    }
   },
   "recent_ideas": [
-   "ballot box",
    "voters at polling station",
    "courtroom",
    "department of justice building",
@@ -21016,24 +21067,10 @@
    "courtroom",
    "firefighters at work",
    "passenger train on railway tracks",
-   "ballot box"
+   "ballot box",
+   "voting booth"
   ],
   "checked": {
-   "https://upload.wikimedia.org/wikipedia/commons/0/0b/2018_Moscow_Victory_Day_Parade_55.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|6371c8b3": {
-    "s": 0,
-    "w": "soldiers on military vehicles",
-    "p": "Wrong context; shows a military parade in Moscow instead of military site expans"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Leningrad_Oblast._Tikhvin._Tikhvin_Monastery_of_the_Dormition_P8140784_2800.jpg/1920px-Leningrad_Oblast._Tikhvin._Tikhvin_Monastery_of_the_Dormition_P8140784_2800.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|6371c8b3": {
-    "s": 5,
-    "w": "Russian Orthodox monastery",
-    "p": "shows a monastery instead of military expansion"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Small_private_airplane.jpg/1920px-Small_private_airplane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|0a260e35": {
-    "s": 6,
-    "w": "small airplane",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Capitolio_de_La_Habana_20240419_201307.jpg/1920px-Capitolio_de_La_Habana_20240419_201307.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|0a260e35": {
     "s": 5,
     "w": "El Capitolio in Havana at night",
@@ -23518,6 +23555,21 @@
     "s": 10,
     "w": "ballot box",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Voter%27s_Bill_of_Rights_and_other_voting_information_at_Combined_Polling_Place%2C_Zion_Lutheran_Church_in_Grand_Rapids%2C_Minnesota_on_Election_Day_%2853317429708%29.jpg/1920px-Voter%27s_Bill_of_Rights_and_other_voting_information_at_Combined_Polling_Place%2C_Zion_Lutheran_Church_in_Grand_Rapids%2C_Minnesota_on_Election_Day_%2853317429708%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|18427c0e": {
+    "s": 0,
+    "w": "waiting room benches and papers",
+    "p": "photo shows text signs and furniture, not voters at a polling place"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Example_voting_booth.jpg/1920px-Example_voting_booth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|18427c0e": {
+    "s": 6,
+    "w": "mechanical voting machine",
+    "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Voting_booth_at_the_Madison_Parish_Courthouse.jpg/1920px-Voting_booth_at_the_Madison_Parish_Courthouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|18427c0e": {
+    "s": 10,
+    "w": "voting booth",
+    "p": ""
    }
   }
  },
@@ -23529,10 +23581,10 @@
   "2026-12-09": 33,
   "2026-12-10": 31,
   "2026-12-11": 28,
-  "2026-12-12": 5
+  "2026-12-12": 6
  },
- "last_auto_at": "2026-12-12T10:17:58.869783+00:00",
- "last_post_at": "2026-12-12T10:18:18.604207+00:00",
+ "last_auto_at": "2026-12-12T11:16:14.327413+00:00",
+ "last_post_at": "2026-12-12T11:16:20.145861+00:00",
  "reels_count": {
   "2026-12-06": 3,
   "2026-12-07": 3,
