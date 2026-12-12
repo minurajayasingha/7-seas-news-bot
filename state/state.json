@@ -13707,54 +13707,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-09T00:32:05.349414+00:00",
-   [
-    "124",
-    "14",
-    "aircraft",
-    "attempt",
-    "began",
-    "carrier",
-    "confirm",
-    "fourteen",
-    "group",
-    "iran",
-    "liv",
-    "navy",
-    "pentagon",
-    "sailor",
-    "sinc",
-    "start",
-    "strik",
-    "suicid",
-    "tally",
-    "took",
-    "war"
-   ],
-   "skipped"
-  ],
-  [
-   "2026-12-09T00:32:13.439664+00:00",
-   [
-    "arizona",
-    "challeng",
-    "citizenship-relat",
-    "court",
-    "futur",
-    "grappl",
-    "implication",
-    "law",
-    "purg",
-    "registration",
-    "suprem",
-    "tangl",
-    "vot",
-    "voter",
-    "weigh"
-   ],
-   "skipped"
-  ],
-  [
    "2026-12-09T00:45:24.927325+00:00",
    [
     "29000",
@@ -17271,17 +17223,13 @@
    "a7764126a9"
   ]
  ],
- "last_draft_at": "2026-12-12T00:15:42.329370+00:00",
+ "last_draft_at": "2026-12-12T00:30:42.136163+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-12T00:00:47.986492+00:00",
  "run_log": [
-  "12-11 22:00:45 run start",
-  "12-11 22:01:42 listening 11 min",
-  "12-11 22:12:35 listening done",
-  "12-11 22:12:35 run end after 709 s",
   "12-11 22:15:35 run start",
   "12-11 22:16:12 listening 11 min",
   "12-11 22:27:05 listening done",
@@ -17317,7 +17265,11 @@
   "12-12 00:15:41 run start",
   "12-12 00:16:30 listening 11 min",
   "12-12 00:27:23 listening done",
-  "12-12 00:27:23 run end after 701 s"
+  "12-12 00:27:23 run end after 701 s",
+  "12-12 00:30:41 run start",
+  "12-12 00:31:14 listening 11 min",
+  "12-12 00:42:08 listening done",
+  "12-12 00:42:08 run end after 686 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
