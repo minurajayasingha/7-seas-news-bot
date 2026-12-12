@@ -13236,25 +13236,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-09T18:47:00.954228+00:00",
-   [
-    "director",
-    "fbi",
-    "kash",
-    "mak",
-    "moscow",
-    "patel",
-    "russia",
-    "scoop",
-    "travel",
-    "trip",
-    "unannounc",
-    "unusual",
-    "visit"
-   ],
-   "7f2419edf3"
-  ],
-  [
    "2026-12-09T19:01:00.681389+00:00",
    [
     "all",
@@ -16299,17 +16280,13 @@
    "fee141db2d"
   ]
  ],
- "last_draft_at": "2026-12-12T18:30:41.763010+00:00",
+ "last_draft_at": "2026-12-12T18:45:35.940625+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-12T18:04:18.373942+00:00",
  "run_log": [
-  "12-12 16:30:39 run start",
-  "12-12 16:30:49 listening 11 min",
-  "12-12 16:42:08 listening done",
-  "12-12 16:42:08 run end after 689 s",
   "12-12 16:45:37 run start",
   "12-12 16:45:47 listening 11 min",
   "12-12 16:57:06 listening done",
@@ -16345,7 +16322,11 @@
   "12-12 18:30:41 run start",
   "12-12 18:31:00 listening 11 min",
   "12-12 18:42:20 listening done",
-  "12-12 18:42:20 run end after 699 s"
+  "12-12 18:42:20 run end after 699 s",
+  "12-12 18:45:35 run start",
+  "12-12 18:46:07 listening 11 min",
+  "12-12 18:57:01 listening done",
+  "12-12 18:57:01 run end after 685 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
