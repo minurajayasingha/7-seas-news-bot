@@ -11799,11 +11799,99 @@
     "shares": 0
    },
    "stats_at": "2026-12-12T06:00:42.900274+00:00"
+  },
+  "17d5aa0fd4": {
+   "id": "17d5aa0fd4",
+   "headline": "Explosions occur at defense plant in Belgrade, Serbia",
+   "summary": "Explosions occur at the Prva Iskra defense plant southwest of Belgrade, Serbia. Residents are asked to evacuate due to fears of secondary explosions, and emergency services are responding.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "The site produces high-order explosives",
+    "The cause of the explosion is not yet clear"
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#Serbia",
+    "#Belgrade",
+    "#WorldNews"
+   ],
+   "sources": [
+    "Kyiv Independent",
+    "The Independent"
+   ],
+   "link": "https://www.independent.co.uk/news/world/europe/serbia-explosion-belgrade-today-latest-baric-blast-b3101531.html",
+   "links": [
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/europe/serbia-explosion-belgrade-today-latest-baric-blast-b3101531.html"
+    ],
+    [
+     "Kyiv Independent",
+     "https://kyivindependent.com/massive-blasts-rock-serbias-belgrade-in-possible-factory-explosion/"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Makedonska_street%2C_Belgrade%2C_Serbia%2C_2019._14.jpg/1920px-Makedonska_street%2C_Belgrade%2C_Serbia%2C_2019._14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Draganapopovic / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 5,
+      "shows": "building facade with statues"
+     }
+    ],
+    "_loaded": 1
+   },
+   "img_post": {
+    "headline": "Explosions occur at defense plant in Belgrade, Serbia",
+    "people": [],
+    "image_query": "Belgrade skyline",
+    "image_queries": [
+     "defense factory",
+     "emergency services",
+     "factory smoke",
+     "evacuation area"
+    ],
+    "image_style": "incident",
+    "location": "Belgrade, Serbia",
+    "nearby_city": "Belgrade, Serbia",
+    "event_query": "Belgrade defense plant explosion",
+    "topic_photo": "factory building",
+    "label": "WORLD",
+    "action_subject": "emergency services",
+    "news_time": "2026-12-12T05:14:46+00:00"
+   },
+   "created_at": "2026-12-12T06:31:51.672985+00:00",
+   "news_time": "2026-12-12T05:14:46+00:00",
+   "news_latest": "2026-12-12T06:17:04+00:00",
+   "importance": 7,
+   "caption": "🚨 BREAKING: Explosions occur at defense plant in Belgrade, Serbia\n\nExplosions occur at the Prva Iskra defense plant southwest of Belgrade, Serbia. Residents are asked to evacuate due to fears of secondary explosions, and emergency services are responding.\n\nWhat we know so far:\n• The site produces high-order explosives\n• The cause of the explosion is not yet clear\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Serbia #Belgrade #WorldNews #7SeasNews",
+   "photo_line": "📷 5/10 building facade with statues",
+   "status": "posted",
+   "tg_message_id": 1540,
+   "tg_file_id": "AgACAgUAAxkDAAIGBGsc6lnhhO2mQcyWcUXbwk00TcEoAAIfFGsby0boVODWfneIezjPAQADAgADdwADPQQ",
+   "queued_at": "2026-12-12T06:31:53.704432+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-12T06:31:53.704463+00:00",
+   "post_label": "🤖 Auto-posting + Reel",
+   "fb_post_id": "1413030521900096_122119222419548584",
+   "posted_at": "2026-12-12T06:31:53.997129+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 12 · 1:31 AM New York · 12:01 PM Sri Lanka\n\n<b>Explosions occur at defense plant in Belgrade, Serbia</b>\n<i>Kyiv Independent, The Independent</i>\n🟢 <b>Latest:</b> 11:47 AM Sri Lanka (14 min ago) · first reported 10:44 AM\n📷 5/10 building facade with statues\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122119222419548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1260,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122119222419548584_1191253006614877",
+   "fb_story_id": "1480640756931042",
+   "fb_reel_id": "1614111337138714",
+   "reel_status": "live"
   }
  },
  "seen_links": [
-  "https://www.france24.com/en/france/20261127-five-people-hospitalised-as-levski-sofia-and-marseille-fans-clash-ahead-of-europa-league-game",
-  "https://www.euronews.com/2026/11/27/clashes-erupt-at-besiktas-europa-league-match-against-israeli-club",
   "https://www.aljazeera.com/sports/2026/11/27/french-bulgarian-presidents-slam-marseille-violence-five-fans-in-hospital?traffic_source=rss",
   "https://www.france24.com/en/tv-shows/sports/20261127-lyon-held-and-marseille-pushed-in-mixed-europa-league-night-for-french-clubs",
   "https://www.independent.co.uk/news/world/australasia/high-court-mushroom-killer-erin-patterson-appeal-b3092595.html",
@@ -13801,7 +13889,9 @@
   "https://www.foxnews.com/world/trump-offers-iran-300m-medical-lifeline-wartime-shortages-looming-shutdown-report",
   "https://www.axios.com/2026/12/11/iran-rejects-us-humanitarian-aid",
   "https://www.cbsnews.com/news/supreme-court-halts-venezuelan-tps-deportation-protections/",
-  "https://www.upi.com/Top_News/US/2026/12/11/latam-us-supreme-court-venezuelan-deportation-protections/1281797030555/"
+  "https://www.upi.com/Top_News/US/2026/12/11/latam-us-supreme-court-venezuelan-deportation-protections/1281797030555/",
+  "https://www.independent.co.uk/news/world/europe/serbia-explosion-belgrade-today-latest-baric-blast-b3101531.html",
+  "https://kyivindependent.com/massive-blasts-rock-serbias-belgrade-in-possible-factory-explosion/"
  ],
  "recent_topics": [
   [
@@ -17117,19 +17207,37 @@
     "venezuelan"
    ],
    "3e8860749e"
+  ],
+  [
+   "2026-12-12T06:31:53.704295+00:00",
+   [
+    "belgrad",
+    "blast",
+    "capital",
+    "defens",
+    "emergency",
+    "evacuat",
+    "explosion",
+    "factory",
+    "massiv",
+    "peopl",
+    "rock",
+    "rush",
+    "scen",
+    "serbia",
+    "servic",
+    "urg"
+   ],
+   "17d5aa0fd4"
   ]
  ],
- "last_draft_at": "2026-12-12T06:15:32.076007+00:00",
+ "last_draft_at": "2026-12-12T06:30:43.220799+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-12T06:00:42.900274+00:00",
  "run_log": [
-  "12-12 04:01:02 run start",
-  "12-12 04:01:44 listening 11 min",
-  "12-12 04:12:37 listening done",
-  "12-12 04:12:37 run end after 695 s",
   "12-12 04:15:36 run start",
   "12-12 04:15:46 listening 11 min",
   "12-12 04:27:05 listening done",
@@ -17165,12 +17273,15 @@
   "12-12 06:15:31 run start",
   "12-12 06:16:03 listening 11 min",
   "12-12 06:26:58 listening done",
-  "12-12 06:26:58 run end after 686 s"
+  "12-12 06:26:58 run end after 686 s",
+  "12-12 06:30:42 run start",
+  "12-12 06:32:38 listening 10 min",
+  "12-12 06:42:16 listening done",
+  "12-12 06:42:16 run end after 693 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://upload.wikimedia.org/wikipedia/commons/c/c7/Terminal_5_at_London_Heathrow_Airport%2C_2008.jpg",
    "https://upload.wikimedia.org/wikipedia/commons/f/fa/Dario_Amodei_in_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/The_east_garden_of_the_White_House_in_Washington%2C_D.C.jpg/1920px-The_east_garden_of_the_White_House_in_Washington%2C_D.C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Abilene_June_2019_08_%28Federal_Building%2C_United_States_Post_Office_and_Courthouse%29.jpg/1920px-Abilene_June_2019_08_%28Federal_Building%2C_United_States_Post_Office_and_Courthouse%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -17209,7 +17320,8 @@
    "https://live.staticflickr.com/3640/3547624867_2601ab85a7_b.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/5/5a/US_Capitol_dome_Jan_2006.jpg",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Doors_Open_Milwaukee_2023_37_%28Federal_Building--courtroom_of_Hon._Lynn_Adelman%29.jpg/1920px-Doors_Open_Milwaukee_2023_37_%28Federal_Building--courtroom_of_Hon._Lynn_Adelman%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Doors_Open_Milwaukee_2023_37_%28Federal_Building--courtroom_of_Hon._Lynn_Adelman%29.jpg/1920px-Doors_Open_Milwaukee_2023_37_%28Federal_Building--courtroom_of_Hon._Lynn_Adelman%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Makedonska_street%2C_Belgrade%2C_Serbia%2C_2019._14.jpg/1920px-Makedonska_street%2C_Belgrade%2C_Serbia%2C_2019._14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -20886,31 +20998,6 @@
    "courtroom"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Jensen_Huang_20231109.jpg/1280px-Jensen_Huang_20231109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Jensen Huang": {
-    "s": 7,
-    "w": "Jensen Huang speaking with microphone",
-    "p": ""
-   },
-   "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|person: Vladimir Putin": {
-    "s": 10,
-    "w": "Vladimir Putin",
-    "p": ""
-   },
-   "https://live.staticflickr.com/2821/11370743003_8fee4218aa_b.jpg|af79bbc5": {
-    "s": 10,
-    "w": "Mar-a-Lago resort in Florida",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Clay_County_Courthouse_courtroom_in_2007.jpg/1920px-The_Clay_County_Courthouse_courtroom_in_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|bcf514a5": {
-    "s": 6,
-    "w": "empty courtroom",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Stained-glass_window_-_The_Courts%2C_Bristol_-_DSC_7655.jpg/1920px-Stained-glass_window_-_The_Courts%2C_Bristol_-_DSC_7655.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|bcf514a5": {
-    "s": 0,
-    "w": "stained glass window",
-    "p": "photo is a stained glass window, not a courtroom"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/48-_Special_Security_Forces_Soldiers_%28My_Trip_To_Al-Jenadriyah_32%29.jpg/1920px-48-_Special_Security_Forces_Soldiers_%28My_Trip_To_Al-Jenadriyah_32%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|b6f23ef6": {
     "s": 0,
     "w": "museum display of military uniforms",
@@ -23385,29 +23472,54 @@
     "s": 10,
     "w": "courtroom interior",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/%C5%A0koda_Fabia_JP_Gradsko_stambeno-hitne_intervencije.jpg/1920px-%C5%A0koda_Fabia_JP_Gradsko_stambeno-hitne_intervencije.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|b3ab9381": {
+    "s": 0,
+    "w": "emergency vehicle in Belgrade",
+    "p": "Score is 0 because the photo shows a car, which falls under the rule: 'a car, fo"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Tune_it_safe%2C_EMS_2023%2C_Essen_%28P1170003%29.jpg/1920px-Tune_it_safe%2C_EMS_2023%2C_Essen_%28P1170003%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|b3ab9381": {
+    "s": 0,
+    "w": "German police concept van",
+    "p": "Photo shows a police vehicle at an auto show, not emergency responders at a defe"
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/a/a2/Zrenjanin_-_Belgrade_road_%28%D0%97%D1%80%D0%B5%D1%9A%D0%B0%D0%BD%D0%B8%D0%BD%D1%81%D0%BA%D0%B8_%D0%BF%D1%83%D1%82%29%2C_12_km_from_downtown_Belgrade_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|b3ab9381": {
+    "s": 0,
+    "w": "street and sidewalk",
+    "p": "Generic street and sidewalk, does not show the defense plant or explosions in Be"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Sky_above_the_Belgrade_city_center.jpg/1920px-Sky_above_the_Belgrade_city_center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|b3ab9381": {
+    "s": 3,
+    "w": "Belgrade city center street view",
+    "p": "shows calm city buildings, not the plant explosion"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Makedonska_street%2C_Belgrade%2C_Serbia%2C_2019._14.jpg/1920px-Makedonska_street%2C_Belgrade%2C_Serbia%2C_2019._14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|b3ab9381": {
+    "s": 5,
+    "w": "building facade with statues",
+    "p": "shows architectural details instead of the event or plant"
    }
   }
  },
  "comment_perm_told": true,
  "auto_count": {
-  "2026-12-05": 20,
   "2026-12-06": 29,
   "2026-12-07": 31,
   "2026-12-08": 31,
   "2026-12-09": 33,
   "2026-12-10": 31,
-  "2026-12-11": 28
+  "2026-12-11": 28,
+  "2026-12-12": 1
  },
- "last_auto_at": "2026-12-12T03:46:18.193622+00:00",
- "last_post_at": "2026-12-12T03:46:23.381101+00:00",
+ "last_auto_at": "2026-12-12T06:31:53.997129+00:00",
+ "last_post_at": "2026-12-12T06:31:58.698863+00:00",
  "reels_count": {
-  "2026-12-05": 3,
   "2026-12-06": 3,
   "2026-12-07": 3,
   "2026-12-08": 3,
   "2026-12-09": 3,
   "2026-12-10": 3,
-  "2026-12-11": 3
+  "2026-12-11": 3,
+  "2026-12-12": 1
  },
  "roundup": {
   "2026-12-04": {
