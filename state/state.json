@@ -10758,11 +10758,97 @@
     "shares": 0
    },
    "stats_at": "2026-12-12T21:00:39.694447+00:00"
+  },
+  "055a1d3f1f": {
+   "id": "055a1d3f1f",
+   "headline": "Shooter kills one person during Milwaukee mosque attack",
+   "summary": "A gunman livestreamed a deadly attack at a Milwaukee mosque that killed one person. The assault follows a year of both triumph and trauma for Muslim Americans.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "The attacker followed neo-Nazi groups online.",
+    "The shooter posted white-supremacist views.",
+    "The incident occurred near the end of the year."
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#Milwaukee",
+    "#News",
+    "#US"
+   ],
+   "sources": [
+    "ABC News",
+    "UPI"
+   ],
+   "link": "https://www.upi.com/Top_News/US/2026/12/12/milwaukee-mosque-shooter-livestream/6011797102431/",
+   "links": [
+    [
+     "UPI",
+     "https://www.upi.com/Top_News/US/2026/12/12/milwaukee-mosque-shooter-livestream/6011797102431/"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/Politics/wireStory/tragically-predictable-attack-milwaukee-mosque-caps-year-trauma-138874512"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Milwaukee_August_2022_053_%28skyline%29.jpg/1920px-Milwaukee_August_2022_053_%28skyline%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Michael Barera / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 5,
+      "shows": "Milwaukee city skyline"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Shooter kills one person during Milwaukee mosque attack",
+    "people": [],
+    "image_query": "Milwaukee city skyline",
+    "image_queries": [
+     "Milwaukee street",
+     "Wisconsin mosque",
+     "police tape",
+     "city building"
+    ],
+    "image_style": "incident",
+    "location": "Milwaukee, Wisconsin",
+    "nearby_city": "Milwaukee, Wisconsin",
+    "event_query": "Milwaukee mosque shooting",
+    "topic_photo": "hospital corridor",
+    "label": "CONFLICT",
+    "action_subject": "police officers at work",
+    "news_time": "2026-12-12T18:51:12+00:00"
+   },
+   "created_at": "2026-12-12T21:16:26.635292+00:00",
+   "news_time": "2026-12-12T18:51:12+00:00",
+   "news_latest": "2026-12-12T19:12:14+00:00",
+   "importance": 9,
+   "caption": "🚨 BREAKING: Shooter kills one person during Milwaukee mosque attack\n\nA gunman livestreamed a deadly attack at a Milwaukee mosque that killed one person. The assault follows a year of both triumph and trauma for Muslim Americans.\n\nWhat we know so far:\n• The attacker followed neo-Nazi groups online.\n• The shooter posted white-supremacist views.\n• The incident occurred near the end of the year.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Milwaukee #News #US #7SeasNews",
+   "photo_line": "📷 5/10 Milwaukee city skyline",
+   "status": "posted",
+   "tg_message_id": 1560,
+   "tg_file_id": "AgACAgUAAxkDAAIGGGsduaz2C5COlD-RlbGjSfm7BA8ZAAJqEmsby0bwVMgpPys0uGSfAQADAgADdwADPQQ",
+   "queued_at": "2026-12-12T21:16:28.686470+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-12T21:16:28.686518+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122119507455548584",
+   "posted_at": "2026-12-12T21:16:28.974858+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 12 · 4:16 PM New York · 2:46 AM Sri Lanka\n\n<b>Shooter kills one person during Milwaukee mosque attack</b>\n<i>ABC News, UPI</i>\n🟡 <b>Latest:</b> 12:42 AM Sri Lanka (2h 4m ago) · first reported 12:21 AM\n📷 5/10 Milwaukee city skyline\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122119507455548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1280,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122119507455548584_1837430740735388",
+   "fb_story_id": "1883947909689655"
   }
  },
  "seen_links": [
-  "https://kyivindependent.com/ukraine-stops-electricity-exports-as-russian-attacks-strain-power-grid/",
-  "https://www.washingtonexaminer.com/news/white-house/4816513/trump-iraq-prime-minister-oil-state-control/",
   "https://www.aljazeera.com/news/2026/11/27/trump-backs-iraqi-pms-oil-smuggling-crackdown?traffic_source=rss",
   "https://www.washingtonexaminer.com/news/senate/4816538/deb-fischer-husband-suicide/",
   "https://www.newsweek.com/republican-senator-deb-fischers-husband-died-by-suicide-12774672",
@@ -12760,7 +12846,9 @@
   "https://www.aljazeera.com/news/2026/12/12/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us?traffic_source=rss",
   "https://kyivindependent.com/as-soon-as-they-have-peace-ill-go-trump-responds-to-zelensky-invitation-to-visit-ukraine/",
   "https://www.independent.co.uk/news/world/europe/trump-putin-zelensky-ukraine-war-peace-negotiations-b3101676.html",
-  "https://www.newsweek.com/zelensky-rebuts-rubios-ungrateful-claim-warns-trump-on-putin-before-g20-12819442"
+  "https://www.newsweek.com/zelensky-rebuts-rubios-ungrateful-claim-warns-trump-on-putin-before-g20-12819442",
+  "https://www.upi.com/Top_News/US/2026/12/12/milwaukee-mosque-shooter-livestream/6011797102431/",
+  "https://abcnews.com/Politics/wireStory/tragically-predictable-attack-milwaukee-mosque-caps-year-trauma-138874512"
  ],
  "recent_topics": [
   [
@@ -15684,19 +15772,35 @@
     "zelensky"
    ],
    "d185743526"
+  ],
+  [
+   "2026-12-12T21:16:28.686308+00:00",
+   [
+    "attack",
+    "cap",
+    "follow",
+    "group",
+    "livestream",
+    "milwauke",
+    "mosqu",
+    "muslim",
+    "neo-nazi",
+    "predictabl",
+    "shooter",
+    "tragically",
+    "trauma",
+    "triumph"
+   ],
+   "055a1d3f1f"
   ]
  ],
- "last_draft_at": "2026-12-12T21:01:13.670138+00:00",
+ "last_draft_at": "2026-12-12T21:15:33.683808+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-12T21:00:39.694447+00:00",
  "run_log": [
-  "12-12 18:45:35 run start",
-  "12-12 18:46:07 listening 11 min",
-  "12-12 18:57:01 listening done",
-  "12-12 18:57:01 run end after 685 s",
   "12-12 19:00:47 run start",
   "12-12 19:02:06 listening 10 min",
   "12-12 19:12:37 listening done",
@@ -15732,12 +15836,15 @@
   "12-12 21:00:39 run start",
   "12-12 21:01:47 listening 10 min",
   "12-12 21:12:16 listening done",
-  "12-12 21:12:16 run end after 696 s"
+  "12-12 21:12:16 run end after 696 s",
+  "12-12 21:15:33 run start",
+  "12-12 21:16:49 listening 10 min",
+  "12-12 21:27:17 listening done",
+  "12-12 21:27:17 run end after 703 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/French_Election-_voters_exit_a_polling_station_in_the_5th_arrondissement%2C_Paris_%2834420287361%29.jpg/1920px-French_Election-_voters_exit_a_polling_station_in_the_5th_arrondissement%2C_Paris_%2834420287361%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Liverpool_Passport_Office.jpg/1920px-Liverpool_Passport_Office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/6/61/Parliament_House_Canberra_Dusk_Panorama.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Gadi_Eisenkot_%28R_H_3639%29.jpg/1280px-Gadi_Eisenkot_%28R_H_3639%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -15776,7 +15883,8 @@
    "https://upload.wikimedia.org/wikipedia/commons/e/e1/White_House_Washington.JPG",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Verleihung_des_Europ%C3%A4ischen_Handwerkspreises_an_Ron_Prosor-6617.jpg/1280px-Verleihung_des_Europ%C3%A4ischen_Handwerkspreises_an_Ron_Prosor-6617.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/1280px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Volodymyr_Zelensky_leaving_10_Downing_Street_%282020-10-08%29_02.jpg/1280px-Volodymyr_Zelensky_leaving_10_Downing_Street_%282020-10-08%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Volodymyr_Zelensky_leaving_10_Downing_Street_%282020-10-08%29_02.jpg/1280px-Volodymyr_Zelensky_leaving_10_Downing_Street_%282020-10-08%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Milwaukee_August_2022_053_%28skyline%29.jpg/1920px-Milwaukee_August_2022_053_%28skyline%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -19541,26 +19649,6 @@
    "white house"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Firefighters_fighting_fire_action.jpg/1920px-Firefighters_fighting_fire_action.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|2839aefe": {
-    "s": 8,
-    "w": "firefighters fighting fire",
-    "p": ""
-   },
-   "https://upload.wikimedia.org/wikipedia/commons/d/d2/Usoa_Ostolaza_on_the_podium_for_yellow_jersey_of_TFIP_2024_stage_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|9fcd3acd": {
-    "s": 0,
-    "w": "cyclist on podium",
-    "p": "shows a cyclist, irrelevant to US politics"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Official_Portrait_of_UN_Ambassador_Mike_Waltz.jpg/1280px-Official_Portrait_of_UN_Ambassador_Mike_Waltz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Mike Waltz": {
-    "s": 10,
-    "w": "Mike Waltz official portrait",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Police_Car_Patrolling_Central_Park.jpg/1920px-Police_Car_Patrolling_Central_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|cf8e24fc": {
-    "s": 8,
-    "w": "NYPD police car",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/NYC_Polizist_beim_Aufschreiben-20090522-RM-125131.jpg/1920px-NYC_Polizist_beim_Aufschreiben-20090522-RM-125131.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|cf8e24fc": {
     "s": 6,
     "w": "police officer writing a ticket",
@@ -22040,6 +22128,26 @@
     "s": 10,
     "w": "Volodymyr Zelensky in suit",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Milwaukee_%28WIS%29_E_Wisconsin_Ave_%22_Police_Car_%22_%284756540637%29.jpg/1920px-Milwaukee_%28WIS%29_E_Wisconsin_Ave_%22_Police_Car_%22_%284756540637%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|6c34ceb5": {
+    "s": 3,
+    "w": "street scene in fog",
+    "p": "shows a generic city street instead of emergency services or police at work"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/NYC_Polizist_beim_Aufschreiben-20090522-RM-125131.jpg/1920px-NYC_Polizist_beim_Aufschreiben-20090522-RM-125131.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|6c34ceb5": {
+    "s": 6,
+    "w": "police officer writing ticket",
+    "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Bruneian_police_officer_in_Belait.jpg/1920px-Bruneian_police_officer_in_Belait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|6c34ceb5": {
+    "s": 6,
+    "w": "police officer in uniform",
+    "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Milwaukee_August_2022_053_%28skyline%29.jpg/1920px-Milwaukee_August_2022_053_%28skyline%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|6c34ceb5": {
+    "s": 5,
+    "w": "Milwaukee city skyline",
+    "p": "calm skyline for a shooting story"
    }
   }
  },
@@ -22051,10 +22159,10 @@
   "2026-12-09": 33,
   "2026-12-10": 31,
   "2026-12-11": 28,
-  "2026-12-12": 14
+  "2026-12-12": 15
  },
- "last_auto_at": "2026-12-12T20:46:22.877277+00:00",
- "last_post_at": "2026-12-12T20:46:28.901837+00:00",
+ "last_auto_at": "2026-12-12T21:16:28.974858+00:00",
+ "last_post_at": "2026-12-12T21:16:34.960951+00:00",
  "reels_count": {
   "2026-12-06": 3,
   "2026-12-07": 3,
