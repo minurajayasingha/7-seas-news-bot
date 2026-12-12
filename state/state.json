@@ -12581,22 +12581,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-09T23:31:05.248593+00:00",
-   [
-    "admin",
-    "call",
-    "comment",
-    "question",
-    "rubio",
-    "snub",
-    "trump",
-    "ungrateful",
-    "zelensky",
-    "zelenskyy"
-   ],
-   "skipped"
-  ],
-  [
    "2026-12-09T23:46:33.898584+00:00",
    [
     "act",
@@ -15327,17 +15311,13 @@
    "59d0e1edd9"
   ]
  ],
- "last_draft_at": "2026-12-12T23:15:37.084538+00:00",
+ "last_draft_at": "2026-12-12T23:30:45.203065+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-12T23:00:46.241864+00:00",
  "run_log": [
-  "12-12 21:00:39 run start",
-  "12-12 21:01:47 listening 10 min",
-  "12-12 21:12:16 listening done",
-  "12-12 21:12:16 run end after 696 s",
   "12-12 21:15:33 run start",
   "12-12 21:16:49 listening 10 min",
   "12-12 21:27:17 listening done",
@@ -15373,7 +15353,11 @@
   "12-12 23:15:36 run start",
   "12-12 23:15:56 listening 11 min",
   "12-12 23:27:15 listening done",
-  "12-12 23:27:15 run end after 698 s"
+  "12-12 23:27:15 run end after 698 s",
+  "12-12 23:30:44 run start",
+  "12-12 23:30:54 listening 11 min",
+  "12-12 23:42:14 listening done",
+  "12-12 23:42:14 run end after 689 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
