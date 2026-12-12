@@ -10578,8 +10578,6 @@
   }
  },
  "seen_links": [
-  "https://www.cbsnews.com/news/sen-deb-fischer-husband-bruce-suicide/",
-  "https://www.foxnews.com/politics/gop-senator-shares-tragic-update-about-husbands-death",
   "https://www.theguardian.com/uk-news/2026/nov/27/police-believe-criminals-carried-out-robberies-during-don-toliver-manchester-gig-unknown-substance",
   "https://www.independent.co.uk/news/uk/home-news/don-toliver-coop-live-unknown-substance-b3092896.html",
   "https://www.foxnews.com/world/us-military-disables-tanker-ship-attempting-slip-through-iran-blockade-thanksgiving-day",
@@ -12577,30 +12575,11 @@
   "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
   "https://thehill.com/homenews/administration/6276864-trump-xi-g20-bilateral-meeting-dinner/",
   "https://www.washingtonpost.com/politics/2026/12/12/trump-set-arrive-florida-visit-that-will-extend-into-new-year/",
-  "https://www.washingtonexaminer.com/news/white-house/4831220/trump-g20-trade-deal-china/"
+  "https://www.washingtonexaminer.com/news/white-house/4831220/trump-g20-trade-deal-china/",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss",
+  "https://www.washingtonexaminer.com/news/white-house/4832590/trump-security-guard-milwaukee-mosque-shooting/"
  ],
  "recent_topics": [
-  [
-   "2026-12-09T23:46:33.898584+00:00",
-   [
-    "act",
-    "approval",
-    "can",
-    "chang",
-    "donald",
-    "election",
-    "fed",
-    "freedom",
-    "gop",
-    "lot",
-    "midterm",
-    "ongo",
-    "pressur",
-    "rat",
-    "trump"
-   ],
-   "skipped"
-  ],
   [
    "2026-12-10T00:31:22.607440+00:00",
    [
@@ -15309,19 +15288,35 @@
     "world"
    ],
    "59d0e1edd9"
+  ],
+  [
+   "2026-12-12T23:45:43.084682+00:00",
+   [
+    "bit",
+    "brav",
+    "condemn",
+    "got",
+    "guard",
+    "littl",
+    "lucky",
+    "milwauke",
+    "mosqu",
+    "security",
+    "shoot",
+    "thank",
+    "trump",
+    "very"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-12T23:30:45.203065+00:00",
+ "last_draft_at": "2026-12-12T23:45:32.938035+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-12T23:00:46.241864+00:00",
  "run_log": [
-  "12-12 21:15:33 run start",
-  "12-12 21:16:49 listening 10 min",
-  "12-12 21:27:17 listening done",
-  "12-12 21:27:17 run end after 703 s",
   "12-12 21:31:13 run start",
   "12-12 21:31:24 listening 11 min",
   "12-12 21:42:49 listening done",
@@ -15357,7 +15352,11 @@
   "12-12 23:30:44 run start",
   "12-12 23:30:54 listening 11 min",
   "12-12 23:42:14 listening done",
-  "12-12 23:42:14 run end after 689 s"
+  "12-12 23:42:14 run end after 689 s",
+  "12-12 23:45:32 run start",
+  "12-12 23:45:43 listening 11 min",
+  "12-12 23:57:01 listening done",
+  "12-12 23:57:01 run end after 689 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
