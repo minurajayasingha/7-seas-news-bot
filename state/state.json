@@ -10262,10 +10262,6 @@
   }
  },
  "seen_links": [
-  "https://www.newsweek.com/donald-trump-golf-course-legal-battle-12775758",
-  "https://www.washingtonpost.com/world/2026/11/28/benjamin-netanyahu-offers-let-gadi-eisenkot-lead-first-unity-government/",
-  "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government",
-  "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal",
   "https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686",
   "https://www.independent.co.uk/news/world/americas/earthquake-los-angeles-manhattan-beach-b3093275.html",
   "https://www.newsweek.com/earthquake-los-angeles-coast-california-12775940",
@@ -12261,7 +12257,11 @@
   "https://www.theguardian.com/us-news/2026/dec/13/judge-blocks-trumps-dc-golf-course-renovation",
   "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
   "https://www.foxnews.com/politics/mamdanis-150m-response-chefs-killing-mocked-tone-deaf",
-  "https://www.euronews.com/video/2026/12/13/us-killing-of-chinese-chef-sparks-nationwide-protests"
+  "https://www.euronews.com/video/2026/12/13/us-killing-of-chinese-chef-sparks-nationwide-protests",
+  "https://www.washingtonexaminer.com/news/campaigns/presidential/4832950/jd-vance-marco-rubio-2028-gop-primary-poll/",
+  "https://www.nbcnews.com/meet-the-press/video/kornacki-vance-and-rubio-tied-in-early-2028-poll-among-both-maga-and-traditional-republicans-275189317767",
+  "https://www.nbcnews.com/politics/politics-news/poll-americans-split-top-priorities-congress-big-democratic-wins-rcna613281",
+  "https://www.nbcnews.com/politics/2028-election/poll-2028-democratic-republican-primary-leader-harris-vance-rubio-rcna613282"
  ],
  "recent_topics": [
   [
@@ -14759,19 +14759,49 @@
     "tone-deaf"
    ],
    "6373fb0fd6"
+  ],
+  [
+   "2026-12-13T18:30:48.321756+00:00",
+   [
+    "ahead",
+    "american",
+    "among",
+    "ask",
+    "big",
+    "both",
+    "congress",
+    "democratic",
+    "depend",
+    "early",
+    "field",
+    "gop",
+    "harri",
+    "kornacki",
+    "lead",
+    "maga",
+    "next",
+    "poll",
+    "presidential",
+    "primary",
+    "priority",
+    "republican",
+    "rubio",
+    "split",
+    "tied",
+    "traditional",
+    "vanc",
+    "win"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-13T18:15:37.812104+00:00",
+ "last_draft_at": "2026-12-13T18:30:37.689553+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-13T18:01:02.396678+00:00",
  "run_log": [
-  "12-13 16:00:47 run start",
-  "12-13 16:01:56 listening 10 min",
-  "12-13 16:12:25 listening done",
-  "12-13 16:12:25 run end after 697 s",
   "12-13 16:15:43 run start",
   "12-13 16:15:44 listening 11 min",
   "12-13 16:27:28 listening done",
@@ -14807,7 +14837,11 @@
   "12-13 18:15:37 run start",
   "12-13 18:16:52 listening 10 min",
   "12-13 18:27:20 listening done",
-  "12-13 18:27:20 run end after 703 s"
+  "12-13 18:27:20 run end after 703 s",
+  "12-13 18:30:37 run start",
+  "12-13 18:30:48 listening 11 min",
+  "12-13 18:42:06 listening done",
+  "12-13 18:42:06 run end after 689 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
