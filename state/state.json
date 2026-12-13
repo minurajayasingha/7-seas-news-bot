@@ -12494,28 +12494,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-10T08:16:38.062911+00:00",
-   [
-    "attack",
-    "call",
-    "chef",
-    "fuel",
-    "grow",
-    "jacky",
-    "kill",
-    "liang",
-    "list",
-    "public",
-    "reform",
-    "safety",
-    "speak",
-    "star",
-    "subway",
-    "york"
-   ],
-   "40019aebaa"
-  ],
-  [
    "2026-12-10T08:46:42.258475+00:00",
    [
     "empir",
@@ -15127,17 +15105,13 @@
    "3f68579da2"
   ]
  ],
- "last_draft_at": "2026-12-13T08:01:36.249227+00:00",
+ "last_draft_at": "2026-12-13T08:15:42.167536+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-13T08:01:11.897878+00:00",
  "run_log": [
-  "12-13 06:00:42 run start",
-  "12-13 06:02:26 listening 10 min",
-  "12-13 06:12:30 listening done",
-  "12-13 06:12:30 run end after 707 s",
   "12-13 06:15:34 run start",
   "12-13 06:15:52 listening 11 min",
   "12-13 06:27:10 listening done",
@@ -15173,7 +15147,11 @@
   "12-13 08:01:11 run start",
   "12-13 08:01:45 listening 11 min",
   "12-13 08:12:38 listening done",
-  "12-13 08:12:38 run end after 687 s"
+  "12-13 08:12:38 run end after 687 s",
+  "12-13 08:15:41 run start",
+  "12-13 08:15:51 listening 11 min",
+  "12-13 08:27:09 listening done",
+  "12-13 08:27:09 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -22936,7 +22914,7 @@
    }
   },
   "2026-12-12": {
-   "status": "asked",
+   "status": "building",
    "plan": {
     "parts": [
      {
@@ -23056,7 +23034,26 @@
    ],
    "asked_at": "2026-12-13T05:01:26.891086+00:00",
    "test": false,
-   "msg_id": 1563
+   "msg_id": 1563,
+   "approved_by": "auto",
+   "approved_at": "2026-12-13T08:15:41.680165+00:00",
+   "dispatch_at": "2026-12-13T08:15:41.680171+00:00",
+   "dispatch_tries": 1,
+   "headlines": [
+    "Donald Trump hosts G20 summit at Miami resort",
+    "Federal prosecutors seek life sentence for Luigi Mangione",
+    "Louisiana holds final House runoffs of the year",
+    "Trump responds to Zelensky invitation to visit Ukraine",
+    "Belgian Prime Minister Bart De Wever resigns after budget deadlock",
+    "Alternative for Germany wins control of Saxony-Anhalt state",
+    "Former Catalan President Puigdemont returns to Barcelona",
+    "Malaysia opens Beijing-backed rail link as Anwar Ibrahim praises China",
+    "Explosions at Serbian factory injure multiple people and force evacuations",
+    "Israeli leader Eisenkot names Ron Prosor ambassador to US",
+    "Airstrike on Houthi run prison in Yemen kills 41 people",
+    "Israeli attacks kill five people and baby is delivered in Gaza",
+    "Haiti evacuates thousands from Carrefour as forces fight gangs"
+   ]
   }
  },
  "run_once_done": [
