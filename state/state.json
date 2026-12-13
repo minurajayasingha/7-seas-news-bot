@@ -10485,8 +10485,6 @@
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/news/2026/11/27/why-is-israel-celebrating-costa-ricas-ban-on-francesca-albanese?traffic_source=rss",
-  "https://www.france24.com/en/is-spain-nostalgic-for-franco-would-traditional-right-pp-consider-an-alliance-with-far-right-vox",
   "https://www.france24.com/en/europe/20261127-spain-far-right-vox-at-the-gates-can-women-bail-out-sanchez-once-again",
   "https://www.nytimes.com/2026/11/27/world/europe/santiago-abascal-vox-spain-far-right.html",
   "https://www.foxnews.com/politics/biden-book-sales-lag-way-behind-obama-clinton-memoirs-first-week",
@@ -12484,7 +12482,9 @@
   "https://www.upi.com/Top_News/US/2026/12/12/nyc-jewelers-import-fraud/4901797128411/",
   "https://www.washingtonexaminer.com/news/crime/4832614/nyc-subway-victim-family-raises-over-12-million/",
   "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss",
-  "https://abcnews.com/International/wireStory/thousands-evacuated-city-haitis-capital-international-forces-battle-138878752"
+  "https://abcnews.com/International/wireStory/thousands-evacuated-city-haitis-capital-international-forces-battle-138878752",
+  "https://www.cbsnews.com/news/judge-orders-d-c-golf-course-and-park-to-remain-open-indefinitely/",
+  "https://www.nbcnews.com/politics/trump-administration/judge-issues-order-keeping-east-potomac-golf-course-open-indefinitely-rcna614094"
  ],
  "recent_topics": [
   [
@@ -15090,19 +15090,32 @@
     "thousand"
    ],
    "f0dee5f1a9"
+  ],
+  [
+   "2026-12-13T05:30:53.065976+00:00",
+   [
+    "block",
+    "cours",
+    "golf",
+    "indefinitely",
+    "judg",
+    "open",
+    "order",
+    "park",
+    "remain",
+    "renovation",
+    "trump"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-13T05:15:59.973761+00:00",
+ "last_draft_at": "2026-12-13T05:30:42.549107+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-13T05:01:27.220047+00:00",
  "run_log": [
-  "12-13 03:00:47 run start",
-  "12-13 03:01:47 listening 10 min",
-  "12-13 03:12:16 listening done",
-  "12-13 03:12:16 run end after 689 s",
   "12-13 03:15:53 run start",
   "12-13 03:16:03 listening 11 min",
   "12-13 03:27:23 listening done",
@@ -15138,7 +15151,11 @@
   "12-13 05:15:59 run start",
   "12-13 05:16:00 listening 11 min",
   "12-13 05:27:46 listening done",
-  "12-13 05:27:46 run end after 706 s"
+  "12-13 05:27:46 run end after 706 s",
+  "12-13 05:30:42 run start",
+  "12-13 05:30:53 listening 11 min",
+  "12-13 05:42:13 listening done",
+  "12-13 05:42:13 run end after 691 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
