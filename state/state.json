@@ -1,97 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "e6d8377d1a": {
-   "id": "e6d8377d1a",
-   "headline": "Overnight storms kill at least eight people in Paraguay",
-   "summary": "Violent overnight storms have struck Paraguay, causing power outages and forcing residents to evacuate as rising rivers increase the flood risk. Reports indicate that at least eight to eleven people have died.",
-   "label": "WORLD",
-   "hook": "",
-   "key_points": [
-    "Storms cut power across the area",
-    "Rising rivers forced residents to evacuate",
-    "Storms were fueled by El Niño"
-   ],
-   "breaking": true,
-   "hashtags": [
-    "#Paraguay",
-    "#WorldNews",
-    "#Storm"
-   ],
-   "sources": [
-    "ABC News",
-    "UPI"
-   ],
-   "link": "https://www.upi.com/Top_News/World-News/2026/12/09/latam-paraguay-storm-deaths-flooding/1201796828157/",
-   "links": [
-    [
-     "UPI",
-     "https://www.upi.com/Top_News/World-News/2026/12/09/latam-paraguay-storm-deaths-flooding/1201796828157/"
-    ],
-    [
-     "ABC News",
-     "https://abcnews.com/International/wireStory/storms-tear-paraguays-capital-killing-8-cutting-power-138789499"
-    ]
-   ],
-   "bg": {
-    "type": "map",
-    "photos": [],
-    "location": "Asuncion, Paraguay",
-    "lat": -25.28,
-    "lon": -57.63444444,
-    "country": "Paraguay",
-    "state": ""
-   },
-   "img_post": {
-    "headline": "Overnight storms kill at least eight people in Paraguay",
-    "people": [],
-    "image_query": "Asuncion skyline",
-    "image_queries": [
-     "Paraguay street flooding",
-     "damaged power lines",
-     "rising river banks",
-     "storm clouds over city"
-    ],
-    "image_style": "incident",
-    "location": "Asuncion, Paraguay",
-    "nearby_city": "Asuncion, Paraguay",
-    "event_query": "Paraguay storm flooding",
-    "topic_photo": "heavy rain",
-    "label": "WORLD",
-    "action_subject": "floodwater in city streets",
-    "news_time": "2026-12-09T16:25:05+00:00"
-   },
-   "created_at": "2026-12-09T17:33:13.049841+00:00",
-   "news_time": "2026-12-09T16:25:05+00:00",
-   "news_latest": "2026-12-09T17:19:04+00:00",
-   "importance": 7,
-   "caption": "🚨 BREAKING: Overnight storms kill at least eight people in Paraguay\n\nViolent overnight storms have struck Paraguay, causing power outages and forcing residents to evacuate as rising rivers increase the flood risk. Reports indicate that at least eight to eleven people have died.\n\nWhat we know so far:\n• Storms cut power across the area\n• Rising rivers forced residents to evacuate\n• Storms were fueled by El Niño\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Paraguay #WorldNews #Storm #7SeasNews",
-   "photo_line": "📷 news map (no fitting photo)",
-   "status": "posted",
-   "tg_message_id": 1457,
-   "tg_file_id": "AgACAgUAAxkDAAIFsWsZkNtiMoq6JLkUDPRqCHmFMp-kAAKiFWsbabDRVENUgYpmr4pRAQADAgADdwADPQQ",
-   "queued_at": "2026-12-09T17:33:15.713784+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-09T17:33:15.713817+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122118259341548584",
-   "posted_at": "2026-12-09T17:33:16.041638+00:00",
-   "log_text": "✅ <b>Published</b> · Dec 09 · 12:33 PM New York · 11:03 PM Sri Lanka\n\n<b>Overnight storms kill at least eight people in Paraguay</b>\n<i>ABC News, UPI</i>\n🟢 <b>Latest:</b> 10:49 PM Sri Lanka (14 min ago) · first reported 9:55 PM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122118259341548584\">Open on Facebook</a>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 1176,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122118259341548584_1170890388670516",
-   "fb_story_id": "3417888315266692",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-12T17:00:46.686059+00:00"
-  },
   "7f2419edf3": {
    "id": "7f2419edf3",
    "headline": "FBI director Kash Patel travels to Moscow",
@@ -14799,17 +14708,13 @@
    "41df6b61d0"
   ]
  ],
- "last_draft_at": "2026-12-13T17:15:37.964939+00:00",
+ "last_draft_at": "2026-12-13T17:30:41.207401+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-13T17:00:49.363556+00:00",
  "run_log": [
-  "12-13 15:00:52 run start",
-  "12-13 15:02:05 listening 10 min",
-  "12-13 15:12:33 listening done",
-  "12-13 15:12:33 run end after 700 s",
   "12-13 15:15:32 run start",
   "12-13 15:16:11 listening 11 min",
   "12-13 15:27:05 listening done",
@@ -14845,7 +14750,11 @@
   "12-13 17:15:37 run start",
   "12-13 17:15:47 listening 11 min",
   "12-13 17:27:06 listening done",
-  "12-13 17:27:06 run end after 688 s"
+  "12-13 17:27:06 run end after 688 s",
+  "12-13 17:30:40 run start",
+  "12-13 17:30:50 listening 11 min",
+  "12-13 17:42:09 listening done",
+  "12-13 17:42:09 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
