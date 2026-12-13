@@ -10087,8 +10087,6 @@
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
-  "https://www.cbsnews.com/video/putins-war-with-ukraine-shows-no-signs-of-slowing-down-despite-trumps-efforts/",
   "https://www.independent.co.uk/news/world/middle-east/iran-war-starlink-attacks-us-forces-elon-musk-b3093360.html",
   "https://www.newsweek.com/iran-used-elon-musks-starlink-to-attack-us-forces-report-12776137",
   "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
@@ -12086,7 +12084,9 @@
   "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
   "https://news.sky.com/story/lee-majors-star-of-the-six-million-dollar-man-dies-aged-87-13623398",
   "https://www.washingtonexaminer.com/news/campaigns/presidential/4833005/mikie-sherrill-furious-2028-democratic-field-all-straight-white-men/",
-  "https://www.washingtonpost.com/politics/2026/12/13/2028-democratic-field-thats-all-straight-white-men-concerns-nj-governor/"
+  "https://www.washingtonpost.com/politics/2026/12/13/2028-democratic-field-thats-all-straight-white-men-concerns-nj-governor/",
+  "https://thehill.com/homenews/administration/6276254-trump-g20-summit-miami/",
+  "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/"
  ],
  "recent_topics": [
   [
@@ -14606,19 +14606,33 @@
     "whit"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-13T22:15:56.556766+00:00",
+   [
+    "doral",
+    "drama",
+    "host",
+    "invit",
+    "know",
+    "list",
+    "prepar",
+    "resort",
+    "stok",
+    "summit",
+    "thing",
+    "trump"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-13T22:01:07.131922+00:00",
+ "last_draft_at": "2026-12-13T22:15:54.700493+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-13T22:00:42.699719+00:00",
  "run_log": [
-  "12-13 19:45:32 run start",
-  "12-13 19:46:06 listening 11 min",
-  "12-13 19:56:59 listening done",
-  "12-13 19:56:59 run end after 687 s",
   "12-13 20:00:45 run start",
   "12-13 20:01:40 listening 11 min",
   "12-13 20:12:10 listening done",
@@ -14654,7 +14668,11 @@
   "12-13 22:00:42 run start",
   "12-13 22:01:44 listening 10 min",
   "12-13 22:12:12 listening done",
-  "12-13 22:12:12 run end after 689 s"
+  "12-13 22:12:12 run end after 689 s",
+  "12-13 22:15:54 run start",
+  "12-13 22:15:56 listening 11 min",
+  "12-13 22:27:41 listening done",
+  "12-13 22:27:41 run end after 707 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
