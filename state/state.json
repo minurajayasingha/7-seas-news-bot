@@ -10485,11 +10485,95 @@
     "shares": 0
    },
    "stats_at": "2026-12-13T04:00:40.503633+00:00"
+  },
+  "f0dee5f1a9": {
+   "id": "f0dee5f1a9",
+   "headline": "Haiti evacuates thousands from Carrefour as forces fight gangs",
+   "summary": "Authorities in Haiti are evacuating thousands of residents from Carrefour, near the capital of Port-au-Prince. The move comes as international forces battle local gangs in the city.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Troops from El Salvador arrived days earlier to remove gangs",
+    "Gangs had previously established control over the city"
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Haiti",
+    "#Carrefour",
+    "#WorldNews"
+   ],
+   "sources": [
+    "ABC News",
+    "Al Jazeera"
+   ],
+   "link": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/International/wireStory/thousands-evacuated-city-haitis-capital-international-forces-battle-138878752"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Downtown_Port_au_Prince_%284312195974%29.jpg/1920px-Downtown_Port_au_Prince_%284312195974%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "USAID U.S. Agency for International Development / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 5,
+      "shows": "street scene in Haiti"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Haiti evacuates thousands from Carrefour as forces fight gangs",
+    "people": [],
+    "image_query": "Port-au-Prince streets",
+    "image_queries": [
+     "Port-au-Prince Haiti",
+     "Haiti street view",
+     "military patrol Haiti",
+     "Port-au-Prince skyline"
+    ],
+    "image_style": "incident",
+    "location": "Carrefour, Haiti",
+    "nearby_city": "Port-au-Prince, Haiti",
+    "event_query": "Carrefour Haiti evacuation",
+    "topic_photo": "military vehicle",
+    "label": "CONFLICT",
+    "action_subject": "soldiers on patrol",
+    "news_time": "2026-12-12T23:19:20+00:00"
+   },
+   "created_at": "2026-12-13T04:31:35.382124+00:00",
+   "news_time": "2026-12-12T23:19:20+00:00",
+   "news_latest": "2026-12-13T04:18:59+00:00",
+   "importance": 7,
+   "caption": "Haiti evacuates thousands from Carrefour as forces fight gangs\n\nAuthorities in Haiti are evacuating thousands of residents from Carrefour, near the capital of Port-au-Prince. The move comes as international forces battle local gangs in the city.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Haiti #Carrefour #WorldNews #7SeasNews",
+   "photo_line": "📷 5/10 street scene in Haiti",
+   "status": "posted",
+   "tg_message_id": 1562,
+   "tg_file_id": "AgACAgUAAxkDAAIGGmseH6mBnjp0VYhQ_Y2IWKDK1fRaAAIqE2sb8mrwVBK4mq_lJSF8AQADAgADdwADPQQ",
+   "queued_at": "2026-12-13T04:31:37.636298+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-13T04:31:37.636318+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122119615209548584",
+   "posted_at": "2026-12-13T04:31:37.920870+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 12 · 11:31 PM New York · 10:01 AM Sri Lanka\n\n<b>Haiti evacuates thousands from Carrefour as forces fight gangs</b>\n<i>ABC News, Al Jazeera</i>\n🟢 <b>Latest:</b> 9:48 AM Sri Lanka (12 min ago) · first reported 4:49 AM\n📷 5/10 street scene in Haiti\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122119615209548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1282,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122119615209548584_1674263947533875"
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/news/2026/11/27/mexico-files-complaint-with-us-over-tip-line-on-alleged-drug-traffickers?traffic_source=rss",
-  "https://abcnews.com/International/wireStory/rapporteur-albanese-limbo-airport-after-denied-entry-costa-138484778",
   "https://www.aljazeera.com/news/2026/11/27/why-is-israel-celebrating-costa-ricas-ban-on-francesca-albanese?traffic_source=rss",
   "https://www.france24.com/en/is-spain-nostalgic-for-franco-would-traditional-right-pp-consider-an-alliance-with-far-right-vox",
   "https://www.france24.com/en/europe/20261127-spain-far-right-vox-at-the-gates-can-women-bail-out-sanchez-once-again",
@@ -12487,33 +12571,11 @@
   "https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss",
   "https://www.nbcnews.com/nightly-news/video/volunteer-security-guard-hailed-as-hero-after-deadly-mosque-attack-275176517708",
   "https://www.upi.com/Top_News/US/2026/12/12/nyc-jewelers-import-fraud/4901797128411/",
-  "https://www.washingtonexaminer.com/news/crime/4832614/nyc-subway-victim-family-raises-over-12-million/"
+  "https://www.washingtonexaminer.com/news/crime/4832614/nyc-subway-victim-family-raises-over-12-million/",
+  "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss",
+  "https://abcnews.com/International/wireStory/thousands-evacuated-city-haitis-capital-international-forces-battle-138878752"
  ],
  "recent_topics": [
-  [
-   "2026-12-10T04:30:52.251385+00:00",
-   [
-    "agre",
-    "approv",
-    "chair",
-    "committe",
-    "congressional",
-    "dem",
-    "democrat",
-    "generation",
-    "leadership",
-    "limit",
-    "nod",
-    "quo",
-    "senat",
-    "statu",
-    "term",
-    "tim",
-    "vot",
-    "work"
-   ],
-   "skipped"
-  ],
   [
    "2026-12-10T06:46:58.565231+00:00",
    [
@@ -15100,19 +15162,32 @@
     "volunteer"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-13T04:31:37.636171+00:00",
+   [
+    "battl",
+    "capital",
+    "city",
+    "evacuat",
+    "forc",
+    "gang",
+    "haiti",
+    "international",
+    "local",
+    "near",
+    "thousand"
+   ],
+   "f0dee5f1a9"
   ]
  ],
- "last_draft_at": "2026-12-13T04:15:33.749229+00:00",
+ "last_draft_at": "2026-12-13T04:30:47.559584+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-13T04:00:40.503633+00:00",
  "run_log": [
-  "12-13 02:01:08 run start",
-  "12-13 02:01:41 listening 11 min",
-  "12-13 02:12:36 listening done",
-  "12-13 02:12:36 run end after 688 s",
   "12-13 02:15:49 run start",
   "12-13 02:15:59 listening 11 min",
   "12-13 02:27:18 listening done",
@@ -15148,12 +15223,15 @@
   "12-13 04:15:33 run start",
   "12-13 04:15:52 listening 11 min",
   "12-13 04:27:11 listening done",
-  "12-13 04:27:11 run end after 698 s"
+  "12-13 04:27:11 run end after 698 s",
+  "12-13 04:30:47 run start",
+  "12-13 04:31:51 listening 10 min",
+  "12-13 04:42:19 listening done",
+  "12-13 04:42:19 run end after 692 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Gadi_Eisenkot_%28R_H_3639%29.jpg/1280px-Gadi_Eisenkot_%28R_H_3639%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Azadi_Tower_by_Amir_Mehnati_1.jpg/1920px-Azadi_Tower_by_Amir_Mehnati_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/%2804-06-21%29_The_NYS_Senate_Finance_Committee_holds_a_Finance_Meeting.jpg/1920px-%2804-06-21%29_The_NYS_Senate_Finance_Committee_holds_a_Finance_Meeting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Clay_County_Courthouse_courtroom_in_2007.jpg/1920px-The_Clay_County_Courthouse_courtroom_in_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -15192,7 +15270,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Volodymyr_Zelensky_leaving_10_Downing_Street_%282020-10-08%29_02.jpg/1280px-Volodymyr_Zelensky_leaving_10_Downing_Street_%282020-10-08%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Milwaukee_August_2022_053_%28skyline%29.jpg/1920px-Milwaukee_August_2022_053_%28skyline%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Freedom_Tower%2C_Miami%2C_Southeast_view_20160709_1.jpg/1920px-Freedom_Tower%2C_Miami%2C_Southeast_view_20160709_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://upload.wikimedia.org/wikipedia/commons/1/1f/Donald_Trump_in_the_Oval_Office%2C_June_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "https://upload.wikimedia.org/wikipedia/commons/1/1f/Donald_Trump_in_the_Oval_Office%2C_June_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Downtown_Port_au_Prince_%284312195974%29.jpg/1920px-Downtown_Port_au_Prince_%284312195974%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -18957,11 +19036,6 @@
    "miami, united states"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/%E9%95%BF%E5%AE%89_%E7%A7%A6%E5%B2%AD%E7%BB%88%E5%8D%97%E5%B1%B1%E5%85%AC%E8%B7%AF%E9%9A%A7%E9%81%93.jpg/1920px-%E9%95%BF%E5%AE%89_%E7%A7%A6%E5%B2%AD%E7%BB%88%E5%8D%97%E5%B1%B1%E5%85%AC%E8%B7%AF%E9%9A%A7%E9%81%93.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|d68c09a3": {
-    "s": 5,
-    "w": "highway tunnel entrance in China",
-    "p": "calm scene for fire disaster"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/St_Helena_tunnel_Pacific_Highway_NSW_P1000412a.jpg/1920px-St_Helena_tunnel_Pacific_Highway_NSW_P1000412a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|d68c09a3": {
     "s": 6,
     "w": "highway tunnel",
@@ -21456,6 +21530,11 @@
     "s": 6,
     "w": "Freedom Tower in Miami",
     "p": "Generic building in Miami instead of G20 summit"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Downtown_Port_au_Prince_%284312195974%29.jpg/1920px-Downtown_Port_au_Prince_%284312195974%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|1dbec456": {
+    "s": 5,
+    "w": "street scene in Haiti",
+    "p": ""
    }
   }
  },
@@ -21467,10 +21546,10 @@
   "2026-12-09": 33,
   "2026-12-10": 31,
   "2026-12-11": 28,
-  "2026-12-12": 16
+  "2026-12-12": 17
  },
- "last_auto_at": "2026-12-12T22:16:08.600974+00:00",
- "last_post_at": "2026-12-12T22:16:13.899121+00:00",
+ "last_auto_at": "2026-12-13T04:31:37.920870+00:00",
+ "last_post_at": "2026-12-13T04:31:42.748767+00:00",
  "reels_count": {
   "2026-12-06": 3,
   "2026-12-07": 3,
