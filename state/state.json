@@ -10175,11 +10175,93 @@
     "shares": 0
    },
    "stats_at": "2026-12-13T18:01:02.396678+00:00"
+  },
+  "6373fb0fd6": {
+   "id": "6373fb0fd6",
+   "headline": "Nationwide US protests follow fatal New York subway attack",
+   "summary": "Thousands of people across the United States participated in marches and vigils to honor Jacky Liang, also known as Liang Jiecai, following a fatal subway attack. Meanwhile, Mayor Zohran Mamdani connected his response to the incident to a mental health and homelessness plan.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "Liang Jiecai was a 42-year-old Chinese immigrant.",
+    "The marches and vigils took place on Saturday 12 December 2026.",
+    "Mayor Zohran Mamdani proposed a 150 million dollar plan."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#NewYork",
+    "#Protests",
+    "#USNews"
+   ],
+   "sources": [
+    "Euronews",
+    "Fox News"
+   ],
+   "link": "https://www.foxnews.com/politics/mamdanis-150m-response-chefs-killing-mocked-tone-deaf",
+   "links": [
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/mamdanis-150m-response-chefs-killing-mocked-tone-deaf"
+    ],
+    [
+     "Euronews",
+     "https://www.euronews.com/video/2026/12/13/us-killing-of-chinese-chef-sparks-nationwide-protests"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "New York, United States",
+    "lat": 40.7128,
+    "lon": -74.0061,
+    "country": "United States of America",
+    "state": ""
+   },
+   "img_post": {
+    "headline": "Nationwide US protests follow fatal New York subway attack",
+    "people": [],
+    "image_query": "New York subway station",
+    "image_queries": [
+     "New York subway entrance",
+     "protest crowd with signs",
+     "city vigil gathering",
+     "subway station stairs"
+    ],
+    "image_style": "incident",
+    "location": "New York, United States",
+    "nearby_city": null,
+    "event_query": "New York subway protest",
+    "topic_photo": "subway station",
+    "label": "WORLD",
+    "action_subject": "protest crowd with signs",
+    "news_time": "2026-12-13T13:49:35+00:00"
+   },
+   "created_at": "2026-12-13T18:16:34.888730+00:00",
+   "news_time": "2026-12-13T13:49:35+00:00",
+   "news_latest": "2026-12-13T17:54:15+00:00",
+   "importance": 8,
+   "caption": "Nationwide US protests follow fatal New York subway attack\n\nThousands of people across the United States participated in marches and vigils to honor Jacky Liang, also known as Liang Jiecai, following a fatal subway attack. Meanwhile, Mayor Zohran Mamdani connected his response to the incident to a mental health and homelessness plan.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#NewYork #Protests #USNews #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1583,
+   "tg_file_id": "AgACAgUAAxkDAAIGL2se4QV3x8Mq7jc4Bzo6S26y5RDQAALKFGsb8mrwVOwzRFgnLqeBAQADAgADdwADPQQ",
+   "queued_at": "2026-12-13T18:16:37.323881+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-13T18:16:37.323923+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122119855257548584",
+   "posted_at": "2026-12-13T18:16:37.667463+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 13 · 1:16 PM New York · 11:46 PM Sri Lanka\n\n<b>Nationwide US protests follow fatal New York subway attack</b>\n<i>Euronews, Fox News</i>\n🟢 <b>Latest:</b> 11:24 PM Sri Lanka (22 min ago) · first reported 7:19 PM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122119855257548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “Rallies held nationwide following attack on Jacky Jie Cai Liang”. Tap 🗑 Delete if it's the same news.</i>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1302,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122119855257548584_1732924471775743"
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
-  "https://www.washingtonexaminer.com/news/white-house/4816901/trump-act-of-god-flood-dc-golf-course/",
   "https://www.newsweek.com/donald-trump-golf-course-legal-battle-12775758",
   "https://www.washingtonpost.com/world/2026/11/28/benjamin-netanyahu-offers-let-gadi-eisenkot-lead-first-unity-government/",
   "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government",
@@ -12177,32 +12259,11 @@
   "https://www.upi.com/Top_News/US/2026/12/13/trump-golf-course-potomac/7121797172713/",
   "https://www.washingtonexaminer.com/news/justice/4832821/federal-judge-halts-trump-renovation-dc-golf-course/",
   "https://www.theguardian.com/us-news/2026/dec/13/judge-blocks-trumps-dc-golf-course-renovation",
-  "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo"
+  "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
+  "https://www.foxnews.com/politics/mamdanis-150m-response-chefs-killing-mocked-tone-deaf",
+  "https://www.euronews.com/video/2026/12/13/us-killing-of-chinese-chef-sparks-nationwide-protests"
  ],
  "recent_topics": [
-  [
-   "2026-12-10T18:18:18.085692+00:00",
-   [
-    "all",
-    "ban",
-    "becaus",
-    "britain",
-    "country",
-    "deportation",
-    "deporte",
-    "disput",
-    "eritrea",
-    "eritrean",
-    "hit",
-    "migrant",
-    "refus",
-    "return",
-    "sweep",
-    "travel",
-    "visa"
-   ],
-   "c8a34b567d"
-  ],
   [
    "2026-12-10T18:43:18.593871+00:00",
    [
@@ -14682,19 +14743,31 @@
     "washington"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-13T18:16:37.323715+00:00",
+   [
+    "chef",
+    "chines",
+    "kill",
+    "mamdani",
+    "mock",
+    "nationwid",
+    "protest",
+    "respons",
+    "spark",
+    "tone-deaf"
+   ],
+   "6373fb0fd6"
   ]
  ],
- "last_draft_at": "2026-12-13T18:01:38.595649+00:00",
+ "last_draft_at": "2026-12-13T18:15:37.812104+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-13T18:01:02.396678+00:00",
  "run_log": [
-  "12-13 15:45:33 run start",
-  "12-13 15:45:52 listening 11 min",
-  "12-13 15:57:12 listening done",
-  "12-13 15:57:12 run end after 698 s",
   "12-13 16:00:47 run start",
   "12-13 16:01:56 listening 10 min",
   "12-13 16:12:25 listening done",
@@ -14730,7 +14803,11 @@
   "12-13 18:01:01 run start",
   "12-13 18:01:39 listening 11 min",
   "12-13 18:12:34 listening done",
-  "12-13 18:12:34 run end after 692 s"
+  "12-13 18:12:34 run end after 692 s",
+  "12-13 18:15:37 run start",
+  "12-13 18:16:52 listening 10 min",
+  "12-13 18:27:20 listening done",
+  "12-13 18:27:20 run end after 703 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -18574,46 +18651,6 @@
    "demonstrators with flags"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Ant_Vax_Protest_in_Canberra%2C_12_March_2022%2C_16.jpg/1920px-Ant_Vax_Protest_in_Canberra%2C_12_March_2022%2C_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|f92b2443": {
-    "s": 0,
-    "w": "protest march with flags",
-    "p": "wrong city"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Sydney_skyline_2023.jpg/1920px-Sydney_skyline_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|f92b2443": {
-    "s": 5,
-    "w": "Sydney skyline",
-    "p": "shows calm skyline instead of protest crowd"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Mitsubishi_L200_in_Bruneian_military_police_service.jpg/1920px-Mitsubishi_L200_in_Bruneian_military_police_service.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|d45682f5": {
-    "s": 0,
-    "w": "Malaysian military police pickup truck",
-    "p": "Wrong country and vehicle type, unrelated to Ukraine conflict"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Man_Bearing_Packages_-_Downtown_Kiev_-_Ukraine_%2829868130668%29.jpg/1920px-Man_Bearing_Packages_-_Downtown_Kiev_-_Ukraine_%2829868130668%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|d45682f5": {
-    "s": 0,
-    "w": "man carrying cardboard boxes",
-    "p": "shows a person carrying boxes instead of Ukrainian soldiers"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Aerial_view_on_Kruhla_Square%2C_Poltava%2C_Ukraine_3.jpg/1920px-Aerial_view_on_Kruhla_Square%2C_Poltava%2C_Ukraine_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|d45682f5": {
-    "s": 4,
-    "w": "aerial view of round square",
-    "p": "shows calm city square instead of military action or troop losses"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Kyiv_skyline_%2815688086793%29.jpg/1920px-Kyiv_skyline_%2815688086793%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|d45682f5": {
-    "s": 4,
-    "w": "Kyiv skyline at dawn",
-    "p": "City skyline shown instead of troops"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/US_Army_soldier_welding_two_metal_pieces%2C_Fort_Gregg-Adams%2C_Virginia%2C_March_2025.jpg/1920px-US_Army_soldier_welding_two_metal_pieces%2C_Fort_Gregg-Adams%2C_Virginia%2C_March_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|52552b0b": {
-    "s": 0,
-    "w": "person welding with mask",
-    "p": "shows welder instead of army soldiers training"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/United_States_Military_Police_Ford_Police_Interceptor_Utility_K-9_unit.jpg/1920px-United_States_Military_Police_Ford_Police_Interceptor_Utility_K-9_unit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|52552b0b": {
-    "s": 7,
-    "w": "military police vehicle",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Mitsubishi_L200_in_Bruneian_military_police_service.jpg/1920px-Mitsubishi_L200_in_Bruneian_military_police_service.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|52552b0b": {
     "s": 0,
     "w": "Malaysian military police vehicle",
@@ -21073,6 +21110,46 @@
     "s": 10,
     "w": "protest crowd with flags",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Wayland-ny-police-car.jpg/1920px-Wayland-ny-police-car.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|c86c71a7": {
+    "s": 0,
+    "w": "Wayland police cruiser",
+    "p": "shows police car instead of New York protest crowd"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Protest_march_Summit_New_Jersey_Black_Lives_Matter_June_2_2020_10_of_12.jpg/1920px-Protest_march_Summit_New_Jersey_Black_Lives_Matter_June_2_2020_10_of_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|c86c71a7": {
+    "s": 6,
+    "w": "protest crowd outside building",
+    "p": "selfie foreground blocks the protest crowd view"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/WI_Crowd_in_Madison_around_noon_on_12_March._%285521175823%29.jpg/1920px-WI_Crowd_in_Madison_around_noon_on_12_March._%285521175823%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|c86c71a7": {
+    "s": 5,
+    "w": "protest crowd in street",
+    "p": "Generic protest crowd photo from a different location"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/New_York_City_%28New_York%2C_USA%29%2C_Manhattan%2C_Skyline_--_2012_--_6677.jpg/1920px-New_York_City_%28New_York%2C_USA%29%2C_Manhattan%2C_Skyline_--_2012_--_6677.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|c86c71a7": {
+    "s": 3,
+    "w": "New York skyline",
+    "p": "shows city skyline instead of protests"
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/f/f3/New_York_Marriott_Downtown_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|c86c71a7": {
+    "s": 3,
+    "w": "New York downtown building exterior",
+    "p": "shows a building instead of protests"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu.jpg/1920px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|c86c71a7": {
+    "s": 3,
+    "w": "New York city skyline at dusk",
+    "p": "Shows a city skyline instead of protests following a subway attack"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Union_Street_Gowanus_New_York_October_2021_HDR_panorama.jpg/1920px-Union_Street_Gowanus_New_York_October_2021_HDR_panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|c86c71a7": {
+    "s": 2,
+    "w": "New York canal skyline",
+    "p": "Shows a canal landscape instead of protests"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/One_Manhattan_Square_at_dusk_with_the_Manhattan_Bridge%2C_New_York_City.jpg/1920px-One_Manhattan_Square_at_dusk_with_the_Manhattan_Bridge%2C_New_York_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|c86c71a7": {
+    "s": 4,
+    "w": "skyline with skyscraper and bridge",
+    "p": "shows a skyscraper instead of protests"
    }
   }
  },
@@ -21084,10 +21161,10 @@
   "2026-12-10": 31,
   "2026-12-11": 28,
   "2026-12-12": 17,
-  "2026-12-13": 16
+  "2026-12-13": 17
  },
- "last_auto_at": "2026-12-13T16:46:26.976134+00:00",
- "last_post_at": "2026-12-13T16:46:33.433931+00:00",
+ "last_auto_at": "2026-12-13T18:16:37.667463+00:00",
+ "last_post_at": "2026-12-13T18:16:42.371973+00:00",
  "reels_count": {
   "2026-12-07": 3,
   "2026-12-08": 3,
