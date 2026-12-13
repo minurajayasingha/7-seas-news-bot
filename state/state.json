@@ -10588,8 +10588,6 @@
   }
  },
  "seen_links": [
-  "https://www.theguardian.com/world/2026/nov/27/pete-hoekstra-canada-us-ambassador-petition",
-  "https://www.upi.com/Top_News/World-News/2026/11/27/canada-parliament-hoekstra/7271795803871/",
   "https://www.upi.com/Top_News/US/2026/11/27/mass-lottery-ICE/5441795810689/",
   "https://www.nbcnews.com/news/us-news/lottery-winner-arrested-ice-days-claiming-1-million-prize-rcna611555",
   "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo?at_medium=RSS&at_campaign=rss",
@@ -12587,7 +12585,9 @@
   "https://kyivindependent.com/putin-to-join-g20-summit-virtually-as-ukraine-remains-excluded/",
   "https://thehill.com/homenews/administration/6277092-putin-to-join-g20-summit-virtually/",
   "https://www.france24.com/en/israelis-hold-rival-rallies-for-and-against-eisenkot",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss"
+  "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss",
+  "https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast",
+  "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss"
  ],
  "recent_topics": [
   [
@@ -15189,19 +15189,31 @@
     "supporter"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-13T07:25:32.257220+00:00",
+   [
+    "begin",
+    "blast",
+    "deadly",
+    "explosiv",
+    "factory",
+    "know",
+    "mourn",
+    "national",
+    "plant",
+    "serbia"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-13T07:12:53.305103+00:00",
+ "last_draft_at": "2026-12-13T07:25:00.078205+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-13T07:00:42.086457+00:00",
  "run_log": [
-  "12-13 05:00:40 run start",
-  "12-13 05:02:30 listening 10 min",
-  "12-13 05:12:07 listening done",
-  "12-13 05:12:07 run end after 687 s",
   "12-13 05:15:59 run start",
   "12-13 05:16:00 listening 11 min",
   "12-13 05:27:46 listening done",
@@ -15237,7 +15249,11 @@
   "12-13 07:12:52 run start",
   "12-13 07:13:12 listening 11 min",
   "12-13 07:24:32 listening done",
-  "12-13 07:24:32 run end after 699 s"
+  "12-13 07:24:32 run end after 699 s",
+  "12-13 07:24:59 run start",
+  "12-13 07:25:32 listening 11 min",
+  "12-13 07:36:25 listening done",
+  "12-13 07:36:25 run end after 685 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
