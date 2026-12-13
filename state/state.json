@@ -10488,8 +10488,6 @@
   }
  },
  "seen_links": [
-  "https://abcnews.com/International/wireStory/mexico-files-formal-complaint-us-dea-tip-line-138484649",
-  "https://www.cbsnews.com/news/us-opens-hotline-tips-cartels-angering-mexico/",
   "https://www.aljazeera.com/news/2026/11/27/mexico-files-complaint-with-us-over-tip-line-on-alleged-drug-traffickers?traffic_source=rss",
   "https://abcnews.com/International/wireStory/rapporteur-albanese-limbo-airport-after-denied-entry-costa-138484778",
   "https://www.aljazeera.com/news/2026/11/27/why-is-israel-celebrating-costa-ricas-ban-on-francesca-albanese?traffic_source=rss",
@@ -12487,7 +12485,9 @@
   "https://www.nbcnews.com/politics/jd-vance/vance-pitches-populism-economic-patriotism-business-leaders-g20-summit-rcna614252",
   "https://thehill.com/homenews/administration/6277003-vance-declares-end-globalism/",
   "https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss",
-  "https://www.nbcnews.com/nightly-news/video/volunteer-security-guard-hailed-as-hero-after-deadly-mosque-attack-275176517708"
+  "https://www.nbcnews.com/nightly-news/video/volunteer-security-guard-hailed-as-hero-after-deadly-mosque-attack-275176517708",
+  "https://www.upi.com/Top_News/US/2026/12/12/nyc-jewelers-import-fraud/4901797128411/",
+  "https://www.washingtonexaminer.com/news/crime/4832614/nyc-subway-victim-family-raises-over-12-million/"
  ],
  "recent_topics": [
   [
@@ -15162,17 +15162,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-13T02:15:49.661434+00:00",
+ "last_draft_at": "2026-12-13T02:30:45.144762+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-13T02:01:08.795342+00:00",
  "run_log": [
-  "12-13 00:00:42 run start",
-  "12-13 00:01:31 listening 11 min",
-  "12-13 00:12:25 listening done",
-  "12-13 00:12:25 run end after 702 s",
   "12-13 00:15:34 run start",
   "12-13 00:15:44 listening 11 min",
   "12-13 00:27:02 listening done",
@@ -15208,7 +15204,11 @@
   "12-13 02:15:49 run start",
   "12-13 02:15:59 listening 11 min",
   "12-13 02:27:18 listening done",
-  "12-13 02:27:18 run end after 689 s"
+  "12-13 02:27:18 run end after 689 s",
+  "12-13 02:30:44 run start",
+  "12-13 02:31:05 listening 11 min",
+  "12-13 02:42:24 listening done",
+  "12-13 02:42:24 run end after 699 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
