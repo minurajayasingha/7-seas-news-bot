@@ -10483,12 +10483,6 @@
   }
  },
  "seen_links": [
-  "https://www.cbsnews.com/news/chris-van-hollen-maryland-democrat-face-the-nation-transcript-11-29-2026/",
-  "https://www.washingtonexaminer.com/news/white-house/4817088/kevin-hassett-defends-mixed-messaging-nvidia-scandal/",
-  "https://www.independent.co.uk/news/world/americas/us-politics/desantis-texas-midterms-gop-governors-urge-relocation-b3093508.html",
-  "https://www.newsweek.com/desantis-tells-republicans-to-stay-put-in-texas-after-calls-to-leave-12776692",
-  "https://www.washingtonpost.com/politics/2026/11/29/us-should-tighten-access-ai-chips-if-theyre-bad-hands-trump-adviser-says/",
-  "https://thehill.com/homenews/administration/6246692-hassett-us-win-ai-race/",
   "https://www.independent.co.uk/news/world/americas/us-politics/fox-news-shannon-bream-trump-ai-si-b3093548.html",
   "https://www.washingtonpost.com/politics/2026/11/29/fox-news-host-refers-ai-after-trump-criticized-her-not-saying-super-intelligence/",
   "https://www.cbsnews.com/news/chris-van-hollen-chuck-schumer-senate-leadership-challenge/",
@@ -12482,7 +12476,13 @@
   "https://thehill.com/homenews/house/6277995-mike-johnson-house-speaker-future/",
   "https://www.nytimes.com/2026/12/13/us/politics/mike-johnson-congress.html",
   "https://www.upi.com/Top_News/US/2026/12/13/Indiana-fatal-mall-shotoing/6361797214156/",
-  "https://www.newsweek.com/manhunt-after-teen-shot-dead-at-indiana-mall-near-university-12821386"
+  "https://www.newsweek.com/manhunt-after-teen-shot-dead-at-indiana-mall-near-university-12821386",
+  "https://www.foxnews.com/politics/trump-meets-saudi-defense-chief-florida-amid-iran-blockade-houthi-strikes",
+  "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran",
+  "https://www.cbsnews.com/news/trump-israeli-prime-minister-gadi-eisenkot-expected-meeting-florida/",
+  "https://www.independent.co.uk/news/world/americas/us-politics/trump-eisenkot-meeting-israel-maraalago-b3101935.html",
+  "https://www.nbcnews.com/politics/trump-administration/trump-set-meet-new-israeli-pm-gadi-eisenkot-rcna614366",
+  "https://www.upi.com/Top_News/World-News/2026/12/13/israel-trump-eisenkot-netanyahu-gaza/3051797196987/"
  ],
  "recent_topics": [
   [
@@ -14968,19 +14968,49 @@
     "year-old"
    ],
    "a9825d1956"
+  ],
+  [
+   "2026-12-14T03:15:56.396792+00:00",
+   [
+    "aviv",
+    "blockad",
+    "chief",
+    "christma",
+    "deescalation",
+    "defens",
+    "eisenkot",
+    "expect",
+    "florida",
+    "gadi",
+    "houthi",
+    "iran",
+    "israeli",
+    "lobby",
+    "mar-a-lago",
+    "meet",
+    "minister",
+    "next",
+    "prim",
+    "protest",
+    "rock",
+    "saudi",
+    "scoop",
+    "set",
+    "sourc",
+    "strik",
+    "tel",
+    "trump"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-14T03:01:35.107889+00:00",
+ "last_draft_at": "2026-12-14T03:15:41.530160+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-14T03:01:05.911223+00:00",
  "run_log": [
-  "12-14 00:45:40 run start",
-  "12-14 00:45:50 listening 11 min",
-  "12-14 00:57:08 listening done",
-  "12-14 00:57:08 run end after 688 s",
   "12-14 01:00:44 run start",
   "12-14 01:02:48 listening 9 min",
   "12-14 01:13:20 listening done",
@@ -15016,7 +15046,11 @@
   "12-14 03:01:05 run start",
   "12-14 03:01:36 listening 11 min",
   "12-14 03:12:30 listening done",
-  "12-14 03:12:30 run end after 685 s"
+  "12-14 03:12:30 run end after 685 s",
+  "12-14 03:15:41 run start",
+  "12-14 03:15:56 listening 11 min",
+  "12-14 03:27:15 listening done",
+  "12-14 03:27:15 run end after 694 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
