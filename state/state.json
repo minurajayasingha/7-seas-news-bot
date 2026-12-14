@@ -10732,13 +10732,76 @@
     "shares": 0
    },
    "stats_at": "2026-12-14T10:00:47.245731+00:00"
+  },
+  "2d2ab7efcc": {
+   "id": "2d2ab7efcc",
+   "headline": "China Japan and South Korea attend G20 summit",
+   "summary": "China, Japan and South Korea attend the G20 summit with competing interests. Meanwhile, South Korea's Lee states that Trump and Kim feel the need to meet again.",
+   "label": "DIPLOMACY",
+   "hook": "Will the US president and Kim hold another meeting?",
+   "key_points": [
+    "The three East Asian nations share a combined GDP of more than $28 trillion.",
+    "The US president made previous overtures ahead of a trip to China."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#G20",
+    "#WorldNews",
+    "#Diplomacy"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "Euronews"
+   ],
+   "link": "https://www.aljazeera.com/economy/2026/12/14/china-japan-and-south-korea-bring-competing-interests-to-g20?traffic_source=rss",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/economy/2026/12/14/china-japan-and-south-korea-bring-competing-interests-to-g20?traffic_source=rss"
+    ],
+    [
+     "Euronews",
+     "https://www.euronews.com/2026/12/14/trump-and-kim-both-feel-the-need-to-meet-again-south-koreas-lee-says"
+    ]
+   ],
+   "bg": {
+    "type": "brand",
+    "photos": []
+   },
+   "img_post": {
+    "headline": "China Japan and South Korea attend G20 summit",
+    "people": [],
+    "image_query": "G20 summit venue",
+    "image_queries": [
+     "G20 summit",
+     "international flags",
+     "East Asian skyline",
+     "diplomatic meeting"
+    ],
+    "image_style": "scene",
+    "location": "",
+    "nearby_city": "",
+    "event_query": "",
+    "topic_photo": "summit table",
+    "label": "DIPLOMACY",
+    "action_subject": "",
+    "news_time": "2026-12-14T06:18:56+00:00"
+   },
+   "created_at": "2026-12-14T10:16:09.440787+00:00",
+   "news_time": "2026-12-14T06:18:56+00:00",
+   "news_latest": "2026-12-14T09:41:33+00:00",
+   "importance": 7,
+   "caption": "China Japan and South Korea attend G20 summit\n\nChina, Japan and South Korea attend the G20 summit with competing interests. Meanwhile, South Korea's Lee states that Trump and Kim feel the need to meet again.\n\n💬 Will the US president and Kim hold another meeting?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#G20 #WorldNews #Diplomacy #7SeasNews",
+   "photo_line": "📷 no fitting photo (brand design)",
+   "status": "pending",
+   "tg_message_id": 1609,
+   "tg_file_id": "AgACAgUAAxkDAAIGSWsfwetq0djN0zeDFGHGy0vZ28rXAAL6FGsb8mr4VAt5uHpLxMWfAQADAgADdwADPQQ",
+   "extra_msgs": [
+    1610
+   ]
   }
  },
  "seen_links": [
-  "https://www.cbsnews.com/video/bipartisan-concern-national-security-ahead-jensen-huangs-testimony/",
-  "https://www.washingtonpost.com/politics/2026/11/29/jensen-juang-goes-before-congress-this-week-heres-what-lawmakers-want-know/",
-  "https://www.independent.co.uk/news/world/americas/nvidia-donald-trump-kevin-hassett-ceo-cnn-b3093575.html",
-  "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
   "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
   "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html",
   "https://thehill.com/the-120/6247800-incoming-democratic-veterans-urge-end-to-iran-war/",
@@ -12734,7 +12797,11 @@
   "https://www.theguardian.com/politics/live/2026/dec/14/defense-report-nato-russia-cyber-attack-g20-burnham-labour-conservatives-latest-news-updates",
   "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-g20-nato-ww3-b3102007.html",
   "https://www.independent.co.uk/news/world/americas/crime/liang-jiecai-brooklyn-subway-murder-b3102131.html",
-  "https://www.npr.org/2026/12/14/nx-s1-6070948/recent-fatal-nyc-subway-beating-fuels-debate-over-hate-crime-data"
+  "https://www.npr.org/2026/12/14/nx-s1-6070948/recent-fatal-nyc-subway-beating-fuels-debate-over-hate-crime-data",
+  "https://www.aljazeera.com/economy/2026/12/14/china-japan-and-south-korea-bring-competing-interests-to-g20?traffic_source=rss",
+  "https://www.euronews.com/2026/12/14/trump-and-kim-both-feel-the-need-to-meet-again-south-koreas-lee-says",
+  "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+  "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss"
  ],
  "recent_topics": [
   [
@@ -15264,19 +15331,36 @@
     "zelensky"
    ],
    "a6f25709fa"
+  ],
+  [
+   "2026-12-14T10:16:11.589808+00:00",
+   [
+    "again",
+    "both",
+    "bring",
+    "china",
+    "compet",
+    "feel",
+    "interest",
+    "japan",
+    "kim",
+    "korea",
+    "lee",
+    "meet",
+    "need",
+    "south",
+    "trump"
+   ],
+   "2d2ab7efcc"
   ]
  ],
- "last_draft_at": "2026-12-14T10:01:15.847896+00:00",
+ "last_draft_at": "2026-12-14T10:15:41.142627+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-14T10:00:47.245731+00:00",
  "run_log": [
-  "12-14 07:45:32 run start",
-  "12-14 07:46:04 listening 11 min",
-  "12-14 07:57:00 listening done",
-  "12-14 07:57:00 run end after 687 s",
   "12-14 08:00:44 run start",
   "12-14 08:01:28 listening 11 min",
   "12-14 08:12:22 listening done",
@@ -15312,7 +15396,11 @@
   "12-14 10:00:46 run start",
   "12-14 10:01:48 listening 10 min",
   "12-14 10:12:16 listening done",
-  "12-14 10:12:16 run end after 689 s"
+  "12-14 10:12:16 run end after 689 s",
+  "12-14 10:15:40 run start",
+  "12-14 10:17:50 listening 9 min",
+  "12-14 10:27:28 listening done",
+  "12-14 10:27:28 run end after 707 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
