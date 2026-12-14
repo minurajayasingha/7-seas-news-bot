@@ -10605,12 +10605,96 @@
     "shares": 0
    },
    "stats_at": "2026-12-14T12:16:03.274337+00:00"
+  },
+  "6695729c47": {
+   "id": "6695729c47",
+   "headline": "Japanese court sentences crime ringleader Luffy to death",
+   "summary": "A Japanese court has handed a death sentence to the ringleader of a crime group for leading a series of violent robberies resulting in one death. According to NHK, it marks the first time the death sentence has been imposed for robberies resulting in a single fatality.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "The defendant was remotely orchestrating the robberies.",
+    "A separate Japanese man jailed in China returned home."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Japan",
+    "#WorldNews",
+    "#Crime"
+   ],
+   "sources": [
+    "ABC News",
+    "CBS News"
+   ],
+   "link": "https://www.cbsnews.com/news/crime-boss-robberies-sentenced-to-death-japan/",
+   "links": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/crime-boss-robberies-sentenced-to-death-japan/"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/International/wireStory/japanese-court-hands-luffy-robbery-ringleader-death-sentence-138900897"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/International/wireStory/japanese-man-jailed-china-spying-heading-home-after-138898601"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Tokyo, Japan",
+    "lat": 35.68972222,
+    "lon": 139.69222222,
+    "country": "Japan",
+    "state": ""
+   },
+   "img_post": {
+    "headline": "Japanese court sentences crime ringleader Luffy to death",
+    "people": [],
+    "image_query": "Supreme Court building",
+    "image_queries": [
+     "Tokyo cityscape",
+     "courtroom",
+     "Japanese police station",
+     "Tokyo street"
+    ],
+    "image_style": "incident",
+    "location": "Tokyo, Japan",
+    "nearby_city": "Tokyo, Japan",
+    "event_query": "Tokyo court building",
+    "topic_photo": "judge gavel",
+    "label": "WORLD",
+    "action_subject": "courtroom",
+    "news_time": "2026-12-14T09:25:08+00:00"
+   },
+   "created_at": "2026-12-14T12:32:53.289241+00:00",
+   "news_time": "2026-12-14T09:25:08+00:00",
+   "news_latest": "2026-12-14T12:29:57+00:00",
+   "importance": 6,
+   "caption": "Japanese court sentences crime ringleader Luffy to death\n\nA Japanese court has handed a death sentence to the ringleader of a crime group for leading a series of violent robberies resulting in one death. According to NHK, it marks the first time the death sentence has been imposed for robberies resulting in a single fatality.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Japan #WorldNews #Crime #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1614,
+   "tg_file_id": "AgACAgUAAxkDAAIGTmsf4fejWoz6W3dPm6Qa_XCnL1LnAAJHFWsb8mr4VBqA0rIy2Ct3AQADAgADdwADPQQ",
+   "queued_at": "2026-12-14T12:32:55.595294+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-14T12:32:55.595330+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122120095257548584",
+   "posted_at": "2026-12-14T12:32:55.938658+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 14 · 7:33 AM New York · 6:03 PM Sri Lanka\n\n<b>Japanese court sentences crime ringleader Luffy to death</b>\n<i>ABC News, CBS News</i>\n🟢 <b>Latest:</b> 5:59 PM Sri Lanka (3 min ago) · first reported 2:55 PM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122120095257548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1330,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122120095257548584_2129070474406410"
   }
  },
  "seen_links": [
-  "https://www.foxnews.com/world/toronto-police-make-arrests-shut-down-conference-allegedly-organized-designated-terrorist-group",
-  "https://abcnews.com/International/wireStory/french-president-sarkozy-faces-return-prison-alleged-deal-138524917",
-  "https://www.france24.com/en/france/20261130-paris-court-nicolas-sarkozy-appeal-libyan-campaign-funding-case",
   "https://www.euronews.com/video/2026/11/30/spains-conservatives-celebrate-election-gains-in-madrid",
   "https://www.independent.co.uk/news/world/europe/spain-election-results-pedro-sanchez-peoples-party-b3093676.html",
   "https://www.aljazeera.com/video/newsfeed/2026/11/30/spain-election-exposes-deep-divisions-over-sanchezs-legacy?traffic_source=rss",
@@ -12607,7 +12691,10 @@
   "https://www.upi.com/Top_News/World-News/2026/12/14/BP-deal-brings-North-Sea-closer/9011797239836/",
   "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
   "https://www.newsweek.com/us-soldier-holding-russian-flag-for-lavrov-g20-arrival-sparks-anger-12821777",
-  "https://kyivindependent.com/12-ukrainian-women-file-un-complaints-after-surviving-sexual-violence-by-russian-soldiers/"
+  "https://kyivindependent.com/12-ukrainian-women-file-un-complaints-after-surviving-sexual-violence-by-russian-soldiers/",
+  "https://www.cbsnews.com/news/crime-boss-robberies-sentenced-to-death-japan/",
+  "https://abcnews.com/International/wireStory/japanese-court-hands-luffy-robbery-ringleader-death-sentence-138900897",
+  "https://abcnews.com/International/wireStory/japanese-man-jailed-china-spying-heading-home-after-138898601"
  ],
  "recent_topics": [
   [
@@ -15185,19 +15272,38 @@
     "serica"
    ],
    "ee5b53aa92"
+  ],
+  [
+   "2026-12-14T12:32:55.595145+00:00",
+   [
+    "arriv",
+    "china",
+    "court",
+    "death",
+    "hand",
+    "hom",
+    "jail",
+    "japanes",
+    "luffy",
+    "man",
+    "orchestrat",
+    "remotely",
+    "ringleader",
+    "robbery",
+    "sentenc",
+    "serv",
+    "spy"
+   ],
+   "6695729c47"
   ]
  ],
- "last_draft_at": "2026-12-14T12:16:38.222625+00:00",
+ "last_draft_at": "2026-12-14T12:30:41.996569+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-14T12:16:03.274337+00:00",
  "run_log": [
-  "12-14 10:15:40 run start",
-  "12-14 10:17:50 listening 9 min",
-  "12-14 10:27:28 listening done",
-  "12-14 10:27:28 run end after 707 s",
   "12-14 10:31:02 run start",
   "12-14 10:31:03 listening 11 min",
   "12-14 10:42:27 listening done",
@@ -15233,7 +15339,11 @@
   "12-14 12:16:02 run start",
   "12-14 12:16:47 listening 11 min",
   "12-14 12:27:41 listening done",
-  "12-14 12:27:41 run end after 699 s"
+  "12-14 12:27:41 run end after 699 s",
+  "12-14 12:30:41 run start",
+  "12-14 12:33:09 listening 9 min",
+  "12-14 12:42:22 listening done",
+  "12-14 12:42:22 run end after 700 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -19217,16 +19327,6 @@
    "container port cranes"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/USDHS_Secretary_Alejandro_Mayorkas_Testifies_During_the_House_Appropriations_Committee_Hearing_in_Washington%2C_DC_on_10_April_2024_-_27.jpg/1920px-USDHS_Secretary_Alejandro_Mayorkas_Testifies_During_the_House_Appropriations_Committee_Hearing_in_Washington%2C_DC_on_10_April_2024_-_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|45e6a310": {
-    "s": 0,
-    "w": "man at committee hearing",
-    "p": "wrong person, shows Ed Case instead of Jensen Huang"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Jensen_huang_stanford_2026-04-30_010.jpg/1280px-Jensen_huang_stanford_2026-04-30_010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Jensen Huang": {
-    "s": 10,
-    "w": "Jensen Huang portait",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Senate_Democratic_Leader_Chuck_Schumer_%2850520740736%29.jpg/1280px-Senate_Democratic_Leader_Chuck_Schumer_%2850520740736%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Chuck Schumer": {
     "s": 10,
     "w": "Chuck Schumer at press conference",
@@ -21716,6 +21816,16 @@
     "s": 3,
     "w": "London skyline over river",
     "p": "photo shows city skyline instead of offshore oil platform"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg/1920px-Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|319b5438": {
+    "s": 0,
+    "w": "judge gavel and rainbow flag",
+    "p": "contains rainbow pride flag which is unrelated to the news story"
+   },
+   "https://live.staticflickr.com/8227/8478917004_d9f193f25e_b.jpg|319b5438": {
+    "s": 0,
+    "w": "Tokyo building exterior street view",
+    "p": "shows a building exterior instead of a courtroom or related trial scene"
    }
   }
  },
@@ -21727,10 +21837,10 @@
   "2026-12-11": 28,
   "2026-12-12": 17,
   "2026-12-13": 32,
-  "2026-12-14": 7
+  "2026-12-14": 8
  },
- "last_auto_at": "2026-12-14T11:31:37.096454+00:00",
- "last_post_at": "2026-12-14T11:31:41.651375+00:00",
+ "last_auto_at": "2026-12-14T12:32:55.938658+00:00",
+ "last_post_at": "2026-12-14T12:33:00.492785+00:00",
  "reels_count": {
   "2026-12-08": 3,
   "2026-12-09": 3,
