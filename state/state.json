@@ -10634,11 +10634,98 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122120032593548584_29880559974907313"
+  },
+  "7138daeb69": {
+   "id": "7138daeb69",
+   "headline": "Serbia increases security at military and defense facilities after deadly explosions",
+   "summary": "Serbia has increased security at military and defense facilities following explosions at an explosives factory. Officials are investigating the cause of the explosion and have not ruled out sabotage.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "Explosions occurred at an explosives factory",
+    "Officials have not ruled out sabotage"
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#Serbia",
+    "#WorldNews",
+    "#Security"
+   ],
+   "sources": [
+    "ABC News",
+    "Al Jazeera"
+   ],
+   "link": "https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast?traffic_source=rss",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast?traffic_source=rss"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/International/wireStory/serbia-increases-security-military-facilities-deadly-blasts-acting-138883091"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Serbia",
+    "lat": 44.0,
+    "lon": 21.0,
+    "country": "Serbia",
+    "state": "",
+    "pin": false,
+    "fit": true,
+    "_loaded": 0
+   },
+   "img_post": {
+    "headline": "Serbia increases security at military and defense facilities after deadly explosions",
+    "people": [],
+    "image_query": "military facility",
+    "image_queries": [
+     "military base Serbia",
+     "defense facility",
+     "factory building",
+     "police security"
+    ],
+    "image_style": "incident",
+    "location": "Serbia",
+    "nearby_city": "Belgrade, Serbia",
+    "event_query": "Serbia military facility explosion",
+    "topic_photo": "military barracks",
+    "label": "WORLD",
+    "action_subject": "military security personnel",
+    "news_time": "2026-12-14T06:41:55+00:00"
+   },
+   "created_at": "2026-12-14T09:16:13.428239+00:00",
+   "news_time": "2026-12-14T06:41:55+00:00",
+   "news_latest": "2026-12-14T09:02:28+00:00",
+   "importance": 8,
+   "caption": "🚨 BREAKING: Serbia increases security at military and defense facilities after deadly explosions\n\nSerbia has increased security at military and defense facilities following explosions at an explosives factory. Officials are investigating the cause of the explosion and have not ruled out sabotage.\n\nWhat we know so far:\n• Explosions occurred at an explosives factory\n• Officials have not ruled out sabotage\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Serbia #WorldNews #Security #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1607,
+   "tg_file_id": "AgACAgUAAxkDAAIGR2sfs9-cPlU1kmfizMZtKWVsntDsAALAFGsb8mr4VPuaKiy7n4sjAQADAgADdwADPQQ",
+   "queued_at": "2026-12-14T09:16:15.579755+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-14T09:16:15.579786+00:00",
+   "post_label": "🤖 Auto-posting + Reel",
+   "fb_post_id": "1413030521900096_122120036859548584",
+   "posted_at": "2026-12-14T09:16:15.917357+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 14 · 4:16 AM New York · 2:46 PM Sri Lanka\n\n<b>Serbia increases security at military and defense facilities after deadly explosions</b>\n<i>ABC News, Al Jazeera</i>\n🟢 <b>Latest:</b> 2:32 PM Sri Lanka (13 min ago) · first reported 12:11 PM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122120036859548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “Explosions occur at defense plant in Belgrade, Serbia”. Tap 🗑 Delete if it's the same news.</i>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1323,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122120036859548584_1169422696059448",
+   "fb_story_id": "1875785423430211",
+   "fb_reel_id": "2197253007850216",
+   "reel_status": "live"
   }
  },
  "seen_links": [
-  "https://www.newsweek.com/los-angeles-earthquake-what-to-expect-after-more-than-100-aftershocks-12776972",
-  "https://www.independent.co.uk/news/world/americas/los-angeles-earthquake-aftershocks-b3093524.html",
   "https://www.washingtonexaminer.com/policy/finance-and-economy/4817196/himes-hints-priorities-huang-hearings/",
   "https://thehill.com/policy/technology/6243816-jensen-huang-congress-hearings-nvidia-conference/",
   "https://www.theguardian.com/music/2026/nov/30/harry-styles-fan-hospitalised-balcony-fall-melbourne-concert-marvel-stadium",
@@ -12636,7 +12723,9 @@
   "https://www.newsweek.com/whatsapp-instagram-facebook-are-down-for-users-in-meta-outage-12821528",
   "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
   "https://www.cbsnews.com/news/russia-uk-britain-energy-cyberattack-hack/",
-  "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector"
+  "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+  "https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast?traffic_source=rss",
+  "https://abcnews.com/International/wireStory/serbia-increases-security-military-facilities-deadly-blasts-acting-138883091"
  ],
  "recent_topics": [
   [
@@ -15149,19 +15238,32 @@
     "sector"
    ],
    "cee96bd995"
+  ],
+  [
+   "2026-12-14T09:16:15.579613+00:00",
+   [
+    "act",
+    "blast",
+    "bolster",
+    "deadly",
+    "facility",
+    "follow",
+    "increas",
+    "military",
+    "president",
+    "security",
+    "serbia"
+   ],
+   "7138daeb69"
   ]
  ],
- "last_draft_at": "2026-12-14T09:01:18.491112+00:00",
+ "last_draft_at": "2026-12-14T09:15:39.628338+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-14T09:00:48.814261+00:00",
  "run_log": [
-  "12-14 06:45:42 run start",
-  "12-14 06:45:43 listening 11 min",
-  "12-14 06:57:27 listening done",
-  "12-14 06:57:27 run end after 704 s",
   "12-14 07:00:58 run start",
   "12-14 07:02:46 listening 10 min",
   "12-14 07:12:25 listening done",
@@ -15197,7 +15299,11 @@
   "12-14 09:00:48 run start",
   "12-14 09:02:02 listening 10 min",
   "12-14 09:12:30 listening done",
-  "12-14 09:12:30 run end after 701 s"
+  "12-14 09:12:30 run end after 701 s",
+  "12-14 09:15:39 run start",
+  "12-14 09:16:57 listening 10 min",
+  "12-14 09:27:25 listening done",
+  "12-14 09:27:25 run end after 706 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -19181,21 +19287,6 @@
    "sydney skyline"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Lumut_atau_Lukut.jpg/1920px-Lumut_atau_Lukut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|21e8ceab": {
-    "s": 0,
-    "w": "moss on tree trunk",
-    "p": "close-up of a small object / nature scene unrelated to news story"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Lumut_Street_-_panoramio.jpg/1920px-Lumut_Street_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|21e8ceab": {
-    "s": 5,
-    "w": "Lumut street, Malaysia",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/US_capitol_police_car_2881.JPG/1920px-US_capitol_police_car_2881.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|61e917fd": {
-    "s": 0,
-    "w": "United States Capitol police car",
-    "p": "photo shows a police car instead of a fighter jet"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/United_States_Air_Force_-_McDonnell_Douglas_F-15C_Eagle_fighter_plane_1.jpg/1920px-United_States_Air_Force_-_McDonnell_Douglas_F-15C_Eagle_fighter_plane_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|61e917fd": {
     "s": 10,
     "w": "fighter jet",
@@ -21680,6 +21771,21 @@
     "s": 5,
     "w": "London skyline at night",
     "p": "shows a calm city skyline instead of the cyberattack action"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/City_Center%2C_Ni%C5%A1%2C_Serbia_-_panoramio_%285%29.jpg/1920px-City_Center%2C_Ni%C5%A1%2C_Serbia_-_panoramio_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|3a0a4589": {
+    "s": 0,
+    "w": "street scene in city",
+    "p": "shows a city street instead of military security personnel"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/National_Museum_of_Serbia_at_the_Republic_Square%2C_Belgrade_2022.jpg/1920px-National_Museum_of_Serbia_at_the_Republic_Square%2C_Belgrade_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|3a0a4589": {
+    "s": 3,
+    "w": "people in city square",
+    "p": "shows public square instead of military security"
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/a/a2/Zrenjanin_-_Belgrade_road_%28%D0%97%D1%80%D0%B5%D1%9A%D0%B0%D0%BD%D0%B8%D0%BD%D1%81%D0%BA%D0%B8_%D0%BF%D1%83%D1%82%29%2C_12_km_from_downtown_Belgrade_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|3a0a4589": {
+    "s": 0,
+    "w": "road with sidewalk",
+    "p": "does not show military security or defense facilities"
    }
   }
  },
@@ -21691,10 +21797,10 @@
   "2026-12-11": 28,
   "2026-12-12": 17,
   "2026-12-13": 32,
-  "2026-12-14": 2
+  "2026-12-14": 3
  },
- "last_auto_at": "2026-12-14T09:01:44.876621+00:00",
- "last_post_at": "2026-12-14T09:01:50.194188+00:00",
+ "last_auto_at": "2026-12-14T09:16:15.917357+00:00",
+ "last_post_at": "2026-12-14T09:16:20.314300+00:00",
  "reels_count": {
   "2026-12-08": 3,
   "2026-12-09": 3,
@@ -21702,7 +21808,7 @@
   "2026-12-11": 3,
   "2026-12-12": 3,
   "2026-12-13": 3,
-  "2026-12-14": 1
+  "2026-12-14": 2
  },
  "roundup": {
   "2026-12-06": {
