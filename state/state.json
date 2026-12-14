@@ -10806,8 +10806,6 @@
   }
  },
  "seen_links": [
-  "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
-  "https://www.foxnews.com/world/nato-ally-shuts-border-russia-warns-european-nations-follow-suit",
   "https://www.nbcnews.com/world/europe/estonia-shuts-border-russia-europe-toughens-response-kremlin-aggressio-rcna611926",
   "https://www.washingtonexaminer.com/sports/4817863/knicks-new-york-times-nba-champions-white-house-visit/",
   "https://thehill.com/policy/sports-gaming/6249518-knicks-blast-ny-times-trump-white-house-story/",
@@ -12805,7 +12803,9 @@
   "https://www.cbsnews.com/news/trump-would-waive-executive-privilege-howard-lutnick-testimony/",
   "https://thehill.com/policy/energy-environment/6279833-trump-g20-china-oil-deal-xi-jinping-florida/",
   "https://www.independent.co.uk/news/world/americas/crime/jacky-liang-suspect-naizaya-gaddist-court-subway-killing-b3102522.html",
-  "https://www.upi.com/Top_News/US/2026/12/14/jacky-liang-court-teen/6651797270597/"
+  "https://www.upi.com/Top_News/US/2026/12/14/jacky-liang-court-teen/6651797270597/",
+  "https://kyivindependent.com/g20-summit-exposes-divisions-among-world-leaders-on-everything-from-russias-war-to-global-economy/",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/14/russia-ukraine-war-dominates-discussions-at-g20-summit?traffic_source=rss"
  ],
  "recent_topics": [
   [
@@ -15420,19 +15420,35 @@
     "year-old"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-14T23:46:02.723215+00:00",
+   [
+    "among",
+    "discussion",
+    "division",
+    "dominat",
+    "economy",
+    "everyth",
+    "expos",
+    "global",
+    "leader",
+    "russia",
+    "russia-ukrain",
+    "summit",
+    "war",
+    "world"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-14T23:33:35.165782+00:00",
+ "last_draft_at": "2026-12-14T23:45:48.394577+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-14T23:17:54.971831+00:00",
  "run_log": [
-  "12-14 21:12:23 listening done",
-  "12-14 21:12:23 run end after 695 s",
-  "12-14 21:15:37 run start",
-  "12-14 21:16:41 listening 10 min",
   "12-14 21:27:09 listening done",
   "12-14 21:27:09 run end after 692 s",
   "12-14 21:30:53 run start",
@@ -15468,7 +15484,11 @@
   "12-14 23:33:34 run start",
   "12-14 23:33:41 listening 11 min",
   "12-14 23:45:24 listening done",
-  "12-14 23:45:24 run end after 709 s"
+  "12-14 23:45:24 run end after 709 s",
+  "12-14 23:45:48 run start",
+  "12-14 23:46:02 listening 11 min",
+  "12-14 23:57:21 listening done",
+  "12-14 23:57:21 run end after 693 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
