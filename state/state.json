@@ -10196,13 +10196,95 @@
     "shares": 0
    },
    "stats_at": "2026-12-14T02:00:47.412379+00:00"
+  },
+  "d126b5994e": {
+   "id": "d126b5994e",
+   "headline": "Six soldiers killed in northeastern Colombia drone attack",
+   "summary": "Six Colombian soldiers died and four others sustained injuries in a drone attack. Criminal groups launched the strike in the northeastern region of the country, according to reports.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Four additional soldiers sustained injuries in the incident",
+    "Criminal groups launched the drone attack",
+    "The strike occurred in northeastern Colombia"
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Colombia",
+    "#WorldNews",
+    "#Conflict"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "UPI"
+   ],
+   "link": "https://www.upi.com/Top_News/World-News/2026/12/13/latam-colombia-six-soldiers-killed-4-injured-northeastern-drone-attack/6261797209467/",
+   "links": [
+    [
+     "UPI",
+     "https://www.upi.com/Top_News/World-News/2026/12/13/latam-colombia-six-soldiers-killed-4-injured-northeastern-drone-attack/6261797209467/"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/13/indonesia-military-helicopter-crash-kills-six-soldiers-injures-another?traffic_source=rss"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Colombia",
+    "lat": 4.0,
+    "lon": -72.0,
+    "country": "Colombia",
+    "state": "",
+    "pin": false,
+    "fit": true
+   },
+   "img_post": {
+    "headline": "Six soldiers killed in northeastern Colombia drone attack",
+    "people": [],
+    "image_query": "Colombia landscape",
+    "image_queries": [
+     "Colombian flag",
+     "military checkpoint",
+     "northeastern Colombia",
+     "police station"
+    ],
+    "image_style": "incident",
+    "location": "Colombia",
+    "nearby_city": "Bogota, Colombia",
+    "event_query": "Colombia drone attack",
+    "topic_photo": "military vehicle",
+    "label": "CONFLICT",
+    "action_subject": "Colombian military personnel",
+    "news_time": "2026-12-13T22:00:35+00:00"
+   },
+   "created_at": "2026-12-14T02:17:07.297546+00:00",
+   "news_time": "2026-12-13T22:00:35+00:00",
+   "news_latest": "2026-12-14T02:03:19+00:00",
+   "importance": 8,
+   "caption": "Six soldiers killed in northeastern Colombia drone attack\n\nSix Colombian soldiers died and four others sustained injuries in a drone attack. Criminal groups launched the strike in the northeastern region of the country, according to reports.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Colombia #WorldNews #Conflict #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1595,
+   "tg_file_id": "AgACAgUAAxkDAAIGO2sfUaUP6UXFm2AsPqmYsIw8qR_4AAKSE2sb8mr4VNnmRary4SxxAQADAgADdwADPQQ",
+   "queued_at": "2026-12-14T02:17:09.555916+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-14T02:17:09.555948+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122119964685548584",
+   "posted_at": "2026-12-14T02:17:09.862611+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 13 · 9:17 PM New York · 7:47 AM Sri Lanka\n\n<b>Six soldiers killed in northeastern Colombia drone attack</b>\n<i>Al Jazeera, UPI</i>\n🟢 <b>Latest:</b> 7:33 AM Sri Lanka (13 min ago) · first reported 3:30 AM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122119964685548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1315,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122119964685548584_971360275913307"
   }
  },
  "seen_links": [
-  "https://thehill.com/homenews/state-watch/6246549-polis-signs-kids-trump-accounts/",
-  "https://www.foxnews.com/politics/dem-gov-urges-families-open-trump-accounts-very-good-idea",
-  "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
-  "https://www.euronews.com/2026/11/29/netanyahu-eisenkot-meeting-ends-without-deal-on-formation-of-new-government",
   "https://www.cbsnews.com/news/denis-mcdonough-feeding-america-face-the-nation-transcript-11-29-2026/",
   "https://www.cbsnews.com/news/brian-fitzpatrick-pennsylvania-republican-face-the-nation-transcript-11-29-2026/",
   "https://www.cbsnews.com/news/kevin-hassett-national-economic-council-face-the-nation-transcript-11-29-2026/",
@@ -12198,7 +12280,11 @@
   "https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html",
   "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
   "https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy?traffic_source=rss",
-  "https://www.france24.com/en/asia-pacific/20261213-australia-antisemitism-deadly-bondi-beach-shooting"
+  "https://www.france24.com/en/asia-pacific/20261213-australia-antisemitism-deadly-bondi-beach-shooting",
+  "https://www.axios.com/2026/12/14/grenell-habba-kennedy-center-case",
+  "https://www.nytimes.com/2026/12/13/us/politics/alina-habba-richard-grenell.html",
+  "https://www.upi.com/Top_News/World-News/2026/12/13/latam-colombia-six-soldiers-killed-4-injured-northeastern-drone-attack/6261797209467/",
+  "https://www.aljazeera.com/news/2026/12/13/indonesia-military-helicopter-crash-kills-six-soldiers-injures-another?traffic_source=rss"
  ],
  "recent_topics": [
   [
@@ -14600,19 +14686,60 @@
     "vow"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-14T02:16:08.239170+00:00",
+   [
+    "aid",
+    "alina",
+    "among",
+    "cas",
+    "center",
+    "claim",
+    "clear",
+    "counsel",
+    "dismiss",
+    "graft",
+    "grenell",
+    "habba",
+    "hous",
+    "kennedy",
+    "mildon",
+    "pay-for-play",
+    "settl",
+    "spat",
+    "whit",
+    "wrongdo"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-14T02:17:09.555760+00:00",
+   [
+    "another",
+    "attack",
+    "colombia",
+    "crash",
+    "dron",
+    "helicopter",
+    "indonesia",
+    "injur",
+    "kill",
+    "military",
+    "northeastern",
+    "six",
+    "soldier"
+   ],
+   "d126b5994e"
   ]
  ],
- "last_draft_at": "2026-12-14T02:01:12.995578+00:00",
+ "last_draft_at": "2026-12-14T02:15:35.035247+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-14T02:00:47.412379+00:00",
  "run_log": [
-  "12-13 23:46:39 run start",
-  "12-13 23:46:49 listening 11 min",
-  "12-13 23:58:07 listening done",
-  "12-13 23:58:07 run end after 687 s",
   "12-14 00:01:05 run start",
   "12-14 00:02:14 listening 10 min",
   "12-14 00:12:41 listening done",
@@ -14648,7 +14775,11 @@
   "12-14 02:00:47 run start",
   "12-14 02:01:44 listening 11 min",
   "12-14 02:12:13 listening done",
-  "12-14 02:12:13 run end after 686 s"
+  "12-14 02:12:13 run end after 686 s",
+  "12-14 02:15:34 run start",
+  "12-14 02:17:24 listening 10 min",
+  "12-14 02:27:02 listening done",
+  "12-14 02:27:02 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -18555,31 +18686,6 @@
    "military vehicles"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/One_57_Hurricane_Sandy.jpg/1920px-One_57_Hurricane_Sandy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|2f98441a": {
-    "s": 3,
-    "w": "unfinished skyscraper and crane",
-    "p": "building under construction, not war damage"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Scioto_Grove_-_Drone_Flight_Field_1.jpg/1920px-Scioto_Grove_-_Drone_Flight_Field_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|2f98441a": {
-    "s": 0,
-    "w": "sign for drone flight zone",
-    "p": "photo is a sign, not a file photo of a drone"
-   },
-   "https://live.staticflickr.com/65535/52738078862_a024bfbb3a_b.jpg|2f98441a": {
-    "s": 4,
-    "w": "Riyadh city skyline at night",
-    "p": "shows a calm cityscape instead of the reported drone strike"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Incense_souk_in_downtown_Riyadh_%2812754047044%29.jpg/1920px-Incense_souk_in_downtown_Riyadh_%2812754047044%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|2f98441a": {
-    "s": 3,
-    "w": "Riyadh street market",
-    "p": "shows a market street instead of the skyscraper strike"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Batha_Street%2C_Riyadh%2C_Saudi_Arabia.JPG/1920px-Batha_Street%2C_Riyadh%2C_Saudi_Arabia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|2f98441a": {
-    "s": 5,
-    "w": "street and buildings in Riyadh",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/2021-07-20_02_Maine_Marine_Patrol_Boat_at_Winter_Harbor_ME_USA.jpg/1920px-2021-07-20_02_Maine_Marine_Patrol_Boat_at_Winter_Harbor_ME_USA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|feef5658": {
     "s": 5,
     "w": "marine patrol boat on water",
@@ -21054,6 +21160,31 @@
     "s": 10,
     "w": "Paul Martin speaking",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Police_vehicle_in_Cartagena%2C_Colombia_%2824745445281%29.jpg/1920px-Police_vehicle_in_Cartagena%2C_Colombia_%2824745445281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|624991a0": {
+    "s": 4,
+    "w": "Colombian police vehicle on street",
+    "p": "Shows police vehicle instead of military soldiers"
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/4/40/Cartagena%2C_Colombia_skyline.jpg|624991a0": {
+    "s": 3,
+    "w": "Colombia skyline",
+    "p": "shows a calm city skyline instead of the attack or military personnel"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Colombia%2C_Cartagena%2C_Castillogrande_Lighthouse_and_Bocagrande%27s_Skyline.jpg/1920px-Colombia%2C_Cartagena%2C_Castillogrande_Lighthouse_and_Bocagrande%27s_Skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|624991a0": {
+    "s": 3,
+    "w": "Colombia skyline",
+    "p": "shows a calm city skyline instead of the military attack mentioned in the story"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Cartagena%2C_Colombia_street_scenes_%2824143543979%29.jpg/1920px-Cartagena%2C_Colombia_street_scenes_%2824143543979%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|624991a0": {
+    "s": 3,
+    "w": "street in Colombia",
+    "p": "shows a random tourist street instead of soldiers or attack aftermath"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Botero_Square%2C_Medellin%2C_Colombia.JPG/1920px-Botero_Square%2C_Medellin%2C_Colombia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|624991a0": {
+    "s": 0,
+    "w": "people in plaza with sculpture",
+    "p": "photo shows civilians in a square, not soldiers or a drone attack"
    }
   }
  },
@@ -21065,10 +21196,10 @@
   "2026-12-10": 31,
   "2026-12-11": 28,
   "2026-12-12": 17,
-  "2026-12-13": 28
+  "2026-12-13": 29
  },
- "last_auto_at": "2026-12-14T01:02:07.016286+00:00",
- "last_post_at": "2026-12-14T01:02:11.507706+00:00",
+ "last_auto_at": "2026-12-14T02:17:09.862611+00:00",
+ "last_post_at": "2026-12-14T02:17:15.082458+00:00",
  "reels_count": {
   "2026-12-07": 3,
   "2026-12-08": 3,
