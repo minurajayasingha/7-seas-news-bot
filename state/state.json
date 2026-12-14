@@ -10974,11 +10974,97 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122120226243548584_1927686048397799"
+  },
+  "233c64a773": {
+   "id": "233c64a773",
+   "headline": "Donald Trump hosts the annual G20 summit in Florida",
+   "summary": "The annual G20 summit is taking place at the Trump National Doral Miami golf resort. World leaders and their entourages are staying at the resort, and Donald Trump hosted a dinner at Mar-a-Lago.",
+   "label": "DIPLOMACY",
+   "hook": "Should world leaders attend summits hosted at private properties owned by the host nation's leader?",
+   "key_points": [
+    "Attending world leaders and entourages are paying The Trump Organization.",
+    "The summit takes place at a US president's golf resort."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#G20Summit",
+    "#DonaldTrump",
+    "#WorldNews"
+   ],
+   "sources": [
+    "BBC",
+    "The Guardian"
+   ],
+   "link": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+   "links": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/world/2026/dec/14/trump-host-g20-at-his-own-resort"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Miami_skyline_northern_Brickell_20100206.jpg/1920px-Miami_skyline_northern_Brickell_20100206.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Averette / Wikimedia Commons (CC BY 3.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "Miami skyline"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Donald Trump hosts the annual G20 summit in Florida",
+    "people": [
+     "Donald Trump"
+    ],
+    "image_query": "Trump National Doral Miami",
+    "image_queries": [
+     "Mar-a-Lago resort",
+     "golf resort Florida",
+     "G20 meeting venue",
+     "Miami skyline"
+    ],
+    "image_style": "scene",
+    "location": "Miami, United States",
+    "nearby_city": "Miami, Florida",
+    "event_query": "G20 summit Miami",
+    "topic_photo": "golf resort",
+    "label": "DIPLOMACY",
+    "action_subject": "",
+    "news_time": "2026-12-14T20:56:03+00:00"
+   },
+   "created_at": "2026-12-14T22:01:29.169873+00:00",
+   "news_time": "2026-12-14T20:56:03+00:00",
+   "news_latest": "2026-12-14T21:38:18+00:00",
+   "importance": 7,
+   "caption": "Donald Trump hosts the annual G20 summit in Florida\n\nThe annual G20 summit is taking place at the Trump National Doral Miami golf resort. World leaders and their entourages are staying at the resort, and Donald Trump hosted a dinner at Mar-a-Lago.\n\n💬 Should world leaders attend summits hosted at private properties owned by the host nation's leader?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#G20Summit #DonaldTrump #WorldNews #7SeasNews",
+   "photo_line": "📷 10/10 Miami skyline",
+   "status": "posted",
+   "tg_message_id": 1637,
+   "tg_file_id": "AgACAgUAAxkDAAIGZWsgZzoG3HqM84D8js3A78dRB-11AAK7GGsbIccAAVVpuM701EgpJAEAAwIAA3cAAz0E",
+   "queued_at": "2026-12-14T22:01:31.163647+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-14T22:01:31.163675+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122120233761548584",
+   "posted_at": "2026-12-14T22:01:31.447036+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 14 · 5:01 PM New York · 3:31 AM Sri Lanka\n\n<b>Donald Trump hosts the annual G20 summit in Florida</b>\n<i>BBC, The Guardian</i>\n🟢 <b>Latest:</b> 3:08 AM Sri Lanka (23 min ago) · first reported 2:26 AM\n📷 10/10 Miami skyline\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122120233761548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “Donald Trump hosts G20 summit at Miami resort”. Tap 🗑 Delete if it's the same news.</i>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1353,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122120233761548584_1359505052913871"
   }
  },
  "seen_links": [
-  "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
-  "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss",
   "https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks?traffic_source=rss",
   "https://www.axios.com/2026/11/30/jensen-huang-briefing-intelligence-committee-gop",
   "https://thehill.com/policy/technology/6249155-nvidia-ceo-house-briefings-update-intelligence/",
@@ -12976,7 +13062,9 @@
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-g20-family-photo-b3102494.html",
   "https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html",
   "https://www.nbcnews.com/politics/doge/trump-administration-federal-unions-reach-deal-doge-cuts-rcna614566",
-  "https://thehill.com/regulation/court-battles/6279652-trump-federal-worker-reduction-force-settlement/"
+  "https://thehill.com/regulation/court-battles/6279652-trump-federal-worker-reduction-force-settlement/",
+  "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/world/2026/dec/14/trump-host-g20-at-his-own-resort"
  ],
  "recent_topics": [
   [
@@ -15524,19 +15612,33 @@
     "worker"
    ],
    "d679736bf1"
+  ],
+  [
+   "2026-12-14T22:01:31.163505+00:00",
+   [
+    "absurd",
+    "brand",
+    "collid",
+    "criticism",
+    "decision",
+    "diplomacy",
+    "fac",
+    "host",
+    "own",
+    "resort",
+    "summit",
+    "trump"
+   ],
+   "233c64a773"
   ]
  ],
- "last_draft_at": "2026-12-14T21:45:37.820616+00:00",
+ "last_draft_at": "2026-12-14T22:00:43.937952+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-14T21:15:37.420704+00:00",
  "run_log": [
-  "12-14 19:31:15 run start",
-  "12-14 19:32:35 listening 10 min",
-  "12-14 19:43:05 listening done",
-  "12-14 19:43:05 run end after 709 s",
   "12-14 19:46:14 run start",
   "12-14 19:48:11 listening 10 min",
   "12-14 19:57:51 listening done",
@@ -15572,12 +15674,15 @@
   "12-14 21:45:37 run start",
   "12-14 21:45:47 listening 11 min",
   "12-14 21:57:05 listening done",
-  "12-14 21:57:05 run end after 688 s"
+  "12-14 21:57:05 run end after 688 s",
+  "12-14 22:00:43 run start",
+  "12-14 22:01:45 listening 10 min",
+  "12-14 22:12:13 listening done",
+  "12-14 22:12:13 run end after 690 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/A_pro-nudity_activist_confronts_a_police_car_in_San_Francisco%27s_Haight-Ashbury_neighborhood.jpg/1920px-A_pro-nudity_activist_confronts_a_police_car_in_San_Francisco%27s_Haight-Ashbury_neighborhood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/City_of_Madrid_%2818044933505%29.jpg/1920px-City_of_Madrid_%2818044933505%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Gadi_Eisenkot_2.jpg/1280px-Gadi_Eisenkot_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/1/12/Jim_Himes_Official_Portrait%2C_117th_Congress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -15616,7 +15721,8 @@
    "https://upload.wikimedia.org/wikipedia/commons/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Denis_McDonough%2C_Susan_E._Rice%2C_James_Comey%2C_Alejandro_N._Mayorkas%2C_Lisa_Monaco%2C_Loretta_Lynch.jpg/1280px-Denis_McDonough%2C_Susan_E._Rice%2C_James_Comey%2C_Alejandro_N._Mayorkas%2C_Lisa_Monaco%2C_Loretta_Lynch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Prime_Minister_Andy_Burnham_poses_for_a_family_photo.jpg/1920px-Prime_Minister_Andy_Burnham_poses_for_a_family_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://live.staticflickr.com/3237/2770838680_cd002e04a5_b.jpg"
+   "https://live.staticflickr.com/3237/2770838680_cd002e04a5_b.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Miami_skyline_northern_Brickell_20100206.jpg/1920px-Miami_skyline_northern_Brickell_20100206.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -19432,26 +19538,6 @@
    "white house, washington"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Protest_at_the_Wisconsin_State_Capitol_on_May_13%2C_2011_10966_%286801121666%29.jpg/1920px-Protest_at_the_Wisconsin_State_Capitol_on_May_13%2C_2011_10966_%286801121666%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|c6abd003": {
-    "s": 0,
-    "w": "protest crowd with flags",
-    "p": "Wrong story type; photo shows a protest, not a subway attack / crime event."
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Crowd_protests_against_ICE_in_Minneapolis.jpg/1920px-Crowd_protests_against_ICE_in_Minneapolis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|c6abd003": {
-    "s": 0,
-    "w": "protest crowd with flags",
-    "p": "wrong location, photo is in the US (New York story context but specific unrelate"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Manhattan_%28NYC-New_York_City%29_Skyline_%2831769153946%29.jpg/1920px-Manhattan_%28NYC-New_York_City%29_Skyline_%2831769153946%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|c6abd003": {
-    "s": 3,
-    "w": "New York skyline at night",
-    "p": "city skyline for a violent attack story"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Conrad_New_York_Downtown%2C_Manhattan%2C_New_York%2C_US.jpg/1920px-Conrad_New_York_Downtown%2C_Manhattan%2C_New_York%2C_US.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|c6abd003": {
-    "s": 3,
-    "w": "street view of building",
-    "p": "shows a building facade instead of the story action"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/One_World_Trade_Center%2C_Windows%2C_Golden_Hour%2C_New_York_City%2C_U.S.A.jpg/1920px-One_World_Trade_Center%2C_Windows%2C_Golden_Hour%2C_New_York_City%2C_U.S.A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|c6abd003": {
     "s": 3,
     "w": "skyscraper exterior facade in New York",
@@ -21931,6 +22017,26 @@
     "s": 7,
     "w": "The White House exterior",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sycuan_Golf_Resort_Willow_Glen_Course_2nd_hole.jpg/1920px-Sycuan_Golf_Resort_Willow_Glen_Course_2nd_hole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|71f46764": {
+    "s": 0,
+    "w": "golf resort sign",
+    "p": "photo is a text sign"
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/b/be/Garden_at_the_United_Nations_Headquarters%2C_New_York_City_-_panoramio_-_Colin_W_%281%29.jpg|71f46764": {
+    "s": 0,
+    "w": "statue in park",
+    "p": "wrong city and event"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Porsche_FARA_race_Miami_Speedway_8358.jpg/1920px-Porsche_FARA_race_Miami_Speedway_8358.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|71f46764": {
+    "s": 0,
+    "w": "racing car on track",
+    "p": "shows a race car instead of the G20 summit"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Miami_skyline_northern_Brickell_20100206.jpg/1920px-Miami_skyline_northern_Brickell_20100206.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|71f46764": {
+    "s": 10,
+    "w": "Miami skyline",
+    "p": ""
    }
   }
  },
@@ -21942,10 +22048,10 @@
   "2026-12-11": 28,
   "2026-12-12": 17,
   "2026-12-13": 32,
-  "2026-12-14": 27
+  "2026-12-14": 28
  },
- "last_auto_at": "2026-12-14T21:32:41.307699+00:00",
- "last_post_at": "2026-12-14T21:32:47.319677+00:00",
+ "last_auto_at": "2026-12-14T22:01:31.447036+00:00",
+ "last_post_at": "2026-12-14T22:01:36.446163+00:00",
  "reels_count": {
   "2026-12-08": 3,
   "2026-12-09": 3,
