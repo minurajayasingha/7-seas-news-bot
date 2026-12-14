@@ -10184,10 +10184,6 @@
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss",
-  "https://www.washingtonexaminer.com/news/supreme-court/4812195/supreme-court-thanksgiving-return-busy-schedule/",
-  "https://www.newsweek.com/supreme-court-to-decide-whether-ar-15-bans-violate-second-amendment-12763179",
-  "https://www.theguardian.com/us-news/2026/nov/29/american-ascent-maga-heritage-foundation",
   "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html",
   "https://www.france24.com/en/europe/20261129-neutral-swiss-vote-to-decide-whether-to-ease-restrictions-on-arms-exports",
   "https://abcnews.com/International/wireStory/voters-switzerland-easing-weapons-export-rules-test-countrys-138510913",
@@ -12183,7 +12179,11 @@
   "https://www.politico.com/news/2026/12/13/democratic-2028-convention-philadelphia-dnc-01209114",
   "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html",
   "https://news.sky.com/story/uk-says-highly-likely-russia-will-intensify-war-in-ukraine-and-ramp-up-attacks-on-europe-13623561",
-  "https://www.aljazeera.com/video/inside-story/2026/12/13/are-altered-allegiances-affecting-the-ukraine-war?traffic_source=rss"
+  "https://www.aljazeera.com/video/inside-story/2026/12/13/are-altered-allegiances-affecting-the-ukraine-war?traffic_source=rss",
+  "https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html",
+  "https://thehill.com/homenews/administration/6277837-raimondo-lutnick-nvidia-chips/",
+  "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit",
+  "https://thehill.com/business/6277758-greer-dismisses-china-retaliation/"
  ],
  "recent_topics": [
   [
@@ -14560,19 +14560,42 @@
     "war"
    ],
    "25c1253500"
+  ],
+  [
+   "2026-12-14T00:45:50.243847+00:00",
+   [
+    "administration",
+    "ahead",
+    "arm",
+    "blast",
+    "china",
+    "chip",
+    "concern",
+    "control",
+    "era",
+    "export",
+    "globalism",
+    "greer",
+    "laugh",
+    "lutnick",
+    "nuclear",
+    "odd",
+    "raimondo",
+    "retaliation",
+    "summit",
+    "trump",
+    "wav"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-14T00:30:38.647905+00:00",
+ "last_draft_at": "2026-12-14T00:45:41.007576+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-14T00:01:06.240015+00:00",
  "run_log": [
-  "12-13 22:30:54 run start",
-  "12-13 22:32:27 listening 10 min",
-  "12-13 22:42:31 listening done",
-  "12-13 22:42:31 run end after 696 s",
   "12-13 22:45:40 run start",
   "12-13 22:46:24 listening 11 min",
   "12-13 22:57:17 listening done",
@@ -14608,7 +14631,11 @@
   "12-14 00:30:38 run start",
   "12-14 00:30:57 listening 11 min",
   "12-14 00:42:15 listening done",
-  "12-14 00:42:15 run end after 697 s"
+  "12-14 00:42:15 run end after 697 s",
+  "12-14 00:45:40 run start",
+  "12-14 00:45:50 listening 11 min",
+  "12-14 00:57:08 listening done",
+  "12-14 00:57:08 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
