@@ -10590,14 +10590,192 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122120194263548584_2281944085701867"
+  },
+  "9ca1d6404e": {
+   "id": "9ca1d6404e",
+   "headline": "Amazonian Indigenous leader Raoni Metuktire dies at age 94",
+   "summary": "Raoni Metuktire, an Amazonian leader and defender of Indigenous lands and cultures, has died at 94. According to the Raoni Institute, he passed away in Brazil after resisting encroachment on Indigenous lands and fighting deforestation.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "He was born before his Kayapó people had regular contact with Western society.",
+    "He helped lead the global fight for Indigenous lands."
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#WorldNews",
+    "#Amazon",
+    "#Brazil"
+   ],
+   "sources": [
+    "ABC News",
+    "France 24",
+    "New York Times"
+   ],
+   "link": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
+   "links": [
+    [
+     "New York Times",
+     "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/International/wireStory/amazon-leader-raoni-metuktire-fierce-defender-indigenous-lands-138914575"
+    ],
+    [
+     "France 24",
+     "https://www.france24.com/en/americas/20261214-brazilian-indigenous-leader-raoni-amazon-rainforest-defender-dies-at-94"
+    ]
+   ],
+   "bg": {
+    "type": "people",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Raoni_Metuktire_close-up_%28cropped%29.jpg/1280px-Raoni_Metuktire_close-up_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Palácio do Planalto from Brasilia, Brasil / Wikimedia Commons (CC BY 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "Raoni Metuktire portrait"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Amazonian Indigenous leader Raoni Metuktire dies at age 94",
+    "people": [
+     "Raoni Metuktire"
+    ],
+    "image_query": "Amazon rainforest landscape",
+    "image_queries": [
+     "Amazon rainforest canopy",
+     "Brazilian flag",
+     "Amazon river",
+     "forest trees"
+    ],
+    "image_style": "person",
+    "location": "Brazil",
+    "nearby_city": "Brasilia, Brazil",
+    "event_query": "",
+    "topic_photo": "rainforest trees",
+    "label": "WORLD",
+    "action_subject": "",
+    "news_time": "2026-12-14T18:28:26+00:00"
+   },
+   "created_at": "2026-12-14T19:01:04.755206+00:00",
+   "news_time": "2026-12-14T18:28:26+00:00",
+   "news_latest": "2026-12-14T18:57:09+00:00",
+   "importance": 9,
+   "caption": "🚨 BREAKING: Amazonian Indigenous leader Raoni Metuktire dies at age 94\n\nRaoni Metuktire, an Amazonian leader and defender of Indigenous lands and cultures, has died at 94. According to the Raoni Institute, he passed away in Brazil after resisting encroachment on Indigenous lands and fighting deforestation.\n\nWhat we know so far:\n• He was born before his Kayapó people had regular contact with Western society.\n• He helped lead the global fight for Indigenous lands.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#WorldNews #Amazon #Brazil #7SeasNews",
+   "photo_line": "📷 10/10 Raoni Metuktire portrait",
+   "status": "posted",
+   "tg_message_id": 1628,
+   "tg_file_id": "AgACAgUAAxkDAAIGXGsgPPIV6cEZyqVUw8y1ERTx0-oOAAKRGGsbIccAAVVr5xB3NeZQnAEAAwIAA3cAAz0E",
+   "queued_at": "2026-12-14T19:01:07.330089+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-14T19:01:07.330123+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122120196963548584",
+   "posted_at": "2026-12-14T19:01:17.067521+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 14 · 2:01 PM New York · 12:31 AM Sri Lanka\n\n<b>Amazonian Indigenous leader Raoni Metuktire dies at age 94</b>\n<i>ABC News, France 24, New York Times</i>\n🟢 <b>Latest:</b> 12:27 AM Sri Lanka (4 min ago) · first reported 11:58 PM\n📷 10/10 Raoni Metuktire portrait\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122120196963548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1344,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122120196963548584_2387212548747857",
+   "fb_story_id": "1179189368037720"
+  },
+  "a2e16073b4": {
+   "id": "a2e16073b4",
+   "headline": "Vladimir Putin speaks to G20 leaders by video link",
+   "summary": "Vladimir Putin spoke to a gathering of world leaders by video link, stating that the war in Ukraine is not an invasion. He also criticized Western sanctions against Russia. Meanwhile, reports indicate a Chechen commander fighting for Russia in Ukraine has been killed.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "Putin addressed world leaders via video link.",
+    "He criticized Western sanctions against Russia.",
+    "A Chechen commander fighting for Russia was reportedly killed."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#G20",
+    "#UkraineWar",
+    "#Russia"
+   ],
+   "sources": [
+    "BBC",
+    "Kyiv Independent"
+   ],
+   "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+   "links": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "Kyiv Independent",
+     "https://kyivindependent.com/chechen-commander-fighting-for-russia-in-ukraine-reportedly-killed/"
+    ]
+   ],
+   "bg": {
+    "type": "people",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Vladimir_Putin_on_CSTO_summit_%282012-05-15%29.jpg/1280px-Vladimir_Putin_on_CSTO_summit_%282012-05-15%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Пресс-служба Президента России / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "Vladimir Putin sitting at table"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Vladimir Putin speaks to G20 leaders by video link",
+    "people": [
+     "Vladimir Putin"
+    ],
+    "image_query": "G20 summit venue",
+    "image_queries": [
+     "Kremlin building",
+     "Moscow skyline",
+     "Russian flag",
+     "international summit meeting"
+    ],
+    "image_style": "person",
+    "location": "Moscow, Russia",
+    "nearby_city": "Moscow, Russia",
+    "event_query": "G20 leaders video conference",
+    "topic_photo": "video conference screen",
+    "label": "WORLD",
+    "action_subject": "",
+    "news_time": "2026-12-14T16:32:38+00:00"
+   },
+   "created_at": "2026-12-14T19:01:15.179126+00:00",
+   "news_time": "2026-12-14T16:32:38+00:00",
+   "news_latest": "2026-12-14T18:17:42+00:00",
+   "importance": 7,
+   "caption": "Vladimir Putin speaks to G20 leaders by video link\n\nVladimir Putin spoke to a gathering of world leaders by video link, stating that the war in Ukraine is not an invasion. He also criticized Western sanctions against Russia. Meanwhile, reports indicate a Chechen commander fighting for Russia in Ukraine has been killed.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#G20 #UkraineWar #Russia #7SeasNews",
+   "photo_line": "📷 10/10 Vladimir Putin sitting at table",
+   "status": "posted",
+   "tg_message_id": 1629,
+   "tg_file_id": "AgACAgUAAxkDAAIGXWsgPPyukmGSauROn8NNB3NzRij2AAKSGGsbIccAAVVAnmRPNSXOawEAAwIAA3cAAz0E",
+   "queued_at": "2026-12-14T19:01:16.722596+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_label": "🤖 Auto-posting",
+   "post_at": "2026-12-14T19:01:22.718248+00:00",
+   "fb_post_id": "1413030521900096_122120197245548584",
+   "posted_at": "2026-12-14T19:01:17.067521+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 14 · 2:01 PM New York · 12:31 AM Sri Lanka\n\n<b>Vladimir Putin speaks to G20 leaders by video link</b>\n<i>BBC, Kyiv Independent</i>\n🟢 <b>Latest:</b> 11:47 PM Sri Lanka (43 min ago) · first reported 10:02 PM\n📷 10/10 Vladimir Putin sitting at table\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122120197245548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1345,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122120197245548584_1787395749851414"
   }
  },
  "seen_links": [
-  "https://www.theguardian.com/world/2026/nov/30/ulf-kristersson-reelected-sweden-pm-centre-party-switches-support",
-  "https://abcnews.com/International/wireStory/swedens-parliament-hands-kristersson-new-term-after-center-138529854",
-  "https://www.theguardian.com/news/2026/nov/30/us-judge-andrew-tristan-tate",
-  "https://www.independent.co.uk/news/world/americas/crime/andrew-tristan-tate-miami-extradition-b3093858.html",
-  "https://www.independent.co.uk/news/world/americas/us-politics/donald-trump-family-nvidia-investments-b3094057.html",
   "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html",
   "https://www.newsweek.com/anthropic-ceo-names-5-principles-for-ai-rules-as-democrats-eye-oversight-12779312",
   "https://www.axios.com/2026/11/30/amodei-new-essay-pacing-ai-delay",
@@ -12592,54 +12770,14 @@
   "https://www.washingtonpost.com/politics/2026/12/14/us-canada-unfinished-trade-deal-highlights-lack-g-20-agreements/",
   "https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html",
   "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
-  "https://www.independent.co.uk/news/world/americas/crime/liang-jiecai-new-york-subway-b3102276.html"
+  "https://www.independent.co.uk/news/world/americas/crime/liang-jiecai-new-york-subway-b3102276.html",
+  "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
+  "https://abcnews.com/International/wireStory/amazon-leader-raoni-metuktire-fierce-defender-indigenous-lands-138914575",
+  "https://www.france24.com/en/americas/20261214-brazilian-indigenous-leader-raoni-amazon-rainforest-defender-dies-at-94",
+  "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+  "https://kyivindependent.com/chechen-commander-fighting-for-russia-in-ukraine-reportedly-killed/"
  ],
  "recent_topics": [
-  [
-   "2026-12-11T19:01:41.497965+00:00",
-   [
-    "10",
-    "54",
-    "andy",
-    "audit",
-    "bdo",
-    "benefit",
-    "burnham",
-    "city",
-    "club",
-    "dossier",
-    "family",
-    "man",
-    "manchester",
-    "meet",
-    "official",
-    "open",
-    "outlin",
-    "plan",
-    "prob",
-    "promis",
-    "publish",
-    "record",
-    "show",
-    "struggl",
-    "tangibl",
-    "updat",
-    "watchdog"
-   ],
-   "skipped"
-  ],
-  [
-   "2026-12-11T19:01:58.441590+00:00",
-   [
-    "agr",
-    "ceasefir",
-    "holiday",
-    "putin",
-    "trump",
-    "ukrain"
-   ],
-   "1ea6508297"
-  ],
   [
    "2026-12-11T20:16:04.897268+00:00",
    [
@@ -15103,19 +15241,60 @@
     "york"
    ],
    "c9f5a9df0d"
+  ],
+  [
+   "2026-12-14T19:01:07.329920+00:00",
+   [
+    "94",
+    "amazon",
+    "amazonian",
+    "brazilian",
+    "chief",
+    "defend",
+    "defender",
+    "die",
+    "died",
+    "fierc",
+    "indigenou",
+    "land",
+    "leader",
+    "metuktir",
+    "rainforest",
+    "raoni",
+    "right"
+   ],
+   "9ca1d6404e"
+  ],
+  [
+   "2026-12-14T19:01:16.722433+00:00",
+   [
+    "burnham",
+    "chechen",
+    "commander",
+    "end",
+    "fight",
+    "him",
+    "invasion",
+    "kill",
+    "now",
+    "putin",
+    "reportedly",
+    "russia",
+    "tell",
+    "ukrain",
+    "urg",
+    "war"
+   ],
+   "a2e16073b4"
   ]
  ],
- "last_draft_at": "2026-12-14T18:45:37.932557+00:00",
+ "last_draft_at": "2026-12-14T19:00:48.314735+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-14T18:15:44.657367+00:00",
  "run_log": [
-  "12-14 16:34:14 run start",
-  "12-14 16:34:44 listening 11 min",
-  "12-14 16:46:04 listening done",
-  "12-14 16:46:04 run end after 709 s",
   "12-14 16:46:36 run start",
   "12-14 16:47:24 listening 11 min",
   "12-14 16:58:17 listening done",
@@ -15151,13 +15330,15 @@
   "12-14 18:45:37 run start",
   "12-14 18:48:19 listening 9 min",
   "12-14 18:57:08 listening done",
-  "12-14 18:57:08 run end after 691 s"
+  "12-14 18:57:08 run end after 691 s",
+  "12-14 19:00:47 run start",
+  "12-14 19:01:50 listening 10 min",
+  "12-14 19:12:18 listening done",
+  "12-14 19:12:18 run end after 690 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Moscow_2012_Victory_Day_Parade_Rehearsal%2C_Topol-M_missile_launchers%2C_Russia.jpg/1920px-Moscow_2012_Victory_Day_Parade_Rehearsal%2C_Topol-M_missile_launchers%2C_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/1280px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Dome_of_the_Rock%2C_South_Facade_%282008%29_06.jpg/1920px-Dome_of_the_Rock%2C_South_Facade_%282008%29_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Gadi_Eisenkot_2_%28cropped%29_3x4.jpg/1280px-Gadi_Eisenkot_2_%28cropped%29_3x4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -15195,7 +15376,9 @@
    "https://live.staticflickr.com/4834/45411676915_c2b96da5f1_b.jpg",
    "https://upload.wikimedia.org/wikipedia/commons/1/1f/Donald_Trump_in_the_Oval_Office%2C_June_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Donald_Trump_official_portrait_%28cropped%29.jpg/1280px-Donald_Trump_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/NYS_police_car.jpg/1920px-NYS_police_car.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/NYS_police_car.jpg/1920px-NYS_police_car.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Raoni_Metuktire_close-up_%28cropped%29.jpg/1280px-Raoni_Metuktire_close-up_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Vladimir_Putin_on_CSTO_summit_%282012-05-15%29.jpg/1280px-Vladimir_Putin_on_CSTO_summit_%282012-05-15%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -16014,94 +16197,6 @@
      {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/JD_Vance_administers_the_oath_of_Howard_Lutnick_as_Commerce_Secretary_%282025%29.jpg/1280px-JD_Vance_administers_the_oath_of_Howard_Lutnick_as_Commerce_Secretary_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "The White House / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": false
-     }
-    ],
-    "v": 2
-   },
-   "sara duterte": {
-    "t": "2026-12-04T09:46:02.923984+00:00",
-    "photos": [
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Vice_President_Sara_Z._Duterte_%286x9_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "credit": "Office of the Vice President of the Philippines / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS"
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Vice_President_Sara_Duterte.jpg/1280px-Vice_President_Sara_Duterte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Office of the Vice President of the Philippines / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Vice_President_Sara_Duterte_%28cropped%29.jpg/1280px-Vice_President_Sara_Duterte_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Office of the Vice President of the Philippines / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Sara_Duterte_oath_taking_6.19.22_%282%29.jpg/1280px-Sara_Duterte_oath_taking_6.19.22_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "City Government of Davao / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Sara_Duterte_oath_taking_6.19.22_%284%29.jpg/1280px-Sara_Duterte_oath_taking_6.19.22_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "City Government of Davao / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Anti-Sara_Duterte_Rally_UP_Diliman_2025_2210.jpg/1280px-Anti-Sara_Duterte_Rally_UP_Diliman_2025_2210.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Kej Andrés (Ryomaandres) / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Anti-Sara_Duterte_Rally_UP_Diliman_2025_2213.jpg/1280px-Anti-Sara_Duterte_Rally_UP_Diliman_2025_2213.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Kej Andrés (Ryomaandres) / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/BBM-Sara_Uniteam_rally_Robinsons_Starmills_Sara_Duterte_speech_%28San_Fernando%2C_Pampanga%3B_04-29-2022%29.jpg/1280px-BBM-Sara_Uniteam_rally_Robinsons_Starmills_Sara_Duterte_speech_%28San_Fernando%2C_Pampanga%3B_04-29-2022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Patrickroque01 / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/BBM_Uniteam_rally_Meycauayan_Colleges_Gym_Sara_Duterte_speech_dib_%28Meycauayan%2C_Bulacan%3B_03-08-2022%29.jpg/1280px-BBM_Uniteam_rally_Meycauayan_Colleges_Gym_Sara_Duterte_speech_dib_%28Meycauayan%2C_Bulacan%3B_03-08-2022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "patrickroque01 / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Sara_Duterte_delivering_a_speech_in_Davao_City_20220506_%281%29.jpg/1280px-Sara_Duterte_delivering_a_speech_in_Davao_City_20220506_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Presidential Communications Operations Office / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Sara_Duterte_delivering_a_speech_in_Davao_City_20220506_%282%29.jpg/1280px-Sara_Duterte_delivering_a_speech_in_Davao_City_20220506_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Presidential Communications Operations Office / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Anti-Sara_Duterte_Rally_UP_Diliman_2025_2214.jpg/1280px-Anti-Sara_Duterte_Rally_UP_Diliman_2025_2214.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Kej Andrés (Ryomaandres) / Wikimedia Commons (CC BY-SA 4.0)",
       "short": "WIKIMEDIA COMMONS",
       "portrait": false,
       "only": false
@@ -19022,6 +19117,45 @@
      }
     ],
     "v": 2
+   },
+   "raoni metuktire": {
+    "t": "2026-12-14T19:01:03.415543+00:00",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Raoni_Metuktire_2023.jpg/1280px-Raoni_Metuktire_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Palácio do Planalto from Brasilia, Brasil / Wikimedia Commons (CC BY 2.0)",
+      "short": "WIKIMEDIA COMMONS"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Raoni_Metuktire_close-up_%28cropped%29.jpg/1280px-Raoni_Metuktire_close-up_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Palácio do Planalto from Brasilia, Brasil / Wikimedia Commons (CC BY 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Raoni_Metuktire_in_April_2015.jpg/1280px-Raoni_Metuktire_in_April_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Senado Federal / Wikimedia Commons (CC BY 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Defensor_ambiental_Raoni_Metuktire_durante_COP30%2C_Brasil%2C_2025.jpg/1280px-Defensor_ambiental_Raoni_Metuktire_durante_COP30%2C_Brasil%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Centro de la Mujer Peruana Flora Tristán / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": false
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Le_cacique_Raoni_Metuktire_et_son_neveu_Megaron_Txucarram%C3%A3e_pendant_le_S.O.S._Amaz%C3%B4nia_Tour.jpg/1280px-Le_cacique_Raoni_Metuktire_et_son_neveu_Megaron_Txucarram%C3%A3e_pendant_le_S.O.S._Amaz%C3%B4nia_Tour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Gert-Peter BRUCH / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": false
+     }
+    ],
+    "v": 2
    }
   },
   "recent_ideas": [
@@ -19039,11 +19173,6 @@
    "emergency services of that city"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Clay_County_Courthouse_courtroom_in_2007.jpg/1920px-The_Clay_County_Courthouse_courtroom_in_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|65372934": {
-    "s": 9,
-    "w": "courtroom",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/California_Gasoline_%2850816094898%29.jpg/1920px-California_Gasoline_%2850816094898%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|33027873": {
     "s": 9,
     "w": "gasoline pump buttons",
@@ -21538,6 +21667,11 @@
     "s": 0,
     "w": "Brunei police officer",
     "p": "wrong country and not related to the New York subway attack story"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Raoni_Metuktire_close-up_%28cropped%29.jpg/1280px-Raoni_Metuktire_close-up_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Raoni Metuktire": {
+    "s": 10,
+    "w": "Raoni Metuktire portrait",
+    "p": ""
    }
   }
  },
@@ -21549,10 +21683,10 @@
   "2026-12-11": 28,
   "2026-12-12": 17,
   "2026-12-13": 32,
-  "2026-12-14": 18
+  "2026-12-14": 20
  },
- "last_auto_at": "2026-12-14T18:47:48.574444+00:00",
- "last_post_at": "2026-12-14T18:48:09.970477+00:00",
+ "last_auto_at": "2026-12-14T19:01:17.067521+00:00",
+ "last_post_at": "2026-12-14T19:01:41.236729+00:00",
  "reels_count": {
   "2026-12-08": 3,
   "2026-12-09": 3,
