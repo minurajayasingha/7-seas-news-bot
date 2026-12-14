@@ -10806,8 +10806,6 @@
   }
  },
  "seen_links": [
-  "https://abcnews.com/International/wireStory/carney-blasts-shameful-world-aquatics-move-strip-canada-138544871",
-  "https://www.bbc.co.uk/news/articles/cvn0dg9yzedro?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
   "https://www.foxnews.com/world/nato-ally-shuts-border-russia-warns-european-nations-follow-suit",
   "https://www.nbcnews.com/world/europe/estonia-shuts-border-russia-europe-toughens-response-kremlin-aggressio-rcna611926",
@@ -12805,7 +12803,9 @@
   "https://thehill.com/homenews/administration/6279885-trump-waive-lutnick-executive-privilege/",
   "https://thehill.com/policy/technology/6279754-lawmakers-demand-nvidia-chip-ban/",
   "https://www.cbsnews.com/news/trump-would-waive-executive-privilege-howard-lutnick-testimony/",
-  "https://thehill.com/policy/energy-environment/6279833-trump-g20-china-oil-deal-xi-jinping-florida/"
+  "https://thehill.com/policy/energy-environment/6279833-trump-g20-china-oil-deal-xi-jinping-florida/",
+  "https://www.independent.co.uk/news/world/americas/crime/jacky-liang-suspect-naizaya-gaddist-court-subway-killing-b3102522.html",
+  "https://www.upi.com/Top_News/US/2026/12/14/jacky-liang-court-teen/6651797270597/"
  ],
  "recent_topics": [
   [
@@ -15400,19 +15400,35 @@
     "waiv"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-14T23:33:41.249453+00:00",
+   [
+    "17",
+    "adult",
+    "brooklyn",
+    "chef",
+    "jacky",
+    "judg",
+    "kill",
+    "liang",
+    "rul",
+    "slay",
+    "subway",
+    "suspect",
+    "tri",
+    "year-old"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-14T23:19:05.001322+00:00",
+ "last_draft_at": "2026-12-14T23:33:35.165782+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-14T23:17:54.971831+00:00",
  "run_log": [
-  "12-14 20:57:08 listening done",
-  "12-14 20:57:08 run end after 689 s",
-  "12-14 21:00:47 run start",
-  "12-14 21:02:18 listening 10 min",
   "12-14 21:12:23 listening done",
   "12-14 21:12:23 run end after 695 s",
   "12-14 21:15:37 run start",
@@ -15448,7 +15464,11 @@
   "12-14 23:21:07 run start",
   "12-14 23:21:07 listening 11 min",
   "12-14 23:32:51 listening done",
-  "12-14 23:32:51 run end after 704 s"
+  "12-14 23:32:51 run end after 704 s",
+  "12-14 23:33:34 run start",
+  "12-14 23:33:41 listening 11 min",
+  "12-14 23:45:24 listening done",
+  "12-14 23:45:24 run end after 709 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
