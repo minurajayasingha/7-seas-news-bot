@@ -10723,11 +10723,93 @@
    "fb_story_id": "1875785423430211",
    "fb_reel_id": "2197253007850216",
    "reel_status": "live"
+  },
+  "a6f25709fa": {
+   "id": "a6f25709fa",
+   "headline": "Government accuses Russia of cyber-attack on energy sector",
+   "summary": "The UK government announced that Russia was responsible for a cyber-attack on the energy sector in June. Meanwhile, a parliamentary report warns that Britain will not be ready to fight a war within 1,000 days.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Andy Burnham attends the G20 summit in Miami",
+    "Donald Putin invited to join G20 via videolink",
+    "Volodymyr Zelensky issues warning during the summit"
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#UKNews",
+    "#CyberSecurity",
+    "#WorldNews"
+   ],
+   "sources": [
+    "The Guardian",
+    "The Independent"
+   ],
+   "link": "https://www.theguardian.com/politics/live/2026/dec/14/defense-report-nato-russia-cyber-attack-g20-burnham-labour-conservatives-latest-news-updates",
+   "links": [
+    [
+     "The Guardian",
+     "https://www.theguardian.com/politics/live/2026/dec/14/defense-report-nato-russia-cyber-attack-g20-burnham-labour-conservatives-latest-news-updates"
+    ],
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-g20-nato-ww3-b3102007.html"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "London, United Kingdom",
+    "lat": 51.50722222,
+    "lon": -0.1275,
+    "country": "United Kingdom",
+    "state": ""
+   },
+   "img_post": {
+    "headline": "Government accuses Russia of cyber-attack on energy sector",
+    "people": [],
+    "image_query": "UK parliament building",
+    "image_queries": [
+     "energy infrastructure",
+     "cyber security center",
+     "G20 summit venue",
+     "British military base"
+    ],
+    "image_style": "scene",
+    "location": "London, United Kingdom",
+    "nearby_city": "London, United Kingdom",
+    "event_query": "",
+    "topic_photo": "power plant",
+    "label": "CONFLICT",
+    "action_subject": "energy infrastructure",
+    "news_time": "2026-12-14T05:18:29+00:00"
+   },
+   "created_at": "2026-12-14T09:33:17.451405+00:00",
+   "news_time": "2026-12-14T05:18:29+00:00",
+   "news_latest": "2026-12-14T09:10:31+00:00",
+   "importance": 7,
+   "caption": "Government accuses Russia of cyber-attack on energy sector\n\nThe UK government announced that Russia was responsible for a cyber-attack on the energy sector in June. Meanwhile, a parliamentary report warns that Britain will not be ready to fight a war within 1,000 days.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#UKNews #CyberSecurity #WorldNews #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1608,
+   "tg_file_id": "AgACAgUAAxkDAAIGSGsft99VgHi59D3EcRBnkUedLMdiAALNFGsb8mr4VF9u2oj2x2AKAQADAgADdwADPQQ",
+   "queued_at": "2026-12-14T09:33:19.738615+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-14T09:33:19.738637+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122120045229548584",
+   "posted_at": "2026-12-14T09:33:20.096132+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 14 · 4:33 AM New York · 3:03 PM Sri Lanka\n\n<b>Government accuses Russia of cyber-attack on energy sector</b>\n<i>The Guardian, The Independent</i>\n🟢 <b>Latest:</b> 2:40 PM Sri Lanka (22 min ago) · first reported 10:48 AM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122120045229548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “British prime minister accuses Russia of energy sector cyberattack”. Tap 🗑 Delete if it's the same news.</i>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1325,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122120045229548584_1145870135105227"
   }
  },
  "seen_links": [
-  "https://www.washingtonexaminer.com/policy/finance-and-economy/4817196/himes-hints-priorities-huang-hearings/",
-  "https://thehill.com/policy/technology/6243816-jensen-huang-congress-hearings-nvidia-conference/",
   "https://www.theguardian.com/music/2026/nov/30/harry-styles-fan-hospitalised-balcony-fall-melbourne-concert-marvel-stadium",
   "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
   "https://www.cbsnews.com/video/bipartisan-concern-national-security-ahead-jensen-huangs-testimony/",
@@ -12725,7 +12807,9 @@
   "https://www.cbsnews.com/news/russia-uk-britain-energy-cyberattack-hack/",
   "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
   "https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast?traffic_source=rss",
-  "https://abcnews.com/International/wireStory/serbia-increases-security-military-facilities-deadly-blasts-acting-138883091"
+  "https://abcnews.com/International/wireStory/serbia-increases-security-military-facilities-deadly-blasts-acting-138883091",
+  "https://www.theguardian.com/politics/live/2026/dec/14/defense-report-nato-russia-cyber-attack-g20-burnham-labour-conservatives-latest-news-updates",
+  "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-g20-nato-ww3-b3102007.html"
  ],
  "recent_topics": [
   [
@@ -15255,19 +15339,36 @@
     "serbia"
    ],
    "7138daeb69"
+  ],
+  [
+   "2026-12-14T09:33:19.738464+00:00",
+   [
+    "britain",
+    "burnham",
+    "confront",
+    "issu",
+    "liv",
+    "parliamentarian",
+    "politic",
+    "putin",
+    "ready",
+    "ukraine-russia",
+    "vow",
+    "war",
+    "warn",
+    "wont",
+    "zelensky"
+   ],
+   "a6f25709fa"
   ]
  ],
- "last_draft_at": "2026-12-14T09:15:39.628338+00:00",
+ "last_draft_at": "2026-12-14T09:30:37.234419+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-14T09:00:48.814261+00:00",
  "run_log": [
-  "12-14 07:00:58 run start",
-  "12-14 07:02:46 listening 10 min",
-  "12-14 07:12:25 listening done",
-  "12-14 07:12:25 run end after 686 s",
   "12-14 07:15:38 run start",
   "12-14 07:15:58 listening 11 min",
   "12-14 07:27:16 listening done",
@@ -15303,7 +15404,11 @@
   "12-14 09:15:39 run start",
   "12-14 09:16:57 listening 10 min",
   "12-14 09:27:25 listening done",
-  "12-14 09:27:25 run end after 706 s"
+  "12-14 09:27:25 run end after 706 s",
+  "12-14 09:30:36 run start",
+  "12-14 09:33:35 listening 9 min",
+  "12-14 09:42:24 listening done",
+  "12-14 09:42:24 run end after 707 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -19287,26 +19392,6 @@
    "sydney skyline"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/United_States_Air_Force_-_McDonnell_Douglas_F-15C_Eagle_fighter_plane_1.jpg/1920px-United_States_Air_Force_-_McDonnell_Douglas_F-15C_Eagle_fighter_plane_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|61e917fd": {
-    "s": 10,
-    "w": "fighter jet",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/United_Nations_General_Assembly_Hall_-_Closeup_of_Emblem.jpg/1920px-United_Nations_General_Assembly_Hall_-_Closeup_of_Emblem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|7aced4b5": {
-    "s": 6,
-    "w": "United Nations General Assembly Hall",
-    "p": "Generic building showing UN headquarters instead of specific aid supplies."
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Kuala_Lumpur_Malaysia_Skyline-01.jpg/1920px-Kuala_Lumpur_Malaysia_Skyline-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|8eb42df0": {
-    "s": 5,
-    "w": "Kuala Lumpur skyline",
-    "p": "Story is about a search operation, photo shows a city skyline"
-   },
-   "https://upload.wikimedia.org/wikipedia/commons/1/1f/Two_Pomona_Police_Department_officers_at_the_L.A._County_Fair_%28May_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|ba6d5265": {
-    "s": 6,
-    "w": "two female police officers",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Bruneian_police_officer_in_Belait.jpg/1920px-Bruneian_police_officer_in_Belait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|ba6d5265": {
     "s": 0,
     "w": "Brunei police officer",
@@ -21786,6 +21871,26 @@
     "s": 0,
     "w": "road with sidewalk",
     "p": "does not show military security or defense facilities"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Supreme_Court_of_the_United_Kingdom_Stairwell_2%2C_London%2C_UK_-_Diliff.jpg/1920px-Supreme_Court_of_the_United_Kingdom_Stairwell_2%2C_London%2C_UK_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4d9938e1": {
+    "s": 0,
+    "w": "ornate indoor staircase",
+    "p": "Photo shows an interior staircase, unrelated to a cyber-attack story."
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/City_of_London_skyline_from_London_City_Hall_-_Oct_2008.jpg/1920px-City_of_London_skyline_from_London_City_Hall_-_Oct_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4d9938e1": {
+    "s": 4,
+    "w": "London skyline",
+    "p": "City skyline for an attack story"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Baker_Street%2C_London%2C_England%2C_United_Kingdom_-_train.jpg/1920px-Baker_Street%2C_London%2C_England%2C_United_Kingdom_-_train.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4d9938e1": {
+    "s": 0,
+    "w": "train interior seating",
+    "p": "photo shows train interior, unrelated to cyber-attack story"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/London%2C_Trafalgar_Square%2C_Nelson%27s_Column_--_2016_--_4851.jpg/1920px-London%2C_Trafalgar_Square%2C_Nelson%27s_Column_--_2016_--_4851.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4d9938e1": {
+    "s": 3,
+    "w": "Nelson's Column, London",
+    "p": "Generic landmark, does not show energy sector cyber-attack"
    }
   }
  },
@@ -21797,10 +21902,10 @@
   "2026-12-11": 28,
   "2026-12-12": 17,
   "2026-12-13": 32,
-  "2026-12-14": 3
+  "2026-12-14": 4
  },
- "last_auto_at": "2026-12-14T09:16:15.917357+00:00",
- "last_post_at": "2026-12-14T09:16:20.314300+00:00",
+ "last_auto_at": "2026-12-14T09:33:20.096132+00:00",
+ "last_post_at": "2026-12-14T09:33:24.848233+00:00",
  "reels_count": {
   "2026-12-08": 3,
   "2026-12-09": 3,
