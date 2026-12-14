@@ -12590,24 +12590,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-11T13:02:10.848775+00:00",
-   [
-    "action",
-    "advanc",
-    "eisenkot",
-    "gaza",
-    "government",
-    "ireland",
-    "israel",
-    "judg",
-    "peac",
-    "plan",
-    "trump",
-    "warn"
-   ],
-   "skipped"
-  ],
-  [
    "2026-12-11T13:18:42.023368+00:00",
    [
     "among",
@@ -15208,17 +15190,13 @@
    "b956977889"
   ]
  ],
- "last_draft_at": "2026-12-14T12:45:57.978858+00:00",
+ "last_draft_at": "2026-12-14T13:00:50.683308+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-14T12:16:03.274337+00:00",
  "run_log": [
-  "12-14 10:42:56 run start",
-  "12-14 10:44:07 listening 10 min",
-  "12-14 10:54:36 listening done",
-  "12-14 10:54:36 run end after 699 s",
   "12-14 10:55:02 run start",
   "12-14 10:55:41 listening 11 min",
   "12-14 11:06:34 listening done",
@@ -15254,7 +15232,11 @@
   "12-14 12:45:57 run start",
   "12-14 12:46:38 listening 11 min",
   "12-14 12:57:32 listening done",
-  "12-14 12:57:32 run end after 695 s"
+  "12-14 12:57:32 run end after 695 s",
+  "12-14 13:00:49 run start",
+  "12-14 13:01:00 listening 11 min",
+  "12-14 13:12:22 listening done",
+  "12-14 13:12:22 run end after 693 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -23417,7 +23399,11 @@
     "GiveSendGo removes fundraising campaign for Milwaukee mosque shooter family",
     "French Green party members approve alliance with Jean-Luc Melenchon",
     "French mayor David Lisnard holds presidential campaign rally in Lyon"
-   ]
+   ],
+   "done": {
+    "tt1": true,
+    "log1": true
+   }
   }
  },
  "run_once_done": [
