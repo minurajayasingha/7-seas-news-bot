@@ -11177,12 +11177,6 @@
   }
  },
  "seen_links": [
-  "https://thehill.com/homenews/state-watch/6249522-reeves-calls-supreme-court-redistricting/",
-  "https://www.nbcnews.com/politics/elections/mississippi-governor-redraw-state-supreme-court-districts-rcna612050",
-  "https://www.washingtonexaminer.com/news/4817895/french-embassy-dc-foie-gras-ban/",
-  "https://thehill.com/homenews/state-watch/6249203-french-embassy-dc-foie-gras-ban/",
-  "https://www.france24.com/en/europe/20261130-german-chancellor-merz-warns-ukraine-against-expanding-the-war-with-russia",
-  "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
   "https://abcnews.com/International/wireStory/carney-blasts-shameful-world-aquatics-move-strip-canada-138544871",
   "https://www.bbc.co.uk/news/articles/cvn0dg9yzedro?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
@@ -13176,7 +13170,13 @@
   "https://www.washingtonpost.com/nation/2026/12/14/california-supreme-court-weighs-legality-newsoms-death-row-commutations/",
   "https://www.upi.com/Top_News/US/2026/12/14/massachusetts-supreme-court-kalshi-sports-betting/3221797276894/",
   "https://www.nytimes.com/2026/12/14/us/politics/rubio-vance-trump-g20-summit.html",
-  "https://www.independent.co.uk/news/world/americas/us-politics/marco-rubio-2028-campaign-trump-b3102611.html"
+  "https://www.independent.co.uk/news/world/americas/us-politics/marco-rubio-2028-campaign-trump-b3102611.html",
+  "https://www.cbsnews.com/news/doj-using-dormant-alien-terrorist-court-to-deport-iraqi-refugee/",
+  "https://www.washingtonexaminer.com/news/justice/4834040/terrorism-court-deportation-kentucky-man-iraq-al-qaeda/",
+  "https://thehill.com/homenews/administration/6279885-trump-waive-lutnick-executive-privilege/",
+  "https://thehill.com/policy/technology/6279754-lawmakers-demand-nvidia-chip-ban/",
+  "https://www.cbsnews.com/news/trump-would-waive-executive-privilege-howard-lutnick-testimony/",
+  "https://thehill.com/policy/energy-environment/6279833-trump-g20-china-oil-deal-xi-jinping-florida/"
  ],
  "recent_topics": [
   [
@@ -15787,19 +15787,63 @@
     "vanc"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-14T22:45:49.293181+00:00",
+   [
+    "accus",
+    "again",
+    "alien",
+    "attack",
+    "attempt",
+    "bid",
+    "court",
+    "deport",
+    "doj",
+    "iraq",
+    "kentucky",
+    "long-dormant",
+    "man",
+    "rar",
+    "terrorism",
+    "terrorist",
+    "use"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-14T22:45:55.144912+00:00",
+   [
+    "bipartisan",
+    "china",
+    "chip",
+    "crack",
+    "deal",
+    "down",
+    "executiv",
+    "export",
+    "lutnick",
+    "nvidia",
+    "oil",
+    "open",
+    "press",
+    "privileg",
+    "seek",
+    "senator",
+    "testify",
+    "trump",
+    "waiv"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-14T22:30:45.948449+00:00",
+ "last_draft_at": "2026-12-14T22:45:32.983193+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-14T22:15:32.607353+00:00",
  "run_log": [
-  "12-14 20:15:33 run start",
-  "12-14 20:16:52 listening 10 min",
-  "12-14 20:27:20 listening done",
-  "12-14 20:27:20 run end after 707 s",
   "12-14 20:30:41 run start",
   "12-14 20:30:50 listening 11 min",
   "12-14 20:42:09 listening done",
@@ -15835,7 +15879,11 @@
   "12-14 22:30:44 run start",
   "12-14 22:31:31 listening 11 min",
   "12-14 22:42:28 listening done",
-  "12-14 22:42:28 run end after 703 s"
+  "12-14 22:42:28 run end after 703 s",
+  "12-14 22:45:32 run start",
+  "12-14 22:45:55 listening 11 min",
+  "12-14 22:57:15 listening done",
+  "12-14 22:57:15 run end after 702 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
