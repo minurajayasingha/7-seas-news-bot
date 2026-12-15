@@ -11294,10 +11294,6 @@
   }
  },
  "seen_links": [
-  "https://www.nytimes.com/2026/12/01/us/politics/supreme-court-alaska-cessna-beer.html",
-  "https://www.aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok?traffic_source=rss",
-  "https://www.theguardian.com/global-development/2026/dec/01/israel-gaza-schools-children-btselem-human-rights-genocide",
-  "https://www.aljazeera.com/news/2026/12/1/greta-thunberg-warns-fascism-rising?traffic_source=rss",
   "https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html",
   "https://www.theguardian.com/world/2026/dec/01/uk-charity-shuts-friends-of-yeshivat-shavei-hevron-illegal-israeli-settlement-school",
   "https://www.independent.co.uk/news/world/middle-east/west-banks-settlements-israel-b3092648.html",
@@ -13293,7 +13289,11 @@
   "https://www.upi.com/Top_News/US/2026/12/15/2026-death-penalty-desantis-christa-pike-firing-squad/9301797270868/",
   "https://www.theguardian.com/us-news/2026/dec/15/us-death-penalty-executions-public-support-falls",
   "https://www.upi.com/Top_News/World-News/2026/12/15/latam-haiti-carrefour-operations-deaths/4401797346511/",
-  "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour"
+  "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
+  "https://thehill.com/homenews/administration/6281223-german-chancellor-condemns-russia/",
+  "https://www.independent.co.uk/news/world/americas/trump-mar-a-lago-dinner-g20-b3102932.html",
+  "https://www.washingtonexaminer.com/news/world/4834453/russia-vance-rubio-sergey-lavrov-g20-photo/",
+  "https://www.newsweek.com/what-marco-rubio-has-said-about-2028-as-he-overtakes-jd-vance-in-polling-12826011"
  ],
  "recent_topics": [
   [
@@ -16098,19 +16098,34 @@
     "urg"
    ],
    "ef4569c333"
+  ],
+  [
+   "2026-12-15T15:31:30.428686+00:00",
+   [
+    "foreign",
+    "laugh",
+    "marco",
+    "minister",
+    "overtak",
+    "party",
+    "photo",
+    "poll",
+    "post",
+    "rubio",
+    "russia",
+    "troll",
+    "vanc"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-15T15:16:11.753403+00:00",
+ "last_draft_at": "2026-12-15T15:30:37.651181+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-15T15:15:38.944987+00:00",
  "run_log": [
-  "12-15 13:00:50 run start",
-  "12-15 13:01:24 listening 11 min",
-  "12-15 13:12:21 listening done",
-  "12-15 13:12:21 run end after 691 s",
   "12-15 13:15:39 run start",
   "12-15 13:16:49 listening 10 min",
   "12-15 13:27:18 listening done",
@@ -16146,7 +16161,11 @@
   "12-15 15:15:38 run start",
   "12-15 15:17:09 listening 10 min",
   "12-15 15:27:12 listening done",
-  "12-15 15:27:12 run end after 693 s"
+  "12-15 15:27:12 run end after 693 s",
+  "12-15 15:30:37 run start",
+  "12-15 15:31:30 listening 11 min",
+  "12-15 15:42:24 listening done",
+  "12-15 15:42:24 run end after 706 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
