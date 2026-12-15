@@ -10799,8 +10799,6 @@
   }
  },
  "seen_links": [
-  "https://www.cbsnews.com/news/ice-arrest-california-grocery-store-witness/",
-  "https://thehill.com/homenews/state-watch/6249667-john-wayne-airport-name-vote/",
   "https://www.independent.co.uk/news/world/americas/us-politics/john-wayne-airport-alexis-wilkins-b3094063.html",
   "https://www.france24.com/en/asia-pacific/20261130-iranian-woman-blogger-sentenced-death-photo",
   "https://www.cbsnews.com/news/iran-woman-death-sentence-photo-missile-impact-site-rights-group/",
@@ -12798,7 +12796,9 @@
   "https://abcnews.com/International/wireStory/venezuelas-delcy-rodrguez-announces-pardons-1000-people-138926506",
   "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss",
   "https://www.nbcnews.com/nightly-news/video/parents-speak-out-on-hero-security-guard-in-milwaukee-mosque-shooting-275263045624",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/14/david-alstons-sister-remembers-him-as-a-hero-after-deadly-mosque-shooting?traffic_source=rss"
+  "https://www.aljazeera.com/video/newsfeed/2026/12/14/david-alstons-sister-remembers-him-as-a-hero-after-deadly-mosque-shooting?traffic_source=rss",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/15/mexican-influencer-shot-dead-during-livestream-3?traffic_source=rss",
+  "https://www.independent.co.uk/news/world/americas/mexico-social-media-influencer-dead-facebook-livestream-b3102654.html"
  ],
  "recent_topics": [
   [
@@ -15497,19 +15497,29 @@
     "speak"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-15T02:01:02.336802+00:00",
+   [
+    "dead",
+    "facebook",
+    "influencer",
+    "livestream",
+    "media",
+    "mexican",
+    "shot",
+    "social"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-15T01:45:35.077257+00:00",
+ "last_draft_at": "2026-12-15T02:00:41.129556+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-15T01:15:38.008058+00:00",
  "run_log": [
-  "12-14 23:33:34 run start",
-  "12-14 23:33:41 listening 11 min",
-  "12-14 23:45:24 listening done",
-  "12-14 23:45:24 run end after 709 s",
   "12-14 23:45:48 run start",
   "12-14 23:46:02 listening 11 min",
   "12-14 23:57:21 listening done",
@@ -15545,7 +15555,11 @@
   "12-15 01:45:34 run start",
   "12-15 01:46:42 listening 10 min",
   "12-15 01:57:10 listening done",
-  "12-15 01:57:10 run end after 696 s"
+  "12-15 01:57:10 run end after 696 s",
+  "12-15 02:00:40 run start",
+  "12-15 02:01:02 listening 11 min",
+  "12-15 02:12:20 listening done",
+  "12-15 02:12:20 run end after 699 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
