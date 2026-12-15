@@ -1,102 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "ca9a7cd206": {
-   "id": "ca9a7cd206",
-   "headline": "Car bomb kills Ukrainian general in centre of Kyiv",
-   "summary": "A car bombing in Kyiv killed Brig Gen Serhi Sirchenko, according to BBC sources. The bombing is being classed as a terrorist act, and the unusual sabotage attack raises questions of new tactics by Russia.",
-   "label": "CONFLICT",
-   "hook": "",
-   "key_points": [
-    "Brig Gen Serhi Sirchenko was killed in the blast",
-    "The bombing is classed as a terrorist act",
-    "The attack raises questions of new tactics"
-   ],
-   "breaking": true,
-   "hashtags": [
-    "#Ukraine",
-    "#Kyiv",
-    "#WorldNews"
-   ],
-   "sources": [
-    "BBC",
-    "New York Times"
-   ],
-   "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-   "links": [
-    [
-     "BBC",
-     "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
-    ],
-    [
-     "New York Times",
-     "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html"
-    ]
-   ],
-   "bg": {
-    "type": "map",
-    "photos": [],
-    "location": "Kyiv, Ukraine",
-    "lat": 50.45,
-    "lon": 30.52333333,
-    "country": "Ukraine",
-    "state": "",
-    "_loaded": 0
-   },
-   "img_post": {
-    "headline": "Car bomb kills Ukrainian general in centre of Kyiv",
-    "people": [
-     "Serhi Sirchenko"
-    ],
-    "image_query": "Kyiv city",
-    "image_queries": [
-     "Kyiv street",
-     "burned car",
-     "police tape",
-     "emergency vehicles"
-    ],
-    "image_style": "incident",
-    "location": "Kyiv, Ukraine",
-    "nearby_city": "Kyiv, Ukraine",
-    "event_query": "Kyiv car bomb attack",
-    "topic_photo": "police car",
-    "label": "CONFLICT",
-    "action_subject": "burnt out car",
-    "news_time": "2026-12-11T13:05:37+00:00"
-   },
-   "created_at": "2026-12-11T13:34:22.140130+00:00",
-   "news_time": "2026-12-11T13:05:37+00:00",
-   "news_latest": "2026-12-11T13:16:33+00:00",
-   "importance": 9,
-   "caption": "🚨 BREAKING: Car bomb kills Ukrainian general in centre of Kyiv\n\nA car bombing in Kyiv killed Brig Gen Serhi Sirchenko, according to BBC sources. The bombing is being classed as a terrorist act, and the unusual sabotage attack raises questions of new tactics by Russia.\n\nWhat we know so far:\n• Brig Gen Serhi Sirchenko was killed in the blast\n• The bombing is classed as a terrorist act\n• The attack raises questions of new tactics\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Ukraine #Kyiv #WorldNews #7SeasNews",
-   "photo_line": "📷 news map (no fitting photo)",
-   "status": "posted",
-   "tg_message_id": 1513,
-   "tg_file_id": "AgACAgUAAxkDAAIF6Wsb-9_EDpLFb2kOIeQjfzutB165AAIjFWsby0bgVGwlWMNyT5O3AQADAgADdwADPQQ",
-   "queued_at": "2026-12-11T13:34:24.186431+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-11T13:34:24.186460+00:00",
-   "post_label": "🤖 Auto-posting + Reel",
-   "fb_post_id": "1413030521900096_122118967623548584",
-   "posted_at": "2026-12-11T13:34:24.537443+00:00",
-   "log_text": "✅ <b>Published</b> · Dec 11 · 8:34 AM New York · 7:04 PM Sri Lanka\n\n<b>Car bomb kills Ukrainian general in centre of Kyiv</b>\n<i>BBC, New York Times</i>\n🟢 <b>Latest:</b> 6:46 PM Sri Lanka (17 min ago) · first reported 6:35 PM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122118967623548584\">Open on Facebook</a>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 1231,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122118967623548584_1836960760849115",
-   "fb_story_id": "1195634106364803",
-   "fb_reel_id": "1146895851291908",
-   "reel_status": "live",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-14T13:15:32.483039+00:00"
-  },
   "7e069df8a7": {
    "id": "7e069df8a7",
    "headline": "Australia faces cyberattacks every six minutes according to authorities",
@@ -11200,13 +11104,103 @@
     "shares": 0
    },
    "stats_at": "2026-12-15T13:15:40.181994+00:00"
+  },
+  "126084c43c": {
+   "id": "126084c43c",
+   "headline": "North Korea announces plans to bolster nuclear forces",
+   "summary": "North Korea announced plans to revise and accelerate its nuclear weapons buildup. Reports indicate the policy shift comes in response to perceived growing threats from the United States, South Korea, and Japan.",
+   "label": "DIPLOMACY",
+   "hook": "Will these security moves increase tensions in the region?",
+   "key_points": [
+    "North Korea cites growing hostilities from the United States and allies.",
+    "The country has become a key ally of the Kremlin.",
+    "South Korea is advancing local artificial intelligence agents."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#NorthKorea",
+    "#NuclearWeapons",
+    "#WorldNews"
+   ],
+   "sources": [
+    "CBS News",
+    "Euronews",
+    "New York Times",
+    "UPI"
+   ],
+   "link": "https://www.cbsnews.com/news/north-korea-nuclear-us-south-korea-bolstering-forces/",
+   "links": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/north-korea-nuclear-us-south-korea-bolstering-forces/"
+    ],
+    [
+     "Euronews",
+     "https://www.euronews.com/2026/12/15/north-korea-says-us-south-korea-japan-threats-prompt-nuclear-policy-shift"
+    ],
+    [
+     "New York Times",
+     "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html"
+    ],
+    [
+     "UPI",
+     "https://www.upi.com/Top_News/World-News/2026/12/15/North-Korea-nuclear-buildup-US-Japan-NCS-IAEA/7131797319487/"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Pyongyang, North Korea",
+    "lat": 39.01666667,
+    "lon": 125.7475,
+    "country": "North Korea",
+    "state": ""
+   },
+   "img_post": {
+    "headline": "North Korea announces plans to bolster nuclear forces",
+    "people": [],
+    "image_query": "Pyongyang city skyline",
+    "image_queries": [
+     "North Korea flag",
+     "government building Pyongyang",
+     "missile launch",
+     "capitol building"
+    ],
+    "image_style": "scene",
+    "location": "Pyongyang, North Korea",
+    "nearby_city": "Pyongyang, North Korea",
+    "event_query": "",
+    "topic_photo": "missile",
+    "label": "DIPLOMACY",
+    "action_subject": "",
+    "news_time": "2026-12-15T08:16:42+00:00"
+   },
+   "created_at": "2026-12-15T13:31:03.841330+00:00",
+   "news_time": "2026-12-15T08:16:42+00:00",
+   "news_latest": "2026-12-15T10:56:03+00:00",
+   "importance": 7,
+   "caption": "North Korea announces plans to bolster nuclear forces\n\nNorth Korea announced plans to revise and accelerate its nuclear weapons buildup. Reports indicate the policy shift comes in response to perceived growing threats from the United States, South Korea, and Japan.\n\n💬 Will these security moves increase tensions in the region?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#NorthKorea #NuclearWeapons #WorldNews #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1652,
+   "tg_file_id": "AgACAgUAAxkDAAIGdGshQRk8Kiw3pv6yc4b9NEcO_gOdAAKwGGsbIccIVe9iqkqlOcFgAQADAgADdwADPQQ",
+   "queued_at": "2026-12-15T13:31:05.974688+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-15T13:31:05.974720+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122120500443548584",
+   "posted_at": "2026-12-15T13:31:06.315198+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 15 · 8:31 AM New York · 7:01 PM Sri Lanka\n\n<b>North Korea announces plans to bolster nuclear forces</b>\n<i>CBS News, Euronews, New York Times, UPI</i>\n🟡 <b>Latest:</b> 4:26 PM Sri Lanka (2h 35m ago) · first reported 1:46 PM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122120500443548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1369,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122120500443548584_4638036513182469"
   }
  },
  "seen_links": [
-  "https://www.theguardian.com/australia-news/2026/dec/01/race-to-save-king-jarrah-south-tree-wa-transplanting-sapwood",
-  "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
-  "https://www.theguardian.com/law/2026/dec/01/uk-business-leaders-diversity-initiatives-equality-act",
-  "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-putin-zelensky-drones-eu-nato-b3094319.html",
   "https://kyivindependent.com/fires-reported-at-warehouse-near-critical-infrastructure-in-kyiv-amid-russian-drone-attack/",
   "https://www.newsweek.com/stephen-miller-priorities-2026-rallying-cry-republicans-12781466",
   "https://www.foxnews.com/politics/stephen-miller-calls-republicans-work-nights-weekends-advance-gop-priorities-end-year",
@@ -13202,7 +13196,11 @@
   "https://www.aljazeera.com/news/2026/12/15/netanyahu-mobilises-supporters-against-israels-new-eisenkot?traffic_source=rss",
   "https://www.washingtonexaminer.com/news/world/4833290/eisenkot-trump-support-alliance-survives-netanyahu/",
   "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
-  "https://www.newsweek.com/family-teen-naizaya-gaddist-murder-jacky-liang-video-flips-off-crowd-12825550"
+  "https://www.newsweek.com/family-teen-naizaya-gaddist-murder-jacky-liang-video-flips-off-crowd-12825550",
+  "https://www.cbsnews.com/news/north-korea-nuclear-us-south-korea-bolstering-forces/",
+  "https://www.euronews.com/2026/12/15/north-korea-says-us-south-korea-japan-threats-prompt-nuclear-policy-shift",
+  "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html",
+  "https://www.upi.com/Top_News/World-News/2026/12/15/North-Korea-nuclear-buildup-US-Japan-NCS-IAEA/7131797319487/"
  ],
  "recent_topics": [
   [
@@ -15909,19 +15907,42 @@
     "trump"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-15T13:31:05.974480+00:00",
+   [
+    "access",
+    "bolster",
+    "buildup",
+    "everyon",
+    "faster",
+    "forc",
+    "fre",
+    "japan",
+    "keep",
+    "korea",
+    "north",
+    "nuclear",
+    "plan",
+    "policy",
+    "prompt",
+    "rac",
+    "shift",
+    "south",
+    "tension",
+    "threat",
+    "vow"
+   ],
+   "126084c43c"
   ]
  ],
- "last_draft_at": "2026-12-15T13:16:29.800074+00:00",
+ "last_draft_at": "2026-12-15T13:30:42.576967+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-15T13:15:40.181994+00:00",
  "run_log": [
-  "12-15 11:00:47 run start",
-  "12-15 11:00:56 listening 11 min",
-  "12-15 11:12:15 listening done",
-  "12-15 11:12:15 run end after 687 s",
   "12-15 11:15:40 run start",
   "12-15 11:18:37 listening 9 min",
   "12-15 11:27:25 listening done",
@@ -15957,7 +15978,11 @@
   "12-15 13:15:39 run start",
   "12-15 13:16:49 listening 10 min",
   "12-15 13:27:18 listening done",
-  "12-15 13:27:18 run end after 698 s"
+  "12-15 13:27:18 run end after 698 s",
+  "12-15 13:30:42 run start",
+  "12-15 13:31:21 listening 11 min",
+  "12-15 13:42:15 listening done",
+  "12-15 13:42:15 run end after 692 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -22346,10 +22371,10 @@
   "2026-12-12": 17,
   "2026-12-13": 32,
   "2026-12-14": 32,
-  "2026-12-15": 7
+  "2026-12-15": 8
  },
- "last_auto_at": "2026-12-15T12:17:41.244354+00:00",
- "last_post_at": "2026-12-15T12:17:46.492714+00:00",
+ "last_auto_at": "2026-12-15T13:31:06.315198+00:00",
+ "last_post_at": "2026-12-15T13:31:11.912565+00:00",
  "reels_count": {
   "2026-12-09": 3,
   "2026-12-10": 3,
