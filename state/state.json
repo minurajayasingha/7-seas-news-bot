@@ -14146,23 +14146,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-12T20:31:28.570430+00:00",
-   [
-    "ambassador",
-    "diplomat",
-    "eisenkot",
-    "israeli",
-    "leader",
-    "nam",
-    "next",
-    "pick",
-    "prosor",
-    "ron",
-    "washington"
-   ],
-   "3a6e8553d0"
-  ],
-  [
    "2026-12-12T20:46:22.578830+00:00",
    [
     "claim",
@@ -17374,17 +17357,13 @@
    "bed9f310db"
   ]
  ],
- "last_draft_at": "2026-12-15T20:16:37.104288+00:00",
+ "last_draft_at": "2026-12-15T20:30:53.867468+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-15T20:16:03.723849+00:00",
  "run_log": [
-  "12-15 18:00:46 run start",
-  "12-15 18:04:20 listening 8 min",
-  "12-15 18:12:19 listening done",
-  "12-15 18:12:19 run end after 693 s",
   "12-15 18:15:33 run start",
   "12-15 18:18:50 listening 8 min",
   "12-15 18:27:13 listening done",
@@ -17420,7 +17399,11 @@
   "12-15 20:16:03 run start",
   "12-15 20:17:37 listening 10 min",
   "12-15 20:27:40 listening done",
-  "12-15 20:27:40 run end after 696 s"
+  "12-15 20:27:40 run end after 696 s",
+  "12-15 20:30:53 run start",
+  "12-15 20:31:12 listening 11 min",
+  "12-15 20:42:31 listening done",
+  "12-15 20:42:31 run end after 698 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
