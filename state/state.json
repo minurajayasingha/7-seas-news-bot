@@ -10896,10 +10896,6 @@
   }
  },
  "seen_links": [
-  "https://www.cbsnews.com/news/iran-woman-death-sentence-photo-missile-impact-site-rights-group/",
-  "https://www.newsweek.com/former-trump-ally-alex-jones-predicts-republican-party-could-die-12780844",
-  "https://thehill.com/homenews/administration/6249669-alex-jones-maga-dead/",
-  "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
   "https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm?traffic_source=rss",
   "https://news.sky.com/story/los-angeles-residents-braced-for-cyclone-that-could-bring-life-threatening-flooding-13618533",
   "https://abcnews.com/International/wireStory/explosion-colombian-cargo-ship-injures-15-people-leaves-138547019",
@@ -12895,7 +12891,11 @@
   "https://www.aljazeera.com/video/newsfeed/2026/12/15/mexican-influencer-shot-dead-during-livestream-3?traffic_source=rss",
   "https://www.independent.co.uk/news/world/americas/mexico-social-media-influencer-dead-facebook-livestream-b3102654.html",
   "https://www.upi.com/Top_News/World-News/2026/12/14/syria-IS-leader-detained/1771797300078/",
-  "https://www.foxnews.com/world/isis-leader-tied-al-baghdadi-deadly-2019-manbij-bombing-captured-major-syrian-raid"
+  "https://www.foxnews.com/world/isis-leader-tied-al-baghdadi-deadly-2019-manbij-bombing-captured-major-syrian-raid",
+  "https://www.upi.com/Top_News/US/2026/12/14/House-passes-healthcare-bill/4411797306395/",
+  "https://thehill.com/homenews/6280375-house-passes-bipartisan-healthcare-package/",
+  "https://www.newsweek.com/trumps-doge-layoff-plans-could-become-public-as-democrats-take-congress-12825257",
+  "https://www.washingtonexaminer.com/news/senate/4834293/congress-ndaa-deal-trump-veto/"
  ],
  "recent_topics": [
   [
@@ -15615,19 +15615,30 @@
     "tied"
    ],
    "9fe9003c8b"
+  ],
+  [
+   "2026-12-15T04:46:05.350737+00:00",
+   [
+    "bipartisan",
+    "healthcar",
+    "hous",
+    "lawmaker",
+    "packag",
+    "pass",
+    "senat",
+    "send",
+    "year-end"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-15T04:30:48.142113+00:00",
+ "last_draft_at": "2026-12-15T04:45:44.100417+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-15T04:16:04.860725+00:00",
  "run_log": [
-  "12-15 02:15:30 run start",
-  "12-15 02:16:25 listening 11 min",
-  "12-15 02:27:18 listening done",
-  "12-15 02:27:18 run end after 707 s",
   "12-15 02:30:40 run start",
   "12-15 02:30:58 listening 11 min",
   "12-15 02:42:17 listening done",
@@ -15663,7 +15674,11 @@
   "12-15 04:30:47 run start",
   "12-15 04:31:19 listening 11 min",
   "12-15 04:42:12 listening done",
-  "12-15 04:42:12 run end after 685 s"
+  "12-15 04:42:12 run end after 685 s",
+  "12-15 04:45:43 run start",
+  "12-15 04:46:43 listening 11 min",
+  "12-15 04:57:11 listening done",
+  "12-15 04:57:11 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
