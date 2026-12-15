@@ -11763,10 +11763,6 @@
   }
  },
  "seen_links": [
-  "https://www.washingtonpost.com/politics/2026/12/01/trump-grumbles-about-nobel-prize-meeting-with-azerbaijani-president/",
-  "https://thehill.com/homenews/state-watch/6251474-us-population-set-shrink-migration-impact/",
-  "https://www.foxnews.com/politics/trumps-immigration-crackdown-puts-us-brink-historic-population-reversal-study",
-  "https://www.independent.co.uk/news/world/americas/crime/christa-pike-tennessee-lethal-injection-b3094471.html",
   "https://thehill.com/regulation/court-battles/6251749-pike-solitary-confinement-lawsuit/",
   "https://www.nbcnews.com/news/us-news/christa-pikes-attorneys-seek-end-isolation-recovers-failed-execution-rcna612165",
   "https://www.aljazeera.com/video/newsfeed/2026/12/1/very-good-conversation-eisenkot-and-trump-speak-by-phone-2?traffic_source=rss",
@@ -13762,7 +13758,11 @@
   "https://www.euronews.com/2026/12/15/us-citizen-sentenced-to-75-years-in-prison-in-russia-in-drug-smuggling-case",
   "https://www.cbsnews.com/news/russia-sentences-americans-prison-drug-smuggling-charges/",
   "https://www.washingtonexaminer.com/policy/education/4835135/josh-shapiro-trump-education-tax-credit/",
-  "https://www.nbcnews.com/politics/politics-news/pennsylvania-gov-josh-shapiro-opts-out-trump-school-tax-credit-rcna614770"
+  "https://www.nbcnews.com/politics/politics-news/pennsylvania-gov-josh-shapiro-opts-out-trump-school-tax-credit-rcna614770",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss",
+  "https://www.nbcnews.com/world/united-kingdom/trump-angry-bird-leaked-memo-uk-ambassador-christian-turner-says-putin-rcna614769",
+  "https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html",
+  "https://kyivindependent.com/explainer-why-is-putin-even-talking-about-ukraines-constitutional-court/"
  ],
  "recent_topics": [
   [
@@ -17008,19 +17008,52 @@
     "trump-back"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-15T22:01:09.342228+00:00",
+   [
+    "ambassador",
+    "announc",
+    "block",
+    "constitutional",
+    "court",
+    "down",
+    "each",
+    "evaporat",
+    "even",
+    "explainer",
+    "faith",
+    "friendship",
+    "inquiry",
+    "investigat",
+    "keep",
+    "leak",
+    "memo",
+    "merz",
+    "mov",
+    "order",
+    "peac",
+    "pressur",
+    "pro-russia",
+    "putin",
+    "russia",
+    "seriou",
+    "street",
+    "talk",
+    "trump",
+    "ukrain",
+    "ukrainian"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-15T21:45:48.784945+00:00",
+ "last_draft_at": "2026-12-15T22:01:02.628431+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-15T21:15:44.004348+00:00",
  "run_log": [
-  "12-15 19:30:47 run start",
-  "12-15 19:31:37 listening 11 min",
-  "12-15 19:42:30 listening done",
-  "12-15 19:42:30 run end after 703 s",
   "12-15 19:45:58 run start",
   "12-15 19:46:00 listening 11 min",
   "12-15 19:57:45 listening done",
@@ -17056,7 +17089,11 @@
   "12-15 21:45:48 run start",
   "12-15 21:46:07 listening 11 min",
   "12-15 21:57:27 listening done",
-  "12-15 21:57:27 run end after 699 s"
+  "12-15 21:57:27 run end after 699 s",
+  "12-15 22:01:02 run start",
+  "12-15 22:01:09 listening 11 min",
+  "12-15 22:12:29 listening done",
+  "12-15 22:12:29 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
