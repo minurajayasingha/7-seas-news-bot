@@ -12039,8 +12039,6 @@
   }
  },
  "seen_links": [
-  "https://thehill.com/blogs/in-the-know/in-the-know/6251523-sir-michael-caine-star-of-hannah-and-her-sisters-alfie-dies-at-93-report/",
-  "https://www.nbcnews.com/pop-culture/pop-culture-news/michael-caine-oscar-winning-actor-alfie-batman-dies-rcna260657",
   "https://www.theguardian.com/film/2026/dec/01/michael-caine-alfie-get-carter-british-cinema-dies",
   "https://www.newsweek.com/entertainment/michael-caine-dead-93-oscar-winning-actor-batman-italian-job-12783495",
   "https://thehill.com/homenews/senate/6249685-senate-advances-ueland-nomination-comptroller/",
@@ -14038,7 +14036,9 @@
   "https://thehill.com/homenews/state-watch/6282778-minnesota-officer-charged-pretti-killing/",
   "https://www.nbcnews.com/news/us-news/minnesota-prosecutors-charge-immigration-agent-alex-pretti-shooting-rcna614781",
   "https://thehill.com/policy/healthcare/6282375-fda-cancer-blood-test/",
-  "https://www.upi.com/Top_News/US/2026/12/15/fda-approves-galleri-multi-cancer-blood-test/4201797361151/"
+  "https://www.upi.com/Top_News/US/2026/12/15/fda-approves-galleri-multi-cancer-blood-test/4201797361151/",
+  "https://www.independent.co.uk/news/world/europe/trump-putin-uk-ambassador-russia-ukraine-b3103126.html",
+  "https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html"
  ],
  "recent_topics": [
   [
@@ -17246,17 +17246,13 @@
    "5c09ff943f"
   ]
  ],
- "last_draft_at": "2026-12-15T20:45:32.881153+00:00",
+ "last_draft_at": "2026-12-15T21:00:41.196798+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-15T20:16:03.723849+00:00",
  "run_log": [
-  "12-15 18:31:02 run start",
-  "12-15 18:31:52 listening 11 min",
-  "12-15 18:42:47 listening done",
-  "12-15 18:42:47 run end after 704 s",
   "12-15 18:45:38 run start",
   "12-15 18:46:29 listening 11 min",
   "12-15 18:57:24 listening done",
@@ -17292,7 +17288,11 @@
   "12-15 20:45:32 run start",
   "12-15 20:46:24 listening 11 min",
   "12-15 20:57:18 listening done",
-  "12-15 20:57:18 run end after 705 s"
+  "12-15 20:57:18 run end after 705 s",
+  "12-15 21:00:40 run start",
+  "12-15 21:02:48 listening 9 min",
+  "12-15 21:12:27 listening done",
+  "12-15 21:12:27 run end after 706 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
