@@ -10710,8 +10710,6 @@
   }
  },
  "seen_links": [
-  "https://www.theguardian.com/sport/2026/nov/30/knicks-reportedly-skipping-white-house-visit-despite-owner-dolans-desire-to-accept-invite",
-  "https://www.washingtonexaminer.com/news/world/4817896/swedish-prime-minister-wins-reelection-despite-failing-secure-majority/",
   "https://www.upi.com/Top_News/World-News/2026/11/30/sweden-kristersson-reelected-as-prime-minister/5971796073722/",
   "https://www.nbcnews.com/tech/security/uk-prime-minister-says-hackers-used-ai-breach-pension-agency-rcna611986",
   "https://www.newsweek.com/workers-pepper-sprayed-ice-agent-man-dragged-store-arrested-12779990",
@@ -12709,7 +12707,9 @@
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-g20-gold-statue-miami-golf-club-b3102696.html",
   "https://www.nytimes.com/2026/12/14/us/politics/trump-gold-statue-g20.html",
   "https://www.washingtonexaminer.com/news/justice/4834272/red-blue-states-trump-lawsuit-prediction-market-rules/",
-  "https://www.upi.com/Top_News/US/2026/12/14/states-team-up-to-sue-over-prediction-market-rules/7931797291760/"
+  "https://www.upi.com/Top_News/US/2026/12/14/states-team-up-to-sue-over-prediction-market-rules/7931797291760/",
+  "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise?traffic_source=rss",
+  "https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan"
  ],
  "recent_topics": [
   [
@@ -15353,19 +15353,35 @@
     "unit"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-15T01:30:50.912001+00:00",
+   [
+    "call",
+    "defy",
+    "denuclearis",
+    "goal",
+    "japan",
+    "korea",
+    "north",
+    "nuclear",
+    "postur",
+    "programm",
+    "revis",
+    "set",
+    "south",
+    "threat"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-15T01:16:08.694737+00:00",
+ "last_draft_at": "2026-12-15T01:30:41.041087+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-15T01:15:38.008058+00:00",
  "run_log": [
-  "12-14 22:57:15 listening done",
-  "12-14 22:57:15 run end after 702 s",
-  "12-14 23:17:54 run start",
-  "12-14 23:19:23 listening 10 min",
   "12-14 23:21:07 run start",
   "12-14 23:21:07 listening 11 min",
   "12-14 23:32:51 listening done",
@@ -15401,7 +15417,11 @@
   "12-15 01:15:37 run start",
   "12-15 01:16:18 listening 11 min",
   "12-15 01:27:11 listening done",
-  "12-15 01:27:11 run end after 694 s"
+  "12-15 01:27:11 run end after 694 s",
+  "12-15 01:30:40 run start",
+  "12-15 01:30:50 listening 11 min",
+  "12-15 01:42:11 listening done",
+  "12-15 01:42:11 run end after 690 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
