@@ -10810,8 +10810,6 @@
   }
  },
  "seen_links": [
-  "https://kyivindependent.com/founding-articles-for-canada-led-global-defense-bank-signed-by-9-countries-including-ukraine/",
-  "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss",
   "https://www.nbcnews.com/video/l-a-mayor-bass-gives-update-on-rain-and-flooding-preparations-274395205724",
   "https://www.nytimes.com/2026/11/30/us/politics/los-angeles-mayor-karen-bass.html",
   "https://www.newsweek.com/nvidia-jensen-huang-senate-hearing-credibility-12780967",
@@ -12809,7 +12807,9 @@
   "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
   "https://www.newsweek.com/scott-jennings-warns-howard-lutnick-of-gop-rough-ride-over-nvidia-12825381",
   "https://thehill.com/homenews/administration/6280521-lutnick-will-not-share-trump-conversations/",
-  "https://www.nytimes.com/2026/12/14/us/politics/g20-summit-dinner-jensen-huang-trump.html"
+  "https://www.nytimes.com/2026/12/14/us/politics/g20-summit-dinner-jensen-huang-trump.html",
+  "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss",
+  "https://www.euronews.com/2026/12/15/how-many-more-soldiers-merz-confronts-lavrov-over-ukraine-war-at-g20-summit"
  ],
  "recent_topics": [
   [
@@ -15549,19 +15549,34 @@
     "wont"
    ],
    "cca41e87c3"
+  ],
+  [
+   "2026-12-15T07:30:45.211801+00:00",
+   [
+    "confront",
+    "divid",
+    "international",
+    "lavrov",
+    "leader",
+    "many",
+    "merz",
+    "open",
+    "soldier",
+    "summit",
+    "trad",
+    "ukrain",
+    "war"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-15T07:16:32.086321+00:00",
+ "last_draft_at": "2026-12-15T07:30:34.591659+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-15T07:16:02.469494+00:00",
  "run_log": [
-  "12-15 05:01:00 run start",
-  "12-15 05:01:36 listening 11 min",
-  "12-15 05:12:31 listening done",
-  "12-15 05:12:31 run end after 690 s",
   "12-15 05:15:31 run start",
   "12-15 05:16:13 listening 11 min",
   "12-15 05:27:07 listening done",
@@ -15597,7 +15612,11 @@
   "12-15 07:16:01 run start",
   "12-15 07:17:27 listening 10 min",
   "12-15 07:27:31 listening done",
-  "12-15 07:27:31 run end after 689 s"
+  "12-15 07:27:31 run end after 689 s",
+  "12-15 07:30:34 run start",
+  "12-15 07:30:45 listening 11 min",
+  "12-15 07:42:04 listening done",
+  "12-15 07:42:04 run end after 690 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
