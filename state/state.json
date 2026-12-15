@@ -11763,10 +11763,6 @@
   }
  },
  "seen_links": [
-  "https://www.cbsnews.com/news/baaja-bill-vote-permitting-reform-house/",
-  "https://www.washingtonexaminer.com/policy/immigration/4818611/us-population-shrink-1918/",
-  "https://www.axios.com/2026/12/01/trump-immigration-population-brookings",
-  "https://thehill.com/blogs/in-the-know/6251734-trump-rug-azerbaijan-president/",
   "https://www.washingtonpost.com/politics/2026/12/01/trump-grumbles-about-nobel-prize-meeting-with-azerbaijani-president/",
   "https://thehill.com/homenews/state-watch/6251474-us-population-set-shrink-migration-impact/",
   "https://www.foxnews.com/politics/trumps-immigration-crackdown-puts-us-brink-historic-population-reversal-study",
@@ -13762,7 +13758,11 @@
   "https://www.cbsnews.com/news/kushner-witkoff-russia-ukraine-illegal-invasion/",
   "https://www.washingtonexaminer.com/news/world/4834919/steve-witkoff-jared-kushner-refuse-call-russian-invasion-ukraine-illegal/",
   "https://www.foxnews.com/politics/americans-stuck-changing-clocks-gop-clash-derails-permanent-daylight-saving-time-push",
-  "https://thehill.com/homenews/senate/6282922-cotton-blocks-scott-daylight-saving/"
+  "https://thehill.com/homenews/senate/6282922-cotton-blocks-scott-daylight-saving/",
+  "https://www.euronews.com/2026/12/15/us-citizen-sentenced-to-75-years-in-prison-in-russia-in-drug-smuggling-case",
+  "https://www.cbsnews.com/news/russia-sentences-americans-prison-drug-smuggling-charges/",
+  "https://www.washingtonexaminer.com/policy/education/4835135/josh-shapiro-trump-education-tax-credit/",
+  "https://www.nbcnews.com/politics/politics-news/pennsylvania-gov-josh-shapiro-opts-out-trump-school-tax-credit-rcna614770"
  ],
  "recent_topics": [
   [
@@ -16972,19 +16972,51 @@
     "witkoff"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-15T21:46:01.317320+00:00",
+   [
+    "american",
+    "cas",
+    "charg",
+    "citizen",
+    "drug",
+    "prison",
+    "russia",
+    "sentenc",
+    "smuggl"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-15T21:46:07.424237+00:00",
+   [
+    "credit",
+    "democratic",
+    "despit",
+    "education",
+    "gov",
+    "josh",
+    "opt",
+    "pennsylvania",
+    "program",
+    "school",
+    "shapiro",
+    "skepticism",
+    "tax",
+    "trump",
+    "trump-back"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-15T21:31:15.818248+00:00",
+ "last_draft_at": "2026-12-15T21:45:48.784945+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-15T21:15:44.004348+00:00",
  "run_log": [
-  "12-15 19:15:37 run start",
-  "12-15 19:19:43 listening 7 min",
-  "12-15 19:27:18 listening done",
-  "12-15 19:27:18 run end after 700 s",
   "12-15 19:30:47 run start",
   "12-15 19:31:37 listening 11 min",
   "12-15 19:42:30 listening done",
@@ -17020,7 +17052,11 @@
   "12-15 21:31:15 run start",
   "12-15 21:31:37 listening 11 min",
   "12-15 21:42:55 listening done",
-  "12-15 21:42:55 run end after 700 s"
+  "12-15 21:42:55 run end after 700 s",
+  "12-15 21:45:48 run start",
+  "12-15 21:46:07 listening 11 min",
+  "12-15 21:57:27 listening done",
+  "12-15 21:57:27 run end after 699 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
