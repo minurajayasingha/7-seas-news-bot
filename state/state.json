@@ -10806,8 +10806,6 @@
   }
  },
  "seen_links": [
-  "https://www.nbcnews.com/world/europe/estonia-shuts-border-russia-europe-toughens-response-kremlin-aggressio-rcna611926",
-  "https://www.washingtonexaminer.com/sports/4817863/knicks-new-york-times-nba-champions-white-house-visit/",
   "https://thehill.com/policy/sports-gaming/6249518-knicks-blast-ny-times-trump-white-house-story/",
   "https://www.nbcnews.com/sports/nba/nba-champion-new-york-knicks-white-house-james-dolan-donald-trump-rcna612066",
   "https://www.theguardian.com/sport/2026/nov/30/knicks-reportedly-skipping-white-house-visit-despite-owner-dolans-desire-to-accept-invite",
@@ -12805,7 +12803,9 @@
   "https://www.independent.co.uk/news/world/americas/crime/jacky-liang-suspect-naizaya-gaddist-court-subway-killing-b3102522.html",
   "https://www.upi.com/Top_News/US/2026/12/14/jacky-liang-court-teen/6651797270597/",
   "https://kyivindependent.com/g20-summit-exposes-divisions-among-world-leaders-on-everything-from-russias-war-to-global-economy/",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/14/russia-ukraine-war-dominates-discussions-at-g20-summit?traffic_source=rss"
+  "https://www.aljazeera.com/video/newsfeed/2026/12/14/russia-ukraine-war-dominates-discussions-at-g20-summit?traffic_source=rss",
+  "https://www.independent.co.uk/news/world/americas/us-politics/trump-g20-gold-statue-miami-golf-club-b3102696.html",
+  "https://www.nytimes.com/2026/12/14/us/politics/trump-gold-statue-g20.html"
  ],
  "recent_topics": [
   [
@@ -15425,19 +15425,36 @@
     "world"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-15T00:46:07.934575+00:00",
+   [
+    "brand",
+    "collid",
+    "dignitary",
+    "diplomacy",
+    "favorit",
+    "giant",
+    "gold",
+    "golden",
+    "greet",
+    "himself",
+    "sight",
+    "statu",
+    "summit",
+    "trump",
+    "visitor"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-15T00:30:36.029173+00:00",
+ "last_draft_at": "2026-12-15T00:45:35.414216+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-15T00:16:09.048606+00:00",
  "run_log": [
-  "12-14 22:12:13 listening done",
-  "12-14 22:12:13 run end after 690 s",
-  "12-14 22:15:32 run start",
-  "12-14 22:17:05 listening 10 min",
   "12-14 22:27:09 listening done",
   "12-14 22:27:09 run end after 696 s",
   "12-14 22:30:44 run start",
@@ -15473,7 +15490,11 @@
   "12-15 00:30:35 run start",
   "12-15 00:30:44 listening 11 min",
   "12-15 00:42:03 listening done",
-  "12-15 00:42:03 run end after 687 s"
+  "12-15 00:42:03 run end after 687 s",
+  "12-15 00:45:35 run start",
+  "12-15 00:46:07 listening 11 min",
+  "12-15 00:57:01 listening done",
+  "12-15 00:57:01 run end after 686 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
