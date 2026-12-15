@@ -11923,19 +11923,285 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122120604063548584_1504063806123884"
+  },
+  "ffe473b703": {
+   "id": "ffe473b703",
+   "headline": "Trump administration halts federal disaster aid funds for Minnesota",
+   "summary": "The Trump administration has suspended federal disaster aid for Minnesota, according to reports. State officials stated that millions of dollars in federal funding have been blocked by the decision, which the governor described as retribution.",
+   "label": "US POLITICS",
+   "hook": "Should the federal government be able to halt disaster aid funds for states?",
+   "key_points": [
+    "Federal Emergency Management Agency suspended assistance",
+    "Minnesota state officials reported blocked funding"
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Minnesota",
+    "#FEMA",
+    "#USPolitics"
+   ],
+   "sources": [
+    "New York Times",
+    "The Independent",
+    "UPI"
+   ],
+   "link": "https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html",
+   "links": [
+    [
+     "New York Times",
+     "https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html"
+    ],
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/americas/minnesota-donald-trump-federal-emergency-management-agency-democratic-tim-walz-b3103369.html"
+    ],
+    [
+     "UPI",
+     "https://www.upi.com/Top_News/US/2026/12/15/trump-administration-halts-disaster-aid-minnesota/6581797356671/"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/US_Capitol_dome_Jan_2006.jpg",
+      "credit": "Diliff / Wikimedia Commons (CC BY 2.5)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 7,
+      "shows": "US Capitol dome"
+     }
+    ],
+    "inset": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Daniel Torok / Wikimedia Commons (Public domain)",
+     "short": "WIKIMEDIA COMMONS",
+     "score": 10,
+     "shows": "Donald Trump portrait"
+    }
+   },
+   "img_post": {
+    "headline": "Trump administration halts federal disaster aid funds for Minnesota",
+    "people": [
+     "Donald Trump"
+    ],
+    "image_query": "Minnesota state capitol",
+    "image_queries": [
+     "US Capitol dome",
+     "Federal Emergency Management Agency",
+     "White House",
+     "government building"
+    ],
+    "image_style": "scene",
+    "location": "Minnesota, US",
+    "nearby_city": "Minneapolis, Minnesota",
+    "event_query": "Minnesota disaster aid suspension",
+    "topic_photo": "judge gavel",
+    "label": "US POLITICS",
+    "action_subject": "government documents",
+    "news_time": "2026-12-15T18:01:15+00:00"
+   },
+   "created_at": "2026-12-15T20:02:12.493359+00:00",
+   "news_time": "2026-12-15T18:01:15+00:00",
+   "news_latest": "2026-12-15T19:56:24+00:00",
+   "importance": 7,
+   "caption": "Trump administration halts federal disaster aid funds for Minnesota\n\nThe Trump administration has suspended federal disaster aid for Minnesota, according to reports. State officials stated that millions of dollars in federal funding have been blocked by the decision, which the governor described as retribution.\n\n💬 Should the federal government be able to halt disaster aid funds for states?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Minnesota #FEMA #USPolitics #7SeasNews",
+   "photo_line": "📷 7/10 US Capitol dome",
+   "status": "posted",
+   "tg_message_id": 1672,
+   "tg_file_id": "AgACAgUAAxkDAAIGiGshnMe9vAABH45HRgAB7NuKf_WpTMwAAq4UaxshxxBVC7Ndf0yn0pABAAMCAAN3AAM9BA",
+   "queued_at": "2026-12-15T20:02:15.757176+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_label": "🤖 Auto-posting",
+   "post_at": "2026-12-15T20:03:08.818528+00:00",
+   "fb_post_id": "1413030521900096_122120610441548584",
+   "posted_at": "2026-12-15T20:03:03.794892+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 15 · 3:03 PM New York · 1:33 AM Sri Lanka\n\n<b>Trump administration halts federal disaster aid funds for Minnesota</b>\n<i>New York Times, The Independent, UPI</i>\n🟢 <b>Latest:</b> 1:26 AM Sri Lanka (7 min ago) · first reported 11:31 PM\n📷 7/10 US Capitol dome\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122120610441548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “Federal judge dismisses Trump administration case against James Comey”. Tap 🗑 Delete if it's the same news.</i>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1390,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122120610441548584_1542016294554346"
+  },
+  "6f029ece31": {
+   "id": "6f029ece31",
+   "headline": "House Republican leadership pulls FISA reauthorization vote",
+   "summary": "House Republican leadership canceled a Tuesday vote on renewing Section 702 of the Foreign Intelligence Surveillance Act. Members of the House Freedom Caucus opposed taking up the measure without adding a warrant requirement.",
+   "label": "US POLITICS",
+   "hook": "Should Congress require warrants for government surveillance programs?",
+   "key_points": [
+    "House Freedom Caucus members held a press conference to voice opposition.",
+    "Leadership needed more time to negotiate with Republican holdouts."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#FISA",
+    "#USPolitics",
+    "#Congress"
+   ],
+   "sources": [
+    "The Hill",
+    "Washington Examiner"
+   ],
+   "link": "https://www.washingtonexaminer.com/news/house/4835022/mike-johnson-pulls-fisa-vote-amid-freedom-caucus-revolt-warrant-requirement/",
+   "links": [
+    [
+     "Washington Examiner",
+     "https://www.washingtonexaminer.com/news/house/4835022/mike-johnson-pulls-fisa-vote-amid-freedom-caucus-revolt-warrant-requirement/"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/house/6282500-house-gop-punts-fisa-vote/"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/house/6282356-house-freedom-caucus-fisa-702-extension-criticism/"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Ballot_box_in_Denver%2C_October_2020_2.jpg/1920px-Ballot_box_in_Denver%2C_October_2020_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Jami430 / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 9,
+      "shows": "ballot drop off box"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "House Republican leadership pulls FISA reauthorization vote",
+    "people": [],
+    "image_query": "US Capitol building",
+    "image_queries": [
+     "Capitol Hill",
+     "House of Representatives chamber",
+     "US Capitol dome",
+     "Senate chamber"
+    ],
+    "image_style": "scene",
+    "location": "Washington, DC, US",
+    "nearby_city": "Washington, DC",
+    "event_query": "US House of Representatives",
+    "topic_photo": "judge gavel",
+    "label": "US POLITICS",
+    "action_subject": "voting booth",
+    "news_time": "2026-12-15T18:32:54+00:00"
+   },
+   "created_at": "2026-12-15T20:02:29.883873+00:00",
+   "news_time": "2026-12-15T18:32:54+00:00",
+   "news_latest": "2026-12-15T19:54:22+00:00",
+   "importance": 7,
+   "caption": "House Republican leadership pulls FISA reauthorization vote\n\nHouse Republican leadership canceled a Tuesday vote on renewing Section 702 of the Foreign Intelligence Surveillance Act. Members of the House Freedom Caucus opposed taking up the measure without adding a warrant requirement.\n\n💬 Should Congress require warrants for government surveillance programs?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#FISA #USPolitics #Congress #7SeasNews",
+   "photo_line": "📷 9/10 ballot drop off box · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1673,
+   "tg_file_id": "AgACAgUAAxkDAAIGiWshnNfw_4cH4QrJ0dqCSVD4OCyMAAKvFGsbIccQVQABPsYfi6L1fQEAAwIAA3cAAz0E",
+   "queued_at": "2026-12-15T20:02:31.809412+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_label": "🤖 Auto-posting",
+   "post_at": "2026-12-15T20:03:09.147237+00:00",
+   "fb_post_id": "1413030521900096_122120610747548584",
+   "posted_at": "2026-12-15T20:03:03.794892+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 15 · 3:03 PM New York · 1:33 AM Sri Lanka\n\n<b>House Republican leadership pulls FISA reauthorization vote</b>\n<i>The Hill, Washington Examiner</i>\n🟢 <b>Latest:</b> 1:24 AM Sri Lanka (9 min ago) · first reported 12:02 AM\n📷 9/10 ballot drop off box · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122120610747548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1391,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122120610747548584_1011865212002873"
+  },
+  "6df20ea4fe": {
+   "id": "6df20ea4fe",
+   "headline": "Russian ballistic missiles hit Kyiv during prisoner exchange",
+   "summary": "Russian ballistic missiles struck Kyiv during a prisoner exchange between Ukraine and Russia. The exchange takes place at the border with Belarus.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Missiles slammed Kyiv late on Dec. 15",
+    "Exchange involves 3,404 prisoners",
+    "First batch of 500 prisoners returned"
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#Kyiv",
+    "#Ukraine",
+    "#Russia"
+   ],
+   "sources": [
+    "Kyiv Independent",
+    "UPI"
+   ],
+   "link": "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/",
+   "links": [
+    [
+     "Kyiv Independent",
+     "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/"
+    ],
+    [
+     "UPI",
+     "https://www.upi.com/Top_News/World-News/2026/12/15/ukraine-prisoner-swap-russia/3851797360053/"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Kyiv, Ukraine",
+    "lat": 50.45,
+    "lon": 30.52333333,
+    "country": "Ukraine",
+    "state": ""
+   },
+   "img_post": {
+    "headline": "Russian ballistic missiles hit Kyiv during prisoner exchange",
+    "people": [],
+    "image_query": "Kyiv city",
+    "image_queries": [
+     "Kyiv skyline",
+     "Belarus border",
+     "Ukrainian flag",
+     "city street"
+    ],
+    "image_style": "incident",
+    "location": "Kyiv, Ukraine",
+    "nearby_city": "Kyiv, Ukraine",
+    "event_query": "Kyiv missile attack",
+    "topic_photo": "city street",
+    "label": "CONFLICT",
+    "action_subject": "missile launch",
+    "news_time": "2026-12-15T19:10:25+00:00"
+   },
+   "created_at": "2026-12-15T20:03:01.734621+00:00",
+   "news_time": "2026-12-15T19:10:25+00:00",
+   "news_latest": "2026-12-15T19:32:56+00:00",
+   "importance": 10,
+   "caption": "🚨 BREAKING: Russian ballistic missiles hit Kyiv during prisoner exchange\n\nRussian ballistic missiles struck Kyiv during a prisoner exchange between Ukraine and Russia. The exchange takes place at the border with Belarus.\n\nWhat we know so far:\n• Missiles slammed Kyiv late on Dec. 15\n• Exchange involves 3,404 prisoners\n• First batch of 500 prisoners returned\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Kyiv #Ukraine #Russia #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1674,
+   "tg_file_id": "AgACAgUAAxkDAAIGimshnPe7jdePcZD53IWTnaAluqYhAAKwFGsbIccQVTaubI48SJuoAQADAgADdwADPQQ",
+   "queued_at": "2026-12-15T20:03:03.468595+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-15T20:03:03.468622+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122120610105548584",
+   "posted_at": "2026-12-15T20:03:03.794892+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 15 · 3:03 PM New York · 1:33 AM Sri Lanka\n\n<b>Russian ballistic missiles hit Kyiv during prisoner exchange</b>\n<i>Kyiv Independent, UPI</i>\n🟢 <b>Latest:</b> 1:02 AM Sri Lanka (30 min ago) · first reported 12:40 AM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122120610105548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1389,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122120610105548584_991729360431458",
+   "fb_story_id": "1165486012742782"
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/americas/doordash-los-angeles-storm-suspension-b3094780.html",
-  "https://www.newsweek.com/dangerous-storm-hit-california-after-nws-plea-ignore-trolls-12782309",
-  "https://www.today.com/video/officials-warn-california-residents-to-evacuate-ahead-of-storm-274415173826",
-  "https://www.france24.com/en/middle-east/20261201-houthi-rebels-kill-60-yemeni-soldiers-in-missile-attack-near-saudi-border",
-  "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers",
-  "https://www.france24.com/en/video/20261201-deadly-attacks-kill-dozens-of-soldiers-in-niger",
-  "https://www.independent.co.uk/news/world/middle-east/netanyahu-trump-eisenkot-israel-election-leader-b3094497.html",
-  "https://www.newsweek.com/netanyahu-rival-eisenkot-major-coalition-deal-trump-phone-call-12782674",
-  "https://www.washingtonexaminer.com/news/justice/4818614/steve-fahey-texas-judge-cornyn-candidate/",
-  "https://www.independent.co.uk/news/world/americas/us-politics/trump-elliot-gaiser-nomination-withdrawn-john-cornyn-b3094685.html",
   "https://www.washingtonexaminer.com/news/campaigns/presidential/4818586/no-to-newsom-super-pac-2028/",
   "https://thehill.com/homenews/campaign/6250858-anti-newsom-pac-launches-amid-2028-buzz/",
   "https://www.newsweek.com/wesley-hunt-could-join-election-losers-hired-trump-12782890",
@@ -13925,7 +14191,17 @@
   "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to?traffic_source=rss",
   "https://www.cbsnews.com/news/trump-turkey-f-35-fighter-jets/",
   "https://www.theguardian.com/us-news/2026/dec/15/alligator-alcatraz-jail-ossoff-investigation",
-  "https://www.independent.co.uk/news/world/americas/us-politics/trump-florida-alligator-alcatraz-abuse-report-maggots-b3103287.html"
+  "https://www.independent.co.uk/news/world/americas/us-politics/trump-florida-alligator-alcatraz-abuse-report-maggots-b3103287.html",
+  "https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html",
+  "https://www.independent.co.uk/news/world/americas/minnesota-donald-trump-federal-emergency-management-agency-democratic-tim-walz-b3103369.html",
+  "https://www.upi.com/Top_News/US/2026/12/15/trump-administration-halts-disaster-aid-minnesota/6581797356671/",
+  "https://www.newsweek.com/the-g20-leaders-staying-silent-on-ai-threats-as-others-warn-of-catastrophe-12828302",
+  "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-doral-resort-leaders-stay.html",
+  "https://www.washingtonexaminer.com/news/house/4835022/mike-johnson-pulls-fisa-vote-amid-freedom-caucus-revolt-warrant-requirement/",
+  "https://thehill.com/homenews/house/6282500-house-gop-punts-fisa-vote/",
+  "https://thehill.com/homenews/house/6282356-house-freedom-caucus-fisa-702-extension-criticism/",
+  "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/",
+  "https://www.upi.com/Top_News/World-News/2026/12/15/ukraine-prisoner-swap-russia/3851797360053/"
  ],
  "recent_topics": [
   [
@@ -17049,19 +17325,98 @@
     "trump"
    ],
    "58664e6223"
+  ],
+  [
+   "2026-12-15T20:02:15.757019+00:00",
+   [
+    "abruptly",
+    "administration",
+    "aid",
+    "call",
+    "cut",
+    "disaster",
+    "fema",
+    "fund",
+    "governor",
+    "halt",
+    "minnesota",
+    "retribution",
+    "stop",
+    "suddenly",
+    "trump"
+   ],
+   "ffe473b703"
+  ],
+  [
+   "2026-12-15T20:02:16.887396+00:00",
+   [
+    "catastroph",
+    "delicat",
+    "florida",
+    "leader",
+    "other",
+    "question",
+    "silent",
+    "stay",
+    "threat",
+    "warn"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-15T20:02:31.809259+00:00",
+   [
+    "702",
+    "caucu",
+    "doubt",
+    "fisa",
+    "freedom",
+    "hous",
+    "increasingly",
+    "johnson",
+    "look",
+    "opposition",
+    "pull",
+    "punt",
+    "renew",
+    "requirement",
+    "revolt",
+    "rul",
+    "vot",
+    "vow",
+    "warrant"
+   ],
+   "6f029ece31"
+  ],
+  [
+   "2026-12-15T20:03:03.468452+00:00",
+   [
+    "500",
+    "attack",
+    "ballistic",
+    "batch",
+    "com",
+    "exchang",
+    "hom",
+    "kyiv",
+    "massiv",
+    "missil",
+    "prisoner",
+    "russian",
+    "slam",
+    "ukraine-russia",
+    "underway"
+   ],
+   "6df20ea4fe"
   ]
  ],
- "last_draft_at": "2026-12-15T19:45:59.354090+00:00",
+ "last_draft_at": "2026-12-15T20:00:42.112344+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-15T19:15:38.388699+00:00",
  "run_log": [
-  "12-15 17:30:42 run start",
-  "12-15 17:31:35 listening 11 min",
-  "12-15 17:42:30 listening done",
-  "12-15 17:42:30 run end after 707 s",
   "12-15 17:45:39 run start",
   "12-15 17:50:03 listening 7 min",
   "12-15 17:57:11 listening done",
@@ -17097,14 +17452,15 @@
   "12-15 19:45:58 run start",
   "12-15 19:46:00 listening 11 min",
   "12-15 19:57:45 listening done",
-  "12-15 19:57:45 run end after 707 s"
+  "12-15 19:57:45 run end after 707 s",
+  "12-15 20:00:41 run start",
+  "12-15 20:03:49 listening 8 min",
+  "12-15 20:12:12 listening done",
+  "12-15 20:12:12 run end after 691 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://live.staticflickr.com/4834/45411676915_c2b96da5f1_b.jpg",
-   "https://upload.wikimedia.org/wikipedia/commons/1/1f/Donald_Trump_in_the_Oval_Office%2C_June_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Donald_Trump_official_portrait_%28cropped%29.jpg/1280px-Donald_Trump_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/NYS_police_car.jpg/1920px-NYS_police_car.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Raoni_Metuktire_close-up_%28cropped%29.jpg/1280px-Raoni_Metuktire_close-up_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Vladimir_Putin_on_CSTO_summit_%282012-05-15%29.jpg/1280px-Vladimir_Putin_on_CSTO_summit_%282012-05-15%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -17141,7 +17497,10 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Voters_receive_ballots_at_a_polling_station_in_Washington_DC%2C_5_Nov._2024.jpg/1920px-Voters_receive_ballots_at_a_polling_station_in_Washington_DC%2C_5_Nov._2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/United_States_Air_Force_-_McDonnell_Douglas_F-15C_Eagle_fighter_plane_1.jpg/1920px-United_States_Air_Force_-_McDonnell_Douglas_F-15C_Eagle_fighter_plane_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/An_officer_checks_the_security_cameras_at_a_prison_detention_facility_in_the_United_States.jpg/1920px-An_officer_checks_the_security_cameras_at_a_prison_detention_facility_in_the_United_States.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Jon_Ossoff_-_10_November_2020_-_2.jpg/1280px-Jon_Ossoff_-_10_November_2020_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Jon_Ossoff_-_10_November_2020_-_2.jpg/1280px-Jon_Ossoff_-_10_November_2020_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://upload.wikimedia.org/wikipedia/commons/5/5a/US_Capitol_dome_Jan_2006.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Ballot_box_in_Denver%2C_October_2020_2.jpg/1920px-Ballot_box_in_Denver%2C_October_2020_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -21111,8 +21470,6 @@
    }
   },
   "recent_ideas": [
-   "moroccan flag",
-   "courtroom",
    "senate hearing room",
    "court building",
    "capitol hill",
@@ -21122,29 +21479,11 @@
    "kyiv",
    "voters at polling station",
    "fighter jet",
-   "detention facility"
+   "detention facility",
+   "us capitol dome",
+   "ballot box"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Tourists_in_the_rotunda%2C_United_States_Capitol%2C_Washington%2C_D.C.%2C_2007.jpg/1920px-Tourists_in_the_rotunda%2C_United_States_Capitol%2C_Washington%2C_D.C.%2C_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|0d02f06d": {
-    "s": 6,
-    "w": "tourists in Capitol rotunda",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/US_Navy_041102-N-5134H-001_Master_Chief_Aviation_Electronics_Mate_Edward_Betz_departs_a_voters_polling_place_at_Oak_Harbor_School_District_Administration_Building_201.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|edbfc258": {
-    "s": 7,
-    "w": "voters at polling station",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Voters_check_in_at_a_polling_station_in_Washington_DC%2C_5_Nov._2024.jpg/1920px-Voters_check_in_at_a_polling_station_in_Washington_DC%2C_5_Nov._2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|edbfc258": {
-    "s": 7,
-    "w": "voters at polling station",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Ballot_box_in_Denver%2C_October_2020.jpg/1920px-Ballot_box_in_Denver%2C_October_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|edbfc258": {
-    "s": 6,
-    "w": "ballot drop box",
-    "p": "Generic file photo of a ballot drop box for an election story"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Alexandria_Ocasio-Cortez_%40_SXSW_2019_%2832411221097%29_%28cropped_2%29.jpg/1280px-Alexandria_Ocasio-Cortez_%40_SXSW_2019_%2832411221097%29_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Alexandria Ocasio-Cortez": {
     "s": 10,
     "w": "Alexandria Ocasio-Cortez sitting",
@@ -23624,6 +23963,26 @@
     "s": 10,
     "w": "Jon Ossoff speaking",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Boston_Public_Library_Bates_Hall_Reading_Room_%26_Clocks%2C_From_The_Government_Documents_Office_%28Boston%2C_MA%29.jpg/1920px-Boston_Public_Library_Bates_Hall_Reading_Room_%26_Clocks%2C_From_The_Government_Documents_Office_%28Boston%2C_MA%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|dba13925": {
+    "s": 0,
+    "w": "library interior with large clock",
+    "p": "photo is of a library, completely unrelated to disaster aid funds for Minnesota"
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/5/5a/US_Capitol_dome_Jan_2006.jpg|dba13925": {
+    "s": 7,
+    "w": "US Capitol dome",
+    "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Ballot_box_in_Denver%2C_October_2020_2.jpg/1920px-Ballot_box_in_Denver%2C_October_2020_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|a18d2ef2": {
+    "s": 9,
+    "w": "ballot drop off box",
+    "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Barricades_at_independence_square_on_fire_during_clashes_in_Kyiv%2C_Ukraine._Events_of_February_18%2C_2014.jpg/1920px-Barricades_at_independence_square_on_fire_during_clashes_in_Kyiv%2C_Ukraine._Events_of_February_18%2C_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|912ea44a": {
+    "s": 0,
+    "w": "street fire and protesters",
+    "p": "shows a different event and location"
    }
   }
  },
@@ -23635,10 +23994,10 @@
   "2026-12-12": 17,
   "2026-12-13": 32,
   "2026-12-14": 32,
-  "2026-12-15": 25
+  "2026-12-15": 28
  },
- "last_auto_at": "2026-12-15T19:31:24.266531+00:00",
- "last_post_at": "2026-12-15T19:31:29.252432+00:00",
+ "last_auto_at": "2026-12-15T20:03:03.794892+00:00",
+ "last_post_at": "2026-12-15T20:03:41.371655+00:00",
  "reels_count": {
   "2026-12-09": 3,
   "2026-12-10": 3,
