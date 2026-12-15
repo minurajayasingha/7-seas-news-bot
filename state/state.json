@@ -10803,9 +10803,6 @@
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm?traffic_source=rss",
-  "https://news.sky.com/story/los-angeles-residents-braced-for-cyclone-that-could-bring-life-threatening-flooding-13618533",
-  "https://abcnews.com/International/wireStory/explosion-colombian-cargo-ship-injures-15-people-leaves-138547019",
   "https://www.euronews.com/2026/11/30/six-missing-and-15-injured-after-ship-carrying-gas-cylinders-explodes-in-colombia",
   "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss",
   "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
@@ -12802,7 +12799,10 @@
   "https://www.upi.com/Top_News/US/2026/12/14/House-passes-healthcare-bill/4411797306395/",
   "https://thehill.com/homenews/6280375-house-passes-bipartisan-healthcare-package/",
   "https://www.newsweek.com/trumps-doge-layoff-plans-could-become-public-as-democrats-take-congress-12825257",
-  "https://www.washingtonexaminer.com/news/senate/4834293/congress-ndaa-deal-trump-veto/"
+  "https://www.washingtonexaminer.com/news/senate/4834293/congress-ndaa-deal-trump-veto/",
+  "https://www.independent.co.uk/news/world/americas/crime/oklahoma-elderly-driver-taser-pepper-spray-howe-video-b3102769.html",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/15/entire-police-department-resigns-after-70-year-old-woman-is-tasered?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss"
  ],
  "recent_topics": [
   [
@@ -15537,19 +15537,34 @@
     "year-end"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-15T06:00:52.933063+00:00",
+   [
+    "70",
+    "department",
+    "entir",
+    "forc",
+    "pepper-spray",
+    "polic",
+    "resign",
+    "stop",
+    "taser",
+    "town",
+    "traffic",
+    "woman",
+    "year-old"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-15T05:45:50.755063+00:00",
+ "last_draft_at": "2026-12-15T06:00:40.851344+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-15T05:15:31.692926+00:00",
  "run_log": [
-  "12-15 03:30:39 run start",
-  "12-15 03:31:38 listening 11 min",
-  "12-15 03:42:09 listening done",
-  "12-15 03:42:09 run end after 690 s",
   "12-15 03:45:33 run start",
   "12-15 03:45:53 listening 11 min",
   "12-15 03:57:16 listening done",
@@ -15585,7 +15600,11 @@
   "12-15 05:45:50 run start",
   "12-15 05:46:00 listening 11 min",
   "12-15 05:57:18 listening done",
-  "12-15 05:57:18 run end after 688 s"
+  "12-15 05:57:18 run end after 688 s",
+  "12-15 06:00:40 run start",
+  "12-15 06:00:52 listening 11 min",
+  "12-15 06:12:11 listening done",
+  "12-15 06:12:11 run end after 691 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
