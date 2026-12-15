@@ -10917,8 +10917,6 @@
   }
  },
  "seen_links": [
-  "https://www.washingtonpost.com/health/2026/11/30/rfk-jr-announces-new-acting-fda-commissioner-after-nominee-was-pulled/",
-  "https://www.nytimes.com/2026/11/30/us/politics/boat-strike-drugs-caribbean.html",
   "https://thehill.com/policy/defense/6250040-us-military-destroys-drug-speedboat/",
   "https://www.theguardian.com/us-news/2026/nov/30/driver-new-jersey-johnny-gaudreau-crash-guilty",
   "https://www.independent.co.uk/news/world/americas/new-jersey-nhl-youtube-boise-idaho-b3094258.html",
@@ -12916,7 +12914,9 @@
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-melania-joke-g20-summit-b3102865.html",
   "https://www.washingtonexaminer.com/news/white-house/4834371/trump-g20-leaders-no-respect/",
   "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
-  "https://www.newsweek.com/israels-new-leader-gadi-eisenkot-faces-his-most-dangerous-battle-at-home-12823046"
+  "https://www.newsweek.com/israels-new-leader-gadi-eisenkot-faces-his-most-dangerous-battle-at-home-12823046",
+  "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
+  "https://www.independent.co.uk/news/uk/politics/andy-burnham-boris-johnson-uk-ukraine-policy-b3102646.html"
  ],
  "recent_topics": [
   [
@@ -15620,19 +15620,37 @@
     "prim"
    ],
    "a51d79beab"
+  ],
+  [
+   "2026-12-15T10:31:14.722042+00:00",
+   [
+    "andy",
+    "bori",
+    "burnham",
+    "catastrophic",
+    "claim",
+    "criticism",
+    "down",
+    "johnson",
+    "liv",
+    "politic",
+    "reject",
+    "respond",
+    "russia",
+    "street",
+    "u-turn",
+    "ukrain"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-15T10:16:13.595745+00:00",
+ "last_draft_at": "2026-12-15T10:30:40.163314+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-15T10:15:36.961124+00:00",
  "run_log": [
-  "12-15 08:12:02 run start",
-  "12-15 08:12:27 listening 11 min",
-  "12-15 08:23:45 listening done",
-  "12-15 08:23:45 run end after 703 s",
   "12-15 08:24:08 run start",
   "12-15 08:24:18 listening 11 min",
   "12-15 08:35:36 listening done",
@@ -15668,7 +15686,11 @@
   "12-15 10:15:36 run start",
   "12-15 10:19:24 listening 8 min",
   "12-15 10:27:22 listening done",
-  "12-15 10:27:22 run end after 706 s"
+  "12-15 10:27:22 run end after 706 s",
+  "12-15 10:30:39 run start",
+  "12-15 10:31:14 listening 11 min",
+  "12-15 10:42:09 listening done",
+  "12-15 10:42:09 run end after 689 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
