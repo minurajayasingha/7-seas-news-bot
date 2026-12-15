@@ -10802,11 +10802,94 @@
     "shares": 0
    },
    "stats_at": "2026-12-15T03:15:38.304938+00:00"
+  },
+  "9fe9003c8b": {
+   "id": "9fe9003c8b",
+   "headline": "Syrian forces capture senior Islamic State operative in raid",
+   "summary": "Syrian forces detained a senior Islamic State operative linked to the deaths of at least four Americans and a Jordanian fighter pilot. CENTCOM confirmed the capture of Sulayman al-Agal in a Raqqa raid.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Sulayman al-Agal was a close Abu Bakr al-Baghdadi associate",
+    "The operation took place in Raqqa"
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Syria",
+    "#ISIS",
+    "#WorldNews"
+   ],
+   "sources": [
+    "Fox News",
+    "UPI"
+   ],
+   "link": "https://www.upi.com/Top_News/World-News/2026/12/14/syria-IS-leader-detained/1771797300078/",
+   "links": [
+    [
+     "UPI",
+     "https://www.upi.com/Top_News/World-News/2026/12/14/syria-IS-leader-detained/1771797300078/"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/world/isis-leader-tied-al-baghdadi-deadly-2019-manbij-bombing-captured-major-syrian-raid"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Raqqa, Syria",
+    "lat": 35.95,
+    "lon": 39.01,
+    "country": "Syria",
+    "state": ""
+   },
+   "img_post": {
+    "headline": "Syrian forces capture senior Islamic State operative in raid",
+    "people": [
+     "Sulayman al-Agal"
+    ],
+    "image_query": "Raqqa city skyline",
+    "image_queries": [
+     "Raqqa streets",
+     "Syrian flag",
+     "military checkpoint",
+     "desert landscape"
+    ],
+    "image_style": "incident",
+    "location": "Raqqa, Syria",
+    "nearby_city": "Damascus, Syria",
+    "event_query": "Syrian forces Raqqa raid",
+    "topic_photo": "military operation",
+    "label": "CONFLICT",
+    "action_subject": "military forces in operation",
+    "news_time": "2026-12-15T02:46:04+00:00"
+   },
+   "created_at": "2026-12-15T03:31:20.287684+00:00",
+   "news_time": "2026-12-15T02:46:04+00:00",
+   "news_latest": "2026-12-15T03:24:30+00:00",
+   "importance": 8,
+   "caption": "Syrian forces capture senior Islamic State operative in raid\n\nSyrian forces detained a senior Islamic State operative linked to the deaths of at least four Americans and a Jordanian fighter pilot. CENTCOM confirmed the capture of Sulayman al-Agal in a Raqqa raid.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Syria #ISIS #WorldNews #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1641,
+   "tg_file_id": "AgACAgUAAxkDAAIGaWsgtIocMTWsxBi-hzMAAWYLRQa8RQAC_hVrGyHHCFVm7vZhEpEUDQEAAwIAA3cAAz0E",
+   "queued_at": "2026-12-15T03:31:22.474413+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-15T03:31:22.474445+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122120316369548584",
+   "posted_at": "2026-12-15T03:31:22.809481+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 14 · 10:31 PM New York · 9:01 AM Sri Lanka\n\n<b>Syrian forces capture senior Islamic State operative in raid</b>\n<i>Fox News, UPI</i>\n🟢 <b>Latest:</b> 8:54 AM Sri Lanka (6 min ago) · first reported 8:16 AM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122120316369548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1357,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122120316369548584_1520843076564528"
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/americas/us-politics/john-wayne-airport-alexis-wilkins-b3094063.html",
-  "https://www.france24.com/en/asia-pacific/20261130-iranian-woman-blogger-sentenced-death-photo",
   "https://www.cbsnews.com/news/iran-woman-death-sentence-photo-missile-impact-site-rights-group/",
   "https://www.newsweek.com/former-trump-ally-alex-jones-predicts-republican-party-could-die-12780844",
   "https://thehill.com/homenews/administration/6249669-alex-jones-maga-dead/",
@@ -12804,7 +12887,9 @@
   "https://www.nbcnews.com/nightly-news/video/parents-speak-out-on-hero-security-guard-in-milwaukee-mosque-shooting-275263045624",
   "https://www.aljazeera.com/video/newsfeed/2026/12/14/david-alstons-sister-remembers-him-as-a-hero-after-deadly-mosque-shooting?traffic_source=rss",
   "https://www.aljazeera.com/video/newsfeed/2026/12/15/mexican-influencer-shot-dead-during-livestream-3?traffic_source=rss",
-  "https://www.independent.co.uk/news/world/americas/mexico-social-media-influencer-dead-facebook-livestream-b3102654.html"
+  "https://www.independent.co.uk/news/world/americas/mexico-social-media-influencer-dead-facebook-livestream-b3102654.html",
+  "https://www.upi.com/Top_News/World-News/2026/12/14/syria-IS-leader-detained/1771797300078/",
+  "https://www.foxnews.com/world/isis-leader-tied-al-baghdadi-deadly-2019-manbij-bombing-captured-major-syrian-raid"
  ],
  "recent_topics": [
   [
@@ -15517,19 +15602,38 @@
     "social"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-15T03:31:22.474266+00:00",
+   [
+    "al-baghdadi",
+    "american",
+    "attack",
+    "bomb",
+    "captur",
+    "detain",
+    "forc",
+    "isi",
+    "kill",
+    "leader",
+    "link",
+    "major",
+    "manbij",
+    "raid",
+    "syrian",
+    "terrorist",
+    "tied"
+   ],
+   "9fe9003c8b"
   ]
  ],
- "last_draft_at": "2026-12-15T03:16:02.444105+00:00",
+ "last_draft_at": "2026-12-15T03:30:39.656245+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-15T03:15:38.304938+00:00",
  "run_log": [
-  "12-15 01:00:41 run start",
-  "12-15 01:01:10 listening 11 min",
-  "12-15 01:12:06 listening done",
-  "12-15 01:12:06 run end after 685 s",
   "12-15 01:15:37 run start",
   "12-15 01:16:18 listening 11 min",
   "12-15 01:27:11 listening done",
@@ -15565,7 +15669,11 @@
   "12-15 03:15:37 run start",
   "12-15 03:16:21 listening 11 min",
   "12-15 03:27:15 listening done",
-  "12-15 03:27:15 run end after 697 s"
+  "12-15 03:27:15 run end after 697 s",
+  "12-15 03:30:39 run start",
+  "12-15 03:31:38 listening 11 min",
+  "12-15 03:42:09 listening done",
+  "12-15 03:42:09 run end after 690 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -19465,11 +19573,6 @@
    "courtroom"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Frauenkirche_Munich_March_2013.JPG/1920px-Frauenkirche_Munich_March_2013.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|2f30ad41": {
-    "s": 0,
-    "w": "Munich skyline with cathedral",
-    "p": "Wrong city; shows Munich instead of Magdeburg, and shows a landmark instead of a"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Dom_%28Magdeburg-Altstadt%29.T%C3%BCrme.ajb.jpg/1920px-Dom_%28Magdeburg-Altstadt%29.T%C3%BCrme.ajb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|2f30ad41": {
     "s": 7,
     "w": "Magdeburg Cathedral towers",
@@ -21964,6 +22067,11 @@
     "s": 10,
     "w": "Delcy Rodríguez",
     "p": ""
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/5/5f/Soldiers%2C_shell_inlay%2C_Mari%2C_Syria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|0e05c8f7": {
+    "s": 0,
+    "w": "ancient sumerian mother of pearl figures",
+    "p": "photo is a drawing, painting, illustration, 3D render or AI-generated image, or "
    }
   }
  },
@@ -21975,10 +22083,10 @@
   "2026-12-11": 28,
   "2026-12-12": 17,
   "2026-12-13": 32,
-  "2026-12-14": 31
+  "2026-12-14": 32
  },
- "last_auto_at": "2026-12-15T01:46:22.878505+00:00",
- "last_post_at": "2026-12-15T01:46:27.931363+00:00",
+ "last_auto_at": "2026-12-15T03:31:22.809481+00:00",
+ "last_post_at": "2026-12-15T03:31:28.196450+00:00",
  "reels_count": {
   "2026-12-08": 3,
   "2026-12-09": 3,
