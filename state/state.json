@@ -11088,14 +11088,97 @@
     "shares": 0
    },
    "stats_at": "2026-12-16T04:18:29.895836+00:00"
+  },
+  "5260f22b38": {
+   "id": "5260f22b38",
+   "headline": "Tech companies report AI recruitment network for Russia's war",
+   "summary": "Anthropic, OpenAI, and Meta report that a network used their services to recruit foreign nationals for Russia's army. According to an investigation by Anthropic, the operation targeted people seeking work abroad.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Operations promised jobs as drivers, plumbers, and technicians.",
+    "The operation primarily targeted individuals in Africa.",
+    "Anthropic is the developer of the Claude AI model."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#RussiaUkraine",
+    "#ArtificialIntelligence",
+    "#WorldNews"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "Kyiv Independent"
+   ],
+   "link": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss"
+    ],
+    [
+     "Kyiv Independent",
+     "https://kyivindependent.com/russian-firm-used-ai-to-lure-foreign-recruits-into-war-against-ukraine-tech-companies-say/"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Wikimedia_Foundation_Servers-8055_35.jpg/1920px-Wikimedia_Foundation_Servers-8055_35.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Victor Grigas / Wikimedia Commons (CC BY-SA 3.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 8,
+      "shows": "rows of computer servers"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "Tech companies report AI recruitment network for Russia's war",
+    "people": [],
+    "image_query": "artificial intelligence technology",
+    "image_queries": [
+     "computer servers",
+     "technology office",
+     "server room",
+     "cyber security"
+    ],
+    "image_style": "person",
+    "location": "",
+    "nearby_city": "",
+    "event_query": "",
+    "topic_photo": "computer servers",
+    "label": "CONFLICT",
+    "action_subject": "computer servers",
+    "news_time": "2026-12-16T02:34:56+00:00"
+   },
+   "created_at": "2026-12-16T05:01:44.529311+00:00",
+   "news_time": "2026-12-16T02:34:56+00:00",
+   "news_latest": "2026-12-16T04:21:37+00:00",
+   "importance": 7,
+   "caption": "Tech companies report AI recruitment network for Russia's war\n\nAnthropic, OpenAI, and Meta report that a network used their services to recruit foreign nationals for Russia's army. According to an investigation by Anthropic, the operation targeted people seeking work abroad.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#RussiaUkraine #ArtificialIntelligence #WorldNews #7SeasNews",
+   "photo_line": "📷 8/10 rows of computer servers · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1678,
+   "tg_file_id": "AgACAgUAAxkDAAIGjmsiGzrp1Y6GwVOjDsddbtMUDeqiAAJKFGsbhscQVT3PL_a1s5izAQADAgADdwADPQQ",
+   "queued_at": "2026-12-16T05:01:47.459183+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-16T05:01:47.459202+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122120707995548584",
+   "posted_at": "2026-12-16T05:01:47.825582+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 16 · 12:01 AM New York · 10:31 AM Sri Lanka\n\n<b>Tech companies report AI recruitment network for Russia&#x27;s war</b>\n<i>Al Jazeera, Kyiv Independent</i>\n🟢 <b>Latest:</b> 9:51 AM Sri Lanka (40 min ago) · first reported 8:04 AM\n📷 8/10 rows of computer servers · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122120707995548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1394,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122120707995548584_1692344379112210"
   }
  },
  "seen_links": [
-  "https://www.nbcnews.com/news/us-news/senate-democrats-demand-investigation-trump-administrations-handling-c-rcna612215",
-  "https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html",
-  "https://www.euronews.com/2026/12/01/trump-and-aliyev-sign-strategic-charter-as-us-ends-34-year-restrictions-on-azerbaijan",
-  "https://www.aljazeera.com/news/2026/12/2/venezuelas-interim-president-announces-pardons-for-jailed-protesters?traffic_source=rss",
-  "https://abcnews.com/International/wireStory/delcy-rodrguez-venezuela-issue-pardons-december-protest-participants-138580877",
   "https://www.cbsnews.com/news/marco-rubio-jensen-huang-nvidia-ceo/",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-nvidia-jensen-huang-stock-market-b3095013.html",
   "https://thehill.com/homenews/administration/6252576-americans-oppose-trump-huang-role/",
@@ -13090,7 +13173,12 @@
   "https://www.washingtonpost.com/national-security/2026/12/15/grand-jury-rejected-justice-dept-attempt-prosecute-james-comey-judge-says/",
   "https://www.nytimes.com/2026/12/15/us/politics/justice-dept-ethics-inquiry-golf.html",
   "https://www.theguardian.com/us-news/2026/dec/15/james-comey-federal-grand-jury",
-  "https://www.cbsnews.com/news/grand-jury-rejects-james-comey-indictment/"
+  "https://www.cbsnews.com/news/grand-jury-rejects-james-comey-indictment/",
+  "https://www.independent.co.uk/news/world/americas/nvidia-jensen-huang-affairs-foreigners-congress-b3103490.html",
+  "https://thehill.com/homenews/6283730-jensen-huang-other-affairs-foreign-women/",
+  "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+  "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
+  "https://kyivindependent.com/russian-firm-used-ai-to-lure-foreign-recruits-into-war-against-ukraine-tech-companies-say/"
  ],
  "recent_topics": [
   [
@@ -16546,19 +16634,54 @@
     "reject"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-16T05:01:28.647722+00:00",
+   [
+    "admitt",
+    "affair",
+    "ceo",
+    "concern",
+    "disclos",
+    "foreign",
+    "huang",
+    "jensen",
+    "national",
+    "nvidia",
+    "prompt",
+    "sex",
+    "women"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-16T05:01:47.459042+00:00",
+   [
+    "bust",
+    "campaign",
+    "company",
+    "firm",
+    "foreign",
+    "lur",
+    "recruit",
+    "recruitment",
+    "russia",
+    "russian",
+    "tech",
+    "ukrain",
+    "used",
+    "war"
+   ],
+   "5260f22b38"
   ]
  ],
- "last_draft_at": "2026-12-16T04:45:35.279300+00:00",
+ "last_draft_at": "2026-12-16T05:01:24.950647+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-16T04:18:29.895836+00:00",
  "run_log": [
-  "12-16 02:45:35 run start",
-  "12-16 02:45:56 listening 11 min",
-  "12-16 02:57:17 listening done",
-  "12-16 02:57:17 run end after 701 s",
   "12-16 03:00:49 run start",
   "12-16 03:01:22 listening 11 min",
   "12-16 03:12:18 listening done",
@@ -16594,12 +16717,15 @@
   "12-16 04:45:34 run start",
   "12-16 04:46:22 listening 11 min",
   "12-16 04:57:17 listening done",
-  "12-16 04:57:17 run end after 702 s"
+  "12-16 04:57:17 run end after 702 s",
+  "12-16 05:01:20 run start",
+  "12-16 05:02:01 listening 11 min",
+  "12-16 05:12:56 listening done",
+  "12-16 05:12:56 run end after 695 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Raoni_Metuktire_close-up_%28cropped%29.jpg/1280px-Raoni_Metuktire_close-up_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Vladimir_Putin_on_CSTO_summit_%282012-05-15%29.jpg/1280px-Vladimir_Putin_on_CSTO_summit_%282012-05-15%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/c/ce/First_Lady_Melania_Trump_and_Second_Lady_Usha_Vance_visit_Ellis_D_Parker_Elementary_School%2C_November_12%2C_2026_%2855657641922%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://upload.wikimedia.org/wikipedia/commons/3/3c/Corner_of_Downing_St_and_Whitehall%2C_London_-_May_2008.jpg",
@@ -16638,7 +16764,8 @@
    "https://upload.wikimedia.org/wikipedia/commons/5/5a/US_Capitol_dome_Jan_2006.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Ballot_box_in_Denver%2C_October_2020_2.jpg/1920px-Ballot_box_in_Denver%2C_October_2020_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Lab_Week%2C_launching_rockets_one_test_at_a_time_%285359948%29.jpg/1920px-Lab_Week%2C_launching_rockets_one_test_at_a_time_%285359948%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Lab_Week%2C_launching_rockets_one_test_at_a_time_%285359948%29.jpg/1920px-Lab_Week%2C_launching_rockets_one_test_at_a_time_%285359948%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Wikimedia_Foundation_Servers-8055_35.jpg/1920px-Wikimedia_Foundation_Servers-8055_35.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -20608,7 +20735,6 @@
    }
   },
   "recent_ideas": [
-   "court building",
    "capitol hill",
    "dome of the rock",
    "western wall",
@@ -20619,14 +20745,10 @@
    "detention facility",
    "us capitol dome",
    "ballot box",
-   "medical blood test vial"
+   "medical blood test vial",
+   "computer servers"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/McGill_University_downtown_campus_August_2017_01.jpg/1920px-McGill_University_downtown_campus_August_2017_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|db7ca24d": {
-    "s": 0,
-    "w": "park with people and buildings",
-    "p": "wrong country and wrong event topic"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Vancouver_Skyline_01.jpg/1920px-Vancouver_Skyline_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|db7ca24d": {
     "s": 0,
     "w": "Vancouver skyline",
@@ -23121,21 +23243,26 @@
     "s": 10,
     "w": "scientist holding blood vial",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Wikimedia_Foundation_Servers-8055_35.jpg/1920px-Wikimedia_Foundation_Servers-8055_35.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|ffbbb06b": {
+    "s": 8,
+    "w": "rows of computer servers",
+    "p": ""
    }
   }
  },
  "comment_perm_told": true,
  "auto_count": {
-  "2026-12-09": 33,
   "2026-12-10": 31,
   "2026-12-11": 28,
   "2026-12-12": 17,
   "2026-12-13": 32,
   "2026-12-14": 32,
-  "2026-12-15": 30
+  "2026-12-15": 30,
+  "2026-12-16": 1
  },
- "last_auto_at": "2026-12-15T20:45:59.602863+00:00",
- "last_post_at": "2026-12-15T20:46:07.440809+00:00",
+ "last_auto_at": "2026-12-16T05:01:47.825582+00:00",
+ "last_post_at": "2026-12-16T05:01:52.681129+00:00",
  "reels_count": {
   "2026-12-09": 3,
   "2026-12-10": 3,
@@ -23146,228 +23273,6 @@
   "2026-12-15": 3
  },
  "roundup": {
-  "2026-12-07": {
-   "status": "built",
-   "plan": {
-    "parts": [
-     {
-      "name": "WAR & CONFLICT",
-      "tag": "#warnews",
-      "stories": [
-       2,
-       9,
-       22,
-       21,
-       1,
-       24
-      ],
-      "hook": "US aircraft shot down F-16. UK supplies Storm Shadow.",
-      "title": "US military confirms American aircraft shot down F-16",
-      "question": "How will this impact military operations?",
-      "hashtags": [
-       "#conflict",
-       "#ukraine"
-      ],
-      "tags": [
-       "military",
-       "conflict",
-       "ukraine",
-       "russia",
-       "missiles",
-       "somalia"
-      ],
-      "of": 3
-     },
-     {
-      "name": "US NEWS",
-      "tag": "#usnews",
-      "stories": [
-       8,
-       31,
-       26,
-       27,
-       7,
-       19,
-       20,
-       5,
-       15,
-       25,
-       29,
-       30
-      ],
-      "hook": "Schumer retires in 2028. Pentagon prepares cuts.",
-      "title": "Senator Chuck Schumer announces retirement from Congress in 2028",
-      "question": "What led to this decision?",
-      "hashtags": [
-       "#uspolitics",
-       "#congress"
-      ],
-      "tags": [
-       "us politics",
-       "congress",
-       "senate",
-       "trump",
-       "pentagon",
-       "supreme court"
-      ],
-      "of": 3
-     },
-     {
-      "name": "WORLD NEWS",
-      "tag": "#worldnews",
-      "stories": [
-       4,
-       13,
-       6,
-       14,
-       18,
-       3,
-       10,
-       11,
-       12,
-       16,
-       17,
-       23
-      ],
-      "hook": "MH370 search resumes. Pearl Harbor marked.",
-      "title": "Malaysia resumes search for missing flight MH370",
-      "question": "",
-      "hashtags": [
-       "#worldnews",
-       "#aviation"
-      ],
-      "tags": [
-       "world news",
-       "mh370",
-       "pearl harbor",
-       "zelenskyy",
-       "china",
-       "economy"
-      ],
-      "of": 3
-     }
-    ],
-    "dropped": [
-     {
-      "n": 28,
-      "why": "Duplicates diplomacy news already covered"
-     }
-    ],
-    "ids": [
-     "17ce28c2f6",
-     "78273725a8",
-     "019f33d5cc",
-     "6d80023c52",
-     "e03ccd6789",
-     "951d1feccd",
-     "0e4166f3a6",
-     "207cd59aa7",
-     "736825f73a",
-     "2ba258563d",
-     "a629aac48c",
-     "7367562562",
-     "49f309c8f9",
-     "be8fde3373",
-     "ff3f2948bd",
-     "2f176aa965",
-     "a4276b3566",
-     "5102a208bb",
-     "448c8091ec",
-     "ada40d6c31",
-     "980c54b531",
-     "f4ff3def24",
-     "407567f7d5",
-     "4db5bf013c",
-     "230a08d749",
-     "7c98128a7e",
-     "a482aa7139",
-     "0cb5fea615",
-     "35ec5b2867",
-     "1a9473ffe9",
-     "57c5480536"
-    ]
-   },
-   "heads": [
-    "Malaysia begins second round of migrant repatriations to Myanmar",
-    "US military confirms American aircraft shot down F-16",
-    "UN humanitarian agency launches 2027 funding appeal of billions",
-    "Malaysia resumes search for missing flight MH370",
-    "Trump grants visas to family of New York subway attack victim",
-    "Volodymyr Zelenskyy warns UK that Russia targets financial markets",
-    "Nvidia CEO Jensen Huang faces House Intelligence Committee hearing",
-    "US Senator Chuck Schumer announces retirement from Congress in 2028",
-    "German intelligence plans to help Ukraine target sites in Russia",
-    "Thomas Begay dies as one of last Navajo Code Talkers",
-    "Court sentences man to nine and a half years for cyber grooming",
-    "Bomb disposal team responds to suspicious package at UK barracks",
-    "Americans mark 85th anniversary of Pearl Harbor attack",
-    "China opens largest aerospace exhibition showcasing new military equipment",
-    "Andy Beshear and J.B. Pritzker clash at Democratic governors meeting",
-    "French media tycoon Vincent Bollore arrives at court for trial",
-    "New York Times acquires film platform Letterboxd",
-    "Notre-Dame Cathedral unveils six new contemporary stained-glass windows",
-    "Supreme Court hears cases involving federal power and minors",
-    "Congress negotiates farm bill authorizing year-round high-ethanol gas",
-    "Black Sea is a military theatre, Bulgarian minister says",
-    "UK supplies Ukraine with Storm Shadow missiles",
-    "Vietnam announces plans for 86-story Trump Tower in Hanoi",
-    "Clashes enter second day in southwestern Somalia",
-    "Federal prosecutors charge thirty-one people in health insurance fraud scheme",
-    "Trump states shutdown would force US troops home",
-    "Trump criticizes Congress over Ukraine aid and Iran war funding",
-    "Zelensky declines to call Trump a friend during interview",
-    "Chief Justice John Roberts questions lawyer in Washington state case",
-    "Mississippi Governor Tate Reeves calls special session for legislative redistricting",
-    "Pentagon prepares troop withdrawal and Ukraine aid suspension"
-   ],
-   "asked_at": "2026-12-08T05:00:59.758075+00:00",
-   "test": false,
-   "msg_id": 1396,
-   "approved_by": "auto",
-   "approved_at": "2026-12-08T08:16:19.832363+00:00",
-   "dispatch_at": "2026-12-08T08:16:19.832368+00:00",
-   "dispatch_tries": 1,
-   "headlines": [
-    "US military confirms American aircraft shot down F-16",
-    "German intelligence plans to help Ukraine target sites in Russia",
-    "UK supplies Ukraine with Storm Shadow missiles",
-    "Black Sea is a military theatre, Bulgarian minister says",
-    "Malaysia begins second round of migrant repatriations to Myanmar",
-    "Clashes enter second day in southwestern Somalia",
-    "US Senator Chuck Schumer announces retirement from Congress in 2028",
-    "Pentagon prepares troop withdrawal and Ukraine aid suspension",
-    "Trump states shutdown would force US troops home",
-    "Trump criticizes Congress over Ukraine aid and Iran war funding",
-    "Nvidia CEO Jensen Huang faces House Intelligence Committee hearing",
-    "Supreme Court hears cases involving federal power and minors",
-    "Congress negotiates farm bill authorizing year-round high-ethanol gas",
-    "Trump grants visas to family of New York subway attack victim",
-    "Andy Beshear and J.B. Pritzker clash at Democratic governors meeting",
-    "Federal prosecutors charge thirty-one people in health insurance fraud scheme",
-    "Chief Justice John Roberts questions lawyer in Washington state case",
-    "Mississippi Governor Tate Reeves calls special session for legislative redistricting",
-    "Malaysia resumes search for missing flight MH370",
-    "Americans mark 85th anniversary of Pearl Harbor attack",
-    "Volodymyr Zelenskyy warns UK that Russia targets financial markets",
-    "China opens largest aerospace exhibition showcasing new military equipment",
-    "Notre-Dame Cathedral unveils six new contemporary stained-glass windows",
-    "UN humanitarian agency launches 2027 funding appeal of billions",
-    "Thomas Begay dies as one of last Navajo Code Talkers",
-    "Court sentences man to nine and a half years for cyber grooming",
-    "Bomb disposal team responds to suspicious package at UK barracks",
-    "French media tycoon Vincent Bollore arrives at court for trial",
-    "New York Times acquires film platform Letterboxd",
-    "Vietnam announces plans for 86-story Trump Tower in Hanoi"
-   ],
-   "done": {
-    "tt1": true,
-    "log1": true,
-    "tt2": true,
-    "log2": true,
-    "tt3": true,
-    "log3": true
-   }
-  },
   "2026-12-08": {
    "status": "built",
    "plan": {
@@ -24818,6 +24723,190 @@
     "tt3": true,
     "log3": true
    }
+  },
+  "2026-12-15": {
+   "status": "asked",
+   "plan": {
+    "parts": [
+     {
+      "name": "WAR & CONFLICT",
+      "tag": "#warnews",
+      "stories": [
+       7,
+       18,
+       28,
+       17,
+       13,
+       2
+      ],
+      "hook": "Missiles hit Kyiv. Planes collide at JFK.",
+      "title": "Major airstrikes in Ukraine and JFK plane collision",
+      "question": "",
+      "hashtags": [
+       "#ukraine",
+       "#conflict"
+      ],
+      "tags": [
+       "ukraine war",
+       "russia strikes",
+       "kyiv missile",
+       "haiti violence",
+       "colombia explosion",
+       "jfk collision"
+      ],
+      "of": 3
+     },
+     {
+      "name": "US NEWS",
+      "tag": "#usnews",
+      "stories": [
+       1,
+       4,
+       6,
+       10,
+       21,
+       23,
+       25,
+       26,
+       27,
+       29
+      ],
+      "hook": "Senate reviews Lutnick. Aid funds halted.",
+      "title": "Senate scrutinizes Lutnick and Farm Bill advances",
+      "question": "Should the federal disaster aid funds for Minnesota be restored?",
+      "hashtags": [
+       "#uspolitics",
+       "#senate"
+      ],
+      "tags": [
+       "us politics",
+       "senate hearing",
+       "farm bill",
+       "house oversight",
+       "fisa vote",
+       "minnesota aid"
+      ],
+      "of": 3
+     },
+     {
+      "name": "WORLD NEWS",
+      "tag": "#worldnews",
+      "stories": [
+       3,
+       9,
+       19,
+       20,
+       24,
+       16,
+       15,
+       14,
+       12,
+       30
+      ],
+      "hook": "Eisenkot leads Israel. G20 summit meets.",
+      "title": "Gadi Eisenkot becomes Israel prime minister and G20 summit",
+      "question": "How will the new Trump Route Accords impact international diplomacy?",
+      "hashtags": [
+       "#worldnews",
+       "#diplomacy"
+      ],
+      "tags": [
+       "israel prime minister",
+       "g20 summit",
+       "trump and xi",
+       "fda cancer test",
+       "pope leo ai",
+       "world news"
+      ],
+      "of": 3
+     }
+    ],
+    "dropped": [
+     {
+      "n": 5,
+      "why": "Covered by broader diplomatic summaries."
+     },
+     {
+      "n": 8,
+      "why": "Vague statement on nuclear forces."
+     },
+     {
+      "n": 11,
+      "why": "Diplomatic rhetoric without new action."
+     },
+     {
+      "n": 22,
+      "why": "Redundant with prisoner exchange news."
+     }
+    ],
+    "ids": [
+     "cca41e87c3",
+     "1b680a6f77",
+     "a51d79beab",
+     "86b29ef167",
+     "4fd4f16b3d",
+     "7a8b0197df",
+     "5ce23a9fee",
+     "126084c43c",
+     "be8a573fa0",
+     "195acdde21",
+     "0163696eb2",
+     "ef4569c333",
+     "3de6c2db2c",
+     "a34e6a538c",
+     "e0e525b01b",
+     "43332025a8",
+     "9d24481e08",
+     "96db86181a",
+     "dbb96495ee",
+     "25d785e654",
+     "307acecbcd",
+     "6f155b7c6a",
+     "00d085dd56",
+     "b5c4dc6e75",
+     "58664e6223",
+     "ffe473b703",
+     "6f029ece31",
+     "6df20ea4fe",
+     "bed9f310db",
+     "5c09ff943f"
+    ]
+   },
+   "heads": [
+    "Howard Lutnick faces Senate scrutiny over Nvidia chip exports",
+    "Two passenger planes collide at John F. Kennedy International Airport",
+    "Gadi Eisenkot becomes Israel prime minister after defeating Benjamin Netanyahu",
+    "Justice Department asks appeals court to permit Washington arch construction",
+    "Colombia President Abelardo de la Espriella severs diplomatic ties",
+    "Senate advances Farm Bill as SNAP delay moves forward",
+    "Russia and Ukraine prepare largest prisoner exchange of war",
+    "North Korea announces plans to bolster nuclear forces",
+    "World leaders gather at Florida golf resort for summit",
+    "House Oversight Democrats release Jeffrey Epstein investigation roadmap",
+    "Israeli foreign minister says settler violence brings shame on us",
+    "International Criminal Court urges European Union to provide protection against US sanctions",
+    "Explosion at concert in Colombia injures over 50 people",
+    "Pope Leo urges world leaders not to use AI in warfare",
+    "Saxony-Anhalt premier Ulrich Siegmund announces new migrant policies",
+    "Top EU diplomat Kaja Kallas visits Jerusalem",
+    "UN official condemns Haiti raids killing nearly 300 people",
+    "Russian strikes in eastern Ukraine kill five and injure 46",
+    "Trump meets Xi at G20 summit amid trade tensions",
+    "Leaders sign Trump Route Accords and tech agreements",
+    "House Speaker Mike Johnson places members on 72-hour notice",
+    "Trump envoys plan to attend Ukraine-Russia prisoner exchange",
+    "Trump allies schedule vote on Lincoln Promenade project exemption",
+    "Donald Trump says US will sell fighter jets to Turkiye",
+    "Senator Jon Ossoff releases report on Florida immigration jail",
+    "Trump administration halts federal disaster aid funds for Minnesota",
+    "House Republican leadership pulls FISA reauthorization vote",
+    "Russian ballistic missiles hit Kyiv during prisoner exchange",
+    "Minnesota prosecutors charge immigration agent Jesus Ochoa with murder",
+    "FDA approves first multi-cancer detection blood test for adults"
+   ],
+   "asked_at": "2026-12-16T05:01:24.384078+00:00",
+   "test": false,
+   "msg_id": 1677
   }
  },
  "run_once_done": [
