@@ -11644,13 +11644,97 @@
     "shares": 0
    },
    "stats_at": "2026-12-16T21:15:39.845732+00:00"
+  },
+  "0b8f78b006": {
+   "id": "0b8f78b006",
+   "headline": "Howard Lutnick faces congressional questioning before commerce secretary confirmation",
+   "summary": "Companies face pressure between Congress and the White House regarding Donald Trump ballroom donors. Meanwhile, commerce secretary nominee Howard Lutnick is set to face questioning from Republicans.",
+   "label": "US POLITICS",
+   "hook": "Will Republican lawmakers push back against Howard Lutnick during his confirmation?",
+   "key_points": [
+    "Companies are concerned about conflict between Congress and the White House.",
+    "Lutnick has long faced scorn from Republicans.",
+    "Republicans have mostly shown deference to Donald Trump's top advisers."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USPolitics",
+    "#CommerceSecretary",
+    "#Congress"
+   ],
+   "sources": [
+    "New York Times",
+    "The Independent"
+   ],
+   "link": "https://www.independent.co.uk/news/world/americas/us-politics/trump-ballroom-donors-investigation-congress-b3104134.html",
+   "links": [
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/americas/us-politics/trump-ballroom-donors-investigation-congress-b3104134.html"
+    ],
+    [
+     "New York Times",
+     "https://www.nytimes.com/2026/12/16/us/politics/lutnick-republicans-senate.html"
+    ]
+   ],
+   "bg": {
+    "type": "people",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/JD_Vance_administers_the_oath_of_Howard_Lutnick_as_Commerce_Secretary_%282025%29.jpg/1280px-JD_Vance_administers_the_oath_of_Howard_Lutnick_as_Commerce_Secretary_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "The White House / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": null
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Howard Lutnick faces congressional questioning before commerce secretary confirmation",
+    "people": [
+     "Howard Lutnick"
+    ],
+    "image_query": "US Capitol building",
+    "image_queries": [
+     "Senate chamber",
+     "White House",
+     "Capitol Hill",
+     "US Senate committee room"
+    ],
+    "image_style": "person",
+    "location": "Washington, DC, US",
+    "nearby_city": "Washington, DC",
+    "event_query": "US Senate hearing",
+    "topic_photo": "judge gavel",
+    "label": "US POLITICS",
+    "action_subject": "",
+    "news_time": "2026-12-16T21:10:11+00:00"
+   },
+   "created_at": "2026-12-16T21:31:56.317386+00:00",
+   "news_time": "2026-12-16T21:10:11+00:00",
+   "news_latest": "2026-12-16T21:26:02+00:00",
+   "importance": 6,
+   "caption": "Howard Lutnick faces congressional questioning before commerce secretary confirmation\n\nCompanies face pressure between Congress and the White House regarding Donald Trump ballroom donors. Meanwhile, commerce secretary nominee Howard Lutnick is set to face questioning from Republicans.\n\n💬 Will Republican lawmakers push back against Howard Lutnick during his confirmation?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USPolitics #CommerceSecretary #Congress #7SeasNews",
+   "photo_line": "📷 photo not checked",
+   "status": "posted",
+   "tg_message_id": 1704,
+   "tg_file_id": "AgACAgUAAxkDAAIGqGsjA05skNnqkOlAODqCYT7VmR7CAAJyFGsbhscYVaZ0vH-QDNYcAQADAgADdwADPQQ",
+   "queued_at": "2026-12-16T21:31:59.044064+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-16T21:31:59.044093+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122120975961548584",
+   "posted_at": "2026-12-16T21:32:05.647894+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 16 · 4:32 PM New York · 3:02 AM Sri Lanka\n\n<b>Howard Lutnick faces congressional questioning before commerce secretary confirmation</b>\n<i>New York Times, The Independent</i>\n🟢 <b>Latest:</b> 2:56 AM Sri Lanka (6 min ago) · first reported 2:40 AM\n📷 photo not checked\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122120975961548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “Howard Lutnick faces Senate scrutiny over Nvidia chip exports”. Tap 🗑 Delete if it's the same news.</i>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1421,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122120975961548584_1210727561310489"
   }
  },
  "seen_links": [
-  "https://www.foxnews.com/politics/rubio-warns-democratic-effort-defund-iran-operations-puts-us-troops-danger",
-  "https://www.nbcnews.com/world/haiti/haiti-opens-new-public-hospital-major-triumph-violent-gangs-rcna612479",
-  "https://abcnews.com/International/wireStory/haiti-opens-new-public-hospital-major-triumph-violent-138611776",
-  "https://www.washingtonexaminer.com/news/business/4820747/flock-guts-staff-slower-growth/",
   "https://thehill.com/business/6254992-flock-safety-lays-off-staff/",
   "https://thehill.com/policy/defense/6255278-air-force-officer-released/",
   "https://www.cbsnews.com/news/justice-department-memo-qatar-air-force-one/",
@@ -13646,7 +13730,11 @@
   "https://thehill.com/policy/technology/6285584-google-settled-ftc-ai-fine/",
   "https://www.upi.com/Top_News/US/2026/12/16/Google-capitulates-including-AI-classrooms-pays-1B-FTC-fine/4051797444547/",
   "https://www.washingtonexaminer.com/news/campaigns/presidential/4836753/vance-accuses-rand-paul-doing-bidding-communist-china/",
-  "https://www.foxnews.com/politics/sen-rand-paul-suggests-vp-jd-vance-believes-way-we-win-being-softer-socialism"
+  "https://www.foxnews.com/politics/sen-rand-paul-suggests-vp-jd-vance-believes-way-we-win-being-softer-socialism",
+  "https://www.independent.co.uk/news/world/americas/us-politics/trump-ballroom-donors-investigation-congress-b3104134.html",
+  "https://www.nytimes.com/2026/12/16/us/politics/lutnick-republicans-senate.html",
+  "https://www.upi.com/Top_News/US/2026/12/16/Democrats-introduce-AI-Bill-Rights-guide-next-Congress/4371797452672/",
+  "https://www.foxnews.com/politics/reporters-notebook-three-bills-test-congress-time-runs-out-amid-christmas-crunch"
  ],
  "recent_topics": [
   [
@@ -17071,19 +17159,64 @@
     "win"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-16T21:31:59.043889+00:00",
+   [
+    "ballroom",
+    "bind",
+    "deadlin",
+    "democratic",
+    "donor",
+    "epstein",
+    "fac",
+    "get",
+    "good",
+    "grill",
+    "legislation",
+    "lutnick",
+    "official",
+    "president",
+    "sid",
+    "sign",
+    "silent",
+    "stay",
+    "trump",
+    "veto",
+    "wrath"
+   ],
+   "0b8f78b006"
+  ],
+  [
+   "2026-12-16T21:32:05.647875+00:00",
+   [
+    "bill",
+    "christma",
+    "congress",
+    "crunch",
+    "democrat",
+    "guid",
+    "hous",
+    "introduc",
+    "next",
+    "notebook",
+    "reporter",
+    "right",
+    "run",
+    "test",
+    "tim",
+    "unveil"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-16T21:16:13.498779+00:00",
+ "last_draft_at": "2026-12-16T21:31:21.074409+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-16T21:15:39.845732+00:00",
  "run_log": [
-  "12-16 19:00:47 run start",
-  "12-16 19:03:54 listening 8 min",
-  "12-16 19:12:18 listening done",
-  "12-16 19:12:18 run end after 690 s",
   "12-16 19:15:32 run start",
   "12-16 19:16:55 listening 10 min",
   "12-16 19:26:57 listening done",
@@ -17119,12 +17252,15 @@
   "12-16 21:15:39 run start",
   "12-16 21:16:22 listening 11 min",
   "12-16 21:27:15 listening done",
-  "12-16 21:27:15 run end after 696 s"
+  "12-16 21:27:15 run end after 696 s",
+  "12-16 21:31:20 run start",
+  "12-16 21:32:21 listening 10 min",
+  "12-16 21:42:51 listening done",
+  "12-16 21:42:51 run end after 690 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Washington_DC_Skyline.jpg/1920px-Washington_DC_Skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/8/8b/Jerusalem-2013%282%29-Temple_Mount-Dome_of_the_Rock_%28SE_exposure%29.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Streets_of_the_downtown_Brussels_decorated_for_the_upcomming_Christmas_and_New_Year_celebrations._Belgium%2C_Western_Europe._3_December%2C_2015.jpg/1920px-Streets_of_the_downtown_Brussels_decorated_for_the_upcomming_Christmas_and_New_Year_celebrations._Belgium%2C_Western_Europe._3_December%2C_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Pope_Leo_XIV_3_%28cropped%29.jpg/1280px-Pope_Leo_XIV_3_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -17163,7 +17299,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/US_Capitol_west_side_at_dusk.JPG/1920px-US_Capitol_west_side_at_dusk.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/3/37/US_Capitol_Dome_High_Res_Jan_2006.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Donald_Trump_official_portrait_%28cropped%29.jpg/1280px-Donald_Trump_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://upload.wikimedia.org/wikipedia/commons/4/4d/Washington_DC_Skyline.jpg"
+   "https://upload.wikimedia.org/wikipedia/commons/4/4d/Washington_DC_Skyline.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/JD_Vance_administers_the_oath_of_Howard_Lutnick_as_Commerce_Secretary_%282025%29.jpg/1280px-JD_Vance_administers_the_oath_of_Howard_Lutnick_as_Commerce_Secretary_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -21112,11 +21249,6 @@
    "washington dc skyline"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Speed_%28_Cargo_ship%29_MMSI_205332390.jpg/1920px-Speed_%28_Cargo_ship%29_MMSI_205332390.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|7c4943ca": {
-    "s": 10,
-    "w": "cargo ship on river",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/EP_Plenary_session_-_Voting_session_-_53866909104.jpg/1920px-EP_Plenary_session_-_Voting_session_-_53866909104.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|7c9d5bae": {
     "s": 0,
     "w": "hand giving thumbs up",
@@ -23611,6 +23743,11 @@
     "s": 0,
     "w": "Washington Square Arch, New York",
     "p": "wrong city (New York instead of Washington)"
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/a/aa/Howard_Lutnick_interviewed_in_Nothing_Left_Unsaid_Podcast_%282024%29_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|person: Howard Lutnick": {
+    "s": 0,
+    "w": "man in a suit",
+    "p": "Person pictured is not Howard Lutnick."
    }
   }
  },
@@ -23622,10 +23759,10 @@
   "2026-12-13": 32,
   "2026-12-14": 32,
   "2026-12-15": 30,
-  "2026-12-16": 22
+  "2026-12-16": 23
  },
- "last_auto_at": "2026-12-16T20:48:41.103066+00:00",
- "last_post_at": "2026-12-16T20:49:00.526791+00:00",
+ "last_auto_at": "2026-12-16T21:32:05.647894+00:00",
+ "last_post_at": "2026-12-16T21:32:11.122370+00:00",
  "reels_count": {
   "2026-12-10": 3,
   "2026-12-11": 3,
