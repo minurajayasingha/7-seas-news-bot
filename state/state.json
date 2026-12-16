@@ -10812,8 +10812,6 @@
   }
  },
  "seen_links": [
-  "https://www.france24.com/en/video/20261202-chinese-cuisine-gains-landmark-unesco-recognition",
-  "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
   "https://thehill.com/opinion/technology/6252437-bipartisan-tech-policy-opportunities/",
   "https://www.washingtonexaminer.com/op-eds/4818684/iran-bread-controls-us-pressure-campaign/",
   "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
@@ -12811,28 +12809,11 @@
   "https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel?traffic_source=rss",
   "https://www.independent.co.uk/news/world/africa/kilifi-kenya-hippo-anthrax-deaths-b3103880.html",
   "https://www.cbsnews.com/news/hippo-meat-anthrax-kenya-human-deaths/",
-  "https://www.euronews.com/2026/12/16/anthrax-infected-hippo-meat-kills-five-people-and-sends-23-to-hospital-in-kenya"
+  "https://www.euronews.com/2026/12/16/anthrax-infected-hippo-meat-kills-five-people-and-sends-23-to-hospital-in-kenya",
+  "https://abcnews.com/International/wireStory/brazils-supreme-court-upholds-law-reduce-prison-time-138973995",
+  "https://www.nytimes.com/2026/12/16/world/americas/brazil-supreme-court-online-disinformation.html"
  ],
  "recent_topics": [
-  [
-   "2026-12-13T15:01:48.588902+00:00",
-   [
-    "address",
-    "contribut",
-    "diplomatic",
-    "gaza",
-    "israel",
-    "lapid",
-    "noth",
-    "palestinian",
-    "relation",
-    "restor",
-    "security",
-    "suffer",
-    "vow"
-   ],
-   "08f2522047"
-  ],
   [
    "2026-12-13T15:15:57.336515+00:00",
    [
@@ -16232,17 +16213,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-16T14:46:23.780134+00:00",
+ "last_draft_at": "2026-12-16T14:58:56.900397+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-16T14:15:46.972322+00:00",
  "run_log": [
-  "12-16 12:30:43 run start",
-  "12-16 12:32:05 listening 10 min",
-  "12-16 12:42:10 listening done",
-  "12-16 12:42:10 run end after 686 s",
   "12-16 12:45:40 run start",
   "12-16 12:47:42 listening 9 min",
   "12-16 12:57:21 listening done",
@@ -16278,7 +16255,11 @@
   "12-16 14:46:23 run start",
   "12-16 14:46:42 listening 11 min",
   "12-16 14:58:01 listening done",
-  "12-16 14:58:01 run end after 697 s"
+  "12-16 14:58:01 run end after 697 s",
+  "12-16 14:58:55 run start",
+  "12-16 15:00:36 listening 10 min",
+  "12-16 15:10:40 listening done",
+  "12-16 15:10:40 run end after 705 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -24442,7 +24423,9 @@
    ],
    "done": {
     "tt1": true,
-    "log1": true
+    "log1": true,
+    "tt2": true,
+    "log2": true
    }
   }
  },
