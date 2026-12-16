@@ -10812,11 +10812,6 @@
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-kyiv-attack-putin-zelensky-uk-b3095086.html",
-  "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
-  "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal?traffic_source=rss",
-  "https://www.independent.co.uk/news/world/middle-east/us-army-iran-drone-kuwait-b3095262.html",
-  "https://www.euronews.com/2026/12/02/iranian-drone-that-killed-six-soldiers-in-kuwait-evaded-us-defences-army-inquiry-says",
   "https://www.independent.co.uk/news/world/europe/cambodia-russia-soldiers-job-scam-b3095252.html",
   "https://abcnews.com/International/wireStory/cambodia-investigate-viral-plea-purportedly-man-forced-fight-138592351",
   "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
@@ -12811,7 +12806,12 @@
   "https://kyivindependent.com/zelensky-arrives-in-paris-to-meet-macron-after-g20-summit/",
   "https://www.theguardian.com/world/2026/dec/16/french-far-right-tribute-holocaust-survivor-ginette-kolinka",
   "https://www.independent.co.uk/news/world/europe/le-pen-national-rally-auschwitz-rn-b3103551.html",
-  "https://www.france24.com/en/france/20261216-french-far-right-party-to-attend-holocaust-survivor-s-tribute-defying-family-s-wishes"
+  "https://www.france24.com/en/france/20261216-french-far-right-party-to-attend-holocaust-survivor-s-tribute-defying-family-s-wishes",
+  "https://www.independent.co.uk/news/world/americas/us-politics/maduro-raid-soldiers-betting-polymarket-gannon-van-dyke-b3103768.html",
+  "https://www.bbc.co.uk/news/articles/crn4keqj112po?at_medium=RSS&at_campaign=rss",
+  "https://www.cbsnews.com/news/us-army-specialist-bet-maduro-downfall-testifies/",
+  "https://www.washingtonpost.com/health/2026/12/16/majority-americans-support-government-run-health-care-first-time-poll-finds/",
+  "https://www.axios.com/2026/12/16/gallup-poll-government-run-health-care-majority-2026"
  ],
  "recent_topics": [
   [
@@ -16287,19 +16287,32 @@
     "wish"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-16T12:47:42.705166+00:00",
+   [
+    "american",
+    "back",
+    "car",
+    "find",
+    "government-run",
+    "health",
+    "historic",
+    "majority",
+    "poll",
+    "support",
+    "tim"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-16T12:30:44.329555+00:00",
+ "last_draft_at": "2026-12-16T12:45:40.773515+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-16T12:15:36.080361+00:00",
  "run_log": [
-  "12-16 10:15:32 run start",
-  "12-16 10:16:21 listening 11 min",
-  "12-16 10:27:14 listening done",
-  "12-16 10:27:14 run end after 701 s",
   "12-16 10:30:40 run start",
   "12-16 10:30:50 listening 11 min",
   "12-16 10:42:09 listening done",
@@ -16335,7 +16348,11 @@
   "12-16 12:30:43 run start",
   "12-16 12:32:05 listening 10 min",
   "12-16 12:42:10 listening done",
-  "12-16 12:42:10 run end after 686 s"
+  "12-16 12:42:10 run end after 686 s",
+  "12-16 12:45:40 run start",
+  "12-16 12:47:42 listening 9 min",
+  "12-16 12:57:21 listening done",
+  "12-16 12:57:21 run end after 700 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
