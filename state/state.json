@@ -10812,11 +10812,6 @@
   }
  },
  "seen_links": [
-  "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
-  "https://www.euronews.com/2026/12/02/china-recently-conducted-space-based-weapons-system-test-pentagon-says",
-  "https://www.cbsnews.com/news/supreme-court-to-weigh-ban-ar-15-rifles-guns/",
-  "https://thehill.com/regulation/court-battles/6252445-supreme-court-assault-weapons-ban-challenge/",
-  "https://www.aljazeera.com/news/2026/12/2/us-supreme-court-to-hear-cases-against-assault-weapon-bans-what-we-know?traffic_source=rss",
   "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html",
   "https://www.washingtonexaminer.com/opinion/beltway-confidential/4818897/what-jd-vance-misunderstands-about-ukraine-war/",
   "https://www.france24.com/en/video/20261202-rubio-heads-to-nato-amid-growing-frustration-over-us-handling-of-ukraine-war",
@@ -12811,7 +12806,12 @@
   "https://www.theguardian.com/uk-news/2026/dec/16/tommy-robinson-suspended-entence-harassment-journalists",
   "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
   "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-  "https://www.today.com/video/4-states-sue-anthropic-openai-and-others-over-safety-concerns-275359813668"
+  "https://www.today.com/video/4-states-sue-anthropic-openai-and-others-over-safety-concerns-275359813668",
+  "https://thehill.com/policy/international/6284038-volodymyr-zelensky-russia-ukraine-war-elections-step-down/",
+  "https://www.independent.co.uk/news/world/europe/zelensky-step-down-putin-ukraine-war-russia-b3103500.html",
+  "https://www.upi.com/Top_News/US/2026/12/16/Trump-defense-lack-Putin-criticism/5271797400897/",
+  "https://www.france24.com/en/video/20261216-eu-s-kallas-visits-jerusalem-and-west-bank-as-israel-looks-to-rebuild-ties",
+  "https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel?traffic_source=rss"
  ],
  "recent_topics": [
   [
@@ -16265,19 +16265,35 @@
     "tim"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-16T13:31:37.282145+00:00",
+   [
+    "ally",
+    "bank",
+    "europ",
+    "israel",
+    "jerusalem",
+    "kalla",
+    "look",
+    "mov",
+    "normalis",
+    "palestin",
+    "rebuild",
+    "tie",
+    "visit",
+    "west"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-16T13:16:31.703544+00:00",
+ "last_draft_at": "2026-12-16T13:31:03.505337+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-16T13:15:54.587665+00:00",
  "run_log": [
-  "12-16 11:00:44 run start",
-  "12-16 11:00:54 listening 11 min",
-  "12-16 11:12:13 listening done",
-  "12-16 11:12:13 run end after 688 s",
   "12-16 11:15:32 run start",
   "12-16 11:16:47 listening 10 min",
   "12-16 11:27:15 listening done",
@@ -16313,7 +16329,11 @@
   "12-16 13:15:54 run start",
   "12-16 13:16:56 listening 10 min",
   "12-16 13:27:27 listening done",
-  "12-16 13:27:27 run end after 693 s"
+  "12-16 13:27:27 run end after 693 s",
+  "12-16 13:31:03 run start",
+  "12-16 13:31:37 listening 11 min",
+  "12-16 13:42:32 listening done",
+  "12-16 13:42:32 run end after 689 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
