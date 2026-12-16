@@ -10812,9 +10812,6 @@
   }
  },
  "seen_links": [
-  "https://www.france24.com/en/europe/20261202-massive-ukraine-drone-attack-kills-at-least-three-people-in-russia-authorities-say",
-  "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
-  "https://abcnews.com/International/wireStory/poland-urges-nato-destroying-russian-missiles-drones-land-138591720",
   "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-kyiv-attack-putin-zelensky-uk-b3095086.html",
   "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
   "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal?traffic_source=rss",
@@ -12811,7 +12808,10 @@
   "https://abcnews.com/International/wireStory/igor-dodik-son-former-president-elected-prime-minister-138966778",
   "https://www.aljazeera.com/news/2026/12/16/igor-dodik-becomes-youngest-pm-of-bosnias-serbs-after-fathers-ouster?traffic_source=rss",
   "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
-  "https://kyivindependent.com/zelensky-arrives-in-paris-to-meet-macron-after-g20-summit/"
+  "https://kyivindependent.com/zelensky-arrives-in-paris-to-meet-macron-after-g20-summit/",
+  "https://www.theguardian.com/world/2026/dec/16/french-far-right-tribute-holocaust-survivor-ginette-kolinka",
+  "https://www.independent.co.uk/news/world/europe/le-pen-national-rally-auschwitz-rn-b3103551.html",
+  "https://www.france24.com/en/france/20261216-french-far-right-party-to-attend-holocaust-survivor-s-tribute-defying-family-s-wishes"
  ],
  "recent_topics": [
   [
@@ -16263,19 +16263,39 @@
     "zelenskyy"
    ],
    "5837c5ab20"
+  ],
+  [
+   "2026-12-16T12:32:05.900404+00:00",
+   [
+    "anger",
+    "attend",
+    "auschwitz",
+    "defy",
+    "despit",
+    "family",
+    "far-right",
+    "french",
+    "holocaust",
+    "lat",
+    "national",
+    "party",
+    "pen",
+    "plea",
+    "rally",
+    "survivor",
+    "tribut",
+    "wish"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-16T12:16:23.497353+00:00",
+ "last_draft_at": "2026-12-16T12:30:44.329555+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-16T12:15:36.080361+00:00",
  "run_log": [
-  "12-16 10:00:43 run start",
-  "12-16 10:01:21 listening 11 min",
-  "12-16 10:12:15 listening done",
-  "12-16 10:12:15 run end after 691 s",
   "12-16 10:15:32 run start",
   "12-16 10:16:21 listening 11 min",
   "12-16 10:27:14 listening done",
@@ -16311,7 +16331,11 @@
   "12-16 12:15:35 run start",
   "12-16 12:16:42 listening 10 min",
   "12-16 12:27:12 listening done",
-  "12-16 12:27:12 run end after 696 s"
+  "12-16 12:27:12 run end after 696 s",
+  "12-16 12:30:43 run start",
+  "12-16 12:32:05 listening 10 min",
+  "12-16 12:42:10 listening done",
+  "12-16 12:42:10 run end after 686 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
