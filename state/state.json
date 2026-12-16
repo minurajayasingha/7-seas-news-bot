@@ -11278,9 +11278,6 @@
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/features/2026/12/2/displaced-families-seek-shelter-from-another-storm-as-flooding-hits-gaza?traffic_source=rss",
-  "https://thehill.com/homenews/senate/6254226-thune-calls-lutnick-testimony/",
-  "https://www.cbsnews.com/news/howard-lutnick-testify-senate-banking-nvidia-jensen-huang/",
   "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html",
   "https://www.washingtonexaminer.com/news/washington-secrets/4819125/rnc-chair-private-shrug-election-wipeout-reveals-party-divides/",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-white-house-museum-tour-b3095660.html",
@@ -13277,7 +13274,10 @@
   "https://www.washingtonexaminer.com/news/justice/4836083/five-banks-trump-conservatives-christian-pirro/",
   "https://www.cbsnews.com/news/debanking-report-jeanine-pirro-big-banks-trump/",
   "https://www.france24.com/en/video/20261216-what-is-europe-s-freya-missile-system-for-ukraine",
-  "https://abcnews.com/International/wireStory/zelenskyy-seeks-european-backing-build-new-missile-defense-138968032"
+  "https://abcnews.com/International/wireStory/zelenskyy-seeks-european-backing-build-new-missile-defense-138968032",
+  "https://www.cbsnews.com/news/supreme-court-declines-intervene-washington-transgender-athlete-policy/",
+  "https://www.foxnews.com/politics/alito-thomas-rip-supreme-court-over-refusal-protect-girl-who-alleges-assault-trans-wrestler",
+  "https://www.nbcnews.com/politics/supreme-court/supreme-court-formally-ends-bitter-alabama-redistricting-fight-rcna607715"
  ],
  "recent_topics": [
   [
@@ -16696,19 +16696,49 @@
     "zelenskyy"
    ],
    "6826f98b66"
+  ],
+  [
+   "2026-12-16T18:01:15.954102+00:00",
+   [
+    "alabama",
+    "alito",
+    "alleg",
+    "assault",
+    "athlet",
+    "bitter",
+    "brazil",
+    "court",
+    "end",
+    "fak",
+    "fight",
+    "formally",
+    "girl",
+    "interven",
+    "policy",
+    "protect",
+    "redistrict",
+    "refusal",
+    "rip",
+    "scandal",
+    "shaken",
+    "suprem",
+    "thoma",
+    "tran",
+    "transgender",
+    "war",
+    "won't",
+    "wrestler"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-16T17:45:33.064584+00:00",
+ "last_draft_at": "2026-12-16T18:01:14.060394+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-16T17:15:36.491705+00:00",
  "run_log": [
-  "12-16 15:35:14 run start",
-  "12-16 15:38:41 listening 8 min",
-  "12-16 15:47:04 listening done",
-  "12-16 15:47:04 run end after 709 s",
   "12-16 15:47:33 run start",
   "12-16 15:50:12 listening 9 min",
   "12-16 15:59:00 listening done",
@@ -16744,7 +16774,11 @@
   "12-16 17:45:32 run start",
   "12-16 17:46:40 listening 10 min",
   "12-16 17:57:09 listening done",
-  "12-16 17:57:09 run end after 696 s"
+  "12-16 17:57:09 run end after 696 s",
+  "12-16 18:01:13 run start",
+  "12-16 18:01:15 listening 11 min",
+  "12-16 18:13:01 listening done",
+  "12-16 18:13:01 run end after 708 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
