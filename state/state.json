@@ -11908,8 +11908,6 @@
   }
  },
  "seen_links": [
-  "https://www.upi.com/Top_News/US/2026/12/02/Howard-Lutnick-nvidia-congress/4901796227613/",
-  "https://thehill.com/homenews/administration/6255401-vitello-claims-ice-training-rushed/",
   "https://www.foxnews.com/politics/exclusive-ice-arrests-nearly-139000-illegal-immigrants-dui-charges-convictions-president-trump",
   "https://thehill.com/newsletters/defense-national-security/6255529-trump-deems-syria-eligible-for-us-military-assistance/",
   "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance?traffic_source=rss",
@@ -13907,42 +13905,11 @@
   "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html",
   "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
   "https://thehill.com/homenews/senate/6286185-ossoff-demands-desantis-answers/",
-  "https://www.nbcnews.com/politics/congress/sen-jon-ossoff-says-coward-ron-desantis-must-answer-human-rights-abuse-rcna614987"
+  "https://www.nbcnews.com/politics/congress/sen-jon-ossoff-says-coward-ron-desantis-must-answer-human-rights-abuse-rcna614987",
+  "https://www.washingtonexaminer.com/news/crime/4836832/nypd-deploy-200-officers-subway-liang-killing/",
+  "https://thehill.com/homenews/state-watch/6285933-nypd-expedites-subway-officers/"
  ],
  "recent_topics": [
-  [
-   "2026-12-13T22:45:50.710942+00:00",
-   [
-    "carney",
-    "earth",
-    "lula",
-    "meet",
-    "rais",
-    "rar",
-    "sheinbaum",
-    "shortag",
-    "stak",
-    "trump"
-   ],
-   "skipped"
-  ],
-  [
-   "2026-12-13T22:46:09.779281+00:00",
-   [
-    "car",
-    "crenshaw",
-    "dont",
-    "effect",
-    "forward",
-    "iran",
-    "midterm",
-    "trump",
-    "vanc",
-    "war",
-    "way"
-   ],
-   "31458e60d8"
-  ],
   [
    "2026-12-13T22:59:33.861637+00:00",
    [
@@ -17462,19 +17429,32 @@
     "trad"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-16T22:43:16.081832+00:00",
+   [
+    "200",
+    "add",
+    "deployment",
+    "expedit",
+    "jacky",
+    "kill",
+    "liang",
+    "nypd",
+    "officer",
+    "subway",
+    "system"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-16T22:30:48.501890+00:00",
+ "last_draft_at": "2026-12-16T22:43:05.497403+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-16T22:15:34.534236+00:00",
  "run_log": [
-  "12-16 20:15:35 run start",
-  "12-16 20:16:44 listening 10 min",
-  "12-16 20:27:12 listening done",
-  "12-16 20:27:12 run end after 697 s",
   "12-16 20:30:39 run start",
   "12-16 20:30:59 listening 11 min",
   "12-16 20:42:18 listening done",
@@ -17510,7 +17490,11 @@
   "12-16 22:30:48 run start",
   "12-16 22:31:44 listening 11 min",
   "12-16 22:42:37 listening done",
-  "12-16 22:42:37 run end after 709 s"
+  "12-16 22:42:37 run end after 709 s",
+  "12-16 22:43:04 run start",
+  "12-16 22:43:16 listening 11 min",
+  "12-16 22:54:35 listening done",
+  "12-16 22:54:35 run end after 690 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
