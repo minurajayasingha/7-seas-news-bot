@@ -11169,9 +11169,6 @@
   }
  },
  "seen_links": [
-  "https://www.cbsnews.com/news/rep-ayanna-pressley-transported-to-hospital-debilitating-head-pain/",
-  "https://www.washingtonexaminer.com/news/4819890/ford-recalls-suv-models-carbon-monoxide-deaths/",
-  "https://www.independent.co.uk/news/world/americas/ford-recall-carbon-monoxide-exhaust-leak-suvs-b3095488.html",
   "https://www.bbc.co.uk/news/articles/c8qlqkpr4n0wo?at_medium=RSS&at_campaign=rss",
   "https://news.sky.com/story/two-children-and-police-officer-shot-dead-in-new-jersey-before-gunman-killed-13619107",
   "https://abcnews.com/International/wireStory/unesco-recognizes-palestinian-bread-intangible-world-heritage-138599708",
@@ -13168,7 +13165,10 @@
   "https://thehill.com/regulation/court-battles/6284599-scotus-vacates-alabama-maps/",
   "https://www.washingtonexaminer.com/news/world/4835862/burnham-criminal-sanctions-leaked-memo-trump-angry-bird-russia/",
   "https://www.washingtonpost.com/world/2026/12/16/uk-investigating-leak-ambassadors-angry-bird-trump-memo/",
-  "https://www.upi.com/Top_News/World-News/2026/12/16/US-probe-into-diplomatic-cable-leak/7231797413023/"
+  "https://www.upi.com/Top_News/World-News/2026/12/16/US-probe-into-diplomatic-cable-leak/7231797413023/",
+  "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+  "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
+  "https://www.nbcnews.com/world/israel/israel-jerusalem-racist-protests-netanyahu-test-eisenkot-government-rcna614873"
  ],
  "recent_topics": [
   [
@@ -16574,19 +16574,34 @@
     "voter"
    ],
    "4d7ff5f22f"
+  ],
+  [
+   "2026-12-16T17:01:15.814595+00:00",
+   [
+    "anti-government",
+    "arab",
+    "attack",
+    "condemn",
+    "eisenkot",
+    "government",
+    "israel",
+    "jerusalem",
+    "protest",
+    "racist",
+    "target",
+    "test",
+    "violenc"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-16T16:45:39.050819+00:00",
+ "last_draft_at": "2026-12-16T17:00:53.235236+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-16T16:15:40.317799+00:00",
  "run_log": [
-  "12-16 14:46:23 run start",
-  "12-16 14:46:42 listening 11 min",
-  "12-16 14:58:01 listening done",
-  "12-16 14:58:01 run end after 697 s",
   "12-16 14:58:55 run start",
   "12-16 15:00:36 listening 10 min",
   "12-16 15:10:40 listening done",
@@ -16622,7 +16637,11 @@
   "12-16 16:45:38 run start",
   "12-16 16:46:25 listening 11 min",
   "12-16 16:57:20 listening done",
-  "12-16 16:57:20 run end after 701 s"
+  "12-16 16:57:20 run end after 701 s",
+  "12-16 17:00:52 run start",
+  "12-16 17:01:15 listening 11 min",
+  "12-16 17:12:38 listening done",
+  "12-16 17:12:38 run end after 706 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -24788,7 +24807,9 @@
     "tt1": true,
     "log1": true,
     "tt2": true,
-    "log2": true
+    "log2": true,
+    "tt3": true,
+    "log3": true
    }
   }
  },
