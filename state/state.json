@@ -11732,14 +11732,105 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122120975961548584_1210727561310489"
+  },
+  "27dbc3b356": {
+   "id": "27dbc3b356",
+   "headline": "National Park Service allows firearms in public facilities",
+   "summary": "The National Park Service announced that visitors may now legally bring firearms into public park facilities. The policy change permits guns in areas such as visitor centers, provided state and local laws allow it.",
+   "label": "US POLITICS",
+   "hook": "",
+   "key_points": [
+    "The change is effective immediately.",
+    "Guns remain barred from employee offices.",
+    "Firearms must comply with local and state laws."
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#NationalParks",
+    "#GunLaws",
+    "#USNews"
+   ],
+   "sources": [
+    "ABC News",
+    "CBS News",
+    "The Hill"
+   ],
+   "link": "https://abcnews.com/Politics/wireStory/national-park-service-allows-visitors-carry-guns-visitor-138985726",
+   "links": [
+    [
+     "ABC News",
+     "https://abcnews.com/Politics/wireStory/national-park-service-allows-visitors-carry-guns-visitor-138985726"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/national-park-service-will-allow-visitors-carry-guns-public-facilities/"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/policy/energy-environment/6285791-national-park-guns-policy-change/"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Interstate_Park_Ranger_Station_Wisconsin.jpg/1920px-Interstate_Park_Ranger_Station_Wisconsin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Royalbroil / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 9,
+      "shows": "park ranger station"
+     }
+    ],
+    "_loaded": 1
+   },
+   "img_post": {
+    "headline": "National Park Service allows firearms in public facilities",
+    "people": [],
+    "image_query": "National Park visitor center",
+    "image_queries": [
+     "National Park visitor center",
+     "US national park sign",
+     "park ranger station",
+     "nature reserve entrance"
+    ],
+    "image_style": "scene",
+    "location": "United States",
+    "nearby_city": "Washington, DC",
+    "event_query": "National Park Service building",
+    "topic_photo": "national park sign",
+    "label": "US POLITICS",
+    "action_subject": "National Park visitor center",
+    "news_time": "2026-12-16T20:18:20+00:00"
+   },
+   "created_at": "2026-12-16T21:46:10.154733+00:00",
+   "news_time": "2026-12-16T20:18:20+00:00",
+   "news_latest": "2026-12-16T21:32:53+00:00",
+   "importance": 7,
+   "caption": "🚨 BREAKING: National Park Service allows firearms in public facilities\n\nThe National Park Service announced that visitors may now legally bring firearms into public park facilities. The policy change permits guns in areas such as visitor centers, provided state and local laws allow it.\n\nWhat we know so far:\n• The change is effective immediately.\n• Guns remain barred from employee offices.\n• Firearms must comply with local and state laws.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#NationalParks #GunLaws #USNews #7SeasNews",
+   "photo_line": "📷 9/10 park ranger station",
+   "status": "posted",
+   "tg_message_id": 1705,
+   "tg_file_id": "AgACAgUAAxkDAAIGqWsjBqM5aG1H8br9YOjR3tQgz9FtAAJzFGsbhscYVT8I5Zx_C2m-AQADAgADdwADPQQ",
+   "queued_at": "2026-12-16T21:46:12.213201+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-16T21:46:12.213240+00:00",
+   "post_label": "🤖 Auto-posting + Reel",
+   "fb_post_id": "1413030521900096_122120979453548584",
+   "posted_at": "2026-12-16T21:46:12.501095+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 16 · 4:46 PM New York · 3:16 AM Sri Lanka\n\n<b>National Park Service allows firearms in public facilities</b>\n<i>ABC News, CBS News, The Hill</i>\n🟢 <b>Latest:</b> 3:02 AM Sri Lanka (13 min ago) · first reported 1:48 AM\n📷 9/10 park ranger station\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122120979453548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1422,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122120979453548584_29372001659158644",
+   "fb_story_id": "1871812134158897",
+   "fb_reel_id": "1213729654554988",
+   "reel_status": "live"
   }
  },
  "seen_links": [
-  "https://thehill.com/business/6254992-flock-safety-lays-off-staff/",
-  "https://thehill.com/policy/defense/6255278-air-force-officer-released/",
-  "https://www.cbsnews.com/news/justice-department-memo-qatar-air-force-one/",
-  "https://www.washingtonexaminer.com/policy/healthcare/4820781/rfk-jr-advances-school-lunch-overhaul-ultraprocessed-foods-definition/",
-  "https://www.nbcnews.com/health/health-news/ultraprocessed-food-definition-school-meal-changes-trump-admin-rcna612360",
   "https://thehill.com/homenews/campaign/6255241-lucas-county-uncounted-ballots/",
   "https://www.foxnews.com/politics/newfound-votes-flip-ohio-state-house-election-result-republican-democrat",
   "https://www.washingtonpost.com/politics/2026/12/02/trump-calls-schumer-congratulate-him-election-senate-majority-leader/",
@@ -13734,7 +13825,12 @@
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-ballroom-donors-investigation-congress-b3104134.html",
   "https://www.nytimes.com/2026/12/16/us/politics/lutnick-republicans-senate.html",
   "https://www.upi.com/Top_News/US/2026/12/16/Democrats-introduce-AI-Bill-Rights-guide-next-Congress/4371797452672/",
-  "https://www.foxnews.com/politics/reporters-notebook-three-bills-test-congress-time-runs-out-amid-christmas-crunch"
+  "https://www.foxnews.com/politics/reporters-notebook-three-bills-test-congress-time-runs-out-amid-christmas-crunch",
+  "https://www.independent.co.uk/news/world/americas/us-politics/ohio-missing-votes-secretary-of-state-resignations-b3104174.html",
+  "https://abcnews.com/Politics/wireStory/ohio-secretary-state-demands-local-election-board-resign-138982208",
+  "https://abcnews.com/Politics/wireStory/national-park-service-allows-visitors-carry-guns-visitor-138985726",
+  "https://www.cbsnews.com/news/national-park-service-will-allow-visitors-carry-guns-public-facilities/",
+  "https://thehill.com/policy/energy-environment/6285791-national-park-guns-policy-change/"
  ],
  "recent_topics": [
   [
@@ -17208,19 +17304,58 @@
     "unveil"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-16T21:46:00.399046+00:00",
+   [
+    "2567",
+    "board",
+    "demand",
+    "election",
+    "flipp",
+    "legislativ",
+    "local",
+    "miss",
+    "ohio",
+    "rac",
+    "resign",
+    "resignation",
+    "seat",
+    "secretary",
+    "stat",
+    "vot"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-16T21:46:12.213044+00:00",
+   [
+    "allow",
+    "area",
+    "bring",
+    "build",
+    "carry",
+    "center",
+    "facility",
+    "gun",
+    "national",
+    "now",
+    "other",
+    "park",
+    "public",
+    "servic",
+    "visitor"
+   ],
+   "27dbc3b356"
   ]
  ],
- "last_draft_at": "2026-12-16T21:31:21.074409+00:00",
+ "last_draft_at": "2026-12-16T21:45:40.480305+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-16T21:15:39.845732+00:00",
  "run_log": [
-  "12-16 19:15:32 run start",
-  "12-16 19:16:55 listening 10 min",
-  "12-16 19:26:57 listening done",
-  "12-16 19:26:57 run end after 685 s",
   "12-16 19:31:08 run start",
   "12-16 19:31:24 listening 11 min",
   "12-16 19:42:44 listening done",
@@ -17256,12 +17391,15 @@
   "12-16 21:31:20 run start",
   "12-16 21:32:21 listening 10 min",
   "12-16 21:42:51 listening done",
-  "12-16 21:42:51 run end after 690 s"
+  "12-16 21:42:51 run end after 690 s",
+  "12-16 21:45:40 run start",
+  "12-16 21:46:59 listening 10 min",
+  "12-16 21:57:27 listening done",
+  "12-16 21:57:27 run end after 707 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://upload.wikimedia.org/wikipedia/commons/8/8b/Jerusalem-2013%282%29-Temple_Mount-Dome_of_the_Rock_%28SE_exposure%29.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Streets_of_the_downtown_Brussels_decorated_for_the_upcomming_Christmas_and_New_Year_celebrations._Belgium%2C_Western_Europe._3_December%2C_2015.jpg/1920px-Streets_of_the_downtown_Brussels_decorated_for_the_upcomming_Christmas_and_New_Year_celebrations._Belgium%2C_Western_Europe._3_December%2C_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Pope_Leo_XIV_3_%28cropped%29.jpg/1280px-Pope_Leo_XIV_3_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/%282026%29_AfD_Ulrich_Siegmund_160256184.jpg/1280px-%282026%29_AfD_Ulrich_Siegmund_160256184.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -17300,7 +17438,8 @@
    "https://upload.wikimedia.org/wikipedia/commons/3/37/US_Capitol_Dome_High_Res_Jan_2006.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Donald_Trump_official_portrait_%28cropped%29.jpg/1280px-Donald_Trump_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/4/4d/Washington_DC_Skyline.jpg",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/JD_Vance_administers_the_oath_of_Howard_Lutnick_as_Commerce_Secretary_%282025%29.jpg/1280px-JD_Vance_administers_the_oath_of_Howard_Lutnick_as_Commerce_Secretary_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/JD_Vance_administers_the_oath_of_Howard_Lutnick_as_Commerce_Secretary_%282025%29.jpg/1280px-JD_Vance_administers_the_oath_of_Howard_Lutnick_as_Commerce_Secretary_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Interstate_Park_Ranger_Station_Wisconsin.jpg/1920px-Interstate_Park_Ranger_Station_Wisconsin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -21235,7 +21374,6 @@
    }
   },
   "recent_ideas": [
-   "air defense system",
    "courtroom",
    "white house",
    "supreme court building",
@@ -21246,14 +21384,10 @@
    "police officers at work",
    "us capitol building",
    "us capitol dome",
-   "washington dc skyline"
+   "washington dc skyline",
+   "park ranger station"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/EP_Plenary_session_-_Voting_session_-_53866909104.jpg/1920px-EP_Plenary_session_-_Voting_session_-_53866909104.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|7c9d5bae": {
-    "s": 0,
-    "w": "hand giving thumbs up",
-    "p": "photo shows a hand giving a thumbs up instead of a parliament voting session"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/151428_elections_for_the_26th_knesset_PikiWiki_Israel.jpg/1920px-151428_elections_for_the_26th_knesset_PikiWiki_Israel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|7c9d5bae": {
     "s": 8,
     "w": "voters waiting at polling station",
@@ -23748,6 +23882,11 @@
     "s": 0,
     "w": "man in a suit",
     "p": "Person pictured is not Howard Lutnick."
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Interstate_Park_Ranger_Station_Wisconsin.jpg/1920px-Interstate_Park_Ranger_Station_Wisconsin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|6170dcba": {
+    "s": 9,
+    "w": "park ranger station",
+    "p": ""
    }
   }
  },
@@ -23759,10 +23898,10 @@
   "2026-12-13": 32,
   "2026-12-14": 32,
   "2026-12-15": 30,
-  "2026-12-16": 23
+  "2026-12-16": 24
  },
- "last_auto_at": "2026-12-16T21:32:05.647894+00:00",
- "last_post_at": "2026-12-16T21:32:11.122370+00:00",
+ "last_auto_at": "2026-12-16T21:46:12.501095+00:00",
+ "last_post_at": "2026-12-16T21:46:18.127687+00:00",
  "reels_count": {
   "2026-12-10": 3,
   "2026-12-11": 3,
@@ -23770,7 +23909,7 @@
   "2026-12-13": 3,
   "2026-12-14": 3,
   "2026-12-15": 3,
-  "2026-12-16": 2
+  "2026-12-16": 3
  },
  "roundup": {
   "2026-12-08": {
