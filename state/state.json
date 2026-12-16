@@ -11468,11 +11468,6 @@
   }
  },
  "seen_links": [
-  "https://thehill.com/homenews/administration/6254606-duffy-admits-faa-oversight-failure/",
-  "https://www.upi.com/Top_News/US/2026/12/02/transportation-secretary-sean-duffy-senate-testimony/8141796223581/",
-  "https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech",
-  "https://www.upi.com/Top_News/US/2026/12/02/Sanders-call-national-emergency-over-rapid-AI-development/1781796231060/",
-  "https://www.aljazeera.com/news/2026/12/2/uk-police-arrest-two-on-suspicion-of-aiding-iranian-intelligence?traffic_source=rss",
   "https://abcnews.com/International/wireStory/british-police-arrest-2-london-suburb-suspicion-aiding-138605996",
   "https://www.independent.co.uk/news/world/americas/crime/new-jersey-shooting-cop-two-children-killed-b3095673.html",
   "https://www.nbcnews.com/news/us-news/new-jersey-man-kills-2-children-police-officer-dies-gunfight-authoriti-rcna612370",
@@ -13467,7 +13462,12 @@
   "https://abcnews.com/International/wireStory/lone-wolf-plotted-behead-king-charles-iii-sentenced-138983228",
   "https://www.theguardian.com/uk-news/2026/dec/16/terrorist-plot-behead-soldier-attack-royal-family-sentence",
   "https://www.washingtonexaminer.com/news/campaigns/congressional/4836346/alaska-closes-criminal-investigation-senate-election-per-department-of-public-safety/",
-  "https://abcnews.com/Politics/wireStory/alaska-officials-close-investigation-us-senate-race-find-138982429"
+  "https://abcnews.com/Politics/wireStory/alaska-officials-close-investigation-us-senate-race-find-138982429",
+  "https://www.washingtonexaminer.com/news/justice/4836202/letitia-james-new-york-investigation-nvidia-jensen-huang-scandal/",
+  "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
+  "https://www.nbcnews.com/now/video/new-york-attorney-general-letitia-james-opens-investigation-into-nvidia-275384389787",
+  "https://www.upi.com/Top_News/US/2026/12/16/jensen-huang-foreign-national-affairs/4381797430753/",
+  "https://www.nbcnews.com/business/corporations/jensen-huang-admitted-sex-foreign-nationals-closed-testimony-rcna614878"
  ],
  "recent_topics": [
   [
@@ -16844,17 +16844,13 @@
    "fc37e56a11"
   ]
  ],
- "last_draft_at": "2026-12-16T19:31:09.325834+00:00",
+ "last_draft_at": "2026-12-16T19:45:36.572036+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-16T19:15:33.013539+00:00",
  "run_log": [
-  "12-16 17:15:36 run start",
-  "12-16 17:17:03 listening 10 min",
-  "12-16 17:27:08 listening done",
-  "12-16 17:27:08 run end after 692 s",
   "12-16 17:30:39 run start",
   "12-16 17:33:02 listening 9 min",
   "12-16 17:42:15 listening done",
@@ -16890,7 +16886,11 @@
   "12-16 19:31:08 run start",
   "12-16 19:31:24 listening 11 min",
   "12-16 19:42:44 listening done",
-  "12-16 19:42:44 run end after 695 s"
+  "12-16 19:42:44 run end after 695 s",
+  "12-16 19:45:36 run start",
+  "12-16 19:46:26 listening 11 min",
+  "12-16 19:57:21 listening done",
+  "12-16 19:57:21 run end after 705 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
