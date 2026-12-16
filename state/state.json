@@ -11184,10 +11184,6 @@
   }
  },
  "seen_links": [
-  "https://www.upi.com/Top_News/World-News/2026/12/01/us-suspicious-package-reported-at-RAF-Molesworth/2591796156604/",
-  "https://thehill.com/business/6252264-oil-prices-drive-fuel-drop/",
-  "https://www.nbcnews.com/business/energy/gas-prices-below-350-early-iran-war-rcna612233",
-  "https://www.nbcnews.com/video/vance-urges-republicans-to-stop-skulking-after-midterm-election-losses-274451525724",
   "https://www.newsweek.com/trumps-approval-rating-changed-4-weeks-historic-midterm-loss-12783991",
   "https://www.aljazeera.com/news/2026/12/1/paraguays-former-first-lady-arrested-over-ueno-bank-scandal?traffic_source=rss",
   "https://www.upi.com/Top_News/World-News/2026/12/01/latam-paraguay-ocampos-ueno-arrest/4571796153854/",
@@ -13183,28 +13179,13 @@
   "https://www.foxnews.com/world/colombia-expels-cuban-nicaraguan-diplomats-deadline-trump-warns-failed-nation",
   "https://abcnews.com/International/wireStory/colombias-president-expels-cuban-diplomats-tensions-countries-escalate-138949943",
   "https://www.cbsnews.com/news/u-s-troops-guantanamo-bay-training-cuba/",
-  "https://www.nbcnews.com/video/u-s-military-plans-to-send-troops-to-guantanamo-bay-in-cuba-275338309714"
+  "https://www.nbcnews.com/video/u-s-military-plans-to-send-troops-to-guantanamo-bay-in-cuba-275338309714",
+  "https://www.independent.co.uk/news/world/americas/us-politics/trump-iran-slang-phrase-x-reactions-g20-b3103472.html",
+  "https://www.independent.co.uk/news/world/europe/trump-g20-declaration-iran-ukraine-war-putin-zelensky-b3103452.html",
+  "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
+  "https://www.nytimes.com/2026/12/15/world/war-sudan-ukraine-drones-ice.html"
  ],
  "recent_topics": [
-  [
-   "2026-12-13T02:01:41.460371+00:00",
-   [
-    "attack",
-    "ban",
-    "deadly",
-    "extremism",
-    "guard",
-    "hail",
-    "hero",
-    "kick",
-    "livestream",
-    "mosqu",
-    "security",
-    "violent",
-    "volunteer"
-   ],
-   "skipped"
-  ],
   [
    "2026-12-13T04:31:37.636171+00:00",
    [
@@ -16508,19 +16489,43 @@
     "troop"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-16T02:00:57.784611+00:00",
+   [
+    "3000",
+    "ball",
+    "bizarr",
+    "controversy",
+    "declaration",
+    "draw",
+    "head-scratch",
+    "howl",
+    "iran",
+    "last",
+    "lavrov",
+    "long",
+    "mak",
+    "mention",
+    "modern",
+    "releas",
+    "runn",
+    "theyr",
+    "trump",
+    "ukrain",
+    "war",
+    "word"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-16T01:45:36.033839+00:00",
+ "last_draft_at": "2026-12-16T02:00:42.274232+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-16T01:15:39.963589+00:00",
  "run_log": [
-  "12-15 23:31:07 run start",
-  "12-15 23:31:08 listening 11 min",
-  "12-15 23:42:54 listening done",
-  "12-15 23:42:54 run end after 706 s",
   "12-15 23:45:32 run start",
   "12-15 23:45:42 listening 11 min",
   "12-15 23:57:00 listening done",
@@ -16556,7 +16561,11 @@
   "12-16 01:45:35 run start",
   "12-16 01:45:45 listening 11 min",
   "12-16 01:57:11 listening done",
-  "12-16 01:57:11 run end after 696 s"
+  "12-16 01:57:11 run end after 696 s",
+  "12-16 02:00:41 run start",
+  "12-16 02:00:57 listening 11 min",
+  "12-16 02:12:15 listening done",
+  "12-16 02:12:15 run end after 693 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
