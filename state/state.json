@@ -11091,14 +11091,6 @@
   }
  },
  "seen_links": [
-  "https://www.france24.com/en/economy/20261201-warren-buffett-legendary-investor-former-berkshire-hathaway-ceo-dies-96",
-  "https://www.independent.co.uk/news/world/americas/warren-buffett-dies-berkshire-hathaway-b3095023.html",
-  "https://thehill.com/business/6252610-warren-buffett-dies-berkshire-hathaway/",
-  "https://www.aljazeera.com/news/2026/12/1/warren-buffett?traffic_source=rss",
-  "https://www.axios.com/2026/12/01/warren-buffett-dies-berkshire-hathaway-obitutary",
-  "https://news.sky.com/story/legendary-us-investor-and-philanthropist-warren-buffett-dies-aged-96-13619005",
-  "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
-  "https://www.upi.com/Top_News/US/2026/12/01/senate-democrats-sex-assault-trump-education-department/7651796166426/",
   "https://www.nbcnews.com/news/us-news/senate-democrats-demand-investigation-trump-administrations-handling-c-rcna612215",
   "https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html",
   "https://www.euronews.com/2026/12/01/trump-and-aliyev-sign-strategic-charter-as-us-ends-34-year-restrictions-on-azerbaijan",
@@ -13090,7 +13082,15 @@
   "https://thehill.com/homenews/senate/6283869-rand-paul-vance-socialism-clash/",
   "https://www.washingtonexaminer.com/news/senate/4835497/rand-paul-jabs-jd-vance-socialism-early-2028-preview/",
   "https://www.france24.com/en/americas/20261216-cuba-pardons-more-than-700-prisoners-in-agreement-with-vatican",
-  "https://abcnews.com/International/wireStory/cuba-pardon-700-people-unclear-people-imprisoned-political-138960157"
+  "https://abcnews.com/International/wireStory/cuba-pardon-700-people-unclear-people-imprisoned-political-138960157",
+  "https://www.independent.co.uk/news/world/australasia/new-zealand-pike-river-explosion-suspect-arrest-b3103487.html",
+  "https://abcnews.com/International/wireStory/manslaughter-charges-filed-2010-new-zealand-mine-explosion-138959078",
+  "https://www.upi.com/Top_News/US/2026/12/15/grand-jury-declines-James-Comey/6811797387769/",
+  "https://thehill.com/regulation/court-battles/6283812-grand-jury-rejects-comey-indictment/",
+  "https://www.washingtonpost.com/national-security/2026/12/15/grand-jury-rejected-justice-dept-attempt-prosecute-james-comey-judge-says/",
+  "https://www.nytimes.com/2026/12/15/us/politics/justice-dept-ethics-inquiry-golf.html",
+  "https://www.theguardian.com/us-news/2026/dec/15/james-comey-federal-grand-jury",
+  "https://www.cbsnews.com/news/grand-jury-rejects-james-comey-indictment/"
  ],
  "recent_topics": [
   [
@@ -16495,19 +16495,66 @@
     "you'r"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-16T04:46:11.807798+00:00",
+   [
+    "29",
+    "arrest",
+    "charg",
+    "explosion",
+    "fil",
+    "kill",
+    "man",
+    "manslaughter",
+    "min",
+    "oversea",
+    "polic",
+    "zealand"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-16T04:46:22.352618+00:00",
+   [
+    "alleg",
+    "attempt",
+    "cas",
+    "classifi",
+    "comey",
+    "cours",
+    "declin",
+    "dept",
+    "east",
+    "ethic",
+    "ex-fbi",
+    "federal",
+    "golf",
+    "grand",
+    "head",
+    "indict",
+    "indictment",
+    "inquiry",
+    "jam",
+    "judg",
+    "jury",
+    "justic",
+    "leak",
+    "oppos",
+    "potomac",
+    "prosecut",
+    "reject"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-16T04:31:02.007781+00:00",
+ "last_draft_at": "2026-12-16T04:45:35.279300+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-16T04:18:29.895836+00:00",
  "run_log": [
-  "12-16 02:30:42 run start",
-  "12-16 02:30:51 listening 11 min",
-  "12-16 02:42:09 listening done",
-  "12-16 02:42:09 run end after 687 s",
   "12-16 02:45:35 run start",
   "12-16 02:45:56 listening 11 min",
   "12-16 02:57:17 listening done",
@@ -16543,7 +16590,11 @@
   "12-16 04:31:01 run start",
   "12-16 04:31:16 listening 11 min",
   "12-16 04:42:33 listening done",
-  "12-16 04:42:33 run end after 692 s"
+  "12-16 04:42:33 run end after 692 s",
+  "12-16 04:45:34 run start",
+  "12-16 04:46:22 listening 11 min",
+  "12-16 04:57:17 listening done",
+  "12-16 04:57:17 run end after 702 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
