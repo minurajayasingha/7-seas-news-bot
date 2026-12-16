@@ -10812,9 +10812,6 @@
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/europe/cambodia-russia-soldiers-job-scam-b3095252.html",
-  "https://abcnews.com/International/wireStory/cambodia-investigate-viral-plea-purportedly-man-forced-fight-138592351",
-  "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
   "https://www.independent.co.uk/news/world/americas/nvidia-china-chinese-donald-trump-congress-b3095105.html",
   "https://www.independent.co.uk/news/world/americas/us-politics/howard-lutnick-doj-subpoena-nvidia-china-b3095229.html",
   "https://www.foxnews.com/politics/lutnick-testify-nvidia-scandal-senate-gop-subpoena-threat",
@@ -12811,27 +12808,12 @@
   "https://www.bbc.co.uk/news/articles/crn4keqj112po?at_medium=RSS&at_campaign=rss",
   "https://www.cbsnews.com/news/us-army-specialist-bet-maduro-downfall-testifies/",
   "https://www.washingtonpost.com/health/2026/12/16/majority-americans-support-government-run-health-care-first-time-poll-finds/",
-  "https://www.axios.com/2026/12/16/gallup-poll-government-run-health-care-majority-2026"
+  "https://www.axios.com/2026/12/16/gallup-poll-government-run-health-care-majority-2026",
+  "https://abcnews.com/International/wireStory/british-activist-tommy-robinson-avoids-jail-term-harassing-138967851",
+  "https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html",
+  "https://www.theguardian.com/uk-news/2026/dec/16/tommy-robinson-suspended-entence-harassment-journalists"
  ],
  "recent_topics": [
-  [
-   "2026-12-13T13:04:23.569816+00:00",
-   [
-    "again",
-    "expos",
-    "jingp",
-    "meet",
-    "miami",
-    "nvidia",
-    "record-break",
-    "scandal",
-    "set",
-    "tension",
-    "trump",
-    "us-china"
-   ],
-   "e9b947c64f"
-  ],
   [
    "2026-12-13T13:16:25.166960+00:00",
    [
@@ -16306,17 +16288,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-16T12:45:40.773515+00:00",
+ "last_draft_at": "2026-12-16T13:01:11.201951+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-16T12:15:36.080361+00:00",
  "run_log": [
-  "12-16 10:30:40 run start",
-  "12-16 10:30:50 listening 11 min",
-  "12-16 10:42:09 listening done",
-  "12-16 10:42:09 run end after 688 s",
   "12-16 10:45:47 run start",
   "12-16 10:46:19 listening 11 min",
   "12-16 10:57:13 listening done",
@@ -16352,7 +16330,11 @@
   "12-16 12:45:40 run start",
   "12-16 12:47:42 listening 9 min",
   "12-16 12:57:21 listening done",
-  "12-16 12:57:21 run end after 700 s"
+  "12-16 12:57:21 run end after 700 s",
+  "12-16 13:01:10 run start",
+  "12-16 13:02:50 listening 10 min",
+  "12-16 13:12:52 listening done",
+  "12-16 13:12:52 run end after 702 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -24513,7 +24495,11 @@
     "Pope Leo urges world leaders not to use AI in warfare",
     "International Criminal Court urges European Union to provide protection against US sanctions",
     "FDA approves first multi-cancer detection blood test for adults"
-   ]
+   ],
+   "done": {
+    "tt1": true,
+    "log1": true
+   }
   }
  },
  "run_once_done": [
