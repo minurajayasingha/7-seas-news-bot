@@ -11169,9 +11169,6 @@
   }
  },
  "seen_links": [
-  "https://www.france24.com/en/video/20261202-us-lawmaker-says-nvidia-chief-acknowledged-some-chips-diverted-to-china",
-  "https://www.independent.co.uk/news/world/americas/ayanna-pressley-massachusetts-democratic-washington-capitol-hill-b3095509.html",
-  "https://www.newsweek.com/ayanna-pressley-suffered-episode-of-acute-severe-hypertension-team-says-12786174",
   "https://www.cbsnews.com/news/rep-ayanna-pressley-transported-to-hospital-debilitating-head-pain/",
   "https://www.washingtonexaminer.com/news/4819890/ford-recalls-suv-models-carbon-monoxide-deaths/",
   "https://www.independent.co.uk/news/world/americas/ford-recall-carbon-monoxide-exhaust-leak-suvs-b3095488.html",
@@ -13168,27 +13165,12 @@
   "https://www.upi.com/Top_News/US/2026/12/16/latam-us-pentagon-troops-guantanamo-bay-cuba/4581797436655/",
   "https://www.washingtonexaminer.com/policy/foreign-policy/4835803/us-troops-guantanamo-bay-military-exercise/",
   "https://abcnews.com/Politics/wireStory/supreme-court-tosses-lower-court-finding-alabama-map-138975011",
-  "https://thehill.com/regulation/court-battles/6284599-scotus-vacates-alabama-maps/"
+  "https://thehill.com/regulation/court-battles/6284599-scotus-vacates-alabama-maps/",
+  "https://www.washingtonexaminer.com/news/world/4835862/burnham-criminal-sanctions-leaked-memo-trump-angry-bird-russia/",
+  "https://www.washingtonpost.com/world/2026/12/16/uk-investigating-leak-ambassadors-angry-bird-trump-memo/",
+  "https://www.upi.com/Top_News/World-News/2026/12/16/US-probe-into-diplomatic-cable-leak/7231797413023/"
  ],
  "recent_topics": [
-  [
-   "2026-12-13T16:46:26.618950+00:00",
-   [
-    "arrest",
-    "daily",
-    "government",
-    "israel",
-    "israeli",
-    "jerusalem",
-    "lead",
-    "netanyahu",
-    "protest",
-    "struggl",
-    "violent",
-    "vow"
-   ],
-   "41df6b61d0"
-  ],
   [
    "2026-12-13T17:45:50.054328+00:00",
    [
@@ -16594,17 +16576,13 @@
    "4d7ff5f22f"
   ]
  ],
- "last_draft_at": "2026-12-16T16:30:39.944169+00:00",
+ "last_draft_at": "2026-12-16T16:45:39.050819+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-16T16:15:40.317799+00:00",
  "run_log": [
-  "12-16 14:30:52 run start",
-  "12-16 14:31:05 listening 11 min",
-  "12-16 14:42:26 listening done",
-  "12-16 14:42:26 run end after 693 s",
   "12-16 14:46:23 run start",
   "12-16 14:46:42 listening 11 min",
   "12-16 14:58:01 listening done",
@@ -16640,7 +16618,11 @@
   "12-16 16:30:39 run start",
   "12-16 16:30:58 listening 11 min",
   "12-16 16:42:18 listening done",
-  "12-16 16:42:18 run end after 698 s"
+  "12-16 16:42:18 run end after 698 s",
+  "12-16 16:45:38 run start",
+  "12-16 16:46:25 listening 11 min",
+  "12-16 16:57:20 listening done",
+  "12-16 16:57:20 run end after 701 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
