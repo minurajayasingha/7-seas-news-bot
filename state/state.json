@@ -11184,10 +11184,6 @@
   }
  },
  "seen_links": [
-  "https://www.newsweek.com/trumps-approval-rating-changed-4-weeks-historic-midterm-loss-12783991",
-  "https://www.aljazeera.com/news/2026/12/1/paraguays-former-first-lady-arrested-over-ueno-bank-scandal?traffic_source=rss",
-  "https://www.upi.com/Top_News/World-News/2026/12/01/latam-paraguay-ocampos-ueno-arrest/4571796153854/",
-  "https://abcnews.com/International/wireStory/paraguay-bank-collapse-probe-widens-arrest-lady-leticia-138576333",
   "https://www.washingtonexaminer.com/policy/technology/4819260/vance-political-bias-ai-models-free-speech/",
   "https://www.nbcnews.com/politics/jd-vance/vance-challenges-democrats-republicans-potential-2028-preview-rcna612235",
   "https://www.upi.com/Top_News/US/2026/12/01/yellowstone-bear-attack-montana/9881796161631/",
@@ -13183,7 +13179,11 @@
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-iran-slang-phrase-x-reactions-g20-b3103472.html",
   "https://www.independent.co.uk/news/world/europe/trump-g20-declaration-iran-ukraine-war-putin-zelensky-b3103452.html",
   "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
-  "https://www.nytimes.com/2026/12/15/world/war-sudan-ukraine-drones-ice.html"
+  "https://www.nytimes.com/2026/12/15/world/war-sudan-ukraine-drones-ice.html",
+  "https://www.newsweek.com/how-big-tech-is-backing-melania-trumps-push-for-ai-in-classrooms-12829342",
+  "https://thehill.com/policy/healthcare/6283533-tim-sheehy-big-weed-hemp-ban/",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss",
+  "https://www.cbsnews.com/video/trump-says-he-xi-talk-things-avoid-problems/"
  ],
  "recent_topics": [
   [
@@ -16517,19 +16517,52 @@
     "word"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-16T02:45:55.449620+00:00",
+   [
+    "alcohol",
+    "back",
+    "ban",
+    "big",
+    "classroom",
+    "competition",
+    "eliminat",
+    "hemp",
+    "melania",
+    "push",
+    "sheehy",
+    "tech",
+    "trump",
+    "weed"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-16T02:45:56.657948+00:00",
+   [
+    "address",
+    "avoid",
+    "china",
+    "criticis",
+    "final",
+    "order",
+    "problem",
+    "talk",
+    "thing",
+    "trump",
+    "zelenskyy"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-16T02:30:42.381400+00:00",
+ "last_draft_at": "2026-12-16T02:45:36.512400+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-16T02:15:35.718852+00:00",
  "run_log": [
-  "12-16 00:15:38 run start",
-  "12-16 00:16:35 listening 11 min",
-  "12-16 00:27:04 listening done",
-  "12-16 00:27:04 run end after 686 s",
   "12-16 00:31:15 run start",
   "12-16 00:31:18 listening 11 min",
   "12-16 00:43:03 listening done",
@@ -16565,7 +16598,11 @@
   "12-16 02:30:42 run start",
   "12-16 02:30:51 listening 11 min",
   "12-16 02:42:09 listening done",
-  "12-16 02:42:09 run end after 687 s"
+  "12-16 02:42:09 run end after 687 s",
+  "12-16 02:45:35 run start",
+  "12-16 02:45:56 listening 11 min",
+  "12-16 02:57:17 listening done",
+  "12-16 02:57:17 run end after 701 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
