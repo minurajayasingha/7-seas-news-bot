@@ -11181,10 +11181,6 @@
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/news/2026/12/2/unesco-recognises-jerusalem-bagel-as-palestinian-cultural-heritage?traffic_source=rss",
-  "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest?traffic_source=rss",
-  "https://abcnews.com/International/wireStory/violent-clashes-indonesias-papua-region-after-independence-anniversary-138597074",
-  "https://www.france24.com/en/video/20261202-el-salvador-mass-trial-of-more-than-500-alleged-gang-members",
   "https://www.euronews.com/video/2026/12/02/el-salvador-puts-over-500-suspected-barrio-18-gang-members-on-trial",
   "https://news.sky.com/story/more-than-560-alleged-gang-leaders-face-mass-trial-in-el-salvador-13619104",
   "https://www.euronews.com/video/2026/12/02/heavy-rain-floods-tents-of-displaced-palestinian-families-in-gaza-strip",
@@ -13180,7 +13176,11 @@
   "https://www.nbcnews.com/world/israel/israel-jerusalem-racist-protests-netanyahu-test-eisenkot-government-rcna614873",
   "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
   "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss"
+  "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
+  "https://www.washingtonexaminer.com/news/business/4835999/cantor-fitzgerald-distance-from-lutnick-senate-hearing/",
+  "https://www.cbsnews.com/news/congress-lutnick-cantor-fitzgerald-bitdeer-singapore/",
+  "https://thehill.com/homenews/senate/6284984-booker-padilla-ice-electric-glove-bill/",
+  "https://www.nbcnews.com/news/us-news/democrats-bill-calls-ban-electric-shock-gloves-ice-federal-officers-rcna614698"
  ],
  "recent_topics": [
   [
@@ -16605,19 +16605,35 @@
     "violenc"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-16T17:31:16.405093+00:00",
+   [
+    "ahead",
+    "asia",
+    "cantor",
+    "distanc",
+    "expect",
+    "firm",
+    "fitzgerald",
+    "hear",
+    "itself",
+    "lutnick",
+    "press",
+    "senat",
+    "senator",
+    "tie"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-16T17:16:28.922547+00:00",
+ "last_draft_at": "2026-12-16T17:30:39.803486+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-16T17:15:36.491705+00:00",
  "run_log": [
-  "12-16 15:11:13 run start",
-  "12-16 15:16:20 listening 6 min",
-  "12-16 15:22:40 listening done",
-  "12-16 15:22:40 run end after 687 s",
   "12-16 15:23:06 run start",
   "12-16 15:23:24 listening 11 min",
   "12-16 15:34:44 listening done",
@@ -16653,7 +16669,11 @@
   "12-16 17:15:36 run start",
   "12-16 17:17:03 listening 10 min",
   "12-16 17:27:08 listening done",
-  "12-16 17:27:08 run end after 692 s"
+  "12-16 17:27:08 run end after 692 s",
+  "12-16 17:30:39 run start",
+  "12-16 17:33:02 listening 9 min",
+  "12-16 17:42:15 listening done",
+  "12-16 17:42:15 run end after 696 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
