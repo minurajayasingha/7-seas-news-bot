@@ -12679,11 +12679,95 @@
     "shares": 0
    },
    "stats_at": "2026-12-17T10:30:39.477485+00:00"
+  },
+  "249115aabf": {
+   "id": "249115aabf",
+   "headline": "Saudi Arabia intercepts ballistic missiles as clashes occur in Taiz",
+   "summary": "Saudi Arabia reports intercepting two ballistic missiles launched by Houthi rebels. Meanwhile, fighting continues between Yemeni forces and Houthis near Taiz, with children and other civilians heavily impacted by the violence.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Missiles were fired by Iran-backed Houthi rebels",
+    "Civilians face the greatest impact from escalating violence"
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Yemen",
+    "#SaudiArabia",
+    "#WorldNews"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "The Independent"
+   ],
+   "link": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss"
+    ],
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/europe/saudi-arabia-yemen-houthi-israel-djibouti-b3104397.html"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Al-Hurreya_Square-Taiz.JPG/1920px-Al-Hurreya_Square-Taiz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Almuhammedi / Wikimedia Commons (CC BY-SA 3.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "protest crowd in Taiz"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Saudi Arabia intercepts ballistic missiles as clashes occur in Taiz",
+    "people": [],
+    "image_query": "Taiz city Yemen",
+    "image_queries": [
+     "Saudi Arabia border",
+     "Yemeni landscape",
+     "Middle East city street",
+     "military checkpoint"
+    ],
+    "image_style": "incident",
+    "location": "Taiz, Yemen",
+    "nearby_city": "Sanaa, Yemen",
+    "event_query": "Yemen conflict clashes",
+    "topic_photo": "missile defense",
+    "label": "CONFLICT",
+    "action_subject": "missile defense system",
+    "news_time": "2026-12-17T09:31:21+00:00"
+   },
+   "created_at": "2026-12-17T10:47:46.315761+00:00",
+   "news_time": "2026-12-17T09:31:21+00:00",
+   "news_latest": "2026-12-17T10:20:38+00:00",
+   "importance": 8,
+   "caption": "Saudi Arabia intercepts ballistic missiles as clashes occur in Taiz\n\nSaudi Arabia reports intercepting two ballistic missiles launched by Houthi rebels. Meanwhile, fighting continues between Yemeni forces and Houthis near Taiz, with children and other civilians heavily impacted by the violence.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Yemen #SaudiArabia #WorldNews #7SeasNews",
+   "photo_line": "📷 10/10 protest crowd in Taiz",
+   "status": "posted",
+   "tg_message_id": 1723,
+   "tg_file_id": "AgACAgUAAxkDAAIGu2sjvdRGZlffsd36-frq1bRtZKbKAAKtFGsbhscgVWqkcTrtxy2aAQADAgADdwADPQQ",
+   "queued_at": "2026-12-17T10:47:49.256022+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-17T10:47:49.256048+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122121129753548584",
+   "posted_at": "2026-12-17T10:47:49.676852+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 17 · 5:47 AM New York · 4:17 PM Sri Lanka\n\n<b>Saudi Arabia intercepts ballistic missiles as clashes occur in Taiz</b>\n<i>Al Jazeera, The Independent</i>\n🟢 <b>Latest:</b> 3:50 PM Sri Lanka (27 min ago) · first reported 3:01 PM\n📷 10/10 protest crowd in Taiz\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122121129753548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1439,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122121129753548584_2428691884624946"
   }
  },
  "seen_links": [
-  "https://www.nytimes.com/2026/12/03/us/politics/top-state-department-lawyer-resigns.html",
-  "https://www.nbcnews.com/politics/trump-administration/trump-state-department-departures-democrats-congress-investigations-rcna612586",
   "https://www.washingtonexaminer.com/news/washington-secrets/4820444/donald-trump-losing-grip-republican-party/",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-ai-super-intelligence-republicans-b3096161.html",
   "https://www.washingtonexaminer.com/policy/defense/4821622/elbridge-colby-pushes-back-europe-criticism-ukraine-strikes/",
@@ -14681,54 +14765,11 @@
   "https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html",
   "https://www.washingtonpost.com/national-security/2026/12/17/trash-island-fake-justice-dept-filings-increasingly-sound-like-trump/",
   "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss",
-  "https://www.npr.org/2026/12/17/nx-s1-6081313/former-u-s-trade-official-discusses-lutnicks-role-in-nvidia-and-export-controls"
+  "https://www.npr.org/2026/12/17/nx-s1-6081313/former-u-s-trade-official-discusses-lutnicks-role-in-nvidia-and-export-controls",
+  "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
+  "https://www.independent.co.uk/news/world/europe/saudi-arabia-yemen-houthi-israel-djibouti-b3104397.html"
  ],
  "recent_topics": [
-  [
-   "2026-12-14T10:43:51.726869+00:00",
-   [
-    "ahead",
-    "deal",
-    "interim",
-    "mexico",
-    "push",
-    "summit",
-    "trad"
-   ],
-   "6ac36479ca"
-  ],
-  [
-   "2026-12-14T10:55:27.331403+00:00",
-   [
-    "aba",
-    "accredit",
-    "accreditation",
-    "american",
-    "association",
-    "bar",
-    "call",
-    "crackdown",
-    "despit",
-    "epstein",
-    "hous",
-    "investigation",
-    "keep",
-    "key",
-    "law",
-    "mostly",
-    "mov",
-    "now",
-    "performativ",
-    "predict",
-    "purg",
-    "school",
-    "shrug",
-    "sight",
-    "trump",
-    "whit"
-   ],
-   "af467d32ae"
-  ],
   [
    "2026-12-14T11:31:16.844236+00:00",
    [
@@ -18458,19 +18499,36 @@
     "ustrad"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-17T10:47:49.255868+00:00",
+   [
+    "arabia",
+    "ballistic",
+    "clash",
+    "down",
+    "fir",
+    "forc",
+    "houthi",
+    "intercept",
+    "mideast",
+    "missil",
+    "other",
+    "rebel",
+    "saudi",
+    "taiz",
+    "yemeni"
+   ],
+   "249115aabf"
   ]
  ],
- "last_draft_at": "2026-12-17T10:31:29.616250+00:00",
+ "last_draft_at": "2026-12-17T10:45:43.663706+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-17T10:30:39.477485+00:00",
  "run_log": [
-  "12-17 08:30:39 run start",
-  "12-17 08:33:10 listening 9 min",
-  "12-17 08:42:23 listening done",
-  "12-17 08:42:23 run end after 704 s",
   "12-17 08:45:40 run start",
   "12-17 08:45:50 listening 11 min",
   "12-17 08:57:09 listening done",
@@ -18506,12 +18564,15 @@
   "12-17 10:30:39 run start",
   "12-17 10:31:39 listening 10 min",
   "12-17 10:42:08 listening done",
-  "12-17 10:42:08 run end after 689 s"
+  "12-17 10:42:08 run end after 689 s",
+  "12-17 10:45:43 run start",
+  "12-17 10:48:05 listening 9 min",
+  "12-17 10:57:19 listening done",
+  "12-17 10:57:19 run end after 695 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Ballot_box_in_Denver%2C_October_2020_2.jpg/1920px-Ballot_box_in_Denver%2C_October_2020_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Lab_Week%2C_launching_rockets_one_test_at_a_time_%285359948%29.jpg/1920px-Lab_Week%2C_launching_rockets_one_test_at_a_time_%285359948%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Wikimedia_Foundation_Servers-8055_35.jpg/1920px-Wikimedia_Foundation_Servers-8055_35.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -18550,7 +18611,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Aerial_views_of_The_Great_Barrier_Reef%2C_Queensland_%28Ank_Kumar%29_02.jpg/1920px-Aerial_views_of_The_Great_Barrier_Reef%2C_Queensland_%28Ank_Kumar%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/US_Navy_041102-N-5134H-001_Master_Chief_Aviation_Electronics_Mate_Edward_Betz_departs_a_voters_polling_place_at_Oak_Harbor_School_District_Administration_Building_201.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Nicol%C3%A1s_Maduro_on_12_November_2024.png/1280px-Nicol%C3%A1s_Maduro_on_12_November_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/US_Department_of_Justice_building_with_road.jpg/1920px-US_Department_of_Justice_building_with_road.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/US_Department_of_Justice_building_with_road.jpg/1920px-US_Department_of_Justice_building_with_road.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Al-Hurreya_Square-Taiz.JPG/1920px-Al-Hurreya_Square-Taiz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -22492,11 +22554,6 @@
    "us department of justice building"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Downtown_Port_au_Prince_%284312196522%29.jpg/1920px-Downtown_Port_au_Prince_%284312196522%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|e04fbc1f": {
-    "s": 0,
-    "w": "rubble and rescue workers",
-    "p": "shows earthquake aftermath instead of security force operations in Carrefour"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Police_vehicle_--_Cartagena%2C_Colombia_street_scenes_%2824564166175%29.jpg/1920px-Police_vehicle_--_Cartagena%2C_Colombia_street_scenes_%2824564166175%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|863a5ea4": {
     "s": 7,
     "w": "Colombian police pickup truck",
@@ -24991,6 +25048,11 @@
     "s": 10,
     "w": "US Department of Justice building",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Al-Hurreya_Square-Taiz.JPG/1920px-Al-Hurreya_Square-Taiz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|8b16922e": {
+    "s": 10,
+    "w": "protest crowd in Taiz",
+    "p": ""
    }
   }
  },
@@ -25002,10 +25064,10 @@
   "2026-12-14": 32,
   "2026-12-15": 30,
   "2026-12-16": 31,
-  "2026-12-17": 8
+  "2026-12-17": 9
  },
- "last_auto_at": "2026-12-17T10:17:44.135895+00:00",
- "last_post_at": "2026-12-17T10:17:48.734699+00:00",
+ "last_auto_at": "2026-12-17T10:47:49.676852+00:00",
+ "last_post_at": "2026-12-17T10:47:56.108586+00:00",
  "reels_count": {
   "2026-12-10": 3,
   "2026-12-11": 3,
