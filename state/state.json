@@ -12651,9 +12651,6 @@
   }
  },
  "seen_links": [
-  "https://www.cbsnews.com/news/prince-harry-meghan-request-taxpayer-funded-protection-denied-again/",
-  "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
-  "https://www.cbsnews.com/video/prince-harry-loses-latest-bid-for-publicly-funded-security-detail/",
   "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul?traffic_source=rss",
   "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
   "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
@@ -14650,7 +14647,10 @@
   "https://www.france24.com/en/middle-east/20261217-netanyahu-calls-for-end-to-anti-arab-violence-while-urging-mass-protests",
   "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss",
   "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-  "https://abcnews.com/International/wireStory/eu-hits-tiktok-hit-record-19-billion-euro-138999375"
+  "https://abcnews.com/International/wireStory/eu-hits-tiktok-hit-record-19-billion-euro-138999375",
+  "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-files-veto-reaction.html",
+  "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
+  "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates"
  ],
  "recent_topics": [
   [
@@ -18428,17 +18428,13 @@
    "58f27d48e4"
   ]
  ],
- "last_draft_at": "2026-12-17T13:45:42.163819+00:00",
+ "last_draft_at": "2026-12-17T14:00:55.245905+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-17T13:31:13.219115+00:00",
  "run_log": [
-  "12-17 11:30:39 run start",
-  "12-17 11:31:35 listening 11 min",
-  "12-17 11:42:28 listening done",
-  "12-17 11:42:28 run end after 709 s",
   "12-17 11:45:51 run start",
   "12-17 11:50:59 listening 6 min",
   "12-17 11:57:17 listening done",
@@ -18474,7 +18470,11 @@
   "12-17 13:45:41 run start",
   "12-17 13:48:33 listening 9 min",
   "12-17 13:57:21 listening done",
-  "12-17 13:57:21 run end after 700 s"
+  "12-17 13:57:21 run end after 700 s",
+  "12-17 14:00:54 run start",
+  "12-17 14:02:59 listening 9 min",
+  "12-17 14:12:38 listening done",
+  "12-17 14:12:38 run end after 703 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
