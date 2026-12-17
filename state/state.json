@@ -1,96 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "6373fb0fd6": {
-   "id": "6373fb0fd6",
-   "headline": "Nationwide US protests follow fatal New York subway attack",
-   "summary": "Thousands of people across the United States participated in marches and vigils to honor Jacky Liang, also known as Liang Jiecai, following a fatal subway attack. Meanwhile, Mayor Zohran Mamdani connected his response to the incident to a mental health and homelessness plan.",
-   "label": "WORLD",
-   "hook": "",
-   "key_points": [
-    "Liang Jiecai was a 42-year-old Chinese immigrant.",
-    "The marches and vigils took place on Saturday 12 December 2026.",
-    "Mayor Zohran Mamdani proposed a 150 million dollar plan."
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#NewYork",
-    "#Protests",
-    "#USNews"
-   ],
-   "sources": [
-    "Euronews",
-    "Fox News"
-   ],
-   "link": "https://www.foxnews.com/politics/mamdanis-150m-response-chefs-killing-mocked-tone-deaf",
-   "links": [
-    [
-     "Fox News",
-     "https://www.foxnews.com/politics/mamdanis-150m-response-chefs-killing-mocked-tone-deaf"
-    ],
-    [
-     "Euronews",
-     "https://www.euronews.com/video/2026/12/13/us-killing-of-chinese-chef-sparks-nationwide-protests"
-    ]
-   ],
-   "bg": {
-    "type": "map",
-    "photos": [],
-    "location": "New York, United States",
-    "lat": 40.7128,
-    "lon": -74.0061,
-    "country": "United States of America",
-    "state": ""
-   },
-   "img_post": {
-    "headline": "Nationwide US protests follow fatal New York subway attack",
-    "people": [],
-    "image_query": "New York subway station",
-    "image_queries": [
-     "New York subway entrance",
-     "protest crowd with signs",
-     "city vigil gathering",
-     "subway station stairs"
-    ],
-    "image_style": "incident",
-    "location": "New York, United States",
-    "nearby_city": null,
-    "event_query": "New York subway protest",
-    "topic_photo": "subway station",
-    "label": "WORLD",
-    "action_subject": "protest crowd with signs",
-    "news_time": "2026-12-13T13:49:35+00:00"
-   },
-   "created_at": "2026-12-13T18:16:34.888730+00:00",
-   "news_time": "2026-12-13T13:49:35+00:00",
-   "news_latest": "2026-12-13T17:54:15+00:00",
-   "importance": 8,
-   "caption": "Nationwide US protests follow fatal New York subway attack\n\nThousands of people across the United States participated in marches and vigils to honor Jacky Liang, also known as Liang Jiecai, following a fatal subway attack. Meanwhile, Mayor Zohran Mamdani connected his response to the incident to a mental health and homelessness plan.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#NewYork #Protests #USNews #7SeasNews",
-   "photo_line": "📷 news map (no fitting photo)",
-   "status": "posted",
-   "tg_message_id": 1583,
-   "tg_file_id": "AgACAgUAAxkDAAIGL2se4QV3x8Mq7jc4Bzo6S26y5RDQAALKFGsb8mrwVOwzRFgnLqeBAQADAgADdwADPQQ",
-   "queued_at": "2026-12-13T18:16:37.323881+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-13T18:16:37.323923+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122119855257548584",
-   "posted_at": "2026-12-13T18:16:37.667463+00:00",
-   "log_text": "✅ <b>Published</b> · Dec 13 · 1:16 PM New York · 11:46 PM Sri Lanka\n\n<b>Nationwide US protests follow fatal New York subway attack</b>\n<i>Euronews, Fox News</i>\n🟢 <b>Latest:</b> 11:24 PM Sri Lanka (22 min ago) · first reported 7:19 PM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122119855257548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “Rallies held nationwide following attack on Jacky Jie Cai Liang”. Tap 🗑 Delete if it's the same news.</i>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 1302,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122119855257548584_1732924471775743",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-16T18:15:40.946904+00:00"
-  },
   "a9567e51dd": {
    "id": "a9567e51dd",
    "headline": "Commerce Secretary Howard Lutnick to testify before Senate on AI chips",
@@ -12638,17 +12548,198 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122121239997548584_1469735031989703"
+  },
+  "779eb595dd": {
+   "id": "779eb595dd",
+   "headline": "Trump fires deputy US ambassador to UN Tammy Bruce",
+   "summary": "President Trump fired Tammy Bruce from her position as deputy U.S. ambassador to the United Nations. Officials stated she was relieved of her duties amid reports of strained relationships and a feud with Mike Waltz.",
+   "label": "US POLITICS",
+   "hook": "",
+   "key_points": [
+    "Tammy Bruce served as deputy US ambassador to the United Nations.",
+    "She stated her last day serving in the administration was Wednesday.",
+    "Bruce announced she will soon tell her story on her own terms."
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#USPolitics",
+    "#UnitedNations",
+    "#DonaldTrump"
+   ],
+   "sources": [
+    "Axios",
+    "Fox News",
+    "The Guardian",
+    "Washington Examiner"
+   ],
+   "link": "https://www.washingtonexaminer.com/news/world/4837738/trump-fires-tammy-bruce-united-nations/",
+   "links": [
+    [
+     "Washington Examiner",
+     "https://www.washingtonexaminer.com/news/world/4837738/trump-fires-tammy-bruce-united-nations/"
+    ],
+    [
+     "Axios",
+     "https://www.axios.com/2026/12/17/trump-fires-tammy-bruce-un"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/us-news/2026/dec/17/tammy-bruce-fired-deputy-un-ambassador"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/top-trump-official-announces-exit-after-months-clashes-mike-waltz-vows-tell-her-story"
+    ]
+   ],
+   "bg": {
+    "type": "people",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Tammy_Bruce_%2816667057191%29.jpg/1280px-Tammy_Bruce_%2816667057191%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "Tammy Bruce speaking at podium"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Trump fires deputy US ambassador to UN Tammy Bruce",
+    "people": [
+     "Tammy Bruce"
+    ],
+    "image_query": "United Nations headquarters",
+    "image_queries": [
+     "United Nations flag",
+     "UN Security Council chamber",
+     "US Mission to the United Nations",
+     "State Department building"
+    ],
+    "image_style": "person",
+    "location": "New York, US",
+    "nearby_city": "New York City, New York",
+    "event_query": "United Nations headquarters exterior",
+    "topic_photo": "diplomat podium",
+    "label": "US POLITICS",
+    "action_subject": "",
+    "news_time": "2026-12-17T15:25:30+00:00"
+   },
+   "created_at": "2026-12-17T18:16:25.414413+00:00",
+   "news_time": "2026-12-17T15:25:30+00:00",
+   "news_latest": "2026-12-17T17:55:48+00:00",
+   "importance": 7,
+   "caption": "🚨 BREAKING: Trump fires deputy US ambassador to UN Tammy Bruce\n\nPresident Trump fired Tammy Bruce from her position as deputy U.S. ambassador to the United Nations. Officials stated she was relieved of her duties amid reports of strained relationships and a feud with Mike Waltz.\n\nWhat we know so far:\n• Tammy Bruce served as deputy US ambassador to the United Nations.\n• She stated her last day serving in the administration was Wednesday.\n• Bruce announced she will soon tell her story on her own terms.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USPolitics #UnitedNations #DonaldTrump #7SeasNews",
+   "photo_line": "📷 10/10 Tammy Bruce speaking at podium",
+   "status": "posted",
+   "tg_message_id": 1738,
+   "tg_file_id": "AgACAgUAAxkDAAIGymskJvvUzWoCvnZ5XTFEhMe4CvnRAALXGGsbepEgVT7pan0Ssi8fAQADAgADdwADPQQ",
+   "queued_at": "2026-12-17T18:16:27.942595+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-17T18:16:27.942620+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122121244239548584",
+   "posted_at": "2026-12-17T18:17:00.273161+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 17 · 1:17 PM New York · 11:47 PM Sri Lanka\n\n<b>Trump fires deputy US ambassador to UN Tammy Bruce</b>\n<i>Axios, Fox News, The Guardian, Washington Examiner</i>\n🟢 <b>Latest:</b> 11:25 PM Sri Lanka (21 min ago) · first reported 8:55 PM\n📷 10/10 Tammy Bruce speaking at podium\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122121244239548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1457,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122121244239548584_29392236170468482",
+   "fb_story_id": "998128293052815"
+  },
+  "f9a6343d6c": {
+   "id": "f9a6343d6c",
+   "headline": "Senators question Commerce Secretary Howard Lutnick about Nvidia chip sales",
+   "summary": "Commerce Secretary Howard Lutnick faced bipartisan questions in the Senate regarding Nvidia artificial intelligence chip exports to China. Sen. John Kennedy questioned Lutnick about blaming the Biden administration and claims of fake news.",
+   "label": "US POLITICS",
+   "hook": "Should Commerce Secretary Howard Lutnick face stricter oversight regarding Nvidia chip sales?",
+   "key_points": [
+    "Lutnick defended handling of AI chips",
+    "Lawmakers questioned oversight failures",
+    "Debate centered on exports to China"
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USPolitics",
+    "#Senate",
+    "#Nvidia"
+   ],
+   "sources": [
+    "NBC News",
+    "The Independent"
+   ],
+   "link": "https://www.independent.co.uk/news/world/americas/us-politics/howard-lutnick-senate-hearing-nvidia-b3104646.html",
+   "links": [
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/americas/us-politics/howard-lutnick-senate-hearing-nvidia-b3104646.html"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/video/kennedy-confronts-lutnick-about-fake-news-claims-and-biden-blame-275446341947"
+    ]
+   ],
+   "bg": {
+    "type": "people",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Howard_Lutnick_2025_%28cropped1%29.jpg/1280px-Howard_Lutnick_2025_%28cropped1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Daniel Torok / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "Howard Lutnick portrait"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Senators question Commerce Secretary Howard Lutnick about Nvidia chip sales",
+    "people": [
+     "Howard Lutnick"
+    ],
+    "image_query": "US Capitol building",
+    "image_queries": [
+     "Senate chamber",
+     "Capitol Hill",
+     "committee hearing",
+     "voting booth"
+    ],
+    "image_style": "person",
+    "location": "Washington, DC, US",
+    "nearby_city": "Washington, DC",
+    "event_query": "Senate hearing room",
+    "topic_photo": "judge gavel",
+    "label": "US POLITICS",
+    "action_subject": "hearing room",
+    "news_time": "2026-12-17T15:43:39+00:00"
+   },
+   "created_at": "2026-12-17T18:16:56.273355+00:00",
+   "news_time": "2026-12-17T15:43:39+00:00",
+   "news_latest": "2026-12-17T18:05:01+00:00",
+   "importance": 6,
+   "caption": "Senators question Commerce Secretary Howard Lutnick about Nvidia chip sales\n\nCommerce Secretary Howard Lutnick faced bipartisan questions in the Senate regarding Nvidia artificial intelligence chip exports to China. Sen. John Kennedy questioned Lutnick about blaming the Biden administration and claims of fake news.\n\n💬 Should Commerce Secretary Howard Lutnick face stricter oversight regarding Nvidia chip sales?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USPolitics #Senate #Nvidia #7SeasNews",
+   "photo_line": "📷 10/10 Howard Lutnick portrait",
+   "status": "posted",
+   "tg_message_id": 1739,
+   "tg_file_id": "AgACAgUAAxkDAAIGy2skJxp1QOaPZXwPjb4_7kOK0FmnAALYGGsbepEgVRXEb6nW5LVKAQADAgADdwADPQQ",
+   "queued_at": "2026-12-17T18:16:58.577548+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_label": "🤖 Auto-posting",
+   "post_at": "2026-12-17T18:17:06.086371+00:00",
+   "fb_post_id": "1413030521900096_122121244473548584",
+   "posted_at": "2026-12-17T18:17:00.273161+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 17 · 1:17 PM New York · 11:47 PM Sri Lanka\n\n<b>Senators question Commerce Secretary Howard Lutnick about Nvidia chip sales</b>\n<i>NBC News, The Independent</i>\n🟢 <b>Latest:</b> 11:35 PM Sri Lanka (12 min ago) · first reported 9:13 PM\n📷 10/10 Howard Lutnick portrait\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122121244473548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “Howard Lutnick faces Senate scrutiny over Nvidia chip exports”. Tap 🗑 Delete if it's the same news.</i>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1458,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122121244473548584_2298039251147318"
   }
  },
  "seen_links": [
-  "https://www.washingtonexaminer.com/news/white-house/4822657/trump-kevin-warsh-call-us-economy-strength/",
-  "https://www.upi.com/Top_News/US/2026/12/03/trump-federal-reserve-kevin-warsh/2151796341693/",
-  "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
-  "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-  "https://abcnews.com/International/wireStory/husband-former-laws-hong-kong-socialite-abby-choi-138655461",
-  "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
-  "https://www.aljazeera.com/news/2026/12/4/canadas-controversial-bill-to-fast-track-projects-clears-house-of-commons?traffic_source=rss",
-  "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
   "https://www.cbsnews.com/news/judge-extends-block-trump-triumphal-arch-veterans-kennedy-family/",
   "https://www.washingtonpost.com/politics/2026/12/04/trumps-arch-blocked-federal-judge-sides-with-dc-virginia/",
   "https://news.sky.com/story/us-concerned-by-proposals-to-extend-bbc-licence-fee-to-streaming-users-13619827",
@@ -14640,31 +14731,17 @@
   "https://abcnews.com/International/wireStory/macron-honors-holocaust-survivor-ginette-kolinka-urges-france-139005692",
   "https://www.theguardian.com/world/2026/dec/17/ginette-kolinka-holocaust-survivor-tribute-macron-national-rally",
   "https://www.france24.com/en/video/20261217-replay-france-pays-national-tribute-to-holocaust-survivor-ginette-kolinka",
-  "https://www.france24.com/en/video/20261217-france-s-macron-revives-plan-to-ban-social-media-for-under-15s"
+  "https://www.france24.com/en/video/20261217-france-s-macron-revives-plan-to-ban-social-media-for-under-15s",
+  "https://www.washingtonexaminer.com/news/world/4837738/trump-fires-tammy-bruce-united-nations/",
+  "https://www.axios.com/2026/12/17/trump-fires-tammy-bruce-un",
+  "https://www.theguardian.com/us-news/2026/dec/17/tammy-bruce-fired-deputy-un-ambassador",
+  "https://www.foxnews.com/politics/top-trump-official-announces-exit-after-months-clashes-mike-waltz-vows-tell-her-story",
+  "https://www.independent.co.uk/news/world/americas/us-politics/howard-lutnick-senate-hearing-nvidia-b3104646.html",
+  "https://www.nbcnews.com/video/kennedy-confronts-lutnick-about-fake-news-claims-and-biden-blame-275446341947",
+  "https://thehill.com/regulation/court-battles/6288086-judicial-watch-dhs-lawsuit-ilhan-omar-raid-records/",
+  "https://www.foxnews.com/politics/ilhan-omar-home-raid-takes-new-legal-turn-could-give-americans-firsthand-look"
  ],
  "recent_topics": [
-  [
-   "2026-12-14T18:16:47.527208+00:00",
-   [
-    "act",
-    "annual",
-    "defens",
-    "democratic",
-    "don",
-    "float",
-    "get",
-    "guardrail",
-    "iran",
-    "record",
-    "settl",
-    "tout",
-    "trump",
-    "veto",
-    "want",
-    "war"
-   ],
-   "ab4a52669d"
-  ],
   [
    "2026-12-14T18:47:13.768637+00:00",
    [
@@ -18449,19 +18526,86 @@
     "trump"
    ],
    "e9b5416fb7"
+  ],
+  [
+   "2026-12-17T18:16:27.942447+00:00",
+   [
+    "ambassador",
+    "bruc",
+    "clash",
+    "deputy",
+    "fir",
+    "frustrat",
+    "grew",
+    "mik",
+    "month",
+    "official",
+    "own",
+    "post",
+    "reportedly",
+    "soon",
+    "story",
+    "tammy",
+    "tell",
+    "term",
+    "trump",
+    "vow",
+    "waltz"
+   ],
+   "779eb595dd"
+  ],
+  [
+   "2026-12-17T18:16:58.577392+00:00",
+   [
+    "ate",
+    "biden",
+    "china",
+    "chip",
+    "grill",
+    "homework",
+    "kennedy",
+    "lutnick",
+    "nvidia",
+    "president",
+    "sal",
+    "senat",
+    "shredd",
+    "your"
+   ],
+   "f9a6343d6c"
+  ],
+  [
+   "2026-12-17T18:17:00.273142+00:00",
+   [
+    "american",
+    "bodycam",
+    "conservativ",
+    "dhs",
+    "firsthand",
+    "footag",
+    "giv",
+    "hold",
+    "hom",
+    "ilhan",
+    "legal",
+    "look",
+    "omar",
+    "raid",
+    "sue",
+    "tak",
+    "turn",
+    "watchdog"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-17T18:01:01.933875+00:00",
+ "last_draft_at": "2026-12-17T18:15:36.890645+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-17T17:45:36.058170+00:00",
  "run_log": [
-  "12-17 15:59:44 run start",
-  "12-17 16:00:03 listening 11 min",
-  "12-17 16:11:21 listening done",
-  "12-17 16:11:21 run end after 697 s",
   "12-17 16:12:01 run start",
   "12-17 16:12:21 listening 11 min",
   "12-17 16:23:40 listening done",
@@ -18497,13 +18641,15 @@
   "12-17 18:01:01 run start",
   "12-17 18:04:12 listening 8 min",
   "12-17 18:12:37 listening done",
-  "12-17 18:12:37 run end after 696 s"
+  "12-17 18:12:37 run end after 696 s",
+  "12-17 18:15:34 run start",
+  "12-17 18:17:35 listening 9 min",
+  "12-17 18:27:16 listening done",
+  "12-17 18:27:16 run end after 702 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://live.staticflickr.com/3237/2770838680_cd002e04a5_b.jpg",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1920px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/9/93/Missile_MBDA_Brimstone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://upload.wikimedia.org/wikipedia/commons/2/24/Volodymyr_Zelenskyy_presents_urban_park_in_Kyiv._%2851706549940%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/20181208_Blue_Impulse_Kawasaki_T-4_landing_Naha_Air_Show_2018-65.jpg/1920px-20181208_Blue_Impulse_Kawasaki_T-4_landing_Naha_Air_Show_2018-65.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -18541,7 +18687,9 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg/1920px-Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/e/e9/Indiana_State_Senate_Chamber%2C_Indiana_Statehouse%2C_Indianapolis%2C_Indiana.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Gadi_Eisenkot_2.jpg/1280px-Gadi_Eisenkot_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Donald_Trump_RNC_July_2016.jpg/1280px-Donald_Trump_RNC_July_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Donald_Trump_RNC_July_2016.jpg/1280px-Donald_Trump_RNC_July_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Tammy_Bruce_%2816667057191%29.jpg/1280px-Tammy_Bruce_%2816667057191%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Howard_Lutnick_2025_%28cropped1%29.jpg/1280px-Howard_Lutnick_2025_%28cropped1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -19091,94 +19239,6 @@
      {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Vladimir_Putin_on_CSTO_summit_%282012-05-15%29.jpg/1280px-Vladimir_Putin_on_CSTO_summit_%282012-05-15%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Пресс-служба Президента России / Wikimedia Commons (CC BY 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": true
-     }
-    ],
-    "v": 2
-   },
-   "j.b. pritzker": {
-    "t": "2026-12-07T14:02:09.634297+00:00",
-    "photos": [
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Governor_JB_Pritzker_Official_Portrait.jpg/1280px-Governor_JB_Pritzker_Official_Portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Oscar Garza / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS"
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/J.B._Pritzker_%2826990891557%29.jpg/1280px-J.B._Pritzker_%2826990891557%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Charles Edward Miller from Chicago, United States / Wikimedia Commons (CC BY-SA 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/J.B._Pritzker_%2840052212680%29.jpg/1280px-J.B._Pritzker_%2840052212680%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Charles Edward Miller from Chicago, United States / Wikimedia Commons (CC BY-SA 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/J.B._Pritzker_%2840052212680%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "credit": "Charles Edward Miller from Chicago, United States / Wikimedia Commons (CC BY-SA 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/J._B._Pritzker_%28cropped_3x4%29.jpg/1280px-J._B._Pritzker_%28cropped_3x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Anxelli84 / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/J._B._Pritzker_%2854105876415%29_%282%29.jpg/1280px-J._B._Pritzker_%2854105876415%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/J.B._Pritzker_April_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "credit": "Maryland GovPics / Wikimedia Commons (CC BY 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/J._B._Pritzker_%2829249887887%29.jpg/1280px-J._B._Pritzker_%2829249887887%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Harry Carmichael from Oak Park Il, US / Wikimedia Commons (CC BY-SA 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/J._B._Pritzker_%2854105681853%29_%281%29.jpg/1280px-J._B._Pritzker_%2854105681853%29_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/J._B._Pritzker_%2854105888030%29_%281%29.jpg/1280px-J._B._Pritzker_%2854105888030%29_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/J.B._Pritzker_April_2023_%283x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "credit": "Maryland GovPics / Wikimedia Commons (CC BY 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/J._B._Pritzker_%2854105687363%29.jpg/1280px-J._B._Pritzker_%2854105687363%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
       "short": "WIKIMEDIA COMMONS",
       "portrait": false,
       "only": true
@@ -22459,6 +22519,66 @@
      }
     ],
     "v": 2
+   },
+   "tammy bruce": {
+    "t": "2026-12-17T18:16:23.411071+00:00",
+    "photos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/T_Bruce_2026.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "US Goverment / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Official_portrait_of_Spokesperson_Tammy_Bruce.jpg/1280px-Official_portrait_of_Spokesperson_Tammy_Bruce.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "U.S. Department of State / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Tammy_Bruce_%2816642490386%29_%28cropped%29.jpg/1280px-Tammy_Bruce_%2816642490386%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Tammy_Bruce_%2816642490386%29.jpg/1280px-Tammy_Bruce_%2816642490386%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Tammy_Bruce_%2816667391742%29.jpg/1280px-Tammy_Bruce_%2816667391742%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Tammy_Bruce_%2813048933443%29.jpg/1280px-Tammy_Bruce_%2813048933443%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Tammy_Bruce_%2816667057191%29.jpg/1280px-Tammy_Bruce_%2816667057191%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Tammy_Bruce_%2816642497796%29.jpg/1280px-Tammy_Bruce_%2816642497796%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": true
+     }
+    ],
+    "v": 2
    }
   },
   "recent_ideas": [
@@ -22476,31 +22596,6 @@
    "senate chamber"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/United_States_Supreme_Court_Building_-_night.jpg/1920px-United_States_Supreme_Court_Building_-_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|85ab47ff": {
-    "s": 6,
-    "w": "court building at night",
-    "p": ""
-   },
-   "https://live.staticflickr.com/4905/46125518422_acbca87896_b.jpg|85ab47ff": {
-    "s": 0,
-    "w": "funeral inside US Capitol",
-    "p": "photo shows a funeral, not economy or interest rates"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Port_of_Long_Beach_aerial_by_Don_Ramey_Logan.jpg/1920px-Port_of_Long_Beach_aerial_by_Don_Ramey_Logan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|85ab47ff": {
-    "s": 0,
-    "w": "Port of Long Beach",
-    "p": "photo does not show judge gavel or economy"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Mount_Washington_Cog_Railway_October_2021_024.jpg/1920px-Mount_Washington_Cog_Railway_October_2021_024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|85ab47ff": {
-    "s": 0,
-    "w": "Mount Washington Cog Railway train",
-    "p": "Unrelated topic: train instead of economy or Federal Reserve interest rates"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Capitol_Skyline_Hotel%2C_Washington%2C_D.C._%282013%29.jpg/1920px-Capitol_Skyline_Hotel%2C_Washington%2C_D.C._%282013%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|85ab47ff": {
-    "s": 0,
-    "w": "hotel lobby interior",
-    "p": "Photo shows an interior hotel lobby instead of a news event or the Federal Reser"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg/1920px-Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|55a38654": {
     "s": 7,
     "w": "judge gavel on rainbow flag",
@@ -24975,6 +25070,31 @@
     "s": 10,
     "w": "Donald Trump speaking at podium",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/KM23-_Chuuk_Aircraft_Rescue_Fire_Fighting_Training_%287976081%29.jpg/1920px-KM23-_Chuuk_Aircraft_Rescue_Fire_Fighting_Training_%287976081%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|16938fa5": {
+    "s": 0,
+    "w": "construction worker carrying ladder",
+    "p": "Photo shows a construction worker carrying a ladder instead of the United Nation"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Fire_Truck_at_Fire_Administration_Building.jpg/1920px-Fire_Truck_at_Fire_Administration_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|16938fa5": {
+    "s": 0,
+    "w": "fire station with truck",
+    "p": "Wrong subject; story is about UN ambassador"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Tammy_Bruce_%2816667057191%29.jpg/1280px-Tammy_Bruce_%2816667057191%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Tammy Bruce": {
+    "s": 10,
+    "w": "Tammy Bruce speaking at podium",
+    "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/FEMA_-_30486_-_Speaker%27s_timer_in_House_hearing_room.jpg/1920px-FEMA_-_30486_-_Speaker%27s_timer_in_House_hearing_room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|e2df0829": {
+    "s": 0,
+    "w": "microphone control panel close-up",
+    "p": "close-up of a small object"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Assembly_Hearing_Room_CLOSED_%285480852498%29.jpg/1920px-Assembly_Hearing_Room_CLOSED_%285480852498%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|e2df0829": {
+    "s": 0,
+    "w": "notice board with sticky notes",
+    "p": "the photo is a close-up of a notice board with text signs and sticky notes, not "
    }
   }
  },
@@ -24986,10 +25106,10 @@
   "2026-12-14": 32,
   "2026-12-15": 30,
   "2026-12-16": 31,
-  "2026-12-17": 20
+  "2026-12-17": 22
  },
- "last_auto_at": "2026-12-17T18:02:57.625672+00:00",
- "last_post_at": "2026-12-17T18:04:02.894282+00:00",
+ "last_auto_at": "2026-12-17T18:17:00.273161+00:00",
+ "last_post_at": "2026-12-17T18:17:25.773255+00:00",
  "reels_count": {
   "2026-12-11": 3,
   "2026-12-12": 3,
