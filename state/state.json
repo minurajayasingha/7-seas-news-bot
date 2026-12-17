@@ -12739,8 +12739,6 @@
   }
  },
  "seen_links": [
-  "https://www.nbcnews.com/news/us-news/nasa-contractor-admits-stealing-lunar-rover-wheel-listing-facebook-rcna612784",
-  "https://www.independent.co.uk/news/world/americas/crime/nasa-air-force-louisiana-houston-b3096716.html",
   "https://www.newsweek.com/bill-gates-hands-congress-7-step-ai-plan-many-jobs-will-disappear-12793897",
   "https://www.foxnews.com/politics/bill-gates-urges-congress-make-ai-its-chief-priority",
   "https://www.newsweek.com/north-korea-nukes-donald-trump-set-himself-failure-12793589",
@@ -14738,7 +14736,9 @@
   "https://www.foxnews.com/politics/nyc-passes-sweeping-crackdown-amazon-contractors-outsourcing-150000-student-bus-fleet",
   "https://www.independent.co.uk/news/world/americas/amazon-new-york-city-jeff-bezos-zohran-mamdani-fedex-b3104861.html",
   "https://www.newsweek.com/power-grid-outage-blackout-data-centers-ai-pjm-12837681",
-  "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+  "https://www.foxnews.com/politics/kamala-harris-calls-current-minimum-wage-poverty-wages-urges-democrats-champion-25-hourly-pay",
+  "https://www.washingtonpost.com/politics/2026/12/17/harris-warns-democrats-against-complacency-after-republican-rout/"
  ],
  "recent_topics": [
   [
@@ -18408,19 +18408,38 @@
     "york"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-17T23:16:12.835216+00:00",
+   [
+    "25",
+    "call",
+    "champion",
+    "complacency",
+    "current",
+    "democrat",
+    "harri",
+    "hourly",
+    "kamala",
+    "minimum",
+    "pay",
+    "poverty",
+    "republican",
+    "rout",
+    "urg",
+    "wag",
+    "warn"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-17T23:00:46.855599+00:00",
+ "last_draft_at": "2026-12-17T23:15:39.013649+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-17T22:46:26.031577+00:00",
  "run_log": [
-  "12-17 20:54:32 run start",
-  "12-17 20:54:51 listening 11 min",
-  "12-17 21:06:11 listening done",
-  "12-17 21:06:11 run end after 699 s",
   "12-17 21:06:50 run start",
   "12-17 21:07:56 listening 10 min",
   "12-17 21:18:24 listening done",
@@ -18456,7 +18475,11 @@
   "12-17 23:00:46 run start",
   "12-17 23:00:59 listening 11 min",
   "12-17 23:12:18 listening done",
-  "12-17 23:12:18 run end after 691 s"
+  "12-17 23:12:18 run end after 691 s",
+  "12-17 23:15:38 run start",
+  "12-17 23:16:12 listening 11 min",
+  "12-17 23:27:06 listening done",
+  "12-17 23:27:06 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
