@@ -12159,11 +12159,96 @@
    "fb_story_id": "1044620491297878",
    "fb_reel_id": "2366022884005218",
    "reel_status": "live"
+  },
+  "ef3e31ebd6": {
+   "id": "ef3e31ebd6",
+   "headline": "Analysis shows Democrats achieve large swing in midterms",
+   "summary": "Data indicates the Democratic Party achieved a significant political swing during the midterm elections, surpassing previous historical records. According to an analysis, the result ranks among the largest swings ever recorded.",
+   "label": "ELECTIONS",
+   "hook": "How significant is this historical midterm swing compared to past elections?",
+   "key_points": [
+    "Analysis compares the midterm results to the 1974 landslide.",
+    "Data suggests the victory surpassed earlier expectations."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USPolitics",
+    "#Midterms",
+    "#Elections"
+   ],
+   "sources": [
+    "New York Times",
+    "The Independent"
+   ],
+   "link": "https://www.independent.co.uk/news/world/americas/us-politics/democrats-midterms-win-trump-congress-b3104758.html",
+   "links": [
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/americas/us-politics/democrats-midterms-win-trump-congress-b3104758.html"
+    ],
+    [
+     "New York Times",
+     "https://www.nytimes.com/2026/12/16/upshot/democrats-midterm-wave-trump.html"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Example_voting_booth_from_USA_%28Connecticut%29.jpg/1920px-Example_voting_booth_from_USA_%28Connecticut%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Kenneth C. Zirkel / Wikimedia Commons (CC0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 8,
+      "shows": "voting booth"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "Analysis shows Democrats achieve large swing in midterms",
+    "people": [],
+    "image_query": "US Capitol dome",
+    "image_queries": [
+     "Senate chamber",
+     "Capitol Hill",
+     "voting booth",
+     "House of Representatives chamber"
+    ],
+    "image_style": "scene",
+    "location": "US",
+    "nearby_city": "Washington, DC",
+    "event_query": "US midterm elections",
+    "topic_photo": "ballot box",
+    "label": "ELECTIONS",
+    "action_subject": "voting booth",
+    "news_time": "2026-12-17T13:56:22+00:00"
+   },
+   "created_at": "2026-12-17T17:16:24.213375+00:00",
+   "news_time": "2026-12-17T13:56:22+00:00",
+   "news_latest": "2026-12-17T17:03:06+00:00",
+   "importance": 7,
+   "caption": "Analysis shows Democrats achieve large swing in midterms\n\nData indicates the Democratic Party achieved a significant political swing during the midterm elections, surpassing previous historical records. According to an analysis, the result ranks among the largest swings ever recorded.\n\n💬 How significant is this historical midterm swing compared to past elections?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USPolitics #Midterms #Elections #7SeasNews",
+   "photo_line": "📷 8/10 voting booth · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1733,
+   "tg_file_id": "AgACAgUAAxkDAAIGxWskGOof770sH9m4CBuhwMFDqlk4AALMGGsbepEgVeygNThsUHlVAQADAgADdwADPQQ",
+   "queued_at": "2026-12-17T17:16:27.112829+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-17T17:16:27.112853+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122121230145548584",
+   "posted_at": "2026-12-17T17:16:27.485615+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 17 · 12:16 PM New York · 10:46 PM Sri Lanka\n\n<b>Analysis shows Democrats achieve large swing in midterms</b>\n<i>New York Times, The Independent</i>\n🟢 <b>Latest:</b> 10:33 PM Sri Lanka (13 min ago) · first reported 7:26 PM\n📷 8/10 voting booth · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122121230145548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1451,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122121230145548584_4651616535060670"
   }
  },
  "seen_links": [
-  "https://www.cbsnews.com/news/trump-to-announce-new-pardons/",
-  "https://www.washingtonpost.com/politics/2026/12/03/trump-issues-posthumous-pardon-joe-louis/",
   "https://www.upi.com/Top_News/US/2026/12/03/labor-numbers-unemployment/8071796330680/",
   "https://www.axios.com/2026/12/03/jobless-claims-unemployment-benefits-ism",
   "https://www.independent.co.uk/news/world/americas/us-politics/us-unemployment-claims-layoffs-b3096278.html",
@@ -14161,7 +14246,9 @@
   "https://www.washingtonexaminer.com/news/world/4837681/eu-slap-tiktok-2-billion-fine-addictive-features/",
   "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss",
   "https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament?traffic_source=rss",
-  "https://www.foxnews.com/world/uk-prime-minister-proposes-abolishing-centuries-old-chamber-parliament"
+  "https://www.foxnews.com/world/uk-prime-minister-proposes-abolishing-centuries-old-chamber-parliament",
+  "https://www.independent.co.uk/news/world/americas/us-politics/democrats-midterms-win-trump-congress-b3104758.html",
+  "https://www.nytimes.com/2026/12/16/upshot/democrats-midterm-wave-trump.html"
  ],
  "recent_topics": [
   [
@@ -17865,19 +17952,37 @@
     "slap"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-17T17:16:27.112664+00:00",
+   [
+    "among",
+    "analysi",
+    "appear",
+    "bigger",
+    "blu",
+    "democrat",
+    "even",
+    "ever",
+    "find",
+    "largest",
+    "midterm",
+    "rank",
+    "swing",
+    "thought",
+    "tsunami",
+    "wav"
+   ],
+   "ef3e31ebd6"
   ]
  ],
- "last_draft_at": "2026-12-17T17:01:04.912800+00:00",
+ "last_draft_at": "2026-12-17T17:16:10.372614+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-17T16:36:49.815413+00:00",
  "run_log": [
-  "12-17 15:00:45 run start",
-  "12-17 15:01:27 listening 11 min",
-  "12-17 15:12:21 listening done",
-  "12-17 15:12:21 run end after 695 s",
   "12-17 15:15:47 run start",
   "12-17 15:16:20 listening 11 min",
   "12-17 15:27:16 listening done",
@@ -17913,12 +18018,15 @@
   "12-17 17:01:03 run start",
   "12-17 17:01:36 listening 11 min",
   "12-17 17:12:29 listening done",
-  "12-17 17:12:29 run end after 686 s"
+  "12-17 17:12:29 run end after 686 s",
+  "12-17 17:16:09 run start",
+  "12-17 17:16:43 listening 11 min",
+  "12-17 17:27:37 listening done",
+  "12-17 17:27:37 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://live.staticflickr.com/4566/38715631702_b325cf387b_b.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Example_voting_booth.jpg/1920px-Example_voting_booth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Sarajevo_Night_Skyline_Bosnia_%26_Herzegovina_2014_%2815510458883%29.jpg/1920px-Sarajevo_Night_Skyline_Bosnia_%26_Herzegovina_2014_%2815510458883%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Sistema_antia%C3%A9reo_M163_VADS_%28Vulcan_Air_Defense_System%29.jpg/1920px-Sistema_antia%C3%A9reo_M163_VADS_%28Vulcan_Air_Defense_System%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -17957,7 +18065,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Official_portrait_of_Andy_Burnham_MP_2026_%28cropped_3x4%29_%28cropped%29.jpg/1280px-Official_portrait_of_Andy_Burnham_MP_2026_%28cropped_3x4%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/1280px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/5/51/Vice_President_Sara_Z._Duterte_%286x9_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Brussels%2C_townhall_oeg2043-00090_foto3_2015-06-07_08.38.jpg/1920px-Brussels%2C_townhall_oeg2043-00090_foto3_2015-06-07_08.38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Brussels%2C_townhall_oeg2043-00090_foto3_2015-06-07_08.38.jpg/1920px-Brussels%2C_townhall_oeg2043-00090_foto3_2015-06-07_08.38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Example_voting_booth_from_USA_%28Connecticut%29.jpg/1920px-Example_voting_booth_from_USA_%28Connecticut%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -21885,7 +21994,6 @@
    }
   },
   "recent_ideas": [
-   "park ranger station",
    "courtroom",
    "judge gavel",
    "las vegas, us",
@@ -21896,14 +22004,10 @@
    "voters at polling station",
    "us department of justice building",
    "london parliament",
-   "brussels, belgium"
+   "brussels, belgium",
+   "voting booth"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Uruba_Road_Benghazi_Libya.jpg/1920px-Uruba_Road_Benghazi_Libya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|1c836695": {
-    "s": 5,
-    "w": "Benghazi highway overpass",
-    "p": "shows calm city infrastructure instead of conflict or drones"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Donald_Trump_takes_the_oath_of_office_%282025%29.jpg/1280px-Donald_Trump_takes_the_oath_of_office_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Donald Trump": {
     "s": 0,
     "w": "crowd in Capitol room",
@@ -24398,6 +24502,11 @@
     "s": 10,
     "w": "Brussels Town Hall in Belgium",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Example_voting_booth_from_USA_%28Connecticut%29.jpg/1920px-Example_voting_booth_from_USA_%28Connecticut%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|0c139f7d": {
+    "s": 8,
+    "w": "voting booth",
+    "p": ""
    }
   }
  },
@@ -24409,10 +24518,10 @@
   "2026-12-14": 32,
   "2026-12-15": 30,
   "2026-12-16": 31,
-  "2026-12-17": 15
+  "2026-12-17": 16
  },
- "last_auto_at": "2026-12-17T16:40:00.116920+00:00",
- "last_post_at": "2026-12-17T16:40:05.496876+00:00",
+ "last_auto_at": "2026-12-17T17:16:27.485615+00:00",
+ "last_post_at": "2026-12-17T17:16:33.786137+00:00",
  "reels_count": {
   "2026-12-11": 3,
   "2026-12-12": 3,
