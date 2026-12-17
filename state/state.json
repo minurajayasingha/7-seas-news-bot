@@ -12407,8 +12407,6 @@
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/americas/halima-container-ship-cuba-mariel-b3096034.html",
-  "https://www.npr.org/2026/12/03/nx-s1-6063350/cuba-sunken-cargo-ship",
   "https://abcnews.com/International/wireStory/cubans-brave-sea-authorities-scavenge-goods-sunken-cargo-138623561",
   "https://www.independent.co.uk/news/world/europe/meredith-kercher-rudy-guede-arrest-amanda-knox-b3095973.html",
   "https://www.upi.com/Top_News/World-News/2026/12/03/two-arrested-spying-Iran/6561796288363/",
@@ -14406,7 +14404,9 @@
   "https://www.washingtonexaminer.com/news/senate/4837202/senate-advances-chinese-car-ban-bill/",
   "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html",
   "https://www.cbsnews.com/news/house-aviation-safety-bill-rotor-act-dca-crash/",
-  "https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html"
+  "https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html",
+  "https://www.washingtonexaminer.com/news/campaigns/presidential/4837277/kamala-harris-actively-thinking-2028-president-run/",
+  "https://thehill.com/homenews/campaign/6286652-harris-weighing-2028-presidential-bid/"
  ],
  "recent_topics": [
   [
@@ -18028,19 +18028,32 @@
     "unresolv"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-17T04:15:55.115747+00:00",
+   [
+    "25",
+    "actively",
+    "back",
+    "harri",
+    "healthcar",
+    "kamala",
+    "minimum",
+    "run",
+    "think",
+    "universal",
+    "wag"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-17T04:00:42.683262+00:00",
+ "last_draft_at": "2026-12-17T04:15:35.079279+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-17T03:21:59.185802+00:00",
  "run_log": [
-  "12-17 02:01:17 run start",
-  "12-17 02:01:21 listening 11 min",
-  "12-17 02:13:06 listening done",
-  "12-17 02:13:06 run end after 709 s",
   "12-17 02:15:40 run start",
   "12-17 02:16:43 listening 10 min",
   "12-17 02:27:13 listening done",
@@ -18076,7 +18089,11 @@
   "12-17 04:00:42 run start",
   "12-17 04:01:04 listening 11 min",
   "12-17 04:12:23 listening done",
-  "12-17 04:12:23 run end after 700 s"
+  "12-17 04:12:23 run end after 700 s",
+  "12-17 04:15:34 run start",
+  "12-17 04:15:55 listening 11 min",
+  "12-17 04:27:14 listening done",
+  "12-17 04:27:14 run end after 699 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
