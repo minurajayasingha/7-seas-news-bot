@@ -12743,11 +12743,97 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122121283245548584_998415386370625"
+  },
+  "ffdc7c5d38": {
+   "id": "ffdc7c5d38",
+   "headline": "NTSB reports Learjet fell 50,000 feet per minute before fatal crash",
+   "summary": "According to the National Transportation Safety Board, a Learjet flying in Florida fell at a rate of over 50,000 feet per minute before crashing. The fatal accident resulted in nine deaths, following turbulence and icy conditions.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "The aircraft departed from Austin, Texas.",
+    "The flight was en route to the Bahamas.",
+    "The Federal Aviation Administration confirmed the departure."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#NTSB",
+    "#AviationNews",
+    "#Florida"
+   ],
+   "sources": [
+    "The Hill",
+    "UPI"
+   ],
+   "link": "https://thehill.com/policy/transportation/6289177-learnerjet-crash-florida-nitsb/",
+   "links": [
+    [
+     "The Hill",
+     "https://thehill.com/policy/transportation/6289177-learnerjet-crash-florida-nitsb/"
+    ],
+    [
+     "UPI",
+     "https://www.upi.com/Top_News/US/2026/12/17/ntsb-prliminary-report-learjet-crash-greenacres-florida/2411797525171/"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/20120823-Wreckage_%2833365598765%29.jpg/1920px-20120823-Wreckage_%2833365598765%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "AlaskaNPS / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 8,
+      "shows": "airplane wreckage on ground"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "NTSB reports Learjet fell 50,000 feet per minute before fatal crash",
+    "people": [],
+    "image_query": "Florida runway",
+    "image_queries": [
+     "airplane cockpit instruments",
+     "Federal Aviation Administration building",
+     "stormy skies",
+     "airport tarmac"
+    ],
+    "image_style": "incident",
+    "location": "Florida, United States",
+    "nearby_city": "Miami, Florida",
+    "event_query": "Florida plane crash",
+    "topic_photo": "airplane in flight",
+    "label": "WORLD",
+    "action_subject": "airplane wreckage",
+    "news_time": "2026-12-17T16:47:23+00:00"
+   },
+   "created_at": "2026-12-17T21:31:38.967358+00:00",
+   "news_time": "2026-12-17T16:47:23+00:00",
+   "news_latest": "2026-12-17T21:19:01+00:00",
+   "importance": 7,
+   "caption": "NTSB reports Learjet fell 50,000 feet per minute before fatal crash\n\nAccording to the National Transportation Safety Board, a Learjet flying in Florida fell at a rate of over 50,000 feet per minute before crashing. The fatal accident resulted in nine deaths, following turbulence and icy conditions.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#NTSB #AviationNews #Florida #7SeasNews",
+   "photo_line": "📷 8/10 airplane wreckage on ground · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1746,
+   "tg_file_id": "AgACAgUAAxkDAAIG0mskVL1AkBv6yEr6jaOA7OTxdzscAAJTEWsbepEoVXZwVPfr1MSpAQADAgADdwADPQQ",
+   "queued_at": "2026-12-17T21:31:42.131932+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-17T21:31:42.131958+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122121287583548584",
+   "posted_at": "2026-12-17T21:31:42.502040+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 17 · 4:31 PM New York · 3:01 AM Sri Lanka\n\n<b>NTSB reports Learjet fell 50,000 feet per minute before fatal crash</b>\n<i>The Hill, UPI</i>\n🟢 <b>Latest:</b> 2:49 AM Sri Lanka (12 min ago) · first reported 10:17 PM\n📷 8/10 airplane wreckage on ground · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122121287583548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1465,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122121287583548584_1874983826847175"
   }
  },
  "seen_links": [
-  "https://www.foxnews.com/politics/trump-vance-backed-tech-titan-now-republicans-handing-dems-ammunition-before-even-take-power",
-  "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
   "https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-maga-super-pac-midterms-spending-b3096781.html",
   "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
@@ -14745,28 +14831,11 @@
   "https://www.independent.co.uk/news/world/americas/us-politics/howard-lutnick-testimony-nvidia-trump-blame-b3104857.html",
   "https://thehill.com/homenews/administration/6289031-trump-praises-lutnick-senate-hearing/",
   "https://thehill.com/policy/technology/6289067-lutnick-senate-chip-exports-hearing/",
-  "https://www.nbcnews.com/business/economy/lutnick-senate-nvidia-bessent-greer-wall-street-rcna615190"
+  "https://www.nbcnews.com/business/economy/lutnick-senate-nvidia-bessent-greer-wall-street-rcna615190",
+  "https://thehill.com/policy/transportation/6289177-learnerjet-crash-florida-nitsb/",
+  "https://www.upi.com/Top_News/US/2026/12/17/ntsb-prliminary-report-learjet-crash-greenacres-florida/2411797525171/"
  ],
  "recent_topics": [
-  [
-   "2026-12-14T21:32:41.020114+00:00",
-   [
-    "administration",
-    "challeng",
-    "cut",
-    "dog",
-    "federal",
-    "layoff",
-    "mass",
-    "reach",
-    "settl",
-    "settlement",
-    "trump",
-    "union",
-    "worker"
-   ],
-   "d679736bf1"
-  ],
   [
    "2026-12-14T22:01:31.163505+00:00",
    [
@@ -18437,19 +18506,33 @@
     "wall"
    ],
    "60732b8d83"
+  ],
+  [
+   "2026-12-17T21:31:42.131740+00:00",
+   [
+    "50000",
+    "crash",
+    "dov",
+    "fall",
+    "fatal",
+    "feet",
+    "hit",
+    "learjet",
+    "minut",
+    "ntsb",
+    "per",
+    "turbulenc"
+   ],
+   "ffdc7c5d38"
   ]
  ],
- "last_draft_at": "2026-12-17T21:18:54.925986+00:00",
+ "last_draft_at": "2026-12-17T21:31:26.766936+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-17T20:42:14.107797+00:00",
  "run_log": [
-  "12-17 19:15:40 run start",
-  "12-17 19:17:18 listening 10 min",
-  "12-17 19:27:22 listening done",
-  "12-17 19:27:22 run end after 702 s",
   "12-17 19:30:43 run start",
   "12-17 19:31:30 listening 11 min",
   "12-17 19:42:24 listening done",
@@ -18485,12 +18568,15 @@
   "12-17 21:18:54 run start",
   "12-17 21:19:03 listening 11 min",
   "12-17 21:30:21 listening done",
-  "12-17 21:30:21 run end after 687 s"
+  "12-17 21:30:21 run end after 687 s",
+  "12-17 21:31:26 run start",
+  "12-17 21:31:57 listening 11 min",
+  "12-17 21:42:52 listening done",
+  "12-17 21:42:52 run end after 686 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://upload.wikimedia.org/wikipedia/commons/3/37/US_Capitol_Dome_High_Res_Jan_2006.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Donald_Trump_official_portrait_%28cropped%29.jpg/1280px-Donald_Trump_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/4/4d/Washington_DC_Skyline.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/JD_Vance_administers_the_oath_of_Howard_Lutnick_as_Commerce_Secretary_%282025%29.jpg/1280px-JD_Vance_administers_the_oath_of_Howard_Lutnick_as_Commerce_Secretary_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -18529,7 +18615,8 @@
    "https://upload.wikimedia.org/wikipedia/commons/0/0a/Courtroom_at_the_United_States_Courthouse_in_Augusta%2C_GA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Department_of_Justice_Building_-_Washington%2C_DC_%2814323816141%29.jpg/1920px-Department_of_Justice_Building_-_Washington%2C_DC_%2814323816141%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Beverley_Guildhall_Courtroom.jpg/1920px-Beverley_Guildhall_Courtroom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Howard_Lutnick_2025.jpg/1280px-Howard_Lutnick_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Howard_Lutnick_2025.jpg/1280px-Howard_Lutnick_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/20120823-Wreckage_%2833365598765%29.jpg/1920px-20120823-Wreckage_%2833365598765%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -22492,7 +22579,6 @@
    }
   },
   "recent_ideas": [
-   "us department of justice building",
    "london parliament",
    "brussels, belgium",
    "voting booth",
@@ -22503,14 +22589,10 @@
    "parliament building",
    "courtroom",
    "department of justice building",
-   "courtroom"
+   "courtroom",
+   "airplane wreckage"
   ],
   "checked": {
-   "https://upload.wikimedia.org/wikipedia/commons/f/fa/Dario_Amodei_in_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|person: Dario Amodei": {
-    "s": 10,
-    "w": "Dario Amodei",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/NYC_Polizist_beim_Aufschreiben-20090522-RM-125131.jpg/1920px-NYC_Polizist_beim_Aufschreiben-20090522-RM-125131.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|d515cffb": {
     "s": 6,
     "w": "police officer writing a ticket",
@@ -25005,6 +25087,11 @@
     "s": 10,
     "w": "Howard Lutnick portrait",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/20120823-Wreckage_%2833365598765%29.jpg/1920px-20120823-Wreckage_%2833365598765%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|8131f85c": {
+    "s": 8,
+    "w": "airplane wreckage on ground",
+    "p": ""
    }
   }
  },
@@ -25016,10 +25103,10 @@
   "2026-12-14": 32,
   "2026-12-15": 30,
   "2026-12-16": 31,
-  "2026-12-17": 28
+  "2026-12-17": 29
  },
- "last_auto_at": "2026-12-17T21:07:43.712004+00:00",
- "last_post_at": "2026-12-17T21:07:47.934354+00:00",
+ "last_auto_at": "2026-12-17T21:31:42.502040+00:00",
+ "last_post_at": "2026-12-17T21:31:48.624894+00:00",
  "reels_count": {
   "2026-12-11": 3,
   "2026-12-12": 3,
