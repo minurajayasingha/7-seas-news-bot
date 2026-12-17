@@ -18080,17 +18080,13 @@
    "e1dc75ad3e"
   ]
  ],
- "last_draft_at": "2026-12-17T07:45:33.318599+00:00",
+ "last_draft_at": "2026-12-17T08:00:44.014398+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-17T07:30:54.942281+00:00",
  "run_log": [
-  "12-17 05:30:47 run start",
-  "12-17 05:31:41 listening 11 min",
-  "12-17 05:42:34 listening done",
-  "12-17 05:42:34 run end after 706 s",
   "12-17 05:45:35 run start",
   "12-17 05:45:55 listening 11 min",
   "12-17 05:57:14 listening done",
@@ -18126,7 +18122,11 @@
   "12-17 07:45:32 run start",
   "12-17 07:45:42 listening 11 min",
   "12-17 07:57:01 listening done",
-  "12-17 07:57:01 run end after 688 s"
+  "12-17 07:57:01 run end after 688 s",
+  "12-17 08:00:43 run start",
+  "12-17 08:01:03 listening 11 min",
+  "12-17 08:12:22 listening done",
+  "12-17 08:12:22 run end after 699 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -26097,7 +26097,7 @@
    }
   },
   "2026-12-16": {
-   "status": "asked",
+   "status": "building",
    "plan": {
     "parts": [
      {
@@ -26272,7 +26272,43 @@
    ],
    "asked_at": "2026-12-17T05:00:41.701036+00:00",
    "test": false,
-   "msg_id": 1713
+   "msg_id": 1713,
+   "approved_by": "auto",
+   "approved_at": "2026-12-17T08:00:43.385766+00:00",
+   "dispatch_at": "2026-12-17T08:00:43.385770+00:00",
+   "dispatch_tries": 1,
+   "headlines": [
+    "Israeli strike kills four UN peacekeepers in Syria",
+    "South Korea reports North Korea projectile launch toward sea",
+    "Tech companies report AI recruitment network for Russia's war",
+    "Canada spy chief links Iran to Toronto shootings",
+    "US pilot leaves military as conscientious objector to Iran war",
+    "FBI arrests Alen Zheng for Florida air force base incident",
+    "Zelenskyy arrives in Paris for missile defense talks",
+    "Zelenskyy arrives in Paris for talks with Macron",
+    "House Republicans block defense policy bill and spy powers reauthorization",
+    "Senate intelligence leaders seek documents on tech diversion to China",
+    "US judges report ICE officers provided false records and testimony",
+    "Supreme court agrees to review high capacity magazine bans",
+    "Trump administration extends Obamacare enrollment deadline by one week",
+    "US ends Temporary Protected Status for Sudan after 29 years",
+    "US states sue OpenAI, Anthropic and Google over safety risks",
+    "Howard Lutnick faces congressional questioning before commerce secretary confirmation",
+    "Senate Bids Farewell to Mitch McConnell After Historic Tenure",
+    "House Ethics panel recommends censuring and fining Henry Cuellar",
+    "Senate Democrats release report on US immigration court system",
+    "House Democrats unveil artificial intelligence policy framework",
+    "National Park Service allows firearms in public facilities",
+    "Supreme Court agrees to hear Trump appeal in defamation case",
+    "China says Donald Trump offered to export more chips",
+    "Macron supports Zelensky following comments by Trump",
+    "Google reaches one billion dollar settlement with Federal Trade Commission",
+    "Ilyas Akhtar jailed for 20 years for terror plots",
+    "Igor Dodik becomes prime minister in Bosnia",
+    "Pentagon sends hundreds of US troops to Guantanamo Bay",
+    "NBA schedules vote on Las Vegas franchise expansion",
+    "Woolworths says online shopping services resume in 2027"
+   ]
   }
  },
  "run_once_done": [
