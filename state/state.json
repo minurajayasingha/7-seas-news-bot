@@ -12560,14 +12560,97 @@
     "shares": 0
    },
    "stats_at": "2026-12-17T13:31:13.219115+00:00"
+  },
+  "58f27d48e4": {
+   "id": "58f27d48e4",
+   "headline": "Benjamin Netanyahu calls for mass protests of government",
+   "summary": "Benjamin Netanyahu urged masses of supporters to protest the government. He also called for an end to anti-Arab violence.",
+   "label": "WORLD",
+   "hook": "Should political leaders face restrictions on calling mass protests?",
+   "key_points": [
+    "Netanyahu condemned violence by his supporters.",
+    "Arab leaders accused Netanyahu of inciting right-wing violence."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#WorldNews",
+    "#Israel",
+    "#Protest"
+   ],
+   "sources": [
+    "France 24",
+    "Washington Post"
+   ],
+   "link": "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/",
+   "links": [
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
+    ],
+    [
+     "France 24",
+     "https://www.france24.com/en/middle-east/20261217-netanyahu-calls-for-end-to-anti-arab-violence-while-urging-mass-protests"
+    ]
+   ],
+   "bg": {
+    "type": "people",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/1280px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Avi Ohayon / Wikimedia Commons (CC BY-SA 3.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "Benjamin Netanyahu"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Benjamin Netanyahu calls for mass protests of government",
+    "people": [
+     "Benjamin Netanyahu"
+    ],
+    "image_query": "Jerusalem city",
+    "image_queries": [
+     "Knesset building",
+     "Jerusalem streets",
+     "Israeli flag",
+     "protest crowd"
+    ],
+    "image_style": "scene",
+    "location": "Israel",
+    "nearby_city": "Jerusalem, Israel",
+    "event_query": "Israel political protest",
+    "topic_photo": "protest crowd",
+    "label": "WORLD",
+    "action_subject": "protest crowd with flags",
+    "news_time": "2026-12-17T13:21:33+00:00"
+   },
+   "created_at": "2026-12-17T13:46:36.310796+00:00",
+   "news_time": "2026-12-17T13:21:33+00:00",
+   "news_latest": "2026-12-17T13:41:19+00:00",
+   "importance": 7,
+   "caption": "Benjamin Netanyahu calls for mass protests of government\n\nBenjamin Netanyahu urged masses of supporters to protest the government. He also called for an end to anti-Arab violence.\n\n💬 Should political leaders face restrictions on calling mass protests?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#WorldNews #Israel #Protest #7SeasNews",
+   "photo_line": "📷 10/10 Benjamin Netanyahu",
+   "status": "posted",
+   "tg_message_id": 1728,
+   "tg_file_id": "AgACAgUAAxkDAAIGwGsj575n-DoRkeTJHeueSzr9CO_QAAINFWsbhscgVQq6heWgKeXgAQADAgADdwADPQQ",
+   "queued_at": "2026-12-17T13:46:38.764441+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-17T13:46:38.764480+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122121181497548584",
+   "posted_at": "2026-12-17T13:48:17.291870+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 17 · 8:48 AM New York · 7:18 PM Sri Lanka\n\n<b>Benjamin Netanyahu calls for mass protests of government</b>\n<i>France 24, Washington Post</i>\n🟢 <b>Latest:</b> 7:11 PM Sri Lanka (7 min ago) · first reported 6:51 PM\n📷 10/10 Benjamin Netanyahu\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122121181497548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1445,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122121181497548584_1523228916331666"
   }
  },
  "seen_links": [
-  "https://thehill.com/homenews/senate/6257476-senate-banking-subpoena-howard-lutnick/",
-  "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers",
-  "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months?traffic_source=rss",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/3/isf-commander-troops-ready-to-quarterback-gazas?traffic_source=rss",
-  "https://www.upi.com/Top_News/World-News/2026/12/03/uk-harry-meghan-sussex-police-protection/3681796325327/",
   "https://www.cbsnews.com/news/prince-harry-meghan-request-taxpayer-funded-protection-denied-again/",
   "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
   "https://www.cbsnews.com/video/prince-harry-loses-latest-bid-for-publicly-funded-security-detail/",
@@ -14562,7 +14645,12 @@
   "https://www.cbsnews.com/news/uk-house-of-lords-andy-burnham-plan-to-abolish-parliamentary-chamber/",
   "https://www.nbcnews.com/world/united-kingdom/britain-abolish-house-lords-andy-burnham-parliament-10-year-vision-rcna615128",
   "https://thehill.com/homenews/administration/6287034-donald-trump-american-red-cross-dc-headquarters-library-museum/",
-  "https://www.independent.co.uk/news/world/americas/us-politics/trump-red-cross-headquarters-library-b3104385.html"
+  "https://www.independent.co.uk/news/world/americas/us-politics/trump-red-cross-headquarters-library-b3104385.html",
+  "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/",
+  "https://www.france24.com/en/middle-east/20261217-netanyahu-calls-for-end-to-anti-arab-violence-while-urging-mass-protests",
+  "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+  "https://abcnews.com/International/wireStory/eu-hits-tiktok-hit-record-19-billion-euro-138999375"
  ],
  "recent_topics": [
   [
@@ -18322,19 +18410,31 @@
     "wing"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-17T13:46:38.764215+00:00",
+   [
+    "anti-arab",
+    "call",
+    "condemn",
+    "end",
+    "government",
+    "mass",
+    "netanyahu",
+    "protest",
+    "urg",
+    "violenc"
+   ],
+   "58f27d48e4"
   ]
  ],
- "last_draft_at": "2026-12-17T13:32:11.631539+00:00",
+ "last_draft_at": "2026-12-17T13:45:42.163819+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-17T13:31:13.219115+00:00",
  "run_log": [
-  "12-17 11:16:03 run start",
-  "12-17 11:16:05 listening 11 min",
-  "12-17 11:27:47 listening done",
-  "12-17 11:27:47 run end after 704 s",
   "12-17 11:30:39 run start",
   "12-17 11:31:35 listening 11 min",
   "12-17 11:42:28 listening done",
@@ -18370,12 +18470,15 @@
   "12-17 13:31:12 run start",
   "12-17 13:32:52 listening 10 min",
   "12-17 13:42:57 listening done",
-  "12-17 13:42:57 run end after 704 s"
+  "12-17 13:42:57 run end after 704 s",
+  "12-17 13:45:41 run start",
+  "12-17 13:48:33 listening 9 min",
+  "12-17 13:57:21 listening done",
+  "12-17 13:57:21 run end after 700 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Busy_Sydney_downtown_%28Unsplash%29.jpg/1920px-Busy_Sydney_downtown_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Satellite_image_showing_exhaust_trail_of_missile_launch_from_Hodo_peninsula_of_Democratic_People%27s_Republic_of_Korea_%28DPRK%29_captured_by_Planet_Labs.jpg/1920px-Satellite_image_showing_exhaust_trail_of_missile_launch_from_Hodo_peninsula_of_Democratic_People%27s_Republic_of_Korea_%28DPRK%29_captured_by_Planet_Labs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Clay_County_Courthouse_courtroom_in_2007.jpg/1920px-The_Clay_County_Courthouse_courtroom_in_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://live.staticflickr.com/4566/38715631702_b325cf387b_b.jpg",
@@ -18414,7 +18517,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Al-Hurreya_Square-Taiz.JPG/1920px-Al-Hurreya_Square-Taiz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Volodymyr_Zelenskyy_at_the_Special_European_Council_-_2023_-_P060202-813956.jpg/1280px-Volodymyr_Zelenskyy_at_the_Special_European_Council_-_2023_-_P060202-813956.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/4/42/London_Parliament_2007-1.jpg",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Official_portrait_of_Andy_Burnham_MP_2026_%28cropped_3x4%29_%28cropped%29.jpg/1280px-Official_portrait_of_Andy_Burnham_MP_2026_%28cropped_3x4%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Official_portrait_of_Andy_Burnham_MP_2026_%28cropped_3x4%29_%28cropped%29.jpg/1280px-Official_portrait_of_Andy_Burnham_MP_2026_%28cropped_3x4%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/1280px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -22356,21 +22460,6 @@
    "london parliament"
   ],
   "checked": {
-   "https://upload.wikimedia.org/wikipedia/commons/1/1f/Two_Pomona_Police_Department_officers_at_the_L.A._County_Fair_%28May_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|71350235": {
-    "s": 7,
-    "w": "two female police officers standing",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Bruneian_police_officer_in_Belait.jpg/1920px-Bruneian_police_officer_in_Belait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|71350235": {
-    "s": 0,
-    "w": "police officer in uniform",
-    "p": "wrong country/context (Brunei police instead of New York)"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg/1920px-FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|f62772fc": {
-    "s": 10,
-    "w": "J. Edgar Hoover Building",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/An_UAV_displayed_by_Aries_Solutions_at_Amaravati_Drone_summit.jpg/1920px-An_UAV_displayed_by_Aries_Solutions_at_Amaravati_Drone_summit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|1c836695": {
     "s": 0,
     "w": "people with agricultural drone",
@@ -24855,6 +24944,21 @@
     "s": 10,
     "w": "UK Parliament in London",
     "p": ""
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/2/2a/Tower_of_david_jerusalem.jpg|69337b8f": {
+    "s": 3,
+    "w": "Tower of David in Jerusalem",
+    "p": "shows a building instead of a protest"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Tower_of_David_251225.jpg/1920px-Tower_of_David_251225.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|69337b8f": {
+    "s": 0,
+    "w": "Tower of David in Jerusalem",
+    "p": "shows a building instead of a protest"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Jerusalem-2013-Temple_Mount-Dome_of_the_Rock_%26_Chain.jpg/1920px-Jerusalem-2013-Temple_Mount-Dome_of_the_Rock_%26_Chain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|69337b8f": {
+    "s": 4,
+    "w": "Dome of the Rock",
+    "p": "Photo shows a building, not the protest crowd mentioned in the headline."
    }
   }
  },
@@ -24866,10 +24970,10 @@
   "2026-12-14": 32,
   "2026-12-15": 30,
   "2026-12-16": 31,
-  "2026-12-17": 12
+  "2026-12-17": 13
  },
- "last_auto_at": "2026-12-17T13:16:39.189076+00:00",
- "last_post_at": "2026-12-17T13:16:45.030665+00:00",
+ "last_auto_at": "2026-12-17T13:48:17.291870+00:00",
+ "last_post_at": "2026-12-17T13:48:21.947814+00:00",
  "reels_count": {
   "2026-12-11": 3,
   "2026-12-12": 3,
