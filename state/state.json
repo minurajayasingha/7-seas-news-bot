@@ -12315,8 +12315,6 @@
   }
  },
  "seen_links": [
-  "https://abcnews.com/International/wireStory/cubans-brave-sea-authorities-scavenge-goods-sunken-cargo-138623561",
-  "https://www.independent.co.uk/news/world/europe/meredith-kercher-rudy-guede-arrest-amanda-knox-b3095973.html",
   "https://www.upi.com/Top_News/World-News/2026/12/03/two-arrested-spying-Iran/6561796288363/",
   "https://thehill.com/homenews/senate/6255404-howard-lutnick-senate-republicans-nvidia-scandal/",
   "https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html",
@@ -14314,7 +14312,9 @@
   "https://www.cbsnews.com/news/house-aviation-safety-bill-rotor-act-dca-crash/",
   "https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html",
   "https://www.washingtonexaminer.com/news/campaigns/presidential/4837277/kamala-harris-actively-thinking-2028-president-run/",
-  "https://thehill.com/homenews/campaign/6286652-harris-weighing-2028-presidential-bid/"
+  "https://thehill.com/homenews/campaign/6286652-harris-weighing-2028-presidential-bid/",
+  "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
+  "https://thehill.com/homenews/house/6286437-house-passes-veteran-benefits-package/"
  ],
  "recent_topics": [
   [
@@ -17953,19 +17953,34 @@
     "wag"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-17T04:46:29.131035+00:00",
+   [
+    "benefit",
+    "bill",
+    "bitter",
+    "clear",
+    "congress",
+    "divid",
+    "fight",
+    "fund",
+    "group",
+    "hous",
+    "pass",
+    "previously",
+    "veteran"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-17T04:31:33.989754+00:00",
+ "last_draft_at": "2026-12-17T04:45:52.285816+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-17T04:30:38.597319+00:00",
  "run_log": [
-  "12-17 02:30:40 run start",
-  "12-17 02:30:51 listening 11 min",
-  "12-17 02:42:10 listening done",
-  "12-17 02:42:10 run end after 690 s",
   "12-17 02:45:36 run start",
   "12-17 02:46:08 listening 11 min",
   "12-17 02:57:02 listening done",
@@ -18001,7 +18016,11 @@
   "12-17 04:30:38 run start",
   "12-17 04:31:42 listening 10 min",
   "12-17 04:42:12 listening done",
-  "12-17 04:42:12 run end after 693 s"
+  "12-17 04:42:12 run end after 693 s",
+  "12-17 04:45:51 run start",
+  "12-17 04:46:29 listening 11 min",
+  "12-17 04:57:22 listening done",
+  "12-17 04:57:22 run end after 691 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
