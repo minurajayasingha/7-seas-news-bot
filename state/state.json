@@ -1,100 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "4d8d9e404d": {
-   "id": "4d8d9e404d",
-   "headline": "Ukrainians seize Russian research vessel Professor Molchanov",
-   "summary": "According to reports, Ukrainians seized the Russian research vessel Professor Molchanov. Additionally, Ukrainian partisans claimed responsibility for the sabotage of a Russian military supply locomotive in Rostov.",
-   "label": "CONFLICT",
-   "hook": "",
-   "key_points": [
-    "Ukrainians set a trap at the top of the world.",
-    "Russia has stolen billions from Ukraine.",
-    "Partisans regularly claim responsibility for sabotage operations."
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#Ukraine",
-    "#Russia",
-    "#Conflict"
-   ],
-   "sources": [
-    "Kyiv Independent",
-    "New York Times"
-   ],
-   "link": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
-   "links": [
-    [
-     "New York Times",
-     "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html"
-    ],
-    [
-     "Kyiv Independent",
-     "https://kyivindependent.com/ukrainian-partisans-claim-sabotage-of-russian-military-supply-locomotive-in-rostov/"
-    ]
-   ],
-   "bg": {
-    "type": "photo",
-    "photos": [
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/2016-04-23_155611_akademik_fedorov_research_vessel_IMG_7786.jpg/1920px-2016-04-23_155611_akademik_fedorov_research_vessel_IMG_7786.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Akulovz / Wikimedia Commons (CC BY 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "score": 10,
-      "shows": "research vessel in icy waters"
-     }
-    ],
-    "file_photo": true
-   },
-   "img_post": {
-    "headline": "Ukrainians seize Russian research vessel Professor Molchanov",
-    "people": [],
-    "image_query": "Rostov landscape",
-    "image_queries": [
-     "Russian research vessel",
-     "locomotive transport",
-     "railway tracks",
-     "arctic waters"
-    ],
-    "image_style": "incident",
-    "location": "Rostov, Russia",
-    "nearby_city": "Moscow, Russia",
-    "event_query": "sabotage of Russian military supply locomotive",
-    "topic_photo": "cargo ship",
-    "label": "CONFLICT",
-    "action_subject": "research vessel",
-    "news_time": "2026-12-13T04:43:21+00:00"
-   },
-   "created_at": "2026-12-13T10:16:13.915425+00:00",
-   "news_time": "2026-12-13T04:43:21+00:00",
-   "news_latest": "2026-12-13T10:00:15+00:00",
-   "importance": 7,
-   "caption": "Ukrainians seize Russian research vessel Professor Molchanov\n\nAccording to reports, Ukrainians seized the Russian research vessel Professor Molchanov. Additionally, Ukrainian partisans claimed responsibility for the sabotage of a Russian military supply locomotive in Rostov.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Ukraine #Russia #Conflict #7SeasNews",
-   "photo_line": "📷 10/10 research vessel in icy waters · FILE PHOTO",
-   "status": "posted",
-   "tg_message_id": 1568,
-   "tg_file_id": "AgACAgUAAxkDAAIGIGsecG9AkOWMiUW2iZRKmjoxaYvnAALeE2sb8mrwVLXdQC9u60NvAQADAgADdwADPQQ",
-   "queued_at": "2026-12-13T10:16:16.045219+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-13T10:16:16.045238+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122119696845548584",
-   "posted_at": "2026-12-13T10:16:16.381329+00:00",
-   "log_text": "✅ <b>Published</b> · Dec 13 · 5:16 AM New York · 3:46 PM Sri Lanka\n\n<b>Ukrainians seize Russian research vessel Professor Molchanov</b>\n<i>Kyiv Independent, New York Times</i>\n🟢 <b>Latest:</b> 3:30 PM Sri Lanka (16 min ago) · first reported 10:13 AM\n📷 10/10 research vessel in icy waters · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122119696845548584\">Open on Facebook</a>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 1286,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122119696845548584_4594341414173928",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-16T10:15:33.231219+00:00"
-  },
   "df80001fd1": {
    "id": "df80001fd1",
    "headline": "French Green party members approve alliance with Jean-Luc Melenchon",
@@ -12485,14 +12391,186 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122121116073548584_1631660108287410"
+  },
+  "8e508621ea": {
+   "id": "8e508621ea",
+   "headline": "Nicolas Maduro and wife seek dismissal of US charges",
+   "summary": "Lawyers for the deposed Venezuelan leader will ask a judge to dismiss the narco-terrorism and drug trafficking case against him. The defense argues that Nicolas Maduro and his wife, Cilia Flores, are entitled to sovereign immunity as foreign heads of state.",
+   "label": "DIPLOMACY",
+   "hook": "Is a deposed leader entitled to sovereign immunity in a foreign court?",
+   "key_points": [
+    "The hearing is scheduled for Thursday.",
+    "Charges include firearms and torture.",
+    "Lawyers contend Washington acknowledged Maduro as de facto president."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Venezuela",
+    "#USNews",
+    "#WorldNews"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "France 24",
+    "Washington Post"
+   ],
+   "link": "https://www.washingtonpost.com/national-security/2026/12/17/maduro-returns-court-seeking-derail-us-prosecution/",
+   "links": [
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/national-security/2026/12/17/maduro-returns-court-seeking-derail-us-prosecution/"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/17/where-does-maduros-trial-stand-and-is-he-immune-from-us-prosecution?traffic_source=rss"
+    ],
+    [
+     "France 24",
+     "https://www.france24.com/en/americas/20261217-venezuela-maduro-wife-seek-dismissal-us-charges-on-immunity-grounds"
+    ]
+   ],
+   "bg": {
+    "type": "people",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Nicol%C3%A1s_Maduro_on_12_November_2024.png/1280px-Nicol%C3%A1s_Maduro_on_12_November_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Presidency of Bolivarian Republic of Venezuela / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "Nicolas Maduro speaking"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Nicolas Maduro and wife seek dismissal of US charges",
+    "people": [
+     "Nicolas Maduro"
+    ],
+    "image_query": "US District Court",
+    "image_queries": [
+     "court building",
+     "judge gavel",
+     "courtroom",
+     "legal documents"
+    ],
+    "image_style": "person",
+    "location": "Washington, US",
+    "nearby_city": "Washington, DC",
+    "event_query": "courtroom hearing",
+    "topic_photo": "judge gavel",
+    "label": "DIPLOMACY",
+    "action_subject": "courtroom",
+    "news_time": "2026-12-17T05:21:21+00:00"
+   },
+   "created_at": "2026-12-17T10:05:25.234810+00:00",
+   "news_time": "2026-12-17T05:21:21+00:00",
+   "news_latest": "2026-12-17T10:00:00+00:00",
+   "importance": 7,
+   "caption": "Nicolas Maduro and wife seek dismissal of US charges\n\nLawyers for the deposed Venezuelan leader will ask a judge to dismiss the narco-terrorism and drug trafficking case against him. The defense argues that Nicolas Maduro and his wife, Cilia Flores, are entitled to sovereign immunity as foreign heads of state.\n\n💬 Is a deposed leader entitled to sovereign immunity in a foreign court?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Venezuela #USNews #WorldNews #7SeasNews",
+   "photo_line": "📷 10/10 Nicolas Maduro speaking",
+   "status": "posted",
+   "tg_message_id": 1720,
+   "tg_file_id": "AgACAgUAAxkDAAIGuGsjs-egyEPKvgicpxofhOrd_YzhAAKVFGsbhscgVXf_SoGL8SSgAQADAgADdwADPQQ",
+   "queued_at": "2026-12-17T10:05:28.212331+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-17T10:05:28.212351+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122121118683548584",
+   "posted_at": "2026-12-17T10:05:54.642674+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 17 · 5:05 AM New York · 3:35 PM Sri Lanka\n\n<b>Nicolas Maduro and wife seek dismissal of US charges</b>\n<i>Al Jazeera, France 24, Washington Post</i>\n🟢 <b>Latest:</b> 3:30 PM Sri Lanka (5 min ago) · first reported 10:51 AM\n📷 10/10 Nicolas Maduro speaking\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122121118683548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1436,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122121118683548584_1176861738645956"
+  },
+  "012603606e": {
+   "id": "012603606e",
+   "headline": "Pope speaks with Israel president regarding Gaza humanitarian crisis",
+   "summary": "Pope Leo XIV spoke with Israel's president to express concern over the ongoing humanitarian crisis in the Gaza Strip. The call also addressed settler violence against Palestinians in the West Bank.",
+   "label": "DIPLOMACY",
+   "hook": "",
+   "key_points": [
+    "The Pope raised the humanitarian crisis in Gaza during the call.",
+    "Settler violence against Palestinians in the West Bank was discussed."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#WorldNews",
+    "#Gaza",
+    "#Diplomacy"
+   ],
+   "sources": [
+    "ABC News",
+    "Al Jazeera"
+   ],
+   "link": "https://www.aljazeera.com/news/2026/12/17/israels-new-cabinet-promises-change-what-have-members-said-on-palestine?traffic_source=rss",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/17/israels-new-cabinet-promises-change-what-have-members-said-on-palestine?traffic_source=rss"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/International/wireStory/pope-call-israel-president-raises-humanitarian-crisis-gaza-138978736"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Gaza, Palestine",
+    "lat": 31.5,
+    "lon": 34.45,
+    "country": "Palestine",
+    "state": ""
+   },
+   "img_post": {
+    "headline": "Pope speaks with Israel president regarding Gaza humanitarian crisis",
+    "people": [],
+    "image_query": "Gaza Strip landscape",
+    "image_queries": [
+     "West Bank landscape",
+     "Vatican city",
+     "Jerusalem city",
+     "Humanitarian aid"
+    ],
+    "image_style": "person",
+    "location": "Gaza, Palestine",
+    "nearby_city": "Gaza City, Palestine",
+    "event_query": "",
+    "topic_photo": "humanitarian aid",
+    "label": "DIPLOMACY",
+    "action_subject": "",
+    "news_time": "2026-12-17T08:10:20+00:00"
+   },
+   "created_at": "2026-12-17T10:05:52.629976+00:00",
+   "news_time": "2026-12-17T08:10:20+00:00",
+   "news_latest": "2026-12-17T09:07:21+00:00",
+   "importance": 7,
+   "caption": "Pope speaks with Israel president regarding Gaza humanitarian crisis\n\nPope Leo XIV spoke with Israel's president to express concern over the ongoing humanitarian crisis in the Gaza Strip. The call also addressed settler violence against Palestinians in the West Bank.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#WorldNews #Gaza #Diplomacy #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1721,
+   "tg_file_id": "AgACAgUAAxkDAAIGuWsjtAFbkjFfOyPyfxFR0O3qIevfAAKWFGsbhscgVXp339b-Dlm8AQADAgADdwADPQQ",
+   "queued_at": "2026-12-17T10:05:54.215951+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-17T10:05:54.215973+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122121118803548584",
+   "posted_at": "2026-12-17T10:05:54.642674+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 17 · 5:06 AM New York · 3:36 PM Sri Lanka\n\n<b>Pope speaks with Israel president regarding Gaza humanitarian crisis</b>\n<i>ABC News, Al Jazeera</i>\n🟢 <b>Latest:</b> 2:37 PM Sri Lanka (58 min ago) · first reported 1:40 PM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122121118803548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1437,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122121118803548584_2376667002872907"
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/news/2026/12/3/strongest-el-nino-on-record-to-peak-in-december-and-january-un-warns?traffic_source=rss",
-  "https://thehill.com/homenews/education/6256404-white-house-democratic-governors-school-choice-scholarship-tax-credit-program-deadline/",
-  "https://www.newsweek.com/new-1700-tax-credit-for-americans-in-2027-who-qualifies-12789043",
-  "https://www.foxnews.com/politics/dems-fight-trump-pledge-clean-notorious-sanctuary-county-slain-womans-mom-urges-intervention",
-  "https://www.independent.co.uk/news/world/americas/us-politics/trump-fairfax-county-virginia-clean-crime-b3095797.html",
   "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
   "https://www.nytimes.com/2026/12/03/us/politics/ar15-assault-rifle-ban-supreme-court.html",
   "https://www.upi.com/Top_News/US/2026/12/03/jared-kushner-lawsuit-matthew-cole-simon-schuster-princes-and-thieves/2571796315385/",
@@ -14487,30 +14565,14 @@
   "https://abcnews.com/International/wireStory/andy-burnham-10-year-plan-fix-britain-decade-138996179",
   "https://www.theguardian.com/politics/2026/dec/17/price-cap-long-distance-train-fares-burnham-10-year-plan",
   "https://www.independent.co.uk/news/world/europe/putin-ukraine-warships-strike-museum-b3104370.html",
-  "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships"
+  "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships",
+  "https://www.washingtonpost.com/national-security/2026/12/17/maduro-returns-court-seeking-derail-us-prosecution/",
+  "https://www.aljazeera.com/news/2026/12/17/where-does-maduros-trial-stand-and-is-he-immune-from-us-prosecution?traffic_source=rss",
+  "https://www.france24.com/en/americas/20261217-venezuela-maduro-wife-seek-dismissal-us-charges-on-immunity-grounds",
+  "https://www.aljazeera.com/news/2026/12/17/israels-new-cabinet-promises-change-what-have-members-said-on-palestine?traffic_source=rss",
+  "https://abcnews.com/International/wireStory/pope-call-israel-president-raises-humanitarian-crisis-gaza-138978736"
  ],
  "recent_topics": [
-  [
-   "2026-12-14T10:16:11.589808+00:00",
-   [
-    "again",
-    "both",
-    "bring",
-    "china",
-    "compet",
-    "feel",
-    "interest",
-    "japan",
-    "kim",
-    "korea",
-    "lee",
-    "meet",
-    "need",
-    "south",
-    "trump"
-   ],
-   "2d2ab7efcc"
-  ],
   [
    "2026-12-14T10:43:51.726869+00:00",
    [
@@ -18202,19 +18264,58 @@
     "warship"
    ],
    "d89a863934"
+  ],
+  [
+   "2026-12-17T10:05:28.212190+00:00",
+   [
+    "charg",
+    "court",
+    "derail",
+    "dismissal",
+    "doe",
+    "ground",
+    "immun",
+    "immunity",
+    "maduro",
+    "prosecution",
+    "return",
+    "seek",
+    "stand",
+    "trial",
+    "venezuela",
+    "wif"
+   ],
+   "8e508621ea"
+  ],
+  [
+   "2026-12-17T10:05:54.215782+00:00",
+   [
+    "call",
+    "crisi",
+    "gaza",
+    "humanitarian",
+    "innocent",
+    "israel",
+    "minister",
+    "own",
+    "peopl",
+    "pop",
+    "president",
+    "rais",
+    "settler",
+    "violenc",
+    "word"
+   ],
+   "012603606e"
   ]
  ],
- "last_draft_at": "2026-12-17T09:52:48.729418+00:00",
+ "last_draft_at": "2026-12-17T10:05:10.080849+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-17T09:28:16.616052+00:00",
  "run_log": [
-  "12-17 07:45:32 run start",
-  "12-17 07:45:42 listening 11 min",
-  "12-17 07:57:01 listening done",
-  "12-17 07:57:01 run end after 688 s",
   "12-17 08:00:43 run start",
   "12-17 08:01:03 listening 11 min",
   "12-17 08:12:22 listening done",
@@ -18250,12 +18351,15 @@
   "12-17 09:52:48 run start",
   "12-17 09:54:49 listening 9 min",
   "12-17 10:04:28 listening done",
-  "12-17 10:04:28 run end after 700 s"
+  "12-17 10:04:28 run end after 700 s",
+  "12-17 10:05:09 run start",
+  "12-17 10:06:22 listening 10 min",
+  "12-17 10:16:52 listening done",
+  "12-17 10:16:52 run end after 702 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Jon_Ossoff_-_10_November_2020_-_2.jpg/1280px-Jon_Ossoff_-_10_November_2020_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/5/5a/US_Capitol_dome_Jan_2006.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Ballot_box_in_Denver%2C_October_2020_2.jpg/1920px-Ballot_box_in_Denver%2C_October_2020_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -18294,7 +18398,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/The_White_House%2C_Washington%2C_D.C._USA2.jpg/1920px-The_White_House%2C_Washington%2C_D.C._USA2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Tennessee_House_of_Representatives_chamber_-_back_view.jpg/1920px-Tennessee_House_of_Representatives_chamber_-_back_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Aerial_views_of_The_Great_Barrier_Reef%2C_Queensland_%28Ank_Kumar%29_02.jpg/1920px-Aerial_views_of_The_Great_Barrier_Reef%2C_Queensland_%28Ank_Kumar%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/US_Navy_041102-N-5134H-001_Master_Chief_Aviation_Electronics_Mate_Edward_Betz_departs_a_voters_polling_place_at_Oak_Harbor_School_District_Administration_Building_201.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/US_Navy_041102-N-5134H-001_Master_Chief_Aviation_Electronics_Mate_Edward_Betz_departs_a_voters_polling_place_at_Oak_Harbor_School_District_Administration_Building_201.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Nicol%C3%A1s_Maduro_on_12_November_2024.png/1280px-Nicol%C3%A1s_Maduro_on_12_November_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -18381,94 +18486,6 @@
       "short": "WIKIMEDIA COMMONS",
       "portrait": false,
       "only": false
-     }
-    ],
-    "v": 2
-   },
-   "jensen huang": {
-    "t": "2026-12-07T09:46:09.400709+00:00",
-    "photos": [
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/1280px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Anderseidesvik / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS"
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Jensen_huang_stanford_2026-04-30_010.jpg/1280px-Jensen_huang_stanford_2026-04-30_010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Anders Eidesvik / Wikimedia Commons (CC BY 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Jensen_huang_stanford_2026-04-09_034.jpg/1280px-Jensen_huang_stanford_2026-04-09_034.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Anders Eidesvik / Wikimedia Commons (CC BY 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Jensen_Huang_%28cropped%29_%282024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "credit": "Photographer: Peter Dasilva / Wikimedia Commons (CC BY 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Jensen_huang_stanford_2026-04-30_036.jpg/1280px-Jensen_huang_stanford_2026-04-30_036.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Anders Eidesvik / Wikimedia Commons (CC BY 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Jensen_Huang_20231109.jpg/1280px-Jensen_Huang_20231109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "總統府 / Wikimedia Commons (CC BY 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Jensen_Huang_20231109_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "credit": "總統府 / Wikimedia Commons (CC BY 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Jensen_huang_stanford_2026-04-30_009_%28cropped%29.jpg/1280px-Jensen_huang_stanford_2026-04-30_009_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Anders Eidesvik / Wikimedia Commons (CC BY 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Jensen_Huang_at_the_%E2%80%9CU.S._Leadership_in_AI%E2%80%9D_discussion%2C_Stanford_University%2C_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "credit": "Anders Eidesvik / Wikimedia Commons (CC BY 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Jensen_huang_stanford_2026-04-09_044.jpg/1280px-Jensen_huang_stanford_2026-04-09_044.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Anders Eidesvik / Wikimedia Commons (CC BY 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Jensen_huang_stanford_2026-04-09_030.jpg/1280px-Jensen_huang_stanford_2026-04-09_030.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Anders Eidesvik / Wikimedia Commons (CC BY 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Jensen_huang_stanford_2026-04-30_010_%28cropped%29.jpg/1280px-Jensen_huang_stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Anders Eidesvik / Wikimedia Commons (CC BY 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
      }
     ],
     "v": 2
@@ -22226,6 +22243,87 @@
      }
     ],
     "v": 2
+   },
+   "nicolas maduro": {
+    "t": "2026-12-17T10:05:24.003070+00:00",
+    "photos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Nicol%C3%A1s_Maduro_official_portrait_%28cropped_2%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Presidency of Bolivarian Republic of Venezuela / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Nicol%C3%A1s_Maduro_48%C2%B0_Cumbre_del_Mercosur_%28cropped%29.jpg/1280px-Nicol%C3%A1s_Maduro_48%C2%B0_Cumbre_del_Mercosur_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Wilsom Dias/Agência Brasil / Wikimedia Commons (CC BY 3.0 br)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Nicol%C3%A1s_Maduro_official_portrait.png/1280px-Nicol%C3%A1s_Maduro_official_portrait.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Presidency of Bolivarian Republic of Venezuela / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Nicol%C3%A1s_Maduro_en_2016.jpg/1280px-Nicol%C3%A1s_Maduro_en_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Eneas De Troya / Wikimedia Commons (CC BY 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Propaganda_de_Nicolas_Maduro_2.jpg/1280px-Propaganda_de_Nicolas_Maduro_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Guaiquerí / Wikimedia Commons (CC0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Juntos_somos_m%C3%A1s_con_Nicol%C3%A1s_Maduro.jpg/1280px-Juntos_somos_m%C3%A1s_con_Nicol%C3%A1s_Maduro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Guaiquerí / Wikimedia Commons (CC0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": false
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Nicol%C3%A1s_Maduro_on_12_November_2024.png/1280px-Nicol%C3%A1s_Maduro_on_12_November_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Presidency of Bolivarian Republic of Venezuela / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": false
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Concentraci%C3%B3_a_Barcelona_davant_del_Consolat_Vene%C3%A7ol%C3%A0_a_favor_de_Nicol%C3%A1s_Maduro_20260103_03.jpg/1280px-Concentraci%C3%B3_a_Barcelona_davant_del_Consolat_Vene%C3%A7ol%C3%A0_a_favor_de_Nicol%C3%A1s_Maduro_20260103_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Aniol / Wikimedia Commons (CC0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": false
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Posesi%C3%B3n_de_Nicolas_Maduro_como_Presidente_de_la_Rep%C3%BAblica_Bolivariana_de_Venezuela_%288663277017%29.jpg/1280px-Posesi%C3%B3n_de_Nicolas_Maduro_como_Presidente_de_la_Rep%C3%BAblica_Bolivariana_de_Venezuela_%288663277017%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Cancillería Ecuador / Wikimedia Commons (CC BY-SA 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": false
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Toma_de_Posesi%C3%B3n_de_Presidente_de_Venezuela%2C_Nicolas_Maduro._%2846701950141%29.jpg/1280px-Toma_de_Posesi%C3%B3n_de_Presidente_de_Venezuela%2C_Nicolas_Maduro._%2846701950141%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Presidencia El Salvador from San Salvador, El Salvador, Amér / Wikimedia Commons (CC0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": false
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Toma_de_Posesi%C3%B3n_de_Presidente_de_Venezuela%2C_Nicolas_Maduro._%2846649332492%29.jpg/1280px-Toma_de_Posesi%C3%B3n_de_Presidente_de_Venezuela%2C_Nicolas_Maduro._%2846649332492%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Presidencia El Salvador from San Salvador, El Salvador, Amér / Wikimedia Commons (CC0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": false
+     }
+    ],
+    "v": 2
    }
   },
   "recent_ideas": [
@@ -22243,21 +22341,6 @@
    "voters at polling station"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Beverley_Guildhall_Courtroom.jpg/1920px-Beverley_Guildhall_Courtroom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|a787661e": {
-    "s": 5,
-    "w": "empty courtroom",
-    "p": "Generic courtroom interior, not the actual location or event."
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Andrew_Tate_-_James_Tamim_Upload_%28Cropped_Wide%29.png/1280px-Andrew_Tate_-_James_Tamim_Upload_%28Cropped_Wide%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Andrew Tate": {
-    "s": 10,
-    "w": "Andrew Tate speaking into microphone",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/WikimediaServersOct07_2.JPG/1920px-WikimediaServersOct07_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|a712f87b": {
-    "s": 9,
-    "w": "server racks",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg/1920px-Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|5714550e": {
     "s": 8,
     "w": "judge gavel on rainbow flag",
@@ -24742,6 +24825,21 @@
     "s": 0,
     "w": "Kyiv skyline in fog",
     "p": "Wrong city; story is in Khortytsia, Ukraine, photo shows Kyiv skyline"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Stained-glass_window_-_The_Courts%2C_Bristol_-_DSC_7655.jpg/1920px-Stained-glass_window_-_The_Courts%2C_Bristol_-_DSC_7655.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|f0bc3e60": {
+    "s": 0,
+    "w": "stained glass window",
+    "p": "Photo is an illustration/close-up of a stained glass window, completely unrelate"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Nicol%C3%A1s_Maduro_on_12_November_2024.png/1280px-Nicol%C3%A1s_Maduro_on_12_November_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Nicolas Maduro": {
+    "s": 10,
+    "w": "Nicolas Maduro speaking",
+    "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Schweinfurt_Stadt_Bahnhof_Gaza_Graffiti-20260816-RM-164006.jpg/1920px-Schweinfurt_Stadt_Bahnhof_Gaza_Graffiti-20260816-RM-164006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|12380838": {
+    "s": 0,
+    "w": "graffiti and red paint on steps",
+    "p": "shows graffiti and paint rather than the humanitarian crisis or presidential dip"
    }
   }
  },
@@ -24753,10 +24851,10 @@
   "2026-12-14": 32,
   "2026-12-15": 30,
   "2026-12-16": 31,
-  "2026-12-17": 5
+  "2026-12-17": 7
  },
- "last_auto_at": "2026-12-17T09:54:36.084772+00:00",
- "last_post_at": "2026-12-17T09:54:41.021740+00:00",
+ "last_auto_at": "2026-12-17T10:05:54.642674+00:00",
+ "last_post_at": "2026-12-17T10:06:14.091596+00:00",
  "reels_count": {
   "2026-12-10": 3,
   "2026-12-11": 3,
