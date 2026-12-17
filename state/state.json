@@ -12315,9 +12315,6 @@
   }
  },
  "seen_links": [
-  "https://www.upi.com/Top_News/World-News/2026/12/03/two-arrested-spying-Iran/6561796288363/",
-  "https://thehill.com/homenews/senate/6255404-howard-lutnick-senate-republicans-nvidia-scandal/",
-  "https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html",
   "https://www.washingtonpost.com/world/2026/12/03/iran-is-testing-limits-trumps-blockade-struggling-break-through/",
   "https://www.aljazeera.com/news/2026/12/3/can-iran-break-the-us-economic-blockade-using-the-regional-eco-group?traffic_source=rss",
   "https://www.washingtonpost.com/world/2026/12/03/eisenkot-closer-forming-israeli-government-despite-bennett-curveball/",
@@ -14314,30 +14311,12 @@
   "https://www.washingtonexaminer.com/news/campaigns/presidential/4837277/kamala-harris-actively-thinking-2028-president-run/",
   "https://thehill.com/homenews/campaign/6286652-harris-weighing-2028-presidential-bid/",
   "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
-  "https://thehill.com/homenews/house/6286437-house-passes-veteran-benefits-package/"
+  "https://thehill.com/homenews/house/6286437-house-passes-veteran-benefits-package/",
+  "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-",
+  "https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-world-4025-rdf",
+  "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss"
  ],
  "recent_topics": [
-  [
-   "2026-12-14T05:01:42.440228+00:00",
-   [
-    "attack",
-    "authority",
-    "bas",
-    "dron",
-    "early",
-    "interception",
-    "iran",
-    "iranian",
-    "kuwait",
-    "kuwaiti",
-    "monday",
-    "renew",
-    "respond",
-    "strik",
-    "suspicion"
-   ],
-   "06218a3c86"
-  ],
   [
    "2026-12-14T06:01:51.214251+00:00",
    [
@@ -17974,17 +17953,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-17T04:45:52.285816+00:00",
+ "last_draft_at": "2026-12-17T05:00:42.394264+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-17T04:30:38.597319+00:00",
  "run_log": [
-  "12-17 02:45:36 run start",
-  "12-17 02:46:08 listening 11 min",
-  "12-17 02:57:02 listening done",
-  "12-17 02:57:02 run end after 685 s",
   "12-17 02:57:29 run start",
   "12-17 02:57:39 listening 11 min",
   "12-17 03:08:57 listening done",
@@ -18020,7 +17995,11 @@
   "12-17 04:45:51 run start",
   "12-17 04:46:29 listening 11 min",
   "12-17 04:57:22 listening done",
-  "12-17 04:57:22 run end after 691 s"
+  "12-17 04:57:22 run end after 691 s",
+  "12-17 05:00:39 run start",
+  "12-17 05:01:28 listening 11 min",
+  "12-17 05:12:23 listening done",
+  "12-17 05:12:23 run end after 704 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -24537,228 +24516,6 @@
   "2026-12-16": 3
  },
  "roundup": {
-  "2026-12-08": {
-   "status": "built",
-   "plan": {
-    "parts": [
-     {
-      "name": "WAR & CONFLICT",
-      "tag": "#warnews",
-      "stories": [
-       2,
-       6,
-       7,
-       16,
-       19,
-       31
-      ],
-      "hook": "New York subway attack. China security ties.",
-      "title": "Subway attack suspect charged and security ties pledged",
-      "question": "What measures can improve transit safety?",
-      "hashtags": [
-       "#security",
-       "#defense"
-      ],
-      "tags": [
-       "subway attack",
-       "pentagon",
-       "china security",
-       "nsa ai",
-       "military exercises",
-       "canada attack"
-      ],
-      "of": 3
-     },
-     {
-      "name": "US NEWS",
-      "tag": "#usnews",
-      "stories": [
-       18,
-       10,
-       9,
-       25,
-       17,
-       20,
-       21,
-       15,
-       11,
-       22,
-       29,
-       30
-      ],
-      "hook": "House GOP funding bill. Senate report released.",
-      "title": "GOP releases funding bill and Senate reports on Havana Syndrome",
-      "question": "Will Congress pass the new funding bill?",
-      "hashtags": [
-       "#congress",
-       "#uspollitics"
-      ],
-      "tags": [
-       "house gop",
-       "funding bill",
-       "havana syndrome",
-       "senate democrats",
-       "supreme court",
-       "white house"
-      ],
-      "of": 3
-     },
-     {
-      "name": "WORLD NEWS",
-      "tag": "#worldnews",
-      "stories": [
-       4,
-       8,
-       12,
-       14,
-       3,
-       5,
-       1,
-       13,
-       23,
-       24,
-       26,
-       28
-      ],
-      "hook": "Syrians mark Assad fall. Australian arrest.",
-      "title": "Syrians mark Assad's fall and Australia arrests spy suspect",
-      "question": "",
-      "hashtags": [
-       "#worldnews",
-       "#geopolitics"
-      ],
-      "tags": [
-       "syria",
-       "china spy",
-       "nvidia tech",
-       "germany vote",
-       "frank miller",
-       "israel politics"
-      ],
-      "of": 3
-     }
-    ],
-    "dropped": [
-     {
-      "n": 27,
-      "why": "Duplicate of story number 17"
-     }
-    ],
-    "ids": [
-     "84cae1dbd5",
-     "8a68d7d219",
-     "89ba919a5d",
-     "8d1d76907f",
-     "c5e5880e46",
-     "667b7f9d57",
-     "29fbd45d29",
-     "4ed1b29127",
-     "eb2ba09f95",
-     "a6495954ec",
-     "8488ba2b7d",
-     "633d8d1028",
-     "eec16c5660",
-     "8288532232",
-     "ed5ea8c909",
-     "c95c9b9ab4",
-     "ef14699f2a",
-     "1b690c0f2e",
-     "7ef43b4ae9",
-     "de937954ed",
-     "e54d8ef3b4",
-     "bfc5f105e7",
-     "f0dc0fb526",
-     "de3b8d0c9c",
-     "ff9f2ea752",
-     "77b8222856",
-     "43a9b4d767",
-     "3957933a6b",
-     "40cf05a2f3",
-     "ece001b266",
-     "0653837489"
-    ]
-   },
-   "heads": [
-    "Ethiopian athlete Frehiwot Gesese dies at age 20",
-    "Teen charged with murder after fatal New York subway attack",
-    "German far-right AfD candidate misses majority in Saxony-Anhalt vote",
-    "Syrians mark two years since fall of Bashar al-Assad",
-    "Gadi Eisenkot reaches coalition deal with party in Israel",
-    "Chinese chef dies in New York City subway station",
-    "Pentagon plans to remove Canadian military from joint exercises",
-    "Australian police arrest man collecting spy dossiers for China",
-    "House committee releases report on Havana Syndrome cases",
-    "Senate Democrats report Trump administration failed to monitor deportees",
-    "Microsoft president urges Congress to pass new AI regulations",
-    "US charges three people over diverted Nvidia technology to China",
-    "Comic Book Creator Frank Miller Dies at 69",
-    "Lawmakers release hearing transcripts detailing Nvidia agreement with China",
-    "Trump administration updates federal worker nondisclosure and firing rules",
-    "China and Russia pledge security ties at Beijing talks",
-    "Alexandria Ocasio-Cortez announces Senate bid for 2028",
-    "House GOP releases funding bill to prevent government shutdown",
-    "US National Security Agency collaborates with AI labs against foreign threats",
-    "Steven Cheung announces departure as White House communications director",
-    "Nancy Pelosi gives farewell speech as House Democrats enter new era",
-    "Labor Department expands investment options for 401k accounts",
-    "Kenyan High Court voids health deal with United States",
-    "US epidemiology group calls on CDC to accept measles deaths",
-    "House Intelligence Committee Republicans release report on Havana syndrome research",
-    "Benjamin Netanyahu urges supporters to protest outside Knesset",
-    "Alexandria Ocasio-Cortez announces run for Senate in 2028",
-    "United Kingdom honors young girls for bravery in Southport attack",
-    "Supreme Court weighs third country deportation policy",
-    "Schumer adds senator-elect Juliana Stratton to Senate leadership team",
-    "OpenAI chatbot exchanged messages with shooter before Canada attack"
-   ],
-   "asked_at": "2026-12-09T05:00:47.231997+00:00",
-   "test": false,
-   "msg_id": 1432,
-   "approved_by": "auto",
-   "approved_at": "2026-12-09T08:15:41.666247+00:00",
-   "dispatch_at": "2026-12-09T08:15:41.666253+00:00",
-   "dispatch_tries": 1,
-   "headlines": [
-    "Teen charged with murder after fatal New York subway attack",
-    "Chinese chef dies in New York City subway station",
-    "Pentagon plans to remove Canadian military from joint exercises",
-    "China and Russia pledge security ties at Beijing talks",
-    "US National Security Agency collaborates with AI labs against foreign threats",
-    "OpenAI chatbot exchanged messages with shooter before Canada attack",
-    "House GOP releases funding bill to prevent government shutdown",
-    "Senate Democrats report Trump administration failed to monitor deportees",
-    "House committee releases report on Havana Syndrome cases",
-    "House Intelligence Committee Republicans release report on Havana syndrome research",
-    "Alexandria Ocasio-Cortez announces Senate bid for 2028",
-    "Steven Cheung announces departure as White House communications director",
-    "Nancy Pelosi gives farewell speech as House Democrats enter new era",
-    "Trump administration updates federal worker nondisclosure and firing rules",
-    "Microsoft president urges Congress to pass new AI regulations",
-    "Labor Department expands investment options for 401k accounts",
-    "Supreme Court weighs third country deportation policy",
-    "Schumer adds senator-elect Juliana Stratton to Senate leadership team",
-    "Syrians mark two years since fall of Bashar al-Assad",
-    "Australian police arrest man collecting spy dossiers for China",
-    "US charges three people over diverted Nvidia technology to China",
-    "Lawmakers release hearing transcripts detailing Nvidia agreement with China",
-    "German far-right AfD candidate misses majority in Saxony-Anhalt vote",
-    "Gadi Eisenkot reaches coalition deal with party in Israel",
-    "Ethiopian athlete Frehiwot Gesese dies at age 20",
-    "Comic Book Creator Frank Miller Dies at 69",
-    "Kenyan High Court voids health deal with United States",
-    "US epidemiology group calls on CDC to accept measles deaths",
-    "Benjamin Netanyahu urges supporters to protest outside Knesset",
-    "United Kingdom honors young girls for bravery in Southport attack"
-   ],
-   "done": {
-    "tt1": true,
-    "log1": true,
-    "tt2": true,
-    "log2": true,
-    "tt3": true,
-    "log3": true
-   }
-  },
   "2026-12-09": {
    "status": "built",
    "plan": {
@@ -26211,6 +25968,184 @@
     "tt3": true,
     "log3": true
    }
+  },
+  "2026-12-16": {
+   "status": "asked",
+   "plan": {
+    "parts": [
+     {
+      "name": "WAR & CONFLICT",
+      "tag": "#warnews",
+      "stories": [
+       31,
+       3,
+       1,
+       26,
+       15,
+       30,
+       14,
+       8
+      ],
+      "hook": "UN peacekeepers killed in Syria. North Korea fires projectile.",
+      "title": "Israeli strike kills UN peacekeepers and North Korea launches projecti",
+      "question": "What led to the strike on UN peacekeepers in Syria?",
+      "hashtags": [
+       "#conflict",
+       "#security"
+      ],
+      "tags": [
+       "israel strike",
+       "north korea",
+       "un peacekeepers",
+       "military news",
+       "conflict update",
+       "iran war"
+      ],
+      "of": 3
+     },
+     {
+      "name": "US NEWS",
+      "tag": "#usnews",
+      "stories": [
+       6,
+       5,
+       4,
+       9,
+       19,
+       21,
+       25,
+       23,
+       29,
+       18,
+       27,
+       16,
+       24,
+       20
+      ],
+      "hook": "House blocks defense bill. Supreme Court reviews laws.",
+      "title": "House blocks defense bill and Supreme Court reviews gun laws",
+      "question": "How will the blocked defense bill impact policy?",
+      "hashtags": [
+       "#uspolitics",
+       "#congress"
+      ],
+      "tags": [
+       "us politics",
+       "supreme court",
+       "house republicans",
+       "senate news",
+       "ice records",
+       "congressional hearing"
+      ],
+      "of": 3
+     },
+     {
+      "name": "WORLD NEWS",
+      "tag": "#worldnews",
+      "stories": [
+       10,
+       11,
+       22,
+       17,
+       7,
+       12,
+       28,
+       2
+      ],
+      "hook": "China discusses chip exports. Google settles with FTC.",
+      "title": "China discusses chip exports and Google reaches FTC settlement",
+      "question": "How will the Google FTC settlement impact tech?",
+      "hashtags": [
+       "#worldnews",
+       "#economy"
+      ],
+      "tags": [
+       "china chips",
+       "google settlement",
+       "world news",
+       "global economy",
+       "international news",
+       "french diplomacy"
+      ],
+      "of": 3
+     }
+    ],
+    "dropped": [
+     {
+      "n": 13,
+      "why": "Minor court procedural update"
+     }
+    ],
+    "ids": [
+     "5260f22b38",
+     "ca3978ef5d",
+     "90bb7ae87c",
+     "96b65dc351",
+     "802231bc0f",
+     "fb21a736e2",
+     "5fbb5861c3",
+     "5837c5ab20",
+     "80842b6cfb",
+     "a52399b1c0",
+     "27f78fccbf",
+     "b7a1d5cdb6",
+     "4d7ff5f22f",
+     "6826f98b66",
+     "968ebbe11c",
+     "f4c473c232",
+     "fc37e56a11",
+     "4b93cb61a8",
+     "4addca5d98",
+     "1bf91f9727",
+     "ae33b7ab05",
+     "08a7f7f9c0",
+     "0b8f78b006",
+     "27dbc3b356",
+     "566f65b1f8",
+     "846aa1a353",
+     "cc8ec92573",
+     "52c7b3ea78",
+     "9afe12cce5",
+     "78282ba2ae",
+     "f63375f613"
+    ]
+   },
+   "heads": [
+    "Tech companies report AI recruitment network for Russia's war",
+    "Woolworths says online shopping services resume in 2027",
+    "South Korea reports North Korea projectile launch toward sea",
+    "US judges report ICE officers provided false records and testimony",
+    "Senate intelligence leaders seek documents on tech diversion to China",
+    "House Republicans block defense policy bill and spy powers reauthorization",
+    "Igor Dodik becomes prime minister in Bosnia",
+    "Zelenskyy arrives in Paris for talks with Macron",
+    "Supreme court agrees to review high capacity magazine bans",
+    "China says Donald Trump offered to export more chips",
+    "Macron supports Zelensky following comments by Trump",
+    "Pentagon sends hundreds of US troops to Guantanamo Bay",
+    "Supreme Court tosses lower court ruling on Alabama map",
+    "Zelenskyy arrives in Paris for missile defense talks",
+    "US pilot leaves military as conscientious objector to Iran war",
+    "House Democrats unveil artificial intelligence policy framework",
+    "Ilyas Akhtar jailed for 20 years for terror plots",
+    "House Ethics panel recommends censuring and fining Henry Cuellar",
+    "Trump administration extends Obamacare enrollment deadline by one week",
+    "Supreme Court agrees to hear Trump appeal in defamation case",
+    "US ends Temporary Protected Status for Sudan after 29 years",
+    "Google reaches one billion dollar settlement with Federal Trade Commission",
+    "Howard Lutnick faces congressional questioning before commerce secretary confirmation",
+    "National Park Service allows firearms in public facilities",
+    "US states sue OpenAI, Anthropic and Google over safety risks",
+    "Canada spy chief links Iran to Toronto shootings",
+    "Senate Democrats release report on US immigration court system",
+    "NBA schedules vote on Las Vegas franchise expansion",
+    "Senate Bids Farewell to Mitch McConnell After Historic Tenure",
+    "FBI arrests Alen Zheng for Florida air force base incident",
+    "Israeli strike kills four UN peacekeepers in Syria"
+   ],
+   "asked_at": "2026-12-17T05:00:41.701036+00:00",
+   "test": false,
+   "msg_id": 1713
   }
  },
  "run_once_done": [
