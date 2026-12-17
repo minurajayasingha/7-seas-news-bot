@@ -12651,10 +12651,6 @@
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul?traffic_source=rss",
-  "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
-  "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
-  "https://www.upi.com/Top_News/World-News/2026/12/03/latam-venezuela-gonzalez-return-exile/5301796323107/",
   "https://www.washingtonexaminer.com/news/senate/4822008/senate-confirms-300th-federal-judge-trump/",
   "https://abcnews.com/Politics/wireStory/trump-administration-wades-legal-fight-nycs-pied-terre-138641567",
   "https://www.newsweek.com/rfk-jr-blames-measles-surge-on-joe-biden-heres-what-the-data-reveals-12791245",
@@ -14650,7 +14646,11 @@
   "https://abcnews.com/International/wireStory/eu-hits-tiktok-hit-record-19-billion-euro-138999375",
   "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-files-veto-reaction.html",
   "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
-  "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates"
+  "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+  "https://www.upi.com/Top_News/World-News/2026/12/17/Philippines-vice-president-Sara-Duterte-ousted/9561797509044/",
+  "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+  "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+  "https://news.sky.com/story/philippines-vice-president-sara-duterte-removed-from-post-over-unexplained-wealth-13624830"
  ],
  "recent_topics": [
   [
@@ -18428,17 +18428,13 @@
    "58f27d48e4"
   ]
  ],
- "last_draft_at": "2026-12-17T14:00:55.245905+00:00",
+ "last_draft_at": "2026-12-17T14:15:45.122998+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-17T13:31:13.219115+00:00",
  "run_log": [
-  "12-17 11:45:51 run start",
-  "12-17 11:50:59 listening 6 min",
-  "12-17 11:57:17 listening done",
-  "12-17 11:57:17 run end after 686 s",
   "12-17 12:00:45 run start",
   "12-17 12:00:54 listening 11 min",
   "12-17 12:12:12 listening done",
@@ -18474,7 +18470,11 @@
   "12-17 14:00:54 run start",
   "12-17 14:02:59 listening 9 min",
   "12-17 14:12:38 listening done",
-  "12-17 14:12:38 run end after 703 s"
+  "12-17 14:12:38 run end after 703 s",
+  "12-17 14:15:44 run start",
+  "12-17 14:16:06 listening 11 min",
+  "12-17 14:27:25 listening done",
+  "12-17 14:27:25 run end after 700 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
