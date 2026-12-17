@@ -14742,26 +14742,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-14T23:33:41.249453+00:00",
-   [
-    "17",
-    "adult",
-    "brooklyn",
-    "chef",
-    "jacky",
-    "judg",
-    "kill",
-    "liang",
-    "rul",
-    "slay",
-    "subway",
-    "suspect",
-    "tri",
-    "year-old"
-   ],
-   "skipped"
-  ],
-  [
    "2026-12-14T23:46:02.723215+00:00",
    [
     "among",
@@ -18433,17 +18413,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-17T23:15:39.013649+00:00",
+ "last_draft_at": "2026-12-17T23:30:36.604463+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-17T22:46:26.031577+00:00",
  "run_log": [
-  "12-17 21:06:50 run start",
-  "12-17 21:07:56 listening 10 min",
-  "12-17 21:18:24 listening done",
-  "12-17 21:18:24 run end after 694 s",
   "12-17 21:18:54 run start",
   "12-17 21:19:03 listening 11 min",
   "12-17 21:30:21 listening done",
@@ -18479,7 +18455,11 @@
   "12-17 23:15:38 run start",
   "12-17 23:16:12 listening 11 min",
   "12-17 23:27:06 listening done",
-  "12-17 23:27:06 run end after 687 s"
+  "12-17 23:27:06 run end after 687 s",
+  "12-17 23:30:36 run start",
+  "12-17 23:30:56 listening 11 min",
+  "12-17 23:42:14 listening done",
+  "12-17 23:42:14 run end after 697 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
