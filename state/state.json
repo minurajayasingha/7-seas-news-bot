@@ -12405,8 +12405,6 @@
   }
  },
  "seen_links": [
-  "https://www.politico.com/video/2026/12/03/huang-takes-the-hot-seat-2245408",
-  "https://www.independent.co.uk/news/uk/politics/reform-palantir-donation-farage-nhs-data-b3096082.html",
   "https://www.theguardian.com/politics/live/2026/dec/03/uk-politics-latest-news-updates-labour-andy-burnham-bbc-licence-fee",
   "https://news.sky.com/story/british-charity-runner-in-critical-condition-after-traffic-accident-in-colombia-13619533",
   "https://www.theguardian.com/uk-news/2026/dec/03/british-charity-runner-critical-condition-colombia-road-incident-mike-humphreys",
@@ -14404,7 +14402,9 @@
   "https://www.washingtonexaminer.com/news/house/4837181/house-passes-fisa-spy-program-extension/",
   "https://www.cbsnews.com/news/house-fisa-section-702-reauthorization-vote-surveillance-warrant-senate/",
   "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
-  "https://www.france24.com/en/environment/20261217-coral-reefs-mass-bleaching-el-nino-ocean-warming"
+  "https://www.france24.com/en/environment/20261217-coral-reefs-mass-bleaching-el-nino-ocean-warming",
+  "https://www.independent.co.uk/news/world/australasia/australia-panic-buying-woolworths-hack-b3104323.html",
+  "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services"
  ],
  "recent_topics": [
   [
@@ -18078,19 +18078,37 @@
     "warm"
    ],
    "e1dc75ad3e"
+  ],
+  [
+   "2026-12-17T08:16:08.837160+00:00",
+   [
+    "ask",
+    "australian",
+    "avoid",
+    "bar",
+    "burk",
+    "buy",
+    "cyber-attack",
+    "hack",
+    "leav",
+    "need",
+    "only",
+    "requir",
+    "shelv",
+    "shortag",
+    "tony",
+    "woolworth"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-17T08:00:44.014398+00:00",
+ "last_draft_at": "2026-12-17T08:15:35.428798+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-17T07:30:54.942281+00:00",
  "run_log": [
-  "12-17 05:45:35 run start",
-  "12-17 05:45:55 listening 11 min",
-  "12-17 05:57:14 listening done",
-  "12-17 05:57:14 run end after 698 s",
   "12-17 06:00:48 run start",
   "12-17 06:01:08 listening 11 min",
   "12-17 06:12:28 listening done",
@@ -18126,7 +18144,11 @@
   "12-17 08:00:43 run start",
   "12-17 08:01:03 listening 11 min",
   "12-17 08:12:22 listening done",
-  "12-17 08:12:22 run end after 699 s"
+  "12-17 08:12:22 run end after 699 s",
+  "12-17 08:15:34 run start",
+  "12-17 08:16:08 listening 11 min",
+  "12-17 08:27:02 listening done",
+  "12-17 08:27:02 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
