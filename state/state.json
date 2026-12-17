@@ -12407,8 +12407,6 @@
   }
  },
  "seen_links": [
-  "https://abcnews.com/International/wireStory/court-upholds-5-year-prison-sentence-former-south-138623104",
-  "https://news.sky.com/story/kim-jong-un-visits-tianjins-historic-shopping-district-and-takes-night-cruise-as-china-trip-ends-13619446",
   "https://abcnews.com/International/wireStory/kim-jong-gets-chinas-urban-development-wraps-rare-138623011",
   "https://thehill.com/homenews/house/6255467-lawmakers-probe-ice-training/",
   "https://www.nbcnews.com/politics/immigration/democrats-seek-details-deaths-immigration-detention-trump-rcna612445",
@@ -14406,7 +14404,9 @@
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-vance-michele-tafoya-senate-midterms-b3104231.html",
   "https://thehill.com/homenews/campaign/6286495-tafoya-declined-trump-vance-appearances/",
   "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
-  "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives"
+  "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives",
+  "https://abcnews.com/International/wireStory/cliff-hanger-vote-philippine-senators-oust-acquit-vp-138990226",
+  "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss"
  ],
  "recent_topics": [
   [
@@ -18112,19 +18112,33 @@
     "wish"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-17T02:01:21.499757+00:00",
+   [
+    "acquit",
+    "dutert",
+    "impact",
+    "impeachment",
+    "oust",
+    "philippin",
+    "sarah",
+    "senat",
+    "senator",
+    "set",
+    "trial",
+    "vot"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-17T01:45:35.211603+00:00",
+ "last_draft_at": "2026-12-17T02:01:18.029118+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-17T01:15:35.210380+00:00",
  "run_log": [
-  "12-16 23:31:40 run start",
-  "12-16 23:32:00 listening 11 min",
-  "12-16 23:43:19 listening done",
-  "12-16 23:43:19 run end after 699 s",
   "12-16 23:46:11 run start",
   "12-16 23:46:48 listening 11 min",
   "12-16 23:57:42 listening done",
@@ -18160,7 +18174,11 @@
   "12-17 01:45:34 run start",
   "12-17 01:45:48 listening 11 min",
   "12-17 01:57:08 listening done",
-  "12-17 01:57:08 run end after 693 s"
+  "12-17 01:57:08 run end after 693 s",
+  "12-17 02:01:17 run start",
+  "12-17 02:01:21 listening 11 min",
+  "12-17 02:13:06 listening done",
+  "12-17 02:13:06 run end after 709 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
