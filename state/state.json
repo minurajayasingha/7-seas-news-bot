@@ -12568,11 +12568,96 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122121118803548584_2376667002872907"
+  },
+  "836ce6cfca": {
+   "id": "836ce6cfca",
+   "headline": "Justice Department seeks sensitive voter data from US states",
+   "summary": "The United States Justice Department continues to seek sensitive voter information from states. According to reports, this effort connects to claims made by President Trump regarding voting.",
+   "label": "US POLITICS",
+   "hook": "Should federal agencies request voter data from state governments?",
+   "key_points": [
+    "The push reflects President Trump’s fixation on voter fraud.",
+    "Court filings defend projects using the president’s tone.",
+    "Attorney General Todd Blanche blurs agency and White House lines."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USPolitics",
+    "#JusticeDepartment",
+    "#VoterData"
+   ],
+   "sources": [
+    "New York Times",
+    "Washington Post"
+   ],
+   "link": "https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html",
+   "links": [
+    [
+     "New York Times",
+     "https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html"
+    ],
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/national-security/2026/12/17/trash-island-fake-justice-dept-filings-increasingly-sound-like-trump/"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/US_Department_of_Justice_building_with_road.jpg/1920px-US_Department_of_Justice_building_with_road.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "VOA / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "US Department of Justice building"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Justice Department seeks sensitive voter data from US states",
+    "people": [],
+    "image_query": "US Department of Justice building",
+    "image_queries": [
+     "US Capitol building",
+     "voting booth",
+     "Supreme Court building",
+     "white house exterior"
+    ],
+    "image_style": "scene",
+    "location": "Washington, US",
+    "nearby_city": "Washington, D.C.",
+    "event_query": "Department of Justice press conference",
+    "topic_photo": "ballot box",
+    "label": "US POLITICS",
+    "action_subject": "courtroom documents",
+    "news_time": "2026-12-17T10:00:00+00:00"
+   },
+   "created_at": "2026-12-17T10:17:41.555790+00:00",
+   "news_time": "2026-12-17T10:00:00+00:00",
+   "news_latest": "2026-12-17T10:04:24+00:00",
+   "importance": 7,
+   "caption": "Justice Department seeks sensitive voter data from US states\n\nThe United States Justice Department continues to seek sensitive voter information from states. According to reports, this effort connects to claims made by President Trump regarding voting.\n\n💬 Should federal agencies request voter data from state governments?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USPolitics #JusticeDepartment #VoterData #7SeasNews",
+   "photo_line": "📷 10/10 US Department of Justice building",
+   "status": "posted",
+   "tg_message_id": 1722,
+   "tg_file_id": "AgACAgUAAxkDAAIGumsjtsf_m3iL6Gukep5Kr8DfdOr-AAKgFGsbhscgVfRqeSBNPi6MAQADAgADdwADPQQ",
+   "queued_at": "2026-12-17T10:17:43.771545+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-17T10:17:43.771573+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122121121533548584",
+   "posted_at": "2026-12-17T10:17:44.135895+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 17 · 5:17 AM New York · 3:47 PM Sri Lanka\n\n<b>Justice Department seeks sensitive voter data from US states</b>\n<i>New York Times, Washington Post</i>\n🟢 <b>Latest:</b> 3:34 PM Sri Lanka (13 min ago) · first reported 3:30 PM\n📷 10/10 US Department of Justice building\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122121121533548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1438,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122121121533548584_1121078247553688"
   }
  },
  "seen_links": [
-  "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
-  "https://www.nytimes.com/2026/12/03/us/politics/ar15-assault-rifle-ban-supreme-court.html",
   "https://www.upi.com/Top_News/US/2026/12/03/jared-kushner-lawsuit-matthew-cole-simon-schuster-princes-and-thieves/2571796315385/",
   "https://thehill.com/regulation/court-battles/6256597-jared-kushner-defamation-lawsuit-princes-thieves/",
   "https://www.nytimes.com/2026/12/03/us/politics/top-state-department-lawyer-resigns.html",
@@ -14570,7 +14655,9 @@
   "https://www.aljazeera.com/news/2026/12/17/where-does-maduros-trial-stand-and-is-he-immune-from-us-prosecution?traffic_source=rss",
   "https://www.france24.com/en/americas/20261217-venezuela-maduro-wife-seek-dismissal-us-charges-on-immunity-grounds",
   "https://www.aljazeera.com/news/2026/12/17/israels-new-cabinet-promises-change-what-have-members-said-on-palestine?traffic_source=rss",
-  "https://abcnews.com/International/wireStory/pope-call-israel-president-raises-humanitarian-crisis-gaza-138978736"
+  "https://abcnews.com/International/wireStory/pope-call-israel-president-raises-humanitarian-crisis-gaza-138978736",
+  "https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html",
+  "https://www.washingtonpost.com/national-security/2026/12/17/trash-island-fake-justice-dept-filings-increasingly-sound-like-trump/"
  ],
  "recent_topics": [
   [
@@ -18307,19 +18394,36 @@
     "word"
    ],
    "012603606e"
+  ],
+  [
+   "2026-12-17T10:17:43.771351+00:00",
+   [
+    "data",
+    "department",
+    "justic",
+    "lik",
+    "post",
+    "seek",
+    "sensitiv",
+    "social",
+    "sound",
+    "start",
+    "stat",
+    "still",
+    "trump",
+    "truth",
+    "voter"
+   ],
+   "836ce6cfca"
   ]
  ],
- "last_draft_at": "2026-12-17T10:05:10.080849+00:00",
+ "last_draft_at": "2026-12-17T10:17:35.267426+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-17T09:28:16.616052+00:00",
  "run_log": [
-  "12-17 08:00:43 run start",
-  "12-17 08:01:03 listening 11 min",
-  "12-17 08:12:22 listening done",
-  "12-17 08:12:22 run end after 699 s",
   "12-17 08:15:34 run start",
   "12-17 08:16:08 listening 11 min",
   "12-17 08:27:02 listening done",
@@ -18355,12 +18459,15 @@
   "12-17 10:05:09 run start",
   "12-17 10:06:22 listening 10 min",
   "12-17 10:16:52 listening done",
-  "12-17 10:16:52 run end after 702 s"
+  "12-17 10:16:52 run end after 702 s",
+  "12-17 10:17:34 run start",
+  "12-17 10:17:59 listening 11 min",
+  "12-17 10:29:18 listening done",
+  "12-17 10:29:18 run end after 703 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://upload.wikimedia.org/wikipedia/commons/5/5a/US_Capitol_dome_Jan_2006.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Ballot_box_in_Denver%2C_October_2020_2.jpg/1920px-Ballot_box_in_Denver%2C_October_2020_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Lab_Week%2C_launching_rockets_one_test_at_a_time_%285359948%29.jpg/1920px-Lab_Week%2C_launching_rockets_one_test_at_a_time_%285359948%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -18399,7 +18506,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Tennessee_House_of_Representatives_chamber_-_back_view.jpg/1920px-Tennessee_House_of_Representatives_chamber_-_back_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Aerial_views_of_The_Great_Barrier_Reef%2C_Queensland_%28Ank_Kumar%29_02.jpg/1920px-Aerial_views_of_The_Great_Barrier_Reef%2C_Queensland_%28Ank_Kumar%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/US_Navy_041102-N-5134H-001_Master_Chief_Aviation_Electronics_Mate_Edward_Betz_departs_a_voters_polling_place_at_Oak_Harbor_School_District_Administration_Building_201.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Nicol%C3%A1s_Maduro_on_12_November_2024.png/1280px-Nicol%C3%A1s_Maduro_on_12_November_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Nicol%C3%A1s_Maduro_on_12_November_2024.png/1280px-Nicol%C3%A1s_Maduro_on_12_November_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/US_Department_of_Justice_building_with_road.jpg/1920px-US_Department_of_Justice_building_with_road.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -22327,7 +22435,6 @@
    }
   },
   "recent_ideas": [
-   "us capitol building",
    "us capitol dome",
    "washington dc skyline",
    "park ranger station",
@@ -22338,14 +22445,10 @@
    "white house, washington",
    "house of representatives chamber",
    "great barrier reef",
-   "voters at polling station"
+   "voters at polling station",
+   "us department of justice building"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg/1920px-Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|5714550e": {
-    "s": 8,
-    "w": "judge gavel on rainbow flag",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Downtown_Port_au_Prince_%284312196522%29.jpg/1920px-Downtown_Port_au_Prince_%284312196522%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|e04fbc1f": {
     "s": 0,
     "w": "rubble and rescue workers",
@@ -24840,6 +24943,11 @@
     "s": 0,
     "w": "graffiti and red paint on steps",
     "p": "shows graffiti and paint rather than the humanitarian crisis or presidential dip"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/US_Department_of_Justice_building_with_road.jpg/1920px-US_Department_of_Justice_building_with_road.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|090229e2": {
+    "s": 10,
+    "w": "US Department of Justice building",
+    "p": ""
    }
   }
  },
@@ -24851,10 +24959,10 @@
   "2026-12-14": 32,
   "2026-12-15": 30,
   "2026-12-16": 31,
-  "2026-12-17": 7
+  "2026-12-17": 8
  },
- "last_auto_at": "2026-12-17T10:05:54.642674+00:00",
- "last_post_at": "2026-12-17T10:06:14.091596+00:00",
+ "last_auto_at": "2026-12-17T10:17:44.135895+00:00",
+ "last_post_at": "2026-12-17T10:17:48.734699+00:00",
  "reels_count": {
   "2026-12-10": 3,
   "2026-12-11": 3,
