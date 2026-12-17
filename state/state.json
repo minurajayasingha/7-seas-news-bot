@@ -12943,8 +12943,6 @@
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/uk/politics/russia-shadow-fleet-oil-ed-miliband-ukraine-b3096686.html",
-  "https://www.aljazeera.com/news/2026/12/4/south-korean-court-lowers-ex-president-yoons-sentence-for-drone-incursions?traffic_source=rss",
   "https://www.upi.com/Top_News/World-News/2026/12/04/korea-Yoon-Suk-Yeol-appeal-North-Korea-drone-case-23-years/5631796373643/",
   "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
   "https://www.newsweek.com/trump-impeachment-on-the-way-jensen-huang-scandal-nvidia-ex-lawyer-12793262",
@@ -14942,27 +14940,11 @@
   "https://abcnews.com/International/wireStory/carney-cyberattacks-cut-off-cities-canada-urges-citizens-139017452",
   "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
   "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13?traffic_source=rss",
-  "https://www.upi.com/Top_News/World-News/2026/12/17/latam-peru-huancavelica-landslide-rescue/4611797519853/"
+  "https://www.upi.com/Top_News/World-News/2026/12/17/latam-peru-huancavelica-landslide-rescue/4611797519853/",
+  "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
+  "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170"
  ],
  "recent_topics": [
-  [
-   "2026-12-14T22:01:31.163505+00:00",
-   [
-    "absurd",
-    "brand",
-    "collid",
-    "criticism",
-    "decision",
-    "diplomacy",
-    "fac",
-    "host",
-    "own",
-    "resort",
-    "summit",
-    "trump"
-   ],
-   "233c64a773"
-  ],
   [
    "2026-12-14T22:16:22.188783+00:00",
    [
@@ -18671,19 +18653,38 @@
     "region"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-17T22:01:12.053411+00:00",
+   [
+    "15",
+    "arrest",
+    "attack",
+    "beat",
+    "cai",
+    "fatal",
+    "girl",
+    "jacky",
+    "jie",
+    "judg",
+    "liang",
+    "order",
+    "releas",
+    "subway",
+    "suspect",
+    "year-old",
+    "york"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-17T21:46:04.799081+00:00",
+ "last_draft_at": "2026-12-17T22:00:47.986882+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-17T21:45:29.479435+00:00",
  "run_log": [
-  "12-17 19:45:38 run start",
-  "12-17 19:46:45 listening 10 min",
-  "12-17 19:57:14 listening done",
-  "12-17 19:57:14 run end after 696 s",
   "12-17 20:00:43 run start",
   "12-17 20:01:06 listening 11 min",
   "12-17 20:12:26 listening done",
@@ -18719,7 +18720,11 @@
   "12-17 21:45:29 run start",
   "12-17 21:47:03 listening 10 min",
   "12-17 21:57:06 listening done",
-  "12-17 21:57:06 run end after 696 s"
+  "12-17 21:57:06 run end after 696 s",
+  "12-17 22:00:47 run start",
+  "12-17 22:01:12 listening 11 min",
+  "12-17 22:12:31 listening done",
+  "12-17 22:12:31 run end after 704 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
