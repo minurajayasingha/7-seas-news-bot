@@ -12407,9 +12407,6 @@
   }
  },
  "seen_links": [
-  "https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html",
-  "https://www.theguardian.com/us-news/2026/dec/02/fort-hood-shooter-execution-appeals-court-decision",
-  "https://www.washingtonpost.com/politics/2026/12/02/appeals-court-clears-way-fort-hood-shooters-execution-by-firing-squad/",
   "https://www.cbsnews.com/news/fort-hood-shooter-nidal-hasan-execution-firing-squad-appeals-court/",
   "https://news.sky.com/story/fort-hood-shooter-nidal-hasan-set-to-be-executed-by-firing-squad-on-saturday-13619420",
   "https://www.independent.co.uk/news/world/americas/halima-container-ship-cuba-mariel-b3096034.html",
@@ -14406,32 +14403,12 @@
   "https://www.cbsnews.com/news/daniel-duggan-extradited-australia-china-pilots/",
   "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
   "https://www.newsweek.com/trumps-ice-got-47000-irs-records-despite-unresolved-security-failures-12833576",
-  "https://www.axios.com/2026/12/17/house-democrats-ice-markwayne-mullin"
+  "https://www.axios.com/2026/12/17/house-democrats-ice-markwayne-mullin",
+  "https://thehill.com/homenews/6285719-house-approves-rotor-aviation-safety-act/",
+  "https://www.washingtonexaminer.com/news/senate/4837202/senate-advances-chinese-car-ban-bill/",
+  "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html"
  ],
  "recent_topics": [
-  [
-   "2026-12-14T03:46:29.756543+00:00",
-   [
-    "39",
-    "80",
-    "china",
-    "dead",
-    "dozen",
-    "earthquak",
-    "hit",
-    "injur",
-    "kill",
-    "least",
-    "north-western",
-    "northwest",
-    "northwestern",
-    "peopl",
-    "powerful",
-    "strik",
-    "strong"
-   ],
-   "48bc6a712c"
-  ],
   [
    "2026-12-14T05:01:42.440228+00:00",
    [
@@ -18053,17 +18030,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-17T03:33:59.995026+00:00",
+ "last_draft_at": "2026-12-17T03:46:04.149237+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-17T03:21:59.185802+00:00",
  "run_log": [
-  "12-17 01:30:46 run start",
-  "12-17 01:31:03 listening 11 min",
-  "12-17 01:42:23 listening done",
-  "12-17 01:42:23 run end after 696 s",
   "12-17 01:45:34 run start",
   "12-17 01:45:48 listening 11 min",
   "12-17 01:57:08 listening done",
@@ -18099,7 +18072,11 @@
   "12-17 03:33:59 run start",
   "12-17 03:34:33 listening 11 min",
   "12-17 03:45:27 listening done",
-  "12-17 03:45:27 run end after 687 s"
+  "12-17 03:45:27 run end after 687 s",
+  "12-17 03:46:03 run start",
+  "12-17 03:46:10 listening 11 min",
+  "12-17 03:57:30 listening done",
+  "12-17 03:57:30 run end after 686 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
