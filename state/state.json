@@ -12407,8 +12407,6 @@
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/news/2026/12/3/trump-pardons-boxing-legend-joe-louis-over-tax-issues?traffic_source=rss",
-  "https://www.euronews.com/2026/12/03/irans-supreme-court-upholds-death-sentence-for-22-year-old-rapper-mehnam-navab-safavi",
   "https://abcnews.com/International/wireStory/court-upholds-5-year-prison-sentence-former-south-138623104",
   "https://news.sky.com/story/kim-jong-un-visits-tianjins-historic-shopping-district-and-takes-night-cruise-as-china-trip-ends-13619446",
   "https://abcnews.com/International/wireStory/kim-jong-gets-chinas-urban-development-wraps-rare-138623011",
@@ -14406,7 +14404,9 @@
   "https://www.newsweek.com/charlie-kirk-assassination-post-settlement-tennessee-12832702",
   "https://thehill.com/regulation/court-battles/6286306-tennessee-settlement-pam-owens-charlie-kirk-criticism/",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-vance-michele-tafoya-senate-midterms-b3104231.html",
-  "https://thehill.com/homenews/campaign/6286495-tafoya-declined-trump-vance-appearances/"
+  "https://thehill.com/homenews/campaign/6286495-tafoya-declined-trump-vance-appearances/",
+  "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives"
  ],
  "recent_topics": [
   [
@@ -18090,19 +18090,37 @@
     "vanc"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-17T01:45:48.975061+00:00",
+   [
+    "archiv",
+    "blair",
+    "build",
+    "business",
+    "call",
+    "casualty",
+    "chechen",
+    "contain",
+    "despit",
+    "fil",
+    "keen",
+    "phon",
+    "putin",
+    "relationship",
+    "reveal",
+    "wish"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-17T01:30:47.148900+00:00",
+ "last_draft_at": "2026-12-17T01:45:35.211603+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-17T01:15:35.210380+00:00",
  "run_log": [
-  "12-16 23:19:22 run start",
-  "12-16 23:20:26 listening 10 min",
-  "12-16 23:30:56 listening done",
-  "12-16 23:30:56 run end after 694 s",
   "12-16 23:31:40 run start",
   "12-16 23:32:00 listening 11 min",
   "12-16 23:43:19 listening done",
@@ -18138,7 +18156,11 @@
   "12-17 01:30:46 run start",
   "12-17 01:31:03 listening 11 min",
   "12-17 01:42:23 listening done",
-  "12-17 01:42:23 run end after 696 s"
+  "12-17 01:42:23 run end after 696 s",
+  "12-17 01:45:34 run start",
+  "12-17 01:45:48 listening 11 min",
+  "12-17 01:57:08 listening done",
+  "12-17 01:57:08 run end after 693 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
