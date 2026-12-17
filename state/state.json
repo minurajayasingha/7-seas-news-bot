@@ -12312,11 +12312,98 @@
     "shares": 0
    },
    "stats_at": "2026-12-17T04:30:38.597319+00:00"
+  },
+  "29bb7734dc": {
+   "id": "29bb7734dc",
+   "headline": "Trump allows Amazon and Microsoft to sign AI accord",
+   "summary": "President Donald Trump announced that Amazon and Microsoft are the newest tech companies to join the White House Accord on Super Intelligence. Meanwhile, the White House stated that Trump's stay in Florida is not a vacation.",
+   "label": "US POLITICS",
+   "hook": "Should more technology companies be allowed to sign the White House AI accord?",
+   "key_points": [
+    "Amazon and Microsoft signed the White House Accord.",
+    "Trump announced the agreement on Wednesday.",
+    "Trump is currently staying in Florida."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USPolitics",
+    "#ArtificialIntelligence",
+    "#WhiteHouse"
+   ],
+   "sources": [
+    "ABC News",
+    "Washington Examiner"
+   ],
+   "link": "https://abcnews.com/Politics/wireStory/trump-midst-lengthy-holiday-stay-florida-white-house-138967850",
+   "links": [
+    [
+     "ABC News",
+     "https://abcnews.com/Politics/wireStory/trump-midst-lengthy-holiday-stay-florida-white-house-138967850"
+    ],
+    [
+     "Washington Examiner",
+     "https://www.washingtonexaminer.com/news/white-house/4837113/trump-amazon-microsoft-sign-white-house-ai-accord/"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/The_White_House%2C_Washington%2C_D.C._USA2.jpg/1920px-The_White_House%2C_Washington%2C_D.C._USA2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Diego Delso / Wikimedia Commons (CC BY-SA 3.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "the White House"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Trump allows Amazon and Microsoft to sign AI accord",
+    "people": [
+     "Donald Trump"
+    ],
+    "image_query": "White House exterior",
+    "image_queries": [
+     "US Capitol dome",
+     "West Wing office",
+     "tech company headquarters",
+     "Mar-a-Lago resort"
+    ],
+    "image_style": "person",
+    "location": "Washington, DC, US",
+    "nearby_city": "Washington, DC",
+    "event_query": "White House AI accord announcement",
+    "topic_photo": "computer servers",
+    "label": "US POLITICS",
+    "action_subject": "",
+    "news_time": "2026-12-17T01:02:05+00:00"
+   },
+   "created_at": "2026-12-17T05:16:05.360864+00:00",
+   "news_time": "2026-12-17T01:02:05+00:00",
+   "news_latest": "2026-12-17T03:49:38+00:00",
+   "importance": 6,
+   "caption": "Trump allows Amazon and Microsoft to sign AI accord\n\nPresident Donald Trump announced that Amazon and Microsoft are the newest tech companies to join the White House Accord on Super Intelligence. Meanwhile, the White House stated that Trump's stay in Florida is not a vacation.\n\n💬 Should more technology companies be allowed to sign the White House AI accord?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USPolitics #ArtificialIntelligence #WhiteHouse #7SeasNews",
+   "photo_line": "📷 10/10 the White House",
+   "status": "posted",
+   "tg_message_id": 1714,
+   "tg_file_id": "AgACAgUAAxkDAAIGsmsjcBcoT8XR4WjSlXXP3efoVjfAAALyFGsbhscYVcsLvvbM-1S_AQADAgADdwADPQQ",
+   "queued_at": "2026-12-17T05:16:08.256925+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-17T05:16:08.256953+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122121058857548584",
+   "posted_at": "2026-12-17T05:16:08.697985+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 17 · 12:16 AM New York · 10:46 AM Sri Lanka\n\n<b>Trump allows Amazon and Microsoft to sign AI accord</b>\n<i>ABC News, Washington Examiner</i>\n🟡 <b>Latest:</b> 9:19 AM Sri Lanka (1h 26m ago) · first reported 6:32 AM\n📷 10/10 the White House\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122121058857548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “Leaders sign Trump Route Accords and tech agreements”. Tap 🗑 Delete if it's the same news.</i>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1431,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122121058857548584_1108983712171725"
   }
  },
  "seen_links": [
-  "https://www.washingtonpost.com/world/2026/12/03/iran-is-testing-limits-trumps-blockade-struggling-break-through/",
-  "https://www.aljazeera.com/news/2026/12/3/can-iran-break-the-us-economic-blockade-using-the-regional-eco-group?traffic_source=rss",
   "https://www.washingtonpost.com/world/2026/12/03/eisenkot-closer-forming-israeli-government-despite-bennett-curveball/",
   "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot?traffic_source=rss",
   "https://www.washingtonexaminer.com/news/world/4821054/uae-military-support-to-rsf-and-leaving-quad-complicate-us-peace-efforts-sudan/",
@@ -14314,7 +14401,9 @@
   "https://thehill.com/homenews/house/6286437-house-passes-veteran-benefits-package/",
   "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-",
   "https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-world-4025-rdf",
-  "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss"
+  "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss",
+  "https://abcnews.com/Politics/wireStory/trump-midst-lengthy-holiday-stay-florida-white-house-138967850",
+  "https://www.washingtonexaminer.com/news/white-house/4837113/trump-amazon-microsoft-sign-white-house-ai-accord/"
  ],
  "recent_topics": [
   [
@@ -17951,19 +18040,35 @@
     "veteran"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-17T05:16:08.256766+00:00",
+   [
+    "accord",
+    "allow",
+    "amazon",
+    "florida",
+    "holiday",
+    "hous",
+    "lengthy",
+    "microsoft",
+    "midst",
+    "sign",
+    "stay",
+    "trump",
+    "vacation",
+    "whit"
+   ],
+   "29bb7734dc"
   ]
  ],
- "last_draft_at": "2026-12-17T05:00:42.394264+00:00",
+ "last_draft_at": "2026-12-17T05:15:53.317437+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-17T04:30:38.597319+00:00",
  "run_log": [
-  "12-17 02:57:29 run start",
-  "12-17 02:57:39 listening 11 min",
-  "12-17 03:08:57 listening done",
-  "12-17 03:08:57 run end after 688 s",
   "12-17 03:09:19 run start",
   "12-17 03:09:53 listening 11 min",
   "12-17 03:20:47 listening done",
@@ -17999,12 +18104,15 @@
   "12-17 05:00:39 run start",
   "12-17 05:01:28 listening 11 min",
   "12-17 05:12:23 listening done",
-  "12-17 05:12:23 run end after 704 s"
+  "12-17 05:12:23 run end after 704 s",
+  "12-17 05:15:52 run start",
+  "12-17 05:16:24 listening 11 min",
+  "12-17 05:27:19 listening done",
+  "12-17 05:27:19 run end after 686 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://upload.wikimedia.org/wikipedia/commons/6/69/Novator%2C_Kyiv_2021%2C_10.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Voters_receive_ballots_at_a_polling_station_in_Washington_DC%2C_5_Nov._2024.jpg/1920px-Voters_receive_ballots_at_a_polling_station_in_Washington_DC%2C_5_Nov._2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/United_States_Air_Force_-_McDonnell_Douglas_F-15C_Eagle_fighter_plane_1.jpg/1920px-United_States_Air_Force_-_McDonnell_Douglas_F-15C_Eagle_fighter_plane_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/An_officer_checks_the_security_cameras_at_a_prison_detention_facility_in_the_United_States.jpg/1920px-An_officer_checks_the_security_cameras_at_a_prison_detention_facility_in_the_United_States.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -18043,7 +18151,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Las_Vegas_%28Nevada%2C_USA%29%2C_The_Venetian_--_2012_--_6339.jpg/1920px-Las_Vegas_%28Nevada%2C_USA%29%2C_The_Venetian_--_2012_--_6339.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Mitch_McConnell_2016_official_photo_%281%29_%28cropped%29.jpg/1280px-Mitch_McConnell_2016_official_photo_%281%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/United_States_Air_Force_-_McDonnell_Douglas_F-15C_Eagle_fighter_plane_8.jpg/1920px-United_States_Air_Force_-_McDonnell_Douglas_F-15C_Eagle_fighter_plane_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Aleppo_skyline_2%2C_Syria.jpg/1920px-Aleppo_skyline_2%2C_Syria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Aleppo_skyline_2%2C_Syria.jpg/1920px-Aleppo_skyline_2%2C_Syria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/The_White_House%2C_Washington%2C_D.C._USA2.jpg/1920px-The_White_House%2C_Washington%2C_D.C._USA2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -21978,7 +22087,6 @@
    }
   },
   "recent_ideas": [
-   "missile",
    "military aircraft",
    "house of representatives chamber",
    "police officers at work",
@@ -21989,14 +22097,10 @@
    "courtroom",
    "judge gavel",
    "las vegas, us",
-   "fighter jet"
+   "fighter jet",
+   "white house, washington"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Cordon_%286368536%29.jpg/1920px-Cordon_%286368536%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|d37b843c": {
-    "s": 0,
-    "w": "military vehicles and soldiers",
-    "p": "Photo shows soldiers and military vehicles, unrelated to a murder charge in Colu"
-   },
    "https://upload.wikimedia.org/wikipedia/commons/c/ce/Columbus_skyline_and_riverfront_at_night_-_DPLA_-_cc860492485baa5659fa6d751213219f.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|d37b843c": {
     "s": 3,
     "w": "Columbus skyline at night",
@@ -24491,21 +24595,26 @@
     "s": 5,
     "w": "city skyline in Syria",
     "p": "shows calm city skyline instead of strike"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/The_White_House%2C_Washington%2C_D.C._USA2.jpg/1920px-The_White_House%2C_Washington%2C_D.C._USA2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|48eba5bd": {
+    "s": 10,
+    "w": "the White House",
+    "p": ""
    }
   }
  },
  "comment_perm_told": true,
  "auto_count": {
-  "2026-12-10": 31,
   "2026-12-11": 28,
   "2026-12-12": 17,
   "2026-12-13": 32,
   "2026-12-14": 32,
   "2026-12-15": 30,
-  "2026-12-16": 31
+  "2026-12-16": 31,
+  "2026-12-17": 1
  },
- "last_auto_at": "2026-12-17T01:01:25.229788+00:00",
- "last_post_at": "2026-12-17T01:01:30.599446+00:00",
+ "last_auto_at": "2026-12-17T05:16:08.697985+00:00",
+ "last_post_at": "2026-12-17T05:16:14.701076+00:00",
  "reels_count": {
   "2026-12-10": 3,
   "2026-12-11": 3,
