@@ -12645,8 +12645,6 @@
   }
  },
  "seen_links": [
-  "https://www.newsweek.com/bill-gates-hands-congress-7-step-ai-plan-many-jobs-will-disappear-12793897",
-  "https://www.foxnews.com/politics/bill-gates-urges-congress-make-ai-its-chief-priority",
   "https://www.newsweek.com/north-korea-nukes-donald-trump-set-himself-failure-12793589",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-ai-truth-social-wonderful-life-reagan-b3096773.html",
   "https://thehill.com/business/6257618-us-november-jobs-data/",
@@ -14644,7 +14642,9 @@
   "https://www.newsweek.com/power-grid-outage-blackout-data-centers-ai-pjm-12837681",
   "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
   "https://www.foxnews.com/politics/kamala-harris-calls-current-minimum-wage-poverty-wages-urges-democrats-champion-25-hourly-pay",
-  "https://www.washingtonpost.com/politics/2026/12/17/harris-warns-democrats-against-complacency-after-republican-rout/"
+  "https://www.washingtonpost.com/politics/2026/12/17/harris-warns-democrats-against-complacency-after-republican-rout/",
+  "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+  "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
  ],
  "recent_topics": [
   [
@@ -18297,19 +18297,33 @@
     "warn"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-18T00:35:13.264129+00:00",
+   [
+    "agreement",
+    "board",
+    "body",
+    "deal",
+    "egypt",
+    "forc",
+    "gaza",
+    "peac",
+    "polic",
+    "sign",
+    "train",
+    "trump"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-18T00:22:17.781051+00:00",
+ "last_draft_at": "2026-12-18T00:34:34.600949+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-17T23:45:41.253215+00:00",
  "run_log": [
-  "12-17 22:15:40 run start",
-  "12-17 22:17:31 listening 10 min",
-  "12-17 22:27:09 listening done",
-  "12-17 22:27:09 run end after 689 s",
   "12-17 22:30:47 run start",
   "12-17 22:31:40 listening 11 min",
   "12-17 22:42:33 listening done",
@@ -18345,7 +18359,11 @@
   "12-18 00:22:17 run start",
   "12-18 00:22:18 listening 11 min",
   "12-18 00:34:05 listening done",
-  "12-18 00:34:05 run end after 707 s"
+  "12-18 00:34:05 run end after 707 s",
+  "12-18 00:34:34 run start",
+  "12-18 00:35:13 listening 11 min",
+  "12-18 00:46:06 listening done",
+  "12-18 00:46:06 run end after 692 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
