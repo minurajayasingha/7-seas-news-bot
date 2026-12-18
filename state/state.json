@@ -1,87 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "794702ea6c": {
-   "id": "794702ea6c",
-   "headline": "Ivanka Trump declines UN ambassador position after president floats name",
-   "summary": "President Trump suggested Ivanka and Melania for the role of UN ambassador, raising questions regarding federal anti-nepotism laws and Senate approval. Ivanka Trump subsequently announced she is not considering the position.",
-   "label": "US POLITICS",
-   "hook": "Should federal anti-nepotism laws apply to high-level diplomatic appointments like the UN ambassador?",
-   "key_points": [
-    "Ivanka Trump is the second child of President Trump.",
-    "The suggestion raised questions regarding Senate approval.",
-    "Ivanka Trump stated she is deeply touched by the words."
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#USPolitics",
-    "#UnitedNations",
-    "#TrumpAdministration"
-   ],
-   "sources": [
-    "Newsweek",
-    "The Hill"
-   ],
-   "link": "https://www.newsweek.com/trump-floats-ivanka-and-melania-for-un-ambassador-what-federal-law-says-12821457",
-   "links": [
-    [
-     "Newsweek",
-     "https://www.newsweek.com/trump-floats-ivanka-and-melania-for-un-ambassador-what-federal-law-says-12821457"
-    ],
-    [
-     "The Hill",
-     "https://thehill.com/homenews/administration/6278012-ivanka-trump-not-considering-un-ambassador/"
-    ]
-   ],
-   "bg": {
-    "type": "people",
-    "photos": [
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Ivanka_Trump_official_portrait_2020.jpg/1280px-Ivanka_Trump_official_portrait_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Andrea Hanks/Official White House Photo / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "score": 10,
-      "shows": "Ivanka Trump official portrait"
-     }
-    ]
-   },
-   "img_post": {
-    "headline": "Ivanka Trump declines UN ambassador position after president floats name",
-    "people": [
-     "Ivanka Trump"
-    ],
-    "image_query": "White House",
-    "image_queries": [
-     "US Capitol dome",
-     "United Nations headquarters",
-     "Senate chamber",
-     "White House exterior"
-    ],
-    "image_style": "person",
-    "location": "Washington, D.C., US",
-    "nearby_city": "Washington, D.C.",
-    "event_query": "",
-    "topic_photo": "judge gavel",
-    "label": "US POLITICS",
-    "action_subject": "",
-    "news_time": "2026-12-14T04:02:23+00:00"
-   },
-   "created_at": "2026-12-14T06:01:48.860481+00:00",
-   "news_time": "2026-12-14T04:02:23+00:00",
-   "news_latest": "2026-12-14T04:51:20+00:00",
-   "importance": 6,
-   "caption": "Ivanka Trump declines UN ambassador position after president floats name\n\nPresident Trump suggested Ivanka and Melania for the role of UN ambassador, raising questions regarding federal anti-nepotism laws and Senate approval. Ivanka Trump subsequently announced she is not considering the position.\n\n💬 Should federal anti-nepotism laws apply to high-level diplomatic appointments like the UN ambassador?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USPolitics #UnitedNations #TrumpAdministration #7SeasNews",
-   "photo_line": "📷 10/10 Ivanka Trump official portrait",
-   "status": "failed",
-   "tg_message_id": 1602,
-   "tg_file_id": "AgACAgUAAxkDAAIGQmsfhk711aLe-xew6kkge_HCgeftAAJAFGsb8mr4VHiNhyFqt9npAQADAgADdwADPQQ",
-   "queued_at": "2026-12-14T06:01:51.214343+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-14T06:01:51.214361+00:00",
-   "post_label": "🤖 Auto-posting",
-   "attempts": 3
-  },
   "da4242849b": {
    "id": "da4242849b",
    "headline": "Users in US and Australia report Meta platform outage",
@@ -14251,25 +14170,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-15T06:00:52.933063+00:00",
-   [
-    "70",
-    "department",
-    "entir",
-    "forc",
-    "pepper-spray",
-    "polic",
-    "resign",
-    "stop",
-    "taser",
-    "town",
-    "traffic",
-    "woman",
-    "year-old"
-   ],
-   "skipped"
-  ],
-  [
    "2026-12-15T07:17:09.666730+00:00",
    [
     "among",
@@ -17825,17 +17725,13 @@
    "2c7be2fe7a"
   ]
  ],
- "last_draft_at": "2026-12-18T05:46:12.022895+00:00",
+ "last_draft_at": "2026-12-18T06:01:06.821910+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-18T05:45:39.752936+00:00",
  "run_log": [
-  "12-18 03:45:38 run start",
-  "12-18 03:46:35 listening 11 min",
-  "12-18 03:57:05 listening done",
-  "12-18 03:57:05 run end after 686 s",
   "12-18 04:00:52 run start",
   "12-18 04:01:11 listening 11 min",
   "12-18 04:12:29 listening done",
@@ -17871,7 +17767,11 @@
   "12-18 05:45:39 run start",
   "12-18 05:47:19 listening 10 min",
   "12-18 05:57:22 listening done",
-  "12-18 05:57:22 run end after 703 s"
+  "12-18 05:57:22 run end after 703 s",
+  "12-18 06:01:06 run start",
+  "12-18 06:01:07 listening 11 min",
+  "12-18 06:12:50 listening done",
+  "12-18 06:12:50 run end after 704 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
