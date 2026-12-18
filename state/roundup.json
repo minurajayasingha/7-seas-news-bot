@@ -15,93 +15,6 @@
   "deleted": true,
   "parts": []
  },
- "2026-12-08": {
-  "built_at": "2026-12-09T08:31:24.809757+00:00",
-  "test": false,
-  "parts": [
-   {
-    "name": "WAR & CONFLICT",
-    "of": 3,
-    "post_at": "2026-12-09T12:55:00+00:00",
-    "stories": 6,
-    "seconds": 30.7,
-    "fb": {
-     "id": "1194859369638680",
-     "state": "scheduled",
-     "caption": "New York subway attack. China security ties.\n\nWAR & CONFLICT · Tuesday's top stories · Part 1/3\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#warnews #security #7seasnews #news",
-     "thumb": "set"
-    },
-    "yt": {
-     "id": "IJoskKQJUYg",
-     "state": "scheduled",
-     "url": "https://youtube.com/shorts/IJoskKQJUYg",
-     "thumb": "set"
-    },
-    "tt": {
-     "state": "inbox",
-     "kind": "photos",
-     "publish_id": "p_inbox_url~v2.7717218295397419026",
-     "tt_status": "SEND_TO_USER_INBOX",
-     "size": "1080x1350",
-     "photos": 7
-    }
-   },
-   {
-    "name": "US NEWS",
-    "of": 3,
-    "post_at": "2026-12-09T14:55:00+00:00",
-    "stories": 12,
-    "seconds": 58.0,
-    "fb": {
-     "id": "2624119128100429",
-     "state": "scheduled",
-     "caption": "House GOP funding bill. Senate report released.\n\nUS NEWS · Tuesday's top stories · Part 2/3\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#usnews #congress #7seasnews #news",
-     "thumb": "set"
-    },
-    "yt": {
-     "id": "oayIIfAatnA",
-     "state": "scheduled",
-     "url": "https://youtube.com/shorts/oayIIfAatnA",
-     "thumb": "set"
-    },
-    "tt": {
-     "state": "inbox",
-     "kind": "photos",
-     "publish_id": "p_inbox_url~v2.7717218647399254023",
-     "tt_status": "SEND_TO_USER_INBOX",
-     "size": "1080x1350",
-     "photos": 13
-    }
-   },
-   {
-    "name": "WORLD NEWS",
-    "of": 3,
-    "post_at": "2026-12-09T16:55:00+00:00",
-    "stories": 12,
-    "seconds": 56.5,
-    "fb": {
-     "id": "2082720215718746",
-     "state": "scheduled",
-     "caption": "Syrians mark Assad fall. Australian arrest.\n\nWORLD NEWS · Tuesday's top stories · Part 3/3\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#worldnews #7seasnews #news",
-     "thumb": "set"
-    },
-    "yt": {
-     "id": "VuZJjVVJ8jg",
-     "state": "scheduled",
-     "url": "https://youtube.com/shorts/VuZJjVVJ8jg",
-     "thumb": "set"
-    },
-    "tt": {
-     "state": "inbox",
-     "kind": "photos",
-     "publish_id": "p_inbox_url~v2.7717218792544061447",
-     "tt_status": "SEND_TO_USER_INBOX",
-     "size": "1080x1350",
-     "photos": 13
-    }
-   }
-  ]
- },
  "2026-12-09": {
   "built_at": "2026-12-10T08:31:48.170347+00:00",
   "test": false,
@@ -767,6 +680,66 @@
      "tt_status": "SEND_TO_USER_INBOX",
      "size": "1080x1350",
      "photos": 9
+    }
+   }
+  ]
+ },
+ "2026-12-17": {
+  "built_at": "2026-12-18T08:30:37.331896+00:00",
+  "test": false,
+  "parts": [
+   {
+    "name": "US NEWS",
+    "of": 2,
+    "post_at": "2026-12-18T12:55:00+00:00",
+    "stories": 14,
+    "seconds": 66.6,
+    "fb": {
+     "id": "1691770485819472",
+     "state": "scheduled",
+     "caption": "US House extends spy program. Tech giants sign AI accord.\n\nUS NEWS · Thursday's top stories · Part 1/2\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#usnews #7seasnews #news",
+     "thumb": "set"
+    },
+    "yt": {
+     "id": "Ey_ItIgLesk",
+     "state": "scheduled",
+     "url": "https://youtube.com/shorts/Ey_ItIgLesk",
+     "thumb": "set"
+    },
+    "tt": {
+     "state": "inbox",
+     "kind": "photos",
+     "publish_id": "p_inbox_url~v2.7720557752355112980",
+     "tt_status": "SEND_TO_USER_INBOX",
+     "size": "1080x1350",
+     "photos": 15
+    }
+   },
+   {
+    "name": "WORLD NEWS",
+    "of": 2,
+    "post_at": "2026-12-18T14:55:00+00:00",
+    "stories": 14,
+    "seconds": 66.9,
+    "fb": {
+     "id": "1459135839262932",
+     "state": "scheduled",
+     "caption": "Global coral bleaching near. Maduro seeks charge dismissal.\n\nWORLD NEWS · Thursday's top stories · Part 2/2\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#worldnews #7seasnews #news",
+     "thumb": "set"
+    },
+    "yt": {
+     "id": "R9KlfgVRjd8",
+     "state": "scheduled",
+     "url": "https://youtube.com/shorts/R9KlfgVRjd8",
+     "thumb": "set"
+    },
+    "tt": {
+     "state": "inbox",
+     "kind": "photos",
+     "publish_id": "p_inbox_url~v2.7720557770323462165",
+     "tt_status": "SEND_TO_USER_INBOX",
+     "size": "1080x1350",
+     "photos": 15
     }
    }
   ]
