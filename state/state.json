@@ -1,106 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "e652d09926": {
-   "id": "e652d09926",
-   "headline": "Gunmen kill at least 13 people in Colombia",
-   "summary": "President Abelardo de la Espriella reported that armed attackers killed at least 13 people in the Cauca region. The incident comes amid a wave of separate attacks and violence across the country.",
-   "label": "CONFLICT",
-   "hook": "",
-   "key_points": [
-    "The attack took place in Padilla.",
-    "No group has claimed responsibility for the shooting.",
-    "Colombia plans to extradite four suspects to the US."
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#Colombia",
-    "#WorldNews",
-    "#Cauca"
-   ],
-   "sources": [
-    "ABC News",
-    "Al Jazeera",
-    "BBC",
-    "The Guardian"
-   ],
-   "link": "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks?traffic_source=rss",
-   "links": [
-    [
-     "Al Jazeera",
-     "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks?traffic_source=rss"
-    ],
-    [
-     "BBC",
-     "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss"
-    ],
-    [
-     "ABC News",
-     "https://abcnews.com/International/wireStory/gunmen-kill-13-attack-southwestern-colombia-138912175"
-    ],
-    [
-     "ABC News",
-     "https://abcnews.com/International/wireStory/colombia-seeks-extradite-suspects-us-alleged-plot-kill-138907055"
-    ]
-   ],
-   "bg": {
-    "type": "map",
-    "photos": [],
-    "location": "Cauca, Colombia",
-    "lat": 2.45,
-    "lon": -76.61666667,
-    "country": "Colombia",
-    "state": ""
-   },
-   "img_post": {
-    "headline": "Gunmen kill at least 13 people in Colombia",
-    "people": [],
-    "image_query": "Cauca region landscape",
-    "image_queries": [
-     "Bogota city street",
-     "Colombian flag",
-     "government building Colombia",
-     "Andes mountains Colombia"
-    ],
-    "image_style": "incident",
-    "location": "Cauca, Colombia",
-    "nearby_city": "Bogota, Colombia",
-    "event_query": "Colombia armed attack",
-    "topic_photo": "police tape",
-    "label": "CONFLICT",
-    "action_subject": "police officers at work",
-    "news_time": "2026-12-14T14:34:54+00:00"
-   },
-   "created_at": "2026-12-14T19:32:02.418265+00:00",
-   "news_time": "2026-12-14T14:34:54+00:00",
-   "news_latest": "2026-12-14T18:51:45+00:00",
-   "importance": 9,
-   "caption": "Gunmen kill at least 13 people in Colombia\n\nPresident Abelardo de la Espriella reported that armed attackers killed at least 13 people in the Cauca region. The incident comes amid a wave of separate attacks and violence across the country.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Colombia #WorldNews #Cauca #7SeasNews",
-   "photo_line": "📷 news map (no fitting photo)",
-   "status": "posted",
-   "tg_message_id": 1631,
-   "tg_file_id": "AgACAgUAAxkDAAIGX2sgRDR0MA0BpTI54iSrkNTG7QJQAAKjGGsbIccAAVWvwk-lLCxINQEAAwIAA3cAAz0E",
-   "queued_at": "2026-12-14T19:32:04.875723+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-14T19:32:04.875743+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122120203623548584",
-   "posted_at": "2026-12-14T19:32:21.012441+00:00",
-   "log_text": "✅ <b>Published</b> · Dec 14 · 2:32 PM New York · 1:02 AM Sri Lanka\n\n<b>Gunmen kill at least 13 people in Colombia</b>\n<i>ABC News, Al Jazeera, BBC, The Guardian</i>\n🟢 <b>Latest:</b> 12:21 AM Sri Lanka (40 min ago) · first reported 8:04 PM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122120203623548584\">Open on Facebook</a>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 1347,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122120203623548584_1039307898512835",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-17T18:45:59.014369+00:00"
-  },
   "3ab69f70bd": {
    "id": "3ab69f70bd",
    "headline": "UK military chief Richard Knighton says defence capabilities face gaps",
@@ -11617,13 +11517,99 @@
     "shares": 0
    },
    "stats_at": "2026-12-18T18:45:46.087223+00:00"
+  },
+  "39b1569159": {
+   "id": "39b1569159",
+   "headline": "Trump EPA finalizes rollback of Biden truck emissions rules",
+   "summary": "The Environmental Protection Agency finalized a rule scaling back pollutant standards for heavy-duty trucks put in place during the Biden administration. Agency officials stated the move addresses high compliance costs and protects consumer choice.",
+   "label": "US POLITICS",
+   "hook": "Will these changes to truck emission standards lower costs for the trucking industry?",
+   "key_points": [
+    "EPA Administrator Lee Zeldin announced the signing of the rule.",
+    "The agency claims the rollback will provide $18 billion in savings.",
+    "The previous standards targeted smog-forming pollution from heavy-duty trucks."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USPolitics",
+    "#EPA",
+    "#Trucking"
+   ],
+   "sources": [
+    "The Hill",
+    "Washington Examiner"
+   ],
+   "link": "https://www.washingtonexaminer.com/policy/energy-and-environment/4839590/epa-finalizes-rollback-biden-truck-emissions-rules/",
+   "links": [
+    [
+     "Washington Examiner",
+     "https://www.washingtonexaminer.com/policy/energy-and-environment/4839590/epa-finalizes-rollback-biden-truck-emissions-rules/"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/policy/energy-environment/6291023-trump-epa-truck-pollution-rules/"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Mercedes-Benz_Arocs_-_dump_truck_version_%281%29.JPG/1920px-Mercedes-Benz_Arocs_-_dump_truck_version_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "High Contrast / Wikimedia Commons (CC BY 3.0 de)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "heavy duty dump truck"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "Trump EPA finalizes rollback of Biden truck emissions rules",
+    "people": [
+     "Lee Zeldin"
+    ],
+    "image_query": "EPA headquarters building",
+    "image_queries": [
+     "heavy duty truck",
+     "freight truck highway",
+     "trucking industry",
+     "environmental protection agency"
+    ],
+    "image_style": "scene",
+    "location": "Washington, United States",
+    "nearby_city": "Washington, D.C.",
+    "event_query": "EPA truck emissions rule signing",
+    "topic_photo": "cargo truck",
+    "label": "US POLITICS",
+    "action_subject": "heavy duty truck",
+    "news_time": "2026-12-18T19:09:54+00:00"
+   },
+   "created_at": "2026-12-18T19:31:34.374294+00:00",
+   "news_time": "2026-12-18T19:09:54+00:00",
+   "news_latest": "2026-12-18T19:16:30+00:00",
+   "importance": 7,
+   "caption": "Trump EPA finalizes rollback of Biden truck emissions rules\n\nThe Environmental Protection Agency finalized a rule scaling back pollutant standards for heavy-duty trucks put in place during the Biden administration. Agency officials stated the move addresses high compliance costs and protects consumer choice.\n\n💬 Will these changes to truck emission standards lower costs for the trucking industry?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USPolitics #EPA #Trucking #7SeasNews",
+   "photo_line": "📷 10/10 heavy duty dump truck · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1771,
+   "tg_file_id": "AgACAgUAAxkDAAIG62slihjDkmSIvsCd-Zl6YUEIE8pdAALfFWsbepEwVYktsKZndT5RAQADAgADdwADPQQ",
+   "queued_at": "2026-12-18T19:31:36.438735+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-18T19:31:36.438776+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122121586095548584",
+   "posted_at": "2026-12-18T19:31:37.791584+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 18 · 2:31 PM New York · 1:01 AM Sri Lanka\n\n<b>Trump EPA finalizes rollback of Biden truck emissions rules</b>\n<i>The Hill, Washington Examiner</i>\n🟢 <b>Latest:</b> 12:46 AM Sri Lanka (15 min ago) · first reported 12:39 AM\n📷 10/10 heavy duty dump truck · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122121586095548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1490,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122121586095548584_1047753037595362"
   }
  },
  "seen_links": [
-  "https://www.theguardian.com/education/2026/dec/04/chinese-princeton-student-ice-release",
-  "https://www.upi.com/Top_News/World-News/2026/12/04/latam-mercosur-trade-policy-divisions/5401796412669/",
-  "https://www.euronews.com/2026/12/04/brazilian-president-warns-mercosur-allies-over-independent-trade-deals",
-  "https://thehill.com/homenews/state-watch/6260138-duffy-keeps-john-wayne-airport/",
   "https://www.newsweek.com/john-waynes-son-thanks-trump-admin-for-honoring-his-fathers-legacy-12795683",
   "https://www.newsweek.com/tsmc-groundbreaking-how-manufacturing-has-changed-across-us-under-trump-12795545",
   "https://www.nbcnews.com/video/watch-live-trump-speaks-at-groundbreaking-of-chip-factory-in-arizona-274664517622",
@@ -13619,32 +13605,13 @@
   "https://www.foxnews.com/politics/man-arrested-allegedly-kicking-ice-officer-fleeing-attack-caught-camera",
   "https://www.independent.co.uk/news/world/americas/crime/ignasio-luna-nava-ice-assault-b3105384.html",
   "https://thehill.com/regulation/court-battles/6291228-trump-lake-america-lawsuit-new-york/",
-  "https://www.independent.co.uk/news/world/americas/us-politics/marco-rubio-2028-trump-vance-b3105447.html"
+  "https://www.independent.co.uk/news/world/americas/us-politics/marco-rubio-2028-trump-vance-b3105447.html",
+  "https://www.washingtonexaminer.com/policy/energy-and-environment/4839590/epa-finalizes-rollback-biden-truck-emissions-rules/",
+  "https://thehill.com/policy/energy-environment/6291023-trump-epa-truck-pollution-rules/",
+  "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+  "https://www.cbsnews.com/news/ukraine-russia-crimea-kerch-bridge-moscow-strike/"
  ],
  "recent_topics": [
-  [
-   "2026-12-15T19:31:23.941898+00:00",
-   [
-    "alcatraz",
-    "alligator",
-    "box",
-    "detaine",
-    "fed",
-    "find",
-    "food",
-    "immigration",
-    "insid",
-    "jail",
-    "maggot",
-    "metal",
-    "peopl",
-    "put",
-    "tiny",
-    "tortur",
-    "trump"
-   ],
-   "58664e6223"
-  ],
   [
    "2026-12-15T20:02:15.757019+00:00",
    [
@@ -16924,19 +16891,50 @@
     "york"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-18T19:31:36.438575+00:00",
+   [
+    "18",
+    "administration",
+    "biden",
+    "billion",
+    "claim",
+    "emission",
+    "epa",
+    "finaliz",
+    "loosen",
+    "pollution",
+    "rollback",
+    "rul",
+    "sav",
+    "truck",
+    "trump"
+   ],
+   "39b1569159"
+  ],
+  [
+   "2026-12-18T19:31:37.791567+00:00",
+   [
+    "bridg",
+    "crimea",
+    "link",
+    "moscow",
+    "russia",
+    "russian",
+    "strik",
+    "ukrain"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-18T19:15:43.422337+00:00",
+ "last_draft_at": "2026-12-18T19:30:48.591630+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-18T18:45:46.087223+00:00",
  "run_log": [
-  "12-18 17:07:07 run start",
-  "12-18 17:10:28 listening 8 min",
-  "12-18 17:18:51 listening done",
-  "12-18 17:18:51 run end after 704 s",
   "12-18 17:19:21 run start",
   "12-18 17:21:25 listening 9 min",
   "12-18 17:31:04 listening done",
@@ -16972,12 +16970,15 @@
   "12-18 19:15:43 run start",
   "12-18 19:16:03 listening 11 min",
   "12-18 19:27:25 listening done",
-  "12-18 19:27:25 run end after 702 s"
+  "12-18 19:27:25 run end after 702 s",
+  "12-18 19:30:48 run start",
+  "12-18 19:31:57 listening 10 min",
+  "12-18 19:42:25 listening done",
+  "12-18 19:42:25 run end after 696 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Al-Hurreya_Square-Taiz.JPG/1920px-Al-Hurreya_Square-Taiz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Volodymyr_Zelenskyy_at_the_Special_European_Council_-_2023_-_P060202-813956.jpg/1280px-Volodymyr_Zelenskyy_at_the_Special_European_Council_-_2023_-_P060202-813956.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/4/42/London_Parliament_2007-1.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Official_portrait_of_Andy_Burnham_MP_2026_%28cropped_3x4%29_%28cropped%29.jpg/1280px-Official_portrait_of_Andy_Burnham_MP_2026_%28cropped_3x4%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -17016,7 +17017,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Kevin_Hassett_official_photo.jpg/1280px-Kevin_Hassett_official_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Lisa_D._Cook%2C_Federal_Reserve_Governor.jpg/1280px-Lisa_D._Cook%2C_Federal_Reserve_Governor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg/1920px-Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://upload.wikimedia.org/wikipedia/commons/7/7c/Joe_Wilson_official_congressional_photo_%28alt_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "https://upload.wikimedia.org/wikipedia/commons/7/7c/Joe_Wilson_official_congressional_photo_%28alt_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Mercedes-Benz_Arocs_-_dump_truck_version_%281%29.JPG/1920px-Mercedes-Benz_Arocs_-_dump_truck_version_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -20937,7 +20939,6 @@
    }
   },
   "recent_ideas": [
-   "courtroom",
    "airplane wreckage",
    "container port cranes",
    "soldiers",
@@ -20948,19 +20949,10 @@
    "voters at polling station",
    "national diet tokyo",
    "voting booth",
-   "judge gavel"
+   "judge gavel",
+   "heavy duty truck"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Chautauqua_2022_-_Wikimedia_and_the_Future_of_History_-_Amphitheater_crowd_from_stage.jpg/1280px-Chautauqua_2022_-_Wikimedia_and_the_Future_of_History_-_Amphitheater_crowd_from_stage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Hadi Matar": {
-    "s": 0,
-    "w": "audience in an auditorium",
-    "p": "Hadi Matar is not visible in the photo."
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Louise_Weiss_building_EP_Strasbourg_14.jpg/1920px-Louise_Weiss_building_EP_Strasbourg_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|c7f09c39": {
-    "s": 0,
-    "w": "booth number digital display sign",
-    "p": "photo shows a text sign instead of a parliament building"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Parliament_building_of_Eswatini%2C_Lobamba.jpg/1920px-Parliament_building_of_Eswatini%2C_Lobamba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|c7f09c39": {
     "s": 5,
     "w": "Burundi parliament building",
@@ -23450,6 +23442,16 @@
     "s": 10,
     "w": "Representative Joe Wilson portrait",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Polaris_RZR_on_Heavy-Duty_Truck_Bed_Cover_on_Chevy_Silverado_%2813896086733%29.jpg/1920px-Polaris_RZR_on_Heavy-Duty_Truck_Bed_Cover_on_Chevy_Silverado_%2813896086733%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|38cb5cbb": {
+    "s": 0,
+    "w": "truck carrying ATV",
+    "p": "comical or unusual photo rather than a standard file photo of a heavy duty truck"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Mercedes-Benz_Arocs_-_dump_truck_version_%281%29.JPG/1920px-Mercedes-Benz_Arocs_-_dump_truck_version_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|38cb5cbb": {
+    "s": 10,
+    "w": "heavy duty dump truck",
+    "p": ""
    }
   }
  },
@@ -23461,10 +23463,10 @@
   "2026-12-15": 30,
   "2026-12-16": 31,
   "2026-12-17": 31,
-  "2026-12-18": 18
+  "2026-12-18": 19
  },
- "last_auto_at": "2026-12-18T18:05:22.244173+00:00",
- "last_post_at": "2026-12-18T18:05:27.634627+00:00",
+ "last_auto_at": "2026-12-18T19:31:37.791584+00:00",
+ "last_post_at": "2026-12-18T19:31:45.214348+00:00",
  "reels_count": {
   "2026-12-12": 3,
   "2026-12-13": 3,
