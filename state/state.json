@@ -12265,11 +12265,95 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122121424611548584_1722449656220881"
+  },
+  "cdfbfce243": {
+   "id": "cdfbfce243",
+   "headline": "Three people killed in Ukrainian strike near Crimea Bridge",
+   "summary": "Three people were killed following a Ukrainian strike on occupied territory near the Crimean Bridge. Social media footage showed Russian air defense systems operating close to the location.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Explosions were heard near the Crimean Bridge.",
+    "Footage showed Russian air defense systems active.",
+    "Previous strikes hit road and rail sections."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#UkraineRussiaWar",
+    "#Crimea",
+    "#WorldNews"
+   ],
+   "sources": [
+    "Euronews",
+    "The Independent"
+   ],
+   "link": "https://www.euronews.com/2026/12/18/three-killed-in-ukrainian-strike-on-occupied-territory-as-explosions-heard-near-crimean-br",
+   "links": [
+    [
+     "Euronews",
+     "https://www.euronews.com/2026/12/18/three-killed-in-ukrainian-strike-on-occupied-territory-as-explosions-heard-near-crimean-br"
+    ],
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-crimea-bridge-b3105004.html"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Ukraine",
+    "lat": 50.45,
+    "lon": 30.51666667,
+    "country": "Ukraine",
+    "state": "",
+    "pin": false,
+    "fit": true
+   },
+   "img_post": {
+    "headline": "Three people killed in Ukrainian strike near Crimea Bridge",
+    "people": [],
+    "image_query": "Crimean Bridge",
+    "image_queries": [
+     "Kerch Strait bridge",
+     "Russian air defense",
+     "Black Sea coast",
+     "occupied territory"
+    ],
+    "image_style": "incident",
+    "location": "Crimea",
+    "nearby_city": "Sevastopol, Crimea",
+    "event_query": "Crimea Bridge explosion",
+    "topic_photo": "suspension bridge",
+    "label": "CONFLICT",
+    "action_subject": "missile launch",
+    "news_time": "2026-12-18T05:54:55+00:00"
+   },
+   "created_at": "2026-12-18T07:16:01.152813+00:00",
+   "news_time": "2026-12-18T05:54:55+00:00",
+   "news_latest": "2026-12-18T06:59:58+00:00",
+   "importance": 9,
+   "caption": "Three people killed in Ukrainian strike near Crimea Bridge\n\nThree people were killed following a Ukrainian strike on occupied territory near the Crimean Bridge. Social media footage showed Russian air defense systems operating close to the location.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#UkraineRussiaWar #Crimea #WorldNews #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1754,
+   "tg_file_id": "AgACAgUAAxkDAAIG2msk3bNmAxjIrU08RpU6o_qjwnxjAAKUEmsbepEoVRyOCTGx_sPwAQADAgADdwADPQQ",
+   "queued_at": "2026-12-18T07:16:03.343053+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-18T07:16:03.343070+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122121427719548584",
+   "posted_at": "2026-12-18T07:16:03.682861+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 18 · 2:16 AM New York · 12:46 PM Sri Lanka\n\n<b>Three people killed in Ukrainian strike near Crimea Bridge</b>\n<i>Euronews, The Independent</i>\n🟢 <b>Latest:</b> 12:29 PM Sri Lanka (16 min ago) · first reported 11:24 AM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122121427719548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “US military strike kills three people on boat in Caribbean”. Tap 🗑 Delete if it's the same news.</i>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1472,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122121427719548584_1165244469827250"
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/americas/trump-putin-g20-summit-miami-b3096905.html",
-  "https://www.aljazeera.com/news/2026/12/4/human-zoos-how-france-took-134-years-to-return-indigenous-people?traffic_source=rss",
   "https://www.france24.com/en/video/20261204-france-returns-remains-of-indigenous-south-americans-who-died-in-human-zoo",
   "https://www.upi.com/Top_News/World-News/2026/12/04/latam-french-guiana-indigenous-remains-return/3371796393389/",
   "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris",
@@ -14267,36 +14351,11 @@
   "https://www.independent.co.uk/news/world/americas/luigi-mangione-brian-thompson-ceo-america-new-york-b3105006.html",
   "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss",
   "https://www.independent.co.uk/news/world/americas/us-politics/us-china-donald-trump-xi-jining-taiwan-comments-b3105008.html",
-  "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate"
+  "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
+  "https://www.euronews.com/2026/12/18/three-killed-in-ukrainian-strike-on-occupied-territory-as-explosions-heard-near-crimean-br",
+  "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-crimea-bridge-b3105004.html"
  ],
  "recent_topics": [
-  [
-   "2026-12-15T07:17:09.666730+00:00",
-   [
-    "among",
-    "billionair",
-    "conversation",
-    "dinner",
-    "gop",
-    "hear",
-    "host",
-    "howard",
-    "huang",
-    "jenn",
-    "jensen",
-    "lutnick",
-    "nvidia",
-    "privat",
-    "rid",
-    "rough",
-    "scott",
-    "shar",
-    "trump",
-    "warn",
-    "wont"
-   ],
-   "cca41e87c3"
-  ],
   [
    "2026-12-15T07:30:45.211801+00:00",
    [
@@ -17860,19 +17919,38 @@
     "trump"
    ],
    "fdfe745e25"
+  ],
+  [
+   "2026-12-18T07:16:03.342939+00:00",
+   [
+    "bridg",
+    "crimea",
+    "crimean",
+    "explosion",
+    "fresh",
+    "heard",
+    "kill",
+    "kyiv",
+    "launch",
+    "near",
+    "occupi",
+    "putin",
+    "strik",
+    "territory",
+    "ukraine-russia",
+    "ukrainian",
+    "war"
+   ],
+   "cdfbfce243"
   ]
  ],
- "last_draft_at": "2026-12-18T07:00:46.304464+00:00",
+ "last_draft_at": "2026-12-18T07:15:29.790434+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-18T06:45:36.839272+00:00",
  "run_log": [
-  "12-18 04:55:13 run start",
-  "12-18 04:55:22 listening 11 min",
-  "12-18 05:06:42 listening done",
-  "12-18 05:06:42 run end after 689 s",
   "12-18 05:07:59 run start",
   "12-18 05:08:42 listening 11 min",
   "12-18 05:19:37 listening done",
@@ -17908,7 +17986,11 @@
   "12-18 07:00:45 run start",
   "12-18 07:02:05 listening 10 min",
   "12-18 07:12:34 listening done",
-  "12-18 07:12:34 run end after 709 s"
+  "12-18 07:12:34 run end after 709 s",
+  "12-18 07:15:29 run start",
+  "12-18 07:16:18 listening 11 min",
+  "12-18 07:27:10 listening done",
+  "12-18 07:27:10 run end after 701 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -21894,16 +21976,6 @@
    "eisenhower executive office building"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Jensen_huang_stanford_2026-04-30_009_%28cropped%29.jpg/1280px-Jensen_huang_stanford_2026-04-30_009_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Jensen Huang": {
-    "s": 10,
-    "w": "Jensen Huang portrait",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/US_Land_Office_White_Pigeon%2C_Michigan.jpg/1920px-US_Land_Office_White_Pigeon%2C_Michigan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|bb858add": {
-    "s": 0,
-    "w": "small town street with buildings",
-    "p": "photo shows small town street instead of US government building"
-   },
    "https://upload.wikimedia.org/wikipedia/commons/4/4d/Washington_DC_Skyline.jpg|bb858add": {
     "s": 7,
     "w": "Washington DC skyline",
@@ -24393,6 +24465,16 @@
     "s": 6,
     "w": "Eisenhower Executive Office Building",
     "p": "Generic Washington building for a diplomatic news story"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Bolstering_Air_Defense_and_Ukraine%27s_Progress_Toward_NATO_Volodymyr_Zelenskyy_and_Jens_Stoltenberg_Met_with_Students_of_the_National_Defense_University._%2853689503498%29.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|77b8d688": {
+    "s": 0,
+    "w": "Ukrainian soldier with medal",
+    "p": "photo shows a soldier with a medal, not an air defense system"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Crimea._Bakhchysarai._Basenko_Street_P9140974_2600.jpg/1920px-Crimea._Bakhchysarai._Basenko_Street_P9140974_2600.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|77b8d688": {
+    "s": 4,
+    "w": "street in bakhchysarai crimea",
+    "p": "shows a calm street instead of the strike event"
    }
   }
  },
@@ -24404,10 +24486,10 @@
   "2026-12-15": 30,
   "2026-12-16": 31,
   "2026-12-17": 31,
-  "2026-12-18": 4
+  "2026-12-18": 5
  },
- "last_auto_at": "2026-12-18T07:01:44.401816+00:00",
- "last_post_at": "2026-12-18T07:01:52.859602+00:00",
+ "last_auto_at": "2026-12-18T07:16:03.682861+00:00",
+ "last_post_at": "2026-12-18T07:16:08.809576+00:00",
  "reels_count": {
   "2026-12-11": 3,
   "2026-12-12": 3,
