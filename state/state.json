@@ -12303,8 +12303,6 @@
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss",
-  "https://www.newsweek.com/aerial-photos-russia-rapidly-expanding-military-sites-nato-border-12794197",
   "https://kyivindependent.com/satellite-images-show-expansion-of-russian-military-facilities-near-finnish-border-reuters-reports/",
   "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
   "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
@@ -14302,7 +14300,9 @@
   "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss",
   "https://www.upi.com/Top_News/US/2026/12/18/jacky-liang-funeral/6471797603744/",
   "https://www.nbcnews.com/news/us-news/funeral-held-liang-jacky-jie-cai-chinese-immigrant-fatally-beaten-new-rcna615181",
-  "https://www.today.com/video/teen-in-jacky-liang-subway-attack-released-to-mother-s-custody-275510341969"
+  "https://www.today.com/video/teen-in-jacky-liang-subway-attack-released-to-mother-s-custody-275510341969",
+  "https://thehill.com/homenews/state-watch/6290319-dc-sues-block-trump-construction-projects/",
+  "https://www.washingtonexaminer.com/news/justice/4839115/dc-attorney-general-sues-block-new-years-eve-vote-trump-construction-projects/"
  ],
  "recent_topics": [
   [
@@ -17768,19 +17768,33 @@
     "threat"
    ],
    "2fc376492f"
+  ],
+  [
+   "2026-12-18T15:16:01.427320+00:00",
+   [
+    "attorney",
+    "block",
+    "brak",
+    "construction",
+    "eve",
+    "general",
+    "project",
+    "seek",
+    "slam",
+    "sue",
+    "trump",
+    "vot"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-18T15:00:55.404501+00:00",
+ "last_draft_at": "2026-12-18T15:15:43.464937+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-18T14:46:03.822804+00:00",
  "run_log": [
-  "12-18 12:45:49 run start",
-  "12-18 12:47:06 listening 10 min",
-  "12-18 12:57:36 listening done",
-  "12-18 12:57:36 run end after 706 s",
   "12-18 13:00:49 run start",
   "12-18 13:00:59 listening 11 min",
   "12-18 13:12:19 listening done",
@@ -17816,7 +17830,11 @@
   "12-18 15:00:50 run start",
   "12-18 15:04:02 listening 8 min",
   "12-18 15:12:25 listening done",
-  "12-18 15:12:25 run end after 695 s"
+  "12-18 15:12:25 run end after 695 s",
+  "12-18 15:15:43 run start",
+  "12-18 15:16:01 listening 11 min",
+  "12-18 15:27:19 listening done",
+  "12-18 15:27:19 run end after 696 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
