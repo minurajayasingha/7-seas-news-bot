@@ -12067,11 +12067,97 @@
     "shares": 0
    },
    "stats_at": "2026-12-18T04:43:00.500854+00:00"
+  },
+  "c244d842b1": {
+   "id": "c244d842b1",
+   "headline": "US military strike kills three people on boat in Caribbean",
+   "summary": "A United States military strike on a boat accused of drug smuggling in the Caribbean Sea has killed three people. The attack brings the death toll in these operations to over 250 people since the Trump administration began targeting groups it calls narco-terrorists.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Trump pledged during his campaign to fight drug cartels.",
+    "The administration targets groups called narco-terrorists.",
+    "Critics question the effectiveness of strikes in international waters."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Caribbean",
+    "#USMilitary",
+    "#WorldNews"
+   ],
+   "sources": [
+    "CBS News",
+    "Euronews"
+   ],
+   "link": "https://www.euronews.com/2026/12/18/three-people-killed-in-latest-us-military-strike-on-boat-accused-of-smuggling-drugs-in-the",
+   "links": [
+    [
+     "Euronews",
+     "https://www.euronews.com/2026/12/18/three-people-killed-in-latest-us-military-strike-on-boat-accused-of-smuggling-drugs-in-the"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-caribbean/"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/SSG_Desiree_Palacios_makes_final_settings_on_her_camera_before_a_sortie_in_a_F-16D_Fighting_Falcon.jpg/1920px-SSG_Desiree_Palacios_makes_final_settings_on_her_camera_before_a_sortie_in_a_F-16D_Fighting_Falcon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "U.S. Air Force photo/Lance Cheung / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 8,
+      "shows": "fighter pilot holding camera"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "US military strike kills three people on boat in Caribbean",
+    "people": [],
+    "image_query": "Caribbean Sea waters",
+    "image_queries": [
+     "Caribbean Sea",
+     "ocean waters",
+     "naval vessel",
+     "military boat"
+    ],
+    "image_style": "incident",
+    "location": "Caribbean Sea",
+    "nearby_city": "Miami, Florida",
+    "event_query": "Caribbean Sea military strike",
+    "topic_photo": "cargo ship",
+    "label": "CONFLICT",
+    "action_subject": "military boat",
+    "news_time": "2026-12-18T04:38:45+00:00"
+   },
+   "created_at": "2026-12-18T05:20:29.873922+00:00",
+   "news_time": "2026-12-18T04:38:45+00:00",
+   "news_latest": "2026-12-18T05:07:24+00:00",
+   "importance": 7,
+   "caption": "US military strike kills three people on boat in Caribbean\n\nA United States military strike on a boat accused of drug smuggling in the Caribbean Sea has killed three people. The attack brings the death toll in these operations to over 250 people since the Trump administration began targeting groups it calls narco-terrorists.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Caribbean #USMilitary #WorldNews #7SeasNews",
+   "photo_line": "📷 8/10 fighter pilot holding camera · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1750,
+   "tg_file_id": "AgACAgUAAxkDAAIG1mskwp8YqVOG2Mj2pJ9IbH1bJ1VHAAIlEmsbepEoVW8I1G5aBwNOAQADAgADdwADPQQ",
+   "queued_at": "2026-12-18T05:20:32.092099+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-18T05:20:32.092148+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122121393639548584",
+   "posted_at": "2026-12-18T05:20:32.396683+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 18 · 12:20 AM New York · 10:50 AM Sri Lanka\n\n<b>US military strike kills three people on boat in Caribbean</b>\n<i>CBS News, Euronews</i>\n🟢 <b>Latest:</b> 10:37 AM Sri Lanka (13 min ago) · first reported 10:08 AM\n📷 8/10 fighter pilot holding camera · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122121393639548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1468,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122121393639548584_2571883013216965"
   }
  },
  "seen_links": [
-  "https://www.upi.com/Top_News/US/2026/12/04/federal-court-orders-Chinese-student-release-from-ICE-custody/6501796382062/",
-  "https://www.foxnews.com/politics/john-wayne-son-eyes-welcoming-new-home-iconic-statue-california-dems-strip-airport-honor",
   "https://www.washingtonexaminer.com/opinion/4822859/john-wayne-name-removed-airport-because-he-was-white-republican-man/",
   "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
   "https://www.france24.com/en/video/20261204-eisenkot-on-cusp-of-new-israel-government-after-torpedo-attempt-backfires",
@@ -14069,7 +14155,9 @@
   "https://www.newsweek.com/erika-kirk-opens-americafest-with-a-warning-for-republicans-12838551",
   "https://www.foxnews.com/politics/erika-kirk-puts-gop-notice-amfest-stark-warning-2028-hopefuls",
   "https://thehill.com/homenews/house/6289877-ogles-ethics-doj-referral/",
-  "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss"
+  "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
+  "https://www.euronews.com/2026/12/18/three-people-killed-in-latest-us-military-strike-on-boat-accused-of-smuggling-drugs-in-the",
+  "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-caribbean/"
  ],
  "recent_topics": [
   [
@@ -17606,19 +17694,32 @@
     "warn"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-18T05:20:32.091925+00:00",
+   [
+    "accus",
+    "alleg",
+    "boat",
+    "caribbean",
+    "drug",
+    "kill",
+    "military",
+    "peopl",
+    "sea",
+    "smuggl",
+    "strik"
+   ],
+   "c244d842b1"
   ]
  ],
- "last_draft_at": "2026-12-18T05:08:19.156210+00:00",
+ "last_draft_at": "2026-12-18T05:20:08.729597+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-18T04:43:00.500854+00:00",
  "run_log": [
-  "12-18 03:01:24 run start",
-  "12-18 03:01:25 listening 11 min",
-  "12-18 03:13:11 listening done",
-  "12-18 03:13:11 run end after 707 s",
   "12-18 03:15:34 run start",
   "12-18 03:15:53 listening 11 min",
   "12-18 03:27:12 listening done",
@@ -17654,12 +17755,15 @@
   "12-18 05:07:59 run start",
   "12-18 05:08:42 listening 11 min",
   "12-18 05:19:37 listening done",
-  "12-18 05:19:37 run end after 697 s"
+  "12-18 05:19:37 run end after 697 s",
+  "12-18 05:20:08 run start",
+  "12-18 05:20:48 listening 11 min",
+  "12-18 05:31:41 listening done",
+  "12-18 05:31:41 run end after 692 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/JD_Vance_administers_the_oath_of_Howard_Lutnick_as_Commerce_Secretary_%282025%29.jpg/1280px-JD_Vance_administers_the_oath_of_Howard_Lutnick_as_Commerce_Secretary_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Interstate_Park_Ranger_Station_Wisconsin.jpg/1920px-Interstate_Park_Ranger_Station_Wisconsin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/A_courtroom_at_the_Cherokee_County_Courthouse_in_North_Carolina%2C_United_States_01.jpg/1920px-A_courtroom_at_the_Cherokee_County_Courthouse_in_North_Carolina%2C_United_States_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvYTAwNS1zY290dHctNzE1LmpwZw.jpg",
@@ -17698,7 +17802,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Howard_Lutnick_2025.jpg/1280px-Howard_Lutnick_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/20120823-Wreckage_%2833365598765%29.jpg/1920px-20120823-Wreckage_%2833365598765%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Cranes_at_the_Port_of_Halifax_%28Nova_Scotia%29.jpg/1920px-Cranes_at_the_Port_of_Halifax_%28Nova_Scotia%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Mark_Carney_neutral_background_%28blue%29.png/1280px-Mark_Carney_neutral_background_%28blue%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Mark_Carney_neutral_background_%28blue%29.png/1280px-Mark_Carney_neutral_background_%28blue%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/SSG_Desiree_Palacios_makes_final_settings_on_her_camera_before_a_sortie_in_a_F-16D_Fighting_Falcon.jpg/1920px-SSG_Desiree_Palacios_makes_final_settings_on_her_camera_before_a_sortie_in_a_F-16D_Fighting_Falcon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -21682,7 +21787,6 @@
    }
   },
   "recent_ideas": [
-   "brussels, belgium",
    "voting booth",
    "white house exterior",
    "judge gavel",
@@ -21693,14 +21797,10 @@
    "department of justice building",
    "courtroom",
    "airplane wreckage",
-   "container port cranes"
+   "container port cranes",
+   "soldiers"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/The_east_garden_of_the_White_House_in_Washington%2C_D.C.jpg/1920px-The_east_garden_of_the_White_House_in_Washington%2C_D.C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|d515cffb": {
-    "s": 7,
-    "w": "White House garden",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/21_SFS_Military_Working_Dog_Retirement_Ceremony_%2810148884%29.jpg/1920px-21_SFS_Military_Working_Dog_Retirement_Ceremony_%2810148884%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|ae51a29f": {
     "s": 0,
     "w": "military dog holding toy",
@@ -24195,21 +24295,26 @@
     "s": 0,
     "w": "person in costume on street",
     "p": "Photo shows a performer in costume, completely unrelated to a police fraud inqui"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/SSG_Desiree_Palacios_makes_final_settings_on_her_camera_before_a_sortie_in_a_F-16D_Fighting_Falcon.jpg/1920px-SSG_Desiree_Palacios_makes_final_settings_on_her_camera_before_a_sortie_in_a_F-16D_Fighting_Falcon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|db82e4dc": {
+    "s": 8,
+    "w": "fighter pilot holding camera",
+    "p": ""
    }
   }
  },
  "comment_perm_told": true,
  "auto_count": {
-  "2026-12-11": 28,
   "2026-12-12": 17,
   "2026-12-13": 32,
   "2026-12-14": 32,
   "2026-12-15": 30,
   "2026-12-16": 31,
-  "2026-12-17": 31
+  "2026-12-17": 31,
+  "2026-12-18": 1
  },
- "last_auto_at": "2026-12-17T22:31:21.758985+00:00",
- "last_post_at": "2026-12-17T22:31:27.607931+00:00",
+ "last_auto_at": "2026-12-18T05:20:32.396683+00:00",
+ "last_post_at": "2026-12-18T05:20:38.218409+00:00",
  "reels_count": {
   "2026-12-11": 3,
   "2026-12-12": 3,
