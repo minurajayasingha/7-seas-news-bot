@@ -12303,13 +12303,6 @@
   }
  },
  "seen_links": [
-  "https://www.france24.com/en/video/20261204-french-presidential-hopefuls-to-set-out-visions-for-ai-at-paris-summit",
-  "https://abcnews.com/International/wireStory/black-man-killed-racially-motivated-murder-paris-suburbs-138662537",
-  "https://www.aljazeera.com/news/2026/12/4/woman-accused-of-100m-medicare-fraud-extradited-to-us-from-vietnam?traffic_source=rss",
-  "https://www.foxnews.com/politics/fbi-most-wanted-fraudster-brought-back-us-fleeing-142m-medicare-fraud-case",
-  "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
-  "https://www.france24.com/en/video/20261204-russia-says-hard-to-imagine-negotiating-with-europe-as-transcript-dispute-escalates",
-  "https://www.cbsnews.com/news/cuba-havana-plane-leaflets-free-elections/",
   "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss",
   "https://www.newsweek.com/aerial-photos-russia-rapidly-expanding-military-sites-nato-border-12794197",
   "https://kyivindependent.com/satellite-images-show-expansion-of-russian-military-facilities-near-finnish-border-reuters-reports/",
@@ -14302,25 +14295,16 @@
   "https://abcnews.com/International/wireStory/japan-adopts-security-strategy-calling-record-spending-military-139035195",
   "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
   "https://www.independent.co.uk/news/world/europe/berlin-interior-ministry-cabinet-roman-hesse-b3105280.html",
-  "https://abcnews.com/International/wireStory/germany-approves-sweeping-intelligence-overhaul-amid-rising-russian-139035014"
+  "https://abcnews.com/International/wireStory/germany-approves-sweeping-intelligence-overhaul-amid-rising-russian-139035014",
+  "https://www.independent.co.uk/news/world/americas/us-politics/dc-lawsuit-block-trump-construction-projects-b3105275.html",
+  "https://www.washingtonpost.com/politics/2026/12/17/dc-sues-stop-special-meeting-intended-rush-trump-projects/",
+  "https://www.euronews.com/video/2026/12/18/fire-breaks-out-near-lebanese-government-hq-as-hezbollah-supporters-protest-in-beirut",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss",
+  "https://www.upi.com/Top_News/US/2026/12/18/jacky-liang-funeral/6471797603744/",
+  "https://www.nbcnews.com/news/us-news/funeral-held-liang-jacky-jie-cai-chinese-immigrant-fatally-beaten-new-rcna615181",
+  "https://www.today.com/video/teen-in-jacky-liang-subway-attack-released-to-mother-s-custody-275510341969"
  ],
  "recent_topics": [
-  [
-   "2026-12-15T15:04:20.798487+00:00",
-   [
-    "act",
-    "action",
-    "icc",
-    "loom",
-    "now",
-    "protect",
-    "sanction",
-    "tak",
-    "tim",
-    "urg"
-   ],
-   "ef4569c333"
-  ],
   [
    "2026-12-15T15:31:30.428686+00:00",
    [
@@ -17786,17 +17770,13 @@
    "2fc376492f"
   ]
  ],
- "last_draft_at": "2026-12-18T14:46:50.698563+00:00",
+ "last_draft_at": "2026-12-18T15:00:55.404501+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-18T14:46:03.822804+00:00",
  "run_log": [
-  "12-18 12:31:05 run start",
-  "12-18 12:32:23 listening 10 min",
-  "12-18 12:42:53 listening done",
-  "12-18 12:42:53 run end after 707 s",
   "12-18 12:45:49 run start",
   "12-18 12:47:06 listening 10 min",
   "12-18 12:57:36 listening done",
@@ -17832,7 +17812,11 @@
   "12-18 14:46:03 run start",
   "12-18 14:46:51 listening 11 min",
   "12-18 14:57:46 listening done",
-  "12-18 14:57:46 run end after 703 s"
+  "12-18 14:57:46 run end after 703 s",
+  "12-18 15:00:50 run start",
+  "12-18 15:04:02 listening 8 min",
+  "12-18 15:12:25 listening done",
+  "12-18 15:12:25 run end after 695 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -25979,7 +25963,9 @@
    ],
    "done": {
     "tt1": true,
-    "log1": true
+    "log1": true,
+    "tt2": true,
+    "log2": true
    }
   }
  },
