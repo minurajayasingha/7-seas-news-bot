@@ -11879,10 +11879,6 @@
   }
  },
  "seen_links": [
-  "https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-hearing/",
-  "https://thehill.com/policy/technology/6260520-brennan-nvidia-senate-grilling/",
-  "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
-  "https://www.nbcnews.com/video/trump-rejects-lawmakers-decision-to-rename-california-s-john-wayne-airport-274692677602",
   "https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html",
   "https://www.upi.com/Top_News/US/2026/12/04/ny-measles-outbreak-death/1241796429046/",
   "https://www.nbcnews.com/news/us-news/second-child-dies-measles-new-york-us-death-toll-16-rcna612843",
@@ -13878,7 +13874,11 @@
   "https://www.washingtonpost.com/politics/2026/12/18/house-democrats-move-ban-sexual-relationships-between-lawmakers-staff/",
   "https://thehill.com/homenews/house/6292051-house-democrats-unveil-new-rules/",
   "https://thehill.com/policy/energy-environment/6292156-hassan-interior-burgum-blm-data-centers-on-public-lands/",
-  "https://www.axios.com/2026/12/18/hassan-burgum-interior-data-centers-ai"
+  "https://www.axios.com/2026/12/18/hassan-burgum-interior-data-centers-ai",
+  "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+  "https://www.nbcnews.com/news/us-news/soldier-bet-maduros-capture-found-guilty-wire-fraud-acquitted-charges-rcna615171",
+  "https://www.npr.org/2026/12/18/nx-s1-6078571/the-nvidia-scandal-is-coming-for-the-trump-administration",
+  "https://www.nbcnews.com/politics/politics-news/trump-administration-cant-escape-nvidia-politics-desk-rcna615403"
  ],
  "recent_topics": [
   [
@@ -17225,19 +17225,49 @@
     "target"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-18T23:31:06.070322+00:00",
+   [
+    "400000",
+    "acquitt",
+    "bet",
+    "captur",
+    "charg",
+    "found",
+    "fraud",
+    "guilty",
+    "maduro",
+    "other",
+    "ouster",
+    "soldier",
+    "wir"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-18T23:31:10.054470+00:00",
+   [
+    "administration",
+    "cant",
+    "com",
+    "desk",
+    "escap",
+    "nvidia",
+    "politic",
+    "scandal",
+    "trump"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-18T23:15:41.555174+00:00",
+ "last_draft_at": "2026-12-18T23:30:51.436815+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-18T22:45:36.908704+00:00",
  "run_log": [
-  "12-18 21:09:47 run start",
-  "12-18 21:13:58 listening 7 min",
-  "12-18 21:21:31 listening done",
-  "12-18 21:21:31 run end after 703 s",
   "12-18 21:22:08 run start",
   "12-18 21:25:05 listening 9 min",
   "12-18 21:33:54 listening done",
@@ -17273,7 +17303,11 @@
   "12-18 23:15:41 run start",
   "12-18 23:16:01 listening 11 min",
   "12-18 23:27:21 listening done",
-  "12-18 23:27:21 run end after 699 s"
+  "12-18 23:27:21 run end after 699 s",
+  "12-18 23:30:51 run start",
+  "12-18 23:31:10 listening 11 min",
+  "12-18 23:42:28 listening done",
+  "12-18 23:42:28 run end after 697 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
