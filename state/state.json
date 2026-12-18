@@ -11879,8 +11879,6 @@
   }
  },
  "seen_links": [
-  "https://www.washingtonpost.com/national-security/2026/12/04/us-military-jet-goes-down-near-iran-pilot-is-safely-rescued/",
-  "https://kyivindependent.com/ukraine-offers-fivefold-reward-points-to-military-units-for-downing-jet-drones/",
   "https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-hearing/",
   "https://thehill.com/policy/technology/6260520-brennan-nvidia-senate-grilling/",
   "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
@@ -13878,38 +13876,11 @@
   "https://thehill.com/regulation/court-battles/6291710-trump-administration-detention-block/",
   "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/",
   "https://www.washingtonpost.com/politics/2026/12/18/house-democrats-move-ban-sexual-relationships-between-lawmakers-staff/",
-  "https://thehill.com/homenews/house/6292051-house-democrats-unveil-new-rules/"
+  "https://thehill.com/homenews/house/6292051-house-democrats-unveil-new-rules/",
+  "https://thehill.com/policy/energy-environment/6292156-hassan-interior-burgum-blm-data-centers-on-public-lands/",
+  "https://www.axios.com/2026/12/18/hassan-burgum-interior-data-centers-ai"
  ],
  "recent_topics": [
-  [
-   "2026-12-15T23:16:43.444940+00:00",
-   [
-    "15",
-    "advanc",
-    "annual",
-    "bid",
-    "bill",
-    "clear",
-    "colleg",
-    "defens",
-    "fail",
-    "four",
-    "gop",
-    "hous",
-    "hurdl",
-    "key",
-    "narrowly",
-    "overhaul",
-    "policy",
-    "republican",
-    "revolt",
-    "sink",
-    "sport",
-    "tank",
-    "trillion"
-   ],
-   "skipped"
-  ],
   [
    "2026-12-16T00:31:18.029375+00:00",
    [
@@ -17238,19 +17209,31 @@
     "vot"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-18T23:16:01.827417+00:00",
+   [
+    "burgum",
+    "center",
+    "data",
+    "eye",
+    "hassan",
+    "investigation",
+    "land",
+    "public",
+    "scoop",
+    "target"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-18T23:00:48.320206+00:00",
+ "last_draft_at": "2026-12-18T23:15:41.555174+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-18T22:45:36.908704+00:00",
  "run_log": [
-  "12-18 20:57:49 run start",
-  "12-18 20:57:59 listening 11 min",
-  "12-18 21:09:20 listening done",
-  "12-18 21:09:20 run end after 691 s",
   "12-18 21:09:47 run start",
   "12-18 21:13:58 listening 7 min",
   "12-18 21:21:31 listening done",
@@ -17286,7 +17269,11 @@
   "12-18 23:00:47 run start",
   "12-18 23:01:21 listening 11 min",
   "12-18 23:12:15 listening done",
-  "12-18 23:12:15 run end after 687 s"
+  "12-18 23:12:15 run end after 687 s",
+  "12-18 23:15:41 run start",
+  "12-18 23:16:01 listening 11 min",
+  "12-18 23:27:21 listening done",
+  "12-18 23:27:21 run end after 699 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
