@@ -11423,11 +11423,95 @@
     "shares": 0
    },
    "stats_at": "2026-12-18T19:45:48.834460+00:00"
+  },
+  "5e68c4bcf6": {
+   "id": "5e68c4bcf6",
+   "headline": "UN warns Equatorial Guinea may deport Eritrean man to home country",
+   "summary": "United Nations experts state that an Eritrean man deported from the US to Equatorial Guinea faces another deportation back to his home country. Filimon Ghirmay previously received protection against removal from a US judge due to persecution risks.",
+   "label": "WORLD",
+   "hook": "Should countries be allowed to deport individuals despite persecution risks in their home nations?",
+   "key_points": [
+    "Ghirmay previously sought refuge in the United States.",
+    "The UN refugee agency previously issued documents to him.",
+    "Equatorial Guinea authorities booked a flight for his return."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#WorldNews",
+    "#UnitedNations",
+    "#Refugees"
+   ],
+   "sources": [
+    "ABC News",
+    "The Guardian"
+   ],
+   "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+   "links": [
+    [
+     "The Guardian",
+     "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/International/wireStory/eritrean-man-deported-us-equatorial-guinea-told-hell-139042797"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Eritrea",
+    "lat": 15.0,
+    "lon": 39.0,
+    "country": "Eritrea",
+    "state": "",
+    "pin": false,
+    "fit": true
+   },
+   "img_post": {
+    "headline": "UN warns Equatorial Guinea may deport Eritrean man to home country",
+    "people": [],
+    "image_query": "United Nations headquarters",
+    "image_queries": [
+     "Malabo cityscape",
+     "UN building Geneva",
+     "commercial airliner flight",
+     "international airport terminal"
+    ],
+    "image_style": "person",
+    "location": "Malabo, Equatorial Guinea",
+    "nearby_city": "Malabo, Equatorial Guinea",
+    "event_query": "United Nations press briefing",
+    "topic_photo": "judge gavel",
+    "label": "WORLD",
+    "action_subject": "commercial airliner",
+    "news_time": "2026-12-18T18:48:58+00:00"
+   },
+   "created_at": "2026-12-18T20:16:33.515009+00:00",
+   "news_time": "2026-12-18T18:48:58+00:00",
+   "news_latest": "2026-12-18T20:06:26+00:00",
+   "importance": 6,
+   "caption": "UN warns Equatorial Guinea may deport Eritrean man to home country\n\nUnited Nations experts state that an Eritrean man deported from the US to Equatorial Guinea faces another deportation back to his home country. Filimon Ghirmay previously received protection against removal from a US judge due to persecution risks.\n\n💬 Should countries be allowed to deport individuals despite persecution risks in their home nations?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#WorldNews #UnitedNations #Refugees #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1772,
+   "tg_file_id": "AgACAgUAAxkDAAIG7GsllKPT02xs0dyW1-3J1QlpYiDfAALkFWsbepEwVUEWzBY6sW_5AQADAgADdwADPQQ",
+   "queued_at": "2026-12-18T20:16:35.625124+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-18T20:16:35.625153+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122121594591548584",
+   "posted_at": "2026-12-18T20:16:35.951968+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 18 · 3:16 PM New York · 1:46 AM Sri Lanka\n\n<b>UN warns Equatorial Guinea may deport Eritrean man to home country</b>\n<i>ABC News, The Guardian</i>\n🟢 <b>Latest:</b> 1:36 AM Sri Lanka (10 min ago) · first reported 12:18 AM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122121594591548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1491,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122121594591548584_1730925835063334"
   }
  },
  "seen_links": [
-  "https://www.nbcnews.com/video/watch-live-trump-speaks-at-groundbreaking-of-chip-factory-in-arizona-274664517622",
-  "https://www.nytimes.com/2026/12/03/us/politics/mississippi-republicans-state-supreme-court-map.html",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-team-tells-supreme-court-there-is-no-constitutionally-protected-right-to-vote-b3096961.html",
   "https://www.foxnews.com/politics/rubios-longtime-trusted-adviser-exit-top-role-state-department-report",
   "https://www.axios.com/2026/12/04/marco-rubio-state-department-dan-holler",
@@ -13425,32 +13509,11 @@
   "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
   "https://www.cbsnews.com/news/ukraine-russia-crimea-kerch-bridge-moscow-strike/",
   "https://www.washingtonexaminer.com/news/campaigns/presidential/4839678/gavin-newsom-ro-khanna-exchange-online-blows-amid-2028-race-shadow-campaigns/",
-  "https://thehill.com/homenews/campaign/6291480-newsom-khanna-democrat-2028-presidential-spat/"
+  "https://thehill.com/homenews/campaign/6291480-newsom-khanna-democrat-2028-presidential-spat/",
+  "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+  "https://abcnews.com/International/wireStory/eritrean-man-deported-us-equatorial-guinea-told-hell-139042797"
  ],
  "recent_topics": [
-  [
-   "2026-12-15T20:17:23.036750+00:00",
-   [
-    "agent",
-    "alex",
-    "bring",
-    "charg",
-    "deportation",
-    "fatal",
-    "federal",
-    "immigration",
-    "kill",
-    "minnesota",
-    "murder",
-    "officer",
-    "pretti",
-    "prosecutor",
-    "shoot",
-    "surg",
-    "trump"
-   ],
-   "bed9f310db"
-  ],
   [
    "2026-12-15T20:45:59.253969+00:00",
    [
@@ -16659,19 +16722,35 @@
     "ukrain"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-18T20:16:35.624959+00:00",
+   [
+    "back",
+    "deport",
+    "despit",
+    "equatorial",
+    "eritrea",
+    "guinea",
+    "he'll",
+    "hom",
+    "man",
+    "risk",
+    "send",
+    "sent",
+    "told",
+    "warn"
+   ],
+   "5e68c4bcf6"
   ]
  ],
- "last_draft_at": "2026-12-18T20:00:58.471974+00:00",
+ "last_draft_at": "2026-12-18T20:15:42.188675+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-18T19:45:48.834460+00:00",
  "run_log": [
-  "12-18 17:45:36 run start",
-  "12-18 17:47:14 listening 10 min",
-  "12-18 17:57:17 listening done",
-  "12-18 17:57:17 run end after 701 s",
   "12-18 18:00:47 run start",
   "12-18 18:06:07 listening 6 min",
   "12-18 18:12:24 listening done",
@@ -16707,7 +16786,11 @@
   "12-18 20:00:57 run start",
   "12-18 20:01:21 listening 11 min",
   "12-18 20:12:42 listening done",
-  "12-18 20:12:42 run end after 704 s"
+  "12-18 20:12:42 run end after 704 s",
+  "12-18 20:15:41 run start",
+  "12-18 20:16:52 listening 10 min",
+  "12-18 20:27:21 listening done",
+  "12-18 20:27:21 run end after 699 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -23196,10 +23279,10 @@
   "2026-12-15": 30,
   "2026-12-16": 31,
   "2026-12-17": 31,
-  "2026-12-18": 19
+  "2026-12-18": 20
  },
- "last_auto_at": "2026-12-18T19:31:37.791584+00:00",
- "last_post_at": "2026-12-18T19:31:45.214348+00:00",
+ "last_auto_at": "2026-12-18T20:16:35.951968+00:00",
+ "last_post_at": "2026-12-18T20:16:41.173925+00:00",
  "reels_count": {
   "2026-12-12": 3,
   "2026-12-13": 3,
