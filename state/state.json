@@ -1,102 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "da4242849b": {
-   "id": "da4242849b",
-   "headline": "Users in US and Australia report Meta platform outage",
-   "summary": "Thousands of users in the US and Australia report issues accessing Meta social media platforms. According to outage tracker site Downdetector, social media giant Meta experienced widespread problems across Facebook, Instagram, and WhatsApp.",
-   "label": "WORLD",
-   "hook": "",
-   "key_points": [
-    "Platforms affected include WhatsApp, Instagram, and Facebook",
-    "Australian users reported problems shortly before 3pm AEDT"
-   ],
-   "breaking": true,
-   "hashtags": [
-    "#Meta",
-    "#Facebook",
-    "#TechNews"
-   ],
-   "sources": [
-    "Newsweek",
-    "The Guardian"
-   ],
-   "link": "https://www.newsweek.com/whatsapp-instagram-facebook-are-down-for-users-in-meta-outage-12821528",
-   "links": [
-    [
-     "Newsweek",
-     "https://www.newsweek.com/whatsapp-instagram-facebook-are-down-for-users-in-meta-outage-12821528"
-    ],
-    [
-     "The Guardian",
-     "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia"
-    ]
-   ],
-   "bg": {
-    "type": "photo",
-    "photos": [
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Sydney_skyline_at_night_2020.jpg/1920px-Sydney_skyline_at_night_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "MDRX / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "score": 6,
-      "shows": "Sydney skyline at night"
-     }
-    ],
-    "_loaded": 1
-   },
-   "img_post": {
-    "headline": "Users in US and Australia report Meta platform outage",
-    "people": [],
-    "image_query": "Sydney skyline",
-    "image_queries": [
-     "mobile phone screen",
-     "social media app",
-     "computer screen",
-     "internet server room"
-    ],
-    "image_style": "scene",
-    "location": "Sydney, Australia",
-    "nearby_city": "Sydney, Australia",
-    "event_query": "social media outage",
-    "topic_photo": "smartphone screen",
-    "label": "WORLD",
-    "action_subject": "smartphone displaying social media",
-    "news_time": "2026-12-14T06:19:29+00:00"
-   },
-   "created_at": "2026-12-14T07:01:47.328239+00:00",
-   "news_time": "2026-12-14T06:19:29+00:00",
-   "news_latest": "2026-12-14T06:46:26+00:00",
-   "importance": 5,
-   "caption": "🚨 BREAKING: Users in US and Australia report Meta platform outage\n\nThousands of users in the US and Australia report issues accessing Meta social media platforms. According to outage tracker site Downdetector, social media giant Meta experienced widespread problems across Facebook, Instagram, and WhatsApp.\n\nWhat we know so far:\n• Platforms affected include WhatsApp, Instagram, and Facebook\n• Australian users reported problems shortly before 3pm AEDT\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Meta #Facebook #TechNews #7SeasNews",
-   "photo_line": "📷 6/10 Sydney skyline at night",
-   "status": "posted",
-   "tg_message_id": 1604,
-   "tg_file_id": "AgACAgUAAxkDAAIGRGsflF2l2wWE9OoytM_onpuOWsdXAAJVFGsb8mr4VNidsPNPeBDgAQADAgADdwADPQQ",
-   "queued_at": "2026-12-14T07:01:50.094578+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-14T07:01:50.094599+00:00",
-   "post_label": "🤖 Auto-posting + Reel",
-   "fb_post_id": "1413030521900096_122120001003548584",
-   "posted_at": "2026-12-14T07:01:50.481042+00:00",
-   "log_text": "✅ <b>Published</b> · Dec 14 · 2:01 AM New York · 12:31 PM Sri Lanka\n\n<b>Users in US and Australia report Meta platform outage</b>\n<i>Newsweek, The Guardian</i>\n🟢 <b>Latest:</b> 12:16 PM Sri Lanka (15 min ago) · first reported 11:49 AM\n📷 6/10 Sydney skyline at night\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122120001003548584\">Open on Facebook</a>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 1320,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122120001003548584_2001282224185847",
-   "fb_story_id": "1671674828323835",
-   "fb_reel_id": "1102814019467443",
-   "reel_status": "live",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-17T06:30:46.237056+00:00"
-  },
   "cee96bd995": {
    "id": "cee96bd995",
    "headline": "British prime minister accuses Russia of energy sector cyberattack",
@@ -12274,11 +12178,96 @@
     "shares": 0
    },
    "stats_at": "2026-12-18T06:45:36.839272+00:00"
+  },
+  "fdfe745e25": {
+   "id": "fdfe745e25",
+   "headline": "US disputes China statements regarding Taiwan leader remarks",
+   "summary": "The United States stated that China inaccurately described a conversation between Donald Trump and Xi Jinping. Beijing previously claimed Trump said Washington does not support the views and actions of Taiwan's leader.",
+   "label": "DIPLOMACY",
+   "hook": "Should governments correct public statements made by other nations?",
+   "key_points": [
+    "The presidents met at a dinner in Miami.",
+    "China's foreign ministry released a statement after the meeting.",
+    "The disagreement follows remarks that triggered outrage in Taiwan."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USChina",
+    "#Taiwan",
+    "#Diplomacy"
+   ],
+   "sources": [
+    "The Guardian",
+    "The Independent"
+   ],
+   "link": "https://www.independent.co.uk/news/world/americas/us-politics/us-china-donald-trump-xi-jining-taiwan-comments-b3105008.html",
+   "links": [
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/americas/us-politics/us-china-donald-trump-xi-jining-taiwan-comments-b3105008.html"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Eisenhower_Executive_Office_Building_exterior_from_the_southeast.jpg/1920px-Eisenhower_Executive_Office_Building_exterior_from_the_southeast.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Sdkb / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 6,
+      "shows": "Eisenhower Executive Office Building"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "US disputes China statements regarding Taiwan leader remarks",
+    "people": [],
+    "image_query": "White House exterior",
+    "image_queries": [
+     "US Capitol building",
+     "Beijing cityscape",
+     "Taiwan flag",
+     "White House press briefing room"
+    ],
+    "image_style": "person",
+    "location": "Miami, United States",
+    "nearby_city": "Miami, Florida",
+    "event_query": "US China presidential dinner Miami",
+    "topic_photo": "diplomatic flags",
+    "label": "DIPLOMACY",
+    "action_subject": "",
+    "news_time": "2026-12-18T03:33:59+00:00"
+   },
+   "created_at": "2026-12-18T07:01:41.100140+00:00",
+   "news_time": "2026-12-18T03:33:59+00:00",
+   "news_latest": "2026-12-18T06:48:48+00:00",
+   "importance": 7,
+   "caption": "US disputes China statements regarding Taiwan leader remarks\n\nThe United States stated that China inaccurately described a conversation between Donald Trump and Xi Jinping. Beijing previously claimed Trump said Washington does not support the views and actions of Taiwan's leader.\n\n💬 Should governments correct public statements made by other nations?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USChina #Taiwan #Diplomacy #7SeasNews",
+   "photo_line": "📷 6/10 Eisenhower Executive Office Building",
+   "status": "posted",
+   "tg_message_id": 1753,
+   "tg_file_id": "AgACAgUAAxkDAAIG2Wsk2lfOF4B14FXtwKXMSPf0lB0TAAJTEmsbepEoVVDJUQvYDRpLAQADAgADdwADPQQ",
+   "queued_at": "2026-12-18T07:01:44.003807+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-18T07:01:44.003830+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122121424611548584",
+   "posted_at": "2026-12-18T07:01:44.401816+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 18 · 2:01 AM New York · 12:31 PM Sri Lanka\n\n<b>US disputes China statements regarding Taiwan leader remarks</b>\n<i>The Guardian, The Independent</i>\n🟢 <b>Latest:</b> 12:18 PM Sri Lanka (13 min ago) · first reported 9:03 AM\n📷 6/10 Eisenhower Executive Office Building\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122121424611548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1471,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122121424611548584_1722449656220881"
   }
  },
  "seen_links": [
-  "https://www.theguardian.com/uk-news/2026/dec/04/student-jailed-for-at-least-25-years-over-kill-room-of-woman",
-  "https://thehill.com/policy/international/6259389-trump-expects-putin-absence-g20/",
   "https://www.independent.co.uk/news/world/americas/trump-putin-g20-summit-miami-b3096905.html",
   "https://www.aljazeera.com/news/2026/12/4/human-zoos-how-france-took-134-years-to-return-indigenous-people?traffic_source=rss",
   "https://www.france24.com/en/video/20261204-france-returns-remains-of-indigenous-south-americans-who-died-in-human-zoo",
@@ -14276,7 +14265,9 @@
   "https://www.independent.co.uk/news/world/australasia/australia-bondi-beach-attack-anthony-albanese-royal-commission-b3104995.html",
   "https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack",
   "https://www.independent.co.uk/news/world/americas/luigi-mangione-brian-thompson-ceo-america-new-york-b3105006.html",
-  "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss"
+  "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss",
+  "https://www.independent.co.uk/news/world/americas/us-politics/us-china-donald-trump-xi-jining-taiwan-comments-b3105008.html",
+  "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate"
  ],
  "recent_topics": [
   [
@@ -17851,19 +17842,33 @@
     "unitedhealthcar"
    ],
    "d51bd9f885"
+  ],
+  [
+   "2026-12-18T07:01:44.003657+00:00",
+   [
+    "china",
+    "claim",
+    "comment",
+    "inaccurately",
+    "leader",
+    "misquot",
+    "outrag",
+    "quot",
+    "remark",
+    "taiwan",
+    "trigger",
+    "trump"
+   ],
+   "fdfe745e25"
   ]
  ],
- "last_draft_at": "2026-12-18T06:46:33.716972+00:00",
+ "last_draft_at": "2026-12-18T07:00:46.304464+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-18T06:45:36.839272+00:00",
  "run_log": [
-  "12-18 04:43:00 run start",
-  "12-18 04:44:10 listening 10 min",
-  "12-18 04:54:39 listening done",
-  "12-18 04:54:39 run end after 699 s",
   "12-18 04:55:13 run start",
   "12-18 04:55:22 listening 11 min",
   "12-18 05:06:42 listening done",
@@ -17899,12 +17904,15 @@
   "12-18 06:45:36 run start",
   "12-18 06:46:41 listening 10 min",
   "12-18 06:57:11 listening done",
-  "12-18 06:57:11 run end after 695 s"
+  "12-18 06:57:11 run end after 695 s",
+  "12-18 07:00:45 run start",
+  "12-18 07:02:05 listening 10 min",
+  "12-18 07:12:34 listening done",
+  "12-18 07:12:34 run end after 709 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvYTAwNS1zY290dHctNzE1LmpwZw.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg/1920px-Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Las_Vegas_%28Nevada%2C_USA%29%2C_The_Venetian_--_2012_--_6339.jpg/1920px-Las_Vegas_%28Nevada%2C_USA%29%2C_The_Venetian_--_2012_--_6339.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Mitch_McConnell_2016_official_photo_%281%29_%28cropped%29.jpg/1280px-Mitch_McConnell_2016_official_photo_%281%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -17943,7 +17951,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Mark_Carney_neutral_background_%28blue%29.png/1280px-Mark_Carney_neutral_background_%28blue%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/SSG_Desiree_Palacios_makes_final_settings_on_her_camera_before_a_sortie_in_a_F-16D_Fighting_Falcon.jpg/1920px-SSG_Desiree_Palacios_makes_final_settings_on_her_camera_before_a_sortie_in_a_F-16D_Fighting_Falcon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Clay_County_Courthouse_courtroom_in_2007.jpg/1920px-The_Clay_County_Courthouse_courtroom_in_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://upload.wikimedia.org/wikipedia/commons/8/87/Merged_CCTV_of_suspect_in_Thompson%27s_murder_%28no_watermark_or_cursor%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "https://upload.wikimedia.org/wikipedia/commons/8/87/Merged_CCTV_of_suspect_in_Thompson%27s_murder_%28no_watermark_or_cursor%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Eisenhower_Executive_Office_Building_exterior_from_the_southeast.jpg/1920px-Eisenhower_Executive_Office_Building_exterior_from_the_southeast.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -21871,7 +21880,6 @@
    }
   },
   "recent_ideas": [
-   "white house exterior",
    "judge gavel",
    "senate chamber",
    "courtroom",
@@ -21882,19 +21890,10 @@
    "airplane wreckage",
    "container port cranes",
    "soldiers",
-   "courtroom"
+   "courtroom",
+   "eisenhower executive office building"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Military_vehicles_of_local_conflicts_%28G.O.R.A.%29_122.jpg/1920px-Military_vehicles_of_local_conflicts_%28G.O.R.A.%29_122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|e088bec3": {
-    "s": 0,
-    "w": "portable toilet with camouflage net",
-    "p": "photo shows a portable toilet and AC unit, not military vehicles or a military b"
-   },
-   "https://upload.wikimedia.org/wikipedia/commons/2/24/Volodymyr_Zelenskyy_presents_urban_park_in_Kyiv._%2851706549940%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|person: Volodymyr Zelenskyy": {
-    "s": 10,
-    "w": "Volodymyr Zelenskyy",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Jensen_huang_stanford_2026-04-30_009_%28cropped%29.jpg/1280px-Jensen_huang_stanford_2026-04-30_009_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Jensen Huang": {
     "s": 10,
     "w": "Jensen Huang portrait",
@@ -24384,6 +24383,16 @@
     "s": 10,
     "w": "Luigi Mangione",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Pride_celebration%2C_Saturday%2C_June_10%2C_2023%2C_on_the_South_Lawn_at_the_White_House_-_P20230610CS-0044.jpg/1920px-Pride_celebration%2C_Saturday%2C_June_10%2C_2023%2C_on_the_South_Lawn_at_the_White_House_-_P20230610CS-0044.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|1167f69e": {
+    "s": 0,
+    "w": "Three women in park",
+    "p": "photo does not show the US-China diplomacy event or White House"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Eisenhower_Executive_Office_Building_exterior_from_the_southeast.jpg/1920px-Eisenhower_Executive_Office_Building_exterior_from_the_southeast.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|1167f69e": {
+    "s": 6,
+    "w": "Eisenhower Executive Office Building",
+    "p": "Generic Washington building for a diplomatic news story"
    }
   }
  },
@@ -24395,10 +24404,10 @@
   "2026-12-15": 30,
   "2026-12-16": 31,
   "2026-12-17": 31,
-  "2026-12-18": 3
+  "2026-12-18": 4
  },
- "last_auto_at": "2026-12-18T06:31:29.679940+00:00",
- "last_post_at": "2026-12-18T06:31:35.960102+00:00",
+ "last_auto_at": "2026-12-18T07:01:44.401816+00:00",
+ "last_post_at": "2026-12-18T07:01:52.859602+00:00",
  "reels_count": {
   "2026-12-11": 3,
   "2026-12-12": 3,
