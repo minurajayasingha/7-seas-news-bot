@@ -1,99 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "6695729c47": {
-   "id": "6695729c47",
-   "headline": "Japanese court sentences crime ringleader Luffy to death",
-   "summary": "A Japanese court has handed a death sentence to the ringleader of a crime group for leading a series of violent robberies resulting in one death. According to NHK, it marks the first time the death sentence has been imposed for robberies resulting in a single fatality.",
-   "label": "WORLD",
-   "hook": "",
-   "key_points": [
-    "The defendant was remotely orchestrating the robberies.",
-    "A separate Japanese man jailed in China returned home."
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#Japan",
-    "#WorldNews",
-    "#Crime"
-   ],
-   "sources": [
-    "ABC News",
-    "CBS News"
-   ],
-   "link": "https://www.cbsnews.com/news/crime-boss-robberies-sentenced-to-death-japan/",
-   "links": [
-    [
-     "CBS News",
-     "https://www.cbsnews.com/news/crime-boss-robberies-sentenced-to-death-japan/"
-    ],
-    [
-     "ABC News",
-     "https://abcnews.com/International/wireStory/japanese-court-hands-luffy-robbery-ringleader-death-sentence-138900897"
-    ],
-    [
-     "ABC News",
-     "https://abcnews.com/International/wireStory/japanese-man-jailed-china-spying-heading-home-after-138898601"
-    ]
-   ],
-   "bg": {
-    "type": "map",
-    "photos": [],
-    "location": "Tokyo, Japan",
-    "lat": 35.68972222,
-    "lon": 139.69222222,
-    "country": "Japan",
-    "state": ""
-   },
-   "img_post": {
-    "headline": "Japanese court sentences crime ringleader Luffy to death",
-    "people": [],
-    "image_query": "Supreme Court building",
-    "image_queries": [
-     "Tokyo cityscape",
-     "courtroom",
-     "Japanese police station",
-     "Tokyo street"
-    ],
-    "image_style": "incident",
-    "location": "Tokyo, Japan",
-    "nearby_city": "Tokyo, Japan",
-    "event_query": "Tokyo court building",
-    "topic_photo": "judge gavel",
-    "label": "WORLD",
-    "action_subject": "courtroom",
-    "news_time": "2026-12-14T09:25:08+00:00"
-   },
-   "created_at": "2026-12-14T12:32:53.289241+00:00",
-   "news_time": "2026-12-14T09:25:08+00:00",
-   "news_latest": "2026-12-14T12:29:57+00:00",
-   "importance": 6,
-   "caption": "Japanese court sentences crime ringleader Luffy to death\n\nA Japanese court has handed a death sentence to the ringleader of a crime group for leading a series of violent robberies resulting in one death. According to NHK, it marks the first time the death sentence has been imposed for robberies resulting in a single fatality.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Japan #WorldNews #Crime #7SeasNews",
-   "photo_line": "📷 news map (no fitting photo)",
-   "status": "posted",
-   "tg_message_id": 1614,
-   "tg_file_id": "AgACAgUAAxkDAAIGTmsf4fejWoz6W3dPm6Qa_XCnL1LnAAJHFWsb8mr4VBqA0rIy2Ct3AQADAgADdwADPQQ",
-   "queued_at": "2026-12-14T12:32:55.595294+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-14T12:32:55.595330+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122120095257548584",
-   "posted_at": "2026-12-14T12:32:55.938658+00:00",
-   "log_text": "✅ <b>Published</b> · Dec 14 · 7:33 AM New York · 6:03 PM Sri Lanka\n\n<b>Japanese court sentences crime ringleader Luffy to death</b>\n<i>ABC News, CBS News</i>\n🟢 <b>Latest:</b> 5:59 PM Sri Lanka (3 min ago) · first reported 2:55 PM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122120095257548584\">Open on Facebook</a>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 1330,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122120095257548584_2129070474406410",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-17T12:30:47.583160+00:00"
-  },
   "b956977889": {
    "id": "b956977889",
    "headline": "European Union imposes new sanctions on Iranian cyber unit",
@@ -12204,12 +12111,102 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122121495447548584_1746665973549636"
+  },
+  "879cd79854": {
+   "id": "879cd79854",
+   "headline": "Fourteen migrants die after dinghy hits rocks off Lampedusa",
+   "summary": "At least 14 migrants died when their inflatable dinghy struck rocks off the Italian island of Lampedusa, according to the Italian coast guard. The victims include six children and eight women, while 32 people were rescued and several others remain missing.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "Lampedusa sits 90 miles off Tunisia.",
+    "The island is an entry point for migrants.",
+    "Coast guard reports the dinghy struck rocks."
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#Lampedusa",
+    "#Migration",
+    "#WorldNews"
+   ],
+   "sources": [
+    "ABC News",
+    "BBC",
+    "CBS News"
+   ],
+   "link": "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/",
+   "links": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/International/wireStory/14-migrants-dead-after-dinghy-strikes-rocks-off-139031633"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Palermo, Italy",
+    "lat": 38.11111111,
+    "lon": 13.35166667,
+    "country": "Italy",
+    "state": "",
+    "_loaded": 0
+   },
+   "img_post": {
+    "headline": "Fourteen migrants die after dinghy hits rocks off Lampedusa",
+    "people": [],
+    "image_query": "Lampedusa coastline",
+    "image_queries": [
+     "Italian coast guard boat",
+     "Mediterranean Sea water",
+     "rescue operation boat",
+     "inflatable dinghy"
+    ],
+    "image_style": "incident",
+    "location": "Lampedusa, Italy",
+    "nearby_city": "Palermo, Italy",
+    "event_query": "Lampedusa migrant shipwreck",
+    "topic_photo": "ocean waves",
+    "label": "WORLD",
+    "action_subject": "rescue boat at sea",
+    "news_time": "2026-12-18T11:06:51+00:00"
+   },
+   "created_at": "2026-12-18T12:31:28.139434+00:00",
+   "news_time": "2026-12-18T11:06:51+00:00",
+   "news_latest": "2026-12-18T12:05:11+00:00",
+   "importance": 7,
+   "caption": "🚨 BREAKING: Fourteen migrants die after dinghy hits rocks off Lampedusa\n\nAt least 14 migrants died when their inflatable dinghy struck rocks off the Italian island of Lampedusa, according to the Italian coast guard. The victims include six children and eight women, while 32 people were rescued and several others remain missing.\n\nWhat we know so far:\n• Lampedusa sits 90 miles off Tunisia.\n• The island is an entry point for migrants.\n• Coast guard reports the dinghy struck rocks.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Lampedusa #Migration #WorldNews #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1761,
+   "tg_file_id": "AgACAgUAAxkDAAIG4WslJ6IdWujIPoQDL43IQy6QYlMzAAKCE2sbepEoVfnWIDUvYfqOAQADAgADdwADPQQ",
+   "queued_at": "2026-12-18T12:31:30.531605+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-18T12:31:30.531631+00:00",
+   "post_label": "🤖 Auto-posting + Reel",
+   "fb_post_id": "1413030521900096_122121499239548584",
+   "posted_at": "2026-12-18T12:31:30.940207+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 18 · 7:31 AM New York · 6:01 PM Sri Lanka\n\n<b>Fourteen migrants die after dinghy hits rocks off Lampedusa</b>\n<i>ABC News, BBC, CBS News</i>\n🟢 <b>Latest:</b> 5:35 PM Sri Lanka (26 min ago) · first reported 4:36 PM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122121499239548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1478,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122121499239548584_1212825401171389",
+   "fb_story_id": "29451630417851379",
+   "fb_reel_id": "3479442672217065",
+   "reel_status": "live"
   }
  },
  "seen_links": [
-  "https://www.theguardian.com/uk-news/2026/dec/04/man-west-yorkshire-charged-offences-online-child-sexual-abuse",
-  "https://news.sky.com/story/man-charged-with-more-than-100-child-sexual-abuse-offences-13619799",
-  "https://www.newsweek.com/transgender-troops-handed-major-win-fight-against-trumps-military-ban-12793561",
   "https://thehill.com/policy/sports-gaming/6259408-trump-mlbpa-lockout/",
   "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
   "https://www.washingtonpost.com/world/2026/12/04/russia-threatens-retaliation-after-us-arrests-journalist-mikhail-akinchenko/",
@@ -14206,7 +14203,10 @@
   "https://www.independent.co.uk/news/world/americas/us-politics/hegseth-religious-language-military-oaths-b3105142.html",
   "https://www.newsweek.com/pete-hegseths-so-help-me-god-oath-change-follows-religious-overhaul-12838637",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-files-transparency-veto-b3104889.html",
-  "https://www.theguardian.com/commentisfree/2026/dec/18/donald-trump-epstein-files-congress"
+  "https://www.theguardian.com/commentisfree/2026/dec/18/donald-trump-epstein-files-congress",
+  "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/",
+  "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+  "https://abcnews.com/International/wireStory/14-migrants-dead-after-dinghy-strikes-rocks-off-139031633"
  ],
  "recent_topics": [
   [
@@ -17693,19 +17693,35 @@
     "trump"
    ],
    "9a9621c99e"
+  ],
+  [
+   "2026-12-18T12:31:30.531447+00:00",
+   [
+    "14",
+    "children",
+    "dead",
+    "dinghy",
+    "hit",
+    "includ",
+    "island",
+    "italian",
+    "lampedusa",
+    "least",
+    "migrant",
+    "rock",
+    "shipwreck",
+    "strik"
+   ],
+   "879cd79854"
   ]
  ],
- "last_draft_at": "2026-12-18T12:15:57.711197+00:00",
+ "last_draft_at": "2026-12-18T12:31:06.174060+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-18T11:47:11.486022+00:00",
  "run_log": [
-  "12-18 10:15:38 run start",
-  "12-18 10:15:46 listening 11 min",
-  "12-18 10:27:05 listening done",
-  "12-18 10:27:05 run end after 687 s",
   "12-18 10:30:41 run start",
   "12-18 10:31:22 listening 11 min",
   "12-18 10:42:16 listening done",
@@ -17741,7 +17757,11 @@
   "12-18 12:15:57 run start",
   "12-18 12:16:49 listening 11 min",
   "12-18 12:27:42 listening done",
-  "12-18 12:27:42 run end after 705 s"
+  "12-18 12:27:42 run end after 705 s",
+  "12-18 12:31:05 run start",
+  "12-18 12:32:23 listening 10 min",
+  "12-18 12:42:53 listening done",
+  "12-18 12:42:53 run end after 707 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -24230,18 +24250,18 @@
   "2026-12-15": 30,
   "2026-12-16": 31,
   "2026-12-17": 31,
-  "2026-12-18": 10
+  "2026-12-18": 11
  },
- "last_auto_at": "2026-12-18T12:16:33.394257+00:00",
- "last_post_at": "2026-12-18T12:16:38.324423+00:00",
+ "last_auto_at": "2026-12-18T12:31:30.940207+00:00",
+ "last_post_at": "2026-12-18T12:31:35.861644+00:00",
  "reels_count": {
-  "2026-12-11": 3,
   "2026-12-12": 3,
   "2026-12-13": 3,
   "2026-12-14": 3,
   "2026-12-15": 3,
   "2026-12-16": 3,
-  "2026-12-17": 3
+  "2026-12-17": 3,
+  "2026-12-18": 1
  },
  "roundup": {
   "2026-12-10": {
