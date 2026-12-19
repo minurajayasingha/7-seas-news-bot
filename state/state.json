@@ -11970,8 +11970,6 @@
   }
  },
  "seen_links": [
-  "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released",
-  "https://www.washingtonexaminer.com/news/house/4824061/jensen-huang-closed-door-testimony-transcript/",
   "https://www.foxnews.com/politics/trump-invokes-reagans-peace-through-strength-doctrine-calls-1-5t-defense-budget",
   "https://www.independent.co.uk/news/world/americas/keystone-xl-donald-trump-joe-biden-facts-canada-b3097176.html",
   "https://www.nbcnews.com/world/china/fire-breaks-chinese-traffic-tunnel-killing-22-rcna612932",
@@ -13969,7 +13967,9 @@
   "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
   "https://www.washingtonpost.com/politics/2026/12/18/ethics-panel-refers-rep-cory-mills-doj-over-mysterious-payments-after-inquiry/",
   "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/",
-  "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss"
+  "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+  "https://www.newsweek.com/thousands-of-somali-refugees-face-deportation-under-new-trump-move-12842150",
+  "https://www.foxnews.com/politics/thousands-somalis-accused-failing-integrate-american-society-face-removal-under-rubio-order"
  ],
  "recent_topics": [
   [
@@ -17386,19 +17386,36 @@
     "strik"
    ],
    "87640fda44"
+  ],
+  [
+   "2026-12-19T01:02:03.014653+00:00",
+   [
+    "accus",
+    "american",
+    "deportation",
+    "fac",
+    "fail",
+    "integrat",
+    "mov",
+    "order",
+    "refuge",
+    "removal",
+    "rubio",
+    "society",
+    "somali",
+    "thousand",
+    "trump"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-19T00:50:18.066308+00:00",
+ "last_draft_at": "2026-12-19T01:02:00.866610+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-19T00:49:29.854648+00:00",
  "run_log": [
-  "12-18 22:45:36 run start",
-  "12-18 22:47:10 listening 10 min",
-  "12-18 22:57:13 listening done",
-  "12-18 22:57:13 run end after 696 s",
   "12-18 23:00:47 run start",
   "12-18 23:01:21 listening 11 min",
   "12-18 23:12:15 listening done",
@@ -17434,7 +17451,11 @@
   "12-19 00:49:29 run start",
   "12-19 00:50:27 listening 11 min",
   "12-19 01:00:57 listening done",
-  "12-19 01:00:57 run end after 687 s"
+  "12-19 01:00:57 run end after 687 s",
+  "12-19 01:02:00 run start",
+  "12-19 01:02:03 listening 11 min",
+  "12-19 01:13:48 listening done",
+  "12-19 01:13:48 run end after 708 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
