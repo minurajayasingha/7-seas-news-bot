@@ -16957,17 +16957,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-19T08:00:49.084494+00:00",
+ "last_draft_at": "2026-12-19T08:15:41.108150+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-19T07:45:39.153268+00:00",
  "run_log": [
-  "12-19 05:53:44 run start",
-  "12-19 05:53:54 listening 11 min",
-  "12-19 06:05:12 listening done",
-  "12-19 06:05:12 run end after 687 s",
   "12-19 06:05:48 run start",
   "12-19 06:06:07 listening 11 min",
   "12-19 06:17:25 listening done",
@@ -17003,7 +16999,11 @@
   "12-19 08:00:48 run start",
   "12-19 08:01:07 listening 11 min",
   "12-19 08:12:26 listening done",
-  "12-19 08:12:26 run end after 698 s"
+  "12-19 08:12:26 run end after 698 s",
+  "12-19 08:15:40 run start",
+  "12-19 08:15:59 listening 11 min",
+  "12-19 08:27:20 listening done",
+  "12-19 08:27:20 run end after 700 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -25011,7 +25011,7 @@
    }
   },
   "2026-12-18": {
-   "status": "asked",
+   "status": "building",
    "plan": {
     "parts": [
      {
@@ -25186,7 +25186,43 @@
    ],
    "asked_at": "2026-12-19T05:00:59.283503+00:00",
    "test": false,
-   "msg_id": 1784
+   "msg_id": 1784,
+   "approved_by": "auto",
+   "approved_at": "2026-12-19T08:15:40.561025+00:00",
+   "dispatch_at": "2026-12-19T08:15:40.561031+00:00",
+   "dispatch_tries": 1,
+   "headlines": [
+    "US military strike kills three people on boat in Caribbean",
+    "Drones strike three ships off Romania near Ukrainian border",
+    "Three people killed in Ukrainian strike near Crimea Bridge",
+    "Israel detains Palestinian woman with cancer and returns teenagers bodies",
+    "United Nations Security Council adopts resolution for gradual UNIFIL withdrawal",
+    "US designates Maniac Murder Cult as foreign terrorist organization",
+    "Trump plans North Korea meeting and threatens troop withdrawal",
+    "Congress passes Epstein Files Transparency Act II",
+    "Congress votes to override Donald Trump veto on Epstein files",
+    "Pete Hegseth orders mandatory religious language in military oath ceremonies",
+    "Richard Glossip walks free after decades on Oklahoma death row",
+    "Elizabeth Holmes seeks to vacate fraud conviction and sentence",
+    "Kevin Hassett says Trump will review report on Lisa Cook",
+    "Trump EPA finalizes rollback of Biden truck emissions rules",
+    "US adds 47 entities to trade blacklist",
+    "Chuck Schumer outlines upcoming Senate legislative priorities",
+    "Democrats outline legislative agenda for new Congress",
+    "Representative Joe Wilson announces retirement from Congress by 2028",
+    "Mudslide in Peruvian Andes kills 19 people",
+    "Serbia raises death toll from factory explosions to 16 people",
+    "Fourteen migrants die after dinghy hits rocks off Lampedusa",
+    "Japan raises military spending to record 410 billion dollars",
+    "Japan approves new national security strategy and raises defence spending",
+    "Germany approves sweeping intelligence overhaul to counter various threats",
+    "Canada Supreme Court bans arbitrary police traffic stops",
+    "Luigi Mangione faces sentencing on federal charges in CEO killing",
+    "Australia inquiry concludes security agencies could not prevent Bondi attack",
+    "Israel arrests eleven people following right wing protests",
+    "UN warns Equatorial Guinea may deport Eritrean man to home country",
+    "Chile court sentences seven defendants to long prison terms"
+   ]
   }
  },
  "run_once_done": [
