@@ -13787,45 +13787,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-16T05:01:28.647722+00:00",
-   [
-    "admitt",
-    "affair",
-    "ceo",
-    "concern",
-    "disclos",
-    "foreign",
-    "huang",
-    "jensen",
-    "national",
-    "nvidia",
-    "prompt",
-    "sex",
-    "women"
-   ],
-   "skipped"
-  ],
-  [
-   "2026-12-16T05:01:47.459042+00:00",
-   [
-    "bust",
-    "campaign",
-    "company",
-    "firm",
-    "foreign",
-    "lur",
-    "recruit",
-    "recruitment",
-    "russia",
-    "russian",
-    "tech",
-    "ukrain",
-    "used",
-    "war"
-   ],
-   "5260f22b38"
-  ],
-  [
    "2026-12-16T07:45:44.887529+00:00",
    [
     "advis",
@@ -17142,17 +17103,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-19T04:46:29.246953+00:00",
+ "last_draft_at": "2026-12-19T05:00:59.907516+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-19T04:45:38.399755+00:00",
  "run_log": [
-  "12-19 02:31:13 run start",
-  "12-19 02:31:15 listening 11 min",
-  "12-19 02:43:00 listening done",
-  "12-19 02:43:00 run end after 706 s",
   "12-19 02:45:40 run start",
   "12-19 02:46:48 listening 10 min",
   "12-19 02:57:18 listening done",
@@ -17188,7 +17145,11 @@
   "12-19 04:45:37 run start",
   "12-19 04:47:02 listening 10 min",
   "12-19 04:57:06 listening done",
-  "12-19 04:57:06 run end after 688 s"
+  "12-19 04:57:06 run end after 688 s",
+  "12-19 05:00:55 run start",
+  "12-19 05:01:09 listening 11 min",
+  "12-19 05:12:28 listening done",
+  "12-19 05:12:28 run end after 693 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -23768,228 +23729,6 @@
   "2026-12-18": 3
  },
  "roundup": {
-  "2026-12-10": {
-   "status": "built",
-   "plan": {
-    "parts": [
-     {
-      "name": "WAR & CONFLICT",
-      "tag": "#warnews",
-      "stories": [
-       5,
-       7,
-       23,
-       27,
-       28
-      ],
-      "hook": "UN warns of war spillovers. Russia plans Kaliningrad build.",
-      "title": "UN warns of war spillovers as Russia plans Kaliningrad buildup",
-      "question": "Will Congress successfully limit presidential power on Iran war?",
-      "hashtags": [
-       "#conflict",
-       "#security"
-      ],
-      "tags": [
-       "un warning",
-       "russia military",
-       "iran war",
-       "kaliningrad",
-       "middle east",
-       "defense news"
-      ],
-      "of": 3
-     },
-     {
-      "name": "US NEWS",
-      "tag": "#usnews",
-      "stories": [
-       10,
-       12,
-       4,
-       1,
-       6,
-       13,
-       15,
-       16,
-       18,
-       21,
-       22,
-       25,
-       26,
-       29
-      ],
-      "hook": "Fed raises interest rates. November inflation hits 3.7%.",
-      "title": "Federal Reserve raises interest rates as inflation hits 3.7 percent",
-      "question": "Should lawmakers be banned from purchasing stock?",
-      "hashtags": [
-       "#economy",
-       "#uspolitics"
-      ],
-      "tags": [
-       "federal reserve",
-       "inflation rate",
-       "us politics",
-       "trump administration",
-       "congress",
-       "economy news"
-      ],
-      "of": 3
-     },
-     {
-      "name": "WORLD NEWS",
-      "tag": "#worldnews",
-      "stories": [
-       2,
-       8,
-       30,
-       3,
-       11,
-       14,
-       17,
-       19,
-       20,
-       24,
-       31
-      ],
-      "hook": "Putin holds conference. Israel votes on new government.",
-      "title": "Putin holds news conference as Israel votes on new government",
-      "question": "How will Nvidia's overseas chip sales overhaul impact markets?",
-      "hashtags": [
-       "#worldnews",
-       "#global"
-      ],
-      "tags": [
-       "vladimir putin",
-       "israel government",
-       "south korea",
-       "nvidia chips",
-       "canada intelligence",
-       "world news"
-      ],
-      "of": 3
-     }
-    ],
-    "dropped": [
-     {
-      "n": 9,
-      "why": "Local court trial decision"
-     }
-    ],
-    "ids": [
-     "317cae3134",
-     "f00cb5fa4f",
-     "40019aebaa",
-     "66807a8cd0",
-     "2df8e74dc5",
-     "d3db68ece0",
-     "632caf6879",
-     "24cb58dd2b",
-     "b446b15bba",
-     "425fd5a30e",
-     "5ecf194d09",
-     "1966640f48",
-     "74f5f3c5bb",
-     "17d220b144",
-     "ba311fff0d",
-     "a372c71828",
-     "09eea68bc4",
-     "7eb3e6931c",
-     "c8a34b567d",
-     "2d48d464cf",
-     "eb3407b0e0",
-     "79a4fd7fbe",
-     "5c709dc8ac",
-     "e0d9ddcbfd",
-     "1ca49d9a9b",
-     "929e145eb1",
-     "fc9290f0e2",
-     "05e29f788f",
-     "272d3176d1",
-     "b3e64f3356",
-     "3dd14c9368"
-    ]
-   },
-   "heads": [
-    "Republican Senator Bill Cassidy defends vote to convict Donald Trump",
-    "Vladimir Putin holds year-end news conference in Russia",
-    "Stars and officials speak out after Chef Jacky Liang subway killing",
-    "Jamie Raskin accuses Kash Patel of cover-up after cyberattack",
-    "UN Libya envoy warns of potential war spillovers",
-    "Trump hosts Democratic lawmakers as White House turnover intensifies",
-    "Top commander warns White House of Iran strike risks",
-    "Israel parliament votes on new government to replace Netanyahu",
-    "New York judge decides whether Luigi Mangione faces second murder trial",
-    "Federal Reserve raises interest rates despite pressure from President Trump",
-    "South Korea parliament votes to impeach Supreme Court chief justice",
-    "Bureau of Labor Statistics reports November inflation reached 3.7 percent",
-    "House passes legislation to ban stock purchases by lawmakers",
-    "Canada plans to create foreign intelligence agency",
-    "Michigan Governor Gretchen Whitmer rules out 2028 presidential run",
-    "Senate plans vote on House stopgap funding bill",
-    "Trump extends US trade truce with China before G20 meeting",
-    "Donald Trump expresses frustration over Epstein Files Transparency Act",
-    "United Kingdom bans travel visas for Eritreans over deportation dispute",
-    "Time names Anthropic CEO Dario Amodei 2026 Person of the Year",
-    "Trump signs crime executive order for US cities",
-    "House Ethics Committee clears Lauren Boebert of sexual misconduct allegations",
-    "Zelenskyy says Russia plans military buildup in Kaliningrad",
-    "Jensen Huang announces Nvidia will overhaul overseas chip sales model",
-    "US Homeland Security terminates temporary protected status for Lebanon",
-    "Trump administration asks Supreme Court to review Venezuela TPS ruling",
-    "House passes measure to limit presidential power on Iran war",
-    "House measure regarding Iran war clears with four Republican votes",
-    "House Republican leaders face floor blockade and negotiate concessions",
-    "American Pie singer Don McLean dies at age 81",
-    "Gadi Eisenkot prepares to lead Israel after Netanyahu ouster"
-   ],
-   "asked_at": "2026-12-11T05:00:53.714241+00:00",
-   "test": false,
-   "msg_id": 1506,
-   "approved_by": "auto",
-   "approved_at": "2026-12-11T08:15:38.150078+00:00",
-   "dispatch_at": "2026-12-11T08:15:38.150084+00:00",
-   "dispatch_tries": 1,
-   "headlines": [
-    "UN Libya envoy warns of potential war spillovers",
-    "Top commander warns White House of Iran strike risks",
-    "Zelenskyy says Russia plans military buildup in Kaliningrad",
-    "House passes measure to limit presidential power on Iran war",
-    "House measure regarding Iran war clears with four Republican votes",
-    "Federal Reserve raises interest rates despite pressure from President Trump",
-    "Bureau of Labor Statistics reports November inflation reached 3.7 percent",
-    "Jamie Raskin accuses Kash Patel of cover-up after cyberattack",
-    "Republican Senator Bill Cassidy defends vote to convict Donald Trump",
-    "Trump hosts Democratic lawmakers as White House turnover intensifies",
-    "House passes legislation to ban stock purchases by lawmakers",
-    "Michigan Governor Gretchen Whitmer rules out 2028 presidential run",
-    "Senate plans vote on House stopgap funding bill",
-    "Donald Trump expresses frustration over Epstein Files Transparency Act",
-    "Trump signs crime executive order for US cities",
-    "House Ethics Committee clears Lauren Boebert of sexual misconduct allegations",
-    "US Homeland Security terminates temporary protected status for Lebanon",
-    "Trump administration asks Supreme Court to review Venezuela TPS ruling",
-    "House Republican leaders face floor blockade and negotiate concessions",
-    "Vladimir Putin holds year-end news conference in Russia",
-    "Israel parliament votes on new government to replace Netanyahu",
-    "American Pie singer Don McLean dies at age 81",
-    "Stars and officials speak out after Chef Jacky Liang subway killing",
-    "South Korea parliament votes to impeach Supreme Court chief justice",
-    "Canada plans to create foreign intelligence agency",
-    "Trump extends US trade truce with China before G20 meeting",
-    "United Kingdom bans travel visas for Eritreans over deportation dispute",
-    "Time names Anthropic CEO Dario Amodei 2026 Person of the Year",
-    "Jensen Huang announces Nvidia will overhaul overseas chip sales model",
-    "Gadi Eisenkot prepares to lead Israel after Netanyahu ouster"
-   ],
-   "done": {
-    "tt1": true,
-    "log1": true,
-    "tt2": true,
-    "log2": true,
-    "tt3": true,
-    "log3": true
-   }
-  },
   "2026-12-11": {
    "status": "built",
    "plan": {
@@ -25416,6 +25155,184 @@
     "tt2": true,
     "log2": true
    }
+  },
+  "2026-12-18": {
+   "status": "asked",
+   "plan": {
+    "parts": [
+     {
+      "name": "WAR & CONFLICT",
+      "tag": "#warnews",
+      "stories": [
+       1,
+       31,
+       5,
+       15,
+       21,
+       28,
+       30
+      ],
+      "hook": "US boat strike in Caribbean. Drones hit ships off Romania.",
+      "title": "US military strike in Caribbean and drone attacks off Romania",
+      "question": "What is the impact of the new US military strike in the Caribbean?",
+      "hashtags": [
+       "#conflict",
+       "#security"
+      ],
+      "tags": [
+       "military strike",
+       "caribbean",
+       "drone attack",
+       "romania",
+       "ukraine war",
+       "security"
+      ],
+      "of": 3
+     },
+     {
+      "name": "US NEWS",
+      "tag": "#usnews",
+      "stories": [
+       10,
+       25,
+       9,
+       8,
+       6,
+       16,
+       19,
+       29,
+       23,
+       27,
+       18
+      ],
+      "hook": "Congress passes Epstein bill. Veto is overridden.",
+      "title": "Congress overrides veto to pass Epstein Files Transparency Act",
+      "question": "How will the new Epstein transparency law impact Congress?",
+      "hashtags": [
+       "#congress",
+       "#justice"
+      ],
+      "tags": [
+       "epstein files",
+       "congress",
+       "trump veto",
+       "us politics",
+       "justice department",
+       "white house"
+      ],
+      "of": 3
+     },
+     {
+      "name": "WORLD NEWS",
+      "tag": "#worldnews",
+      "stories": [
+       12,
+       22,
+       11,
+       13,
+       24,
+       14,
+       17,
+       3,
+       2,
+       7,
+       20,
+       26
+      ],
+      "hook": "Peruvian mudslide kills 19. Serbia factory blasts kill 16.",
+      "title": "Peruvian mudslide and Serbian factory explosions claim dozens",
+      "question": "",
+      "hashtags": [
+       "#worldnews",
+       "#disaster"
+      ],
+      "tags": [
+       "peru mudslide",
+       "serbia explosion",
+       "japan military",
+       "migrant boat",
+       "world news",
+       "global disaster"
+      ],
+      "of": 3
+     }
+    ],
+    "dropped": [
+     {
+      "n": 4,
+      "why": "Diplomatic statements regarding Taiwan"
+     }
+    ],
+    "ids": [
+     "c244d842b1",
+     "2c7be2fe7a",
+     "d51bd9f885",
+     "fdfe745e25",
+     "cdfbfce243",
+     "7951b5435c",
+     "fcae913a52",
+     "63c5485ac0",
+     "f11c172bbf",
+     "9a9621c99e",
+     "879cd79854",
+     "9e9bcaf32d",
+     "bdb528d6d7",
+     "2fc376492f",
+     "00fb800999",
+     "63195d61a0",
+     "330e1c0f07",
+     "e043c1dd6c",
+     "39b1569159",
+     "5e68c4bcf6",
+     "b0dc382ed1",
+     "df6d998ff9",
+     "763346bdff",
+     "3335c0ca92",
+     "08e2d753bb",
+     "029ccae4c6",
+     "06eba8bb95",
+     "61649e1334",
+     "5076528d68",
+     "f90dda52f4",
+     "87640fda44"
+    ]
+   },
+   "heads": [
+    "US military strike kills three people on boat in Caribbean",
+    "Australia inquiry concludes security agencies could not prevent Bondi attack",
+    "Luigi Mangione faces sentencing on federal charges in CEO killing",
+    "US disputes China statements regarding Taiwan leader remarks",
+    "Three people killed in Ukrainian strike near Crimea Bridge",
+    "Elizabeth Holmes seeks to vacate fraud conviction and sentence",
+    "Israel arrests eleven people following right wing protests",
+    "Richard Glossip walks free after decades on Oklahoma death row",
+    "Pete Hegseth orders mandatory religious language in military oath ceremonies",
+    "Congress passes Epstein Files Transparency Act II",
+    "Fourteen migrants die after dinghy hits rocks off Lampedusa",
+    "Mudslide in Peruvian Andes kills 19 people",
+    "Japan raises military spending to record 410 billion dollars",
+    "Germany approves sweeping intelligence overhaul to counter various threats",
+    "Israel detains Palestinian woman with cancer and returns teenagers bodies",
+    "Kevin Hassett says Trump will review report on Lisa Cook",
+    "Canada Supreme Court bans arbitrary police traffic stops",
+    "Representative Joe Wilson announces retirement from Congress by 2028",
+    "Trump EPA finalizes rollback of Biden truck emissions rules",
+    "UN warns Equatorial Guinea may deport Eritrean man to home country",
+    "United Nations Security Council adopts resolution for gradual UNIFIL withdrawal",
+    "Serbia raises death toll from factory explosions to 16 people",
+    "Chuck Schumer outlines upcoming Senate legislative priorities",
+    "Japan approves new national security strategy and raises defence spending",
+    "Congress votes to override Donald Trump veto on Epstein files",
+    "Chile court sentences seven defendants to long prison terms",
+    "Democrats outline legislative agenda for new Congress",
+    "US designates Maniac Murder Cult as foreign terrorist organization",
+    "US adds 47 entities to trade blacklist",
+    "Trump plans North Korea meeting and threatens troop withdrawal",
+    "Drones strike three ships off Romania near Ukrainian border"
+   ],
+   "asked_at": "2026-12-19T05:00:59.283503+00:00",
+   "test": false,
+   "msg_id": 1784
   }
  },
  "run_once_done": [
