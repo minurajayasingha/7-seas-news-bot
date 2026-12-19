@@ -1,97 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "9fe9003c8b": {
-   "id": "9fe9003c8b",
-   "headline": "Syrian forces capture senior Islamic State operative in raid",
-   "summary": "Syrian forces detained a senior Islamic State operative linked to the deaths of at least four Americans and a Jordanian fighter pilot. CENTCOM confirmed the capture of Sulayman al-Agal in a Raqqa raid.",
-   "label": "CONFLICT",
-   "hook": "",
-   "key_points": [
-    "Sulayman al-Agal was a close Abu Bakr al-Baghdadi associate",
-    "The operation took place in Raqqa"
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#Syria",
-    "#ISIS",
-    "#WorldNews"
-   ],
-   "sources": [
-    "Fox News",
-    "UPI"
-   ],
-   "link": "https://www.upi.com/Top_News/World-News/2026/12/14/syria-IS-leader-detained/1771797300078/",
-   "links": [
-    [
-     "UPI",
-     "https://www.upi.com/Top_News/World-News/2026/12/14/syria-IS-leader-detained/1771797300078/"
-    ],
-    [
-     "Fox News",
-     "https://www.foxnews.com/world/isis-leader-tied-al-baghdadi-deadly-2019-manbij-bombing-captured-major-syrian-raid"
-    ]
-   ],
-   "bg": {
-    "type": "map",
-    "photos": [],
-    "location": "Raqqa, Syria",
-    "lat": 35.95,
-    "lon": 39.01,
-    "country": "Syria",
-    "state": ""
-   },
-   "img_post": {
-    "headline": "Syrian forces capture senior Islamic State operative in raid",
-    "people": [
-     "Sulayman al-Agal"
-    ],
-    "image_query": "Raqqa city skyline",
-    "image_queries": [
-     "Raqqa streets",
-     "Syrian flag",
-     "military checkpoint",
-     "desert landscape"
-    ],
-    "image_style": "incident",
-    "location": "Raqqa, Syria",
-    "nearby_city": "Damascus, Syria",
-    "event_query": "Syrian forces Raqqa raid",
-    "topic_photo": "military operation",
-    "label": "CONFLICT",
-    "action_subject": "military forces in operation",
-    "news_time": "2026-12-15T02:46:04+00:00"
-   },
-   "created_at": "2026-12-15T03:31:20.287684+00:00",
-   "news_time": "2026-12-15T02:46:04+00:00",
-   "news_latest": "2026-12-15T03:24:30+00:00",
-   "importance": 8,
-   "caption": "Syrian forces capture senior Islamic State operative in raid\n\nSyrian forces detained a senior Islamic State operative linked to the deaths of at least four Americans and a Jordanian fighter pilot. CENTCOM confirmed the capture of Sulayman al-Agal in a Raqqa raid.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Syria #ISIS #WorldNews #7SeasNews",
-   "photo_line": "📷 news map (no fitting photo)",
-   "status": "posted",
-   "tg_message_id": 1641,
-   "tg_file_id": "AgACAgUAAxkDAAIGaWsgtIocMTWsxBi-hzMAAWYLRQa8RQAC_hVrGyHHCFVm7vZhEpEUDQEAAwIAA3cAAz0E",
-   "queued_at": "2026-12-15T03:31:22.474413+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-15T03:31:22.474445+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122120316369548584",
-   "posted_at": "2026-12-15T03:31:22.809481+00:00",
-   "log_text": "✅ <b>Published</b> · Dec 14 · 10:31 PM New York · 9:01 AM Sri Lanka\n\n<b>Syrian forces capture senior Islamic State operative in raid</b>\n<i>Fox News, UPI</i>\n🟢 <b>Latest:</b> 8:54 AM Sri Lanka (6 min ago) · first reported 8:16 AM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122120316369548584\">Open on Facebook</a>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 1357,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122120316369548584_1520843076564528",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-18T02:45:44.349773+00:00"
-  },
   "cca41e87c3": {
    "id": "cca41e87c3",
    "headline": "Howard Lutnick faces Senate scrutiny over Nvidia chip exports",
@@ -17278,17 +17187,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-19T03:15:46.341481+00:00",
+ "last_draft_at": "2026-12-19T03:30:41.141176+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-19T02:45:41.238842+00:00",
  "run_log": [
-  "12-19 01:02:00 run start",
-  "12-19 01:02:03 listening 11 min",
-  "12-19 01:13:48 listening done",
-  "12-19 01:13:48 run end after 708 s",
   "12-19 01:15:38 run start",
   "12-19 01:15:57 listening 11 min",
   "12-19 01:27:15 listening done",
@@ -17324,7 +17229,11 @@
   "12-19 03:15:46 run start",
   "12-19 03:16:05 listening 11 min",
   "12-19 03:27:24 listening done",
-  "12-19 03:27:24 run end after 698 s"
+  "12-19 03:27:24 run end after 698 s",
+  "12-19 03:30:40 run start",
+  "12-19 03:31:00 listening 11 min",
+  "12-19 03:42:19 listening done",
+  "12-19 03:42:19 run end after 699 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
