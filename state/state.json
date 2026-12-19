@@ -11970,10 +11970,6 @@
   }
  },
  "seen_links": [
-  "https://www.foxnews.com/politics/trump-invokes-reagans-peace-through-strength-doctrine-calls-1-5t-defense-budget",
-  "https://www.independent.co.uk/news/world/americas/keystone-xl-donald-trump-joe-biden-facts-canada-b3097176.html",
-  "https://www.nbcnews.com/world/china/fire-breaks-chinese-traffic-tunnel-killing-22-rcna612932",
-  "https://abcnews.com/International/wireStory/fire-breaks-chinese-traffic-tunnel-killing-22-138682700",
   "https://thehill.com/homenews/administration/6260984-trump-hints-waltz-new-role/",
   "https://www.washingtonexaminer.com/news/white-house/4824092/trump-mike-waltz-move-very-good-position/",
   "https://www.france24.com/en/africa/20261205-gambians-to-vote-with-marbles-as-barrow-seeks-third-term",
@@ -13969,7 +13965,11 @@
   "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/",
   "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
   "https://www.newsweek.com/thousands-of-somali-refugees-face-deportation-under-new-trump-move-12842150",
-  "https://www.foxnews.com/politics/thousands-somalis-accused-failing-integrate-american-society-face-removal-under-rubio-order"
+  "https://www.foxnews.com/politics/thousands-somalis-accused-failing-integrate-american-society-face-removal-under-rubio-order",
+  "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437",
+  "https://thehill.com/newsletters/energy-environment/6292309-judge-orders-doe-to-restore-green-funds-to-blue-states/",
+  "https://abcnews.com/Politics/wireStory/judge-dubious-timing-dec-31-commission-hearing-trumps-139050654",
+  "https://www.washingtonpost.com/politics/2026/12/18/judge-demands-doj-explain-special-dec-31-meeting-trumps-projects/"
  ],
  "recent_topics": [
   [
@@ -17407,19 +17407,53 @@
     "trump"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-19T01:15:49.560292+00:00",
+   [
+    "administration",
+    "blu",
+    "doe",
+    "fund",
+    "grant",
+    "green",
+    "judg",
+    "order",
+    "reinstat",
+    "restor",
+    "stat",
+    "trump"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-19T01:15:57.595522+00:00",
+   [
+    "31",
+    "commission",
+    "dec",
+    "demand",
+    "doj",
+    "dubiou",
+    "explain",
+    "hear",
+    "judg",
+    "meet",
+    "project",
+    "special",
+    "tim",
+    "trump"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-19T01:02:00.866610+00:00",
+ "last_draft_at": "2026-12-19T01:15:39.169959+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-19T00:49:29.854648+00:00",
  "run_log": [
-  "12-18 23:00:47 run start",
-  "12-18 23:01:21 listening 11 min",
-  "12-18 23:12:15 listening done",
-  "12-18 23:12:15 run end after 687 s",
   "12-18 23:15:41 run start",
   "12-18 23:16:01 listening 11 min",
   "12-18 23:27:21 listening done",
@@ -17455,7 +17489,11 @@
   "12-19 01:02:00 run start",
   "12-19 01:02:03 listening 11 min",
   "12-19 01:13:48 listening done",
-  "12-19 01:13:48 run end after 708 s"
+  "12-19 01:13:48 run end after 708 s",
+  "12-19 01:15:38 run start",
+  "12-19 01:15:57 listening 11 min",
+  "12-19 01:27:15 listening done",
+  "12-19 01:27:15 run end after 697 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
