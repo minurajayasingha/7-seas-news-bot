@@ -16550,17 +16550,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-19T12:46:07.317155+00:00",
+ "last_draft_at": "2026-12-19T13:01:03.658804+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-19T12:45:35.852664+00:00",
  "run_log": [
-  "12-19 10:45:38 run start",
-  "12-19 10:46:44 listening 10 min",
-  "12-19 10:57:14 listening done",
-  "12-19 10:57:14 run end after 695 s",
   "12-19 10:58:05 run start",
   "12-19 10:58:24 listening 11 min",
   "12-19 11:09:45 listening done",
@@ -16596,7 +16592,11 @@
   "12-19 12:45:35 run start",
   "12-19 12:46:17 listening 11 min",
   "12-19 12:57:10 listening done",
-  "12-19 12:57:10 run end after 695 s"
+  "12-19 12:57:10 run end after 695 s",
+  "12-19 13:01:02 run start",
+  "12-19 13:01:04 listening 11 min",
+  "12-19 13:12:50 listening done",
+  "12-19 13:12:50 run end after 707 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -24871,7 +24871,11 @@
     "Israel arrests eleven people following right wing protests",
     "UN warns Equatorial Guinea may deport Eritrean man to home country",
     "Chile court sentences seven defendants to long prison terms"
-   ]
+   ],
+   "done": {
+    "tt1": true,
+    "log1": true
+   }
   }
  },
  "run_once_done": [
