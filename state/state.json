@@ -11375,12 +11375,103 @@
     "shares": 0
    },
    "stats_at": "2026-12-19T12:45:35.852664+00:00"
+  },
+  "a898a76324": {
+   "id": "a898a76324",
+   "headline": "US Secretary of State Marco Rubio authorizes deportation of Somali refugees",
+   "summary": "US Secretary of State Marco Rubio has cleared the way for immigration authorities to begin removing Somali refugees without green cards. The State Department claims these refugees present adverse foreign policy consequences and a persistent terrorist threat.",
+   "label": "US POLITICS",
+   "hook": "Should the US government proceed with deporting these Somali refugees?",
+   "key_points": [
+    "State Department spokesperson Dylan Johnson announced the decision on Friday.",
+    "The policy applies to Somali refugees lacking permanent residency.",
+    "Thousands of refugees face potential deportation under the new plans."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USPolitics",
+    "#Refugees",
+    "#StateDepartment"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "BBC",
+    "The Hill"
+   ],
+   "link": "https://thehill.com/homenews/administration/6292565-trump-ends-somali-protections/",
+   "links": [
+    [
+     "The Hill",
+     "https://thehill.com/homenews/administration/6292565-trump-ends-somali-protections/"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
+    ]
+   ],
+   "bg": {
+    "type": "people",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Marco_Rubio_%2822086263123%29.jpg/1280px-Marco_Rubio_%2822086263123%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "Marco Rubio speaking with microphone"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "US Secretary of State Marco Rubio authorizes deportation of Somali refugees",
+    "people": [
+     "Marco Rubio"
+    ],
+    "image_query": "US Capitol building",
+    "image_queries": [
+     "State Department building",
+     "US immigration office",
+     "White House",
+     "Capitol Hill"
+    ],
+    "image_style": "person",
+    "location": "Washington, DC",
+    "nearby_city": "Washington, DC",
+    "event_query": "",
+    "topic_photo": "judge gavel",
+    "label": "US POLITICS",
+    "action_subject": "",
+    "news_time": "2026-12-19T07:27:23+00:00"
+   },
+   "created_at": "2026-12-19T13:16:09.060080+00:00",
+   "news_time": "2026-12-19T07:27:23+00:00",
+   "news_latest": "2026-12-19T13:05:37+00:00",
+   "importance": 7,
+   "caption": "US Secretary of State Marco Rubio authorizes deportation of Somali refugees\n\nUS Secretary of State Marco Rubio has cleared the way for immigration authorities to begin removing Somali refugees without green cards. The State Department claims these refugees present adverse foreign policy consequences and a persistent terrorist threat.\n\n💬 Should the US government proceed with deporting these Somali refugees?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USPolitics #Refugees #StateDepartment #7SeasNews",
+   "photo_line": "📷 10/10 Marco Rubio speaking with microphone",
+   "status": "posted",
+   "tg_message_id": 1790,
+   "tg_file_id": "AgACAgUAAxkDAAIG_msmg5vhBIT-6Tk_pFz7jwtuzz29AALuGmsbTzIwVVTzgYJBE_hSAQADAgADdwADPQQ",
+   "queued_at": "2026-12-19T13:16:11.776243+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-19T13:16:11.776271+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122121811173548584",
+   "posted_at": "2026-12-19T13:16:12.138646+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 19 · 8:16 AM New York · 6:46 PM Sri Lanka\n\n<b>US Secretary of State Marco Rubio authorizes deportation of Somali refugees</b>\n<i>Al Jazeera, BBC, The Hill</i>\n🟢 <b>Latest:</b> 6:35 PM Sri Lanka (10 min ago) · first reported 12:57 PM\n📷 10/10 Marco Rubio speaking with microphone\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122121811173548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1508,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122121811173548584_2080328402603474"
   }
  },
  "seen_links": [
-  "https://abcnews.com/International/wireStory/russia-pummels-kyiv-ballistic-missiles-killing-2-wounding-138686127",
-  "https://www.independent.co.uk/news/world/europe/ukraine-soldier-blind-sasha-pylypets-b3097263.html",
-  "https://abcnews.com/International/wireStory/ukrainian-soldier-lost-eyes-hands-face-wife-world-138685125",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-republicans-nvidia-scandal-impeachment-b3096998.html",
   "https://www.theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences",
   "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
@@ -13377,7 +13468,10 @@
   "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
   "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador",
   "https://abcnews.com/International/wireStory/china-cancels-dune-part-premiere-screenings-139057289",
-  "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+  "https://thehill.com/homenews/administration/6292565-trump-ends-somali-protections/",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
  ],
  "recent_topics": [
   [
@@ -16548,19 +16642,33 @@
     "som"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-19T13:16:11.776071+00:00",
+   [
+    "deport",
+    "deportation",
+    "eligibl",
+    "fac",
+    "lack",
+    "permanent",
+    "plan",
+    "refuge",
+    "residency",
+    "rubio",
+    "somali",
+    "thousand"
+   ],
+   "a898a76324"
   ]
  ],
- "last_draft_at": "2026-12-19T13:01:03.658804+00:00",
+ "last_draft_at": "2026-12-19T13:15:43.816418+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-19T12:45:35.852664+00:00",
  "run_log": [
-  "12-19 10:58:05 run start",
-  "12-19 10:58:24 listening 11 min",
-  "12-19 11:09:45 listening done",
-  "12-19 11:09:45 run end after 699 s",
   "12-19 11:10:24 run start",
   "12-19 11:10:44 listening 11 min",
   "12-19 11:22:03 listening done",
@@ -16596,12 +16704,15 @@
   "12-19 13:01:02 run start",
   "12-19 13:01:04 listening 11 min",
   "12-19 13:12:50 listening done",
-  "12-19 13:12:50 run end after 707 s"
+  "12-19 13:12:50 run end after 707 s",
+  "12-19 13:15:43 run start",
+  "12-19 13:16:30 listening 11 min",
+  "12-19 13:27:24 listening done",
+  "12-19 13:27:24 run end after 701 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Tammy_Bruce_%2816667057191%29.jpg/1280px-Tammy_Bruce_%2816667057191%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Howard_Lutnick_2025_%28cropped1%29.jpg/1280px-Howard_Lutnick_2025_%28cropped1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/A_courtroom_at_the_Cherokee_County_Courthouse_in_North_Carolina%2C_United_States_02.jpg/1920px-A_courtroom_at_the_Cherokee_County_Courthouse_in_North_Carolina%2C_United_States_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Parliament_building_of_Eswatini%2C_Lobamba.jpg/1920px-Parliament_building_of_Eswatini%2C_Lobamba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -16640,7 +16751,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Red_Hook_Container_Terminal_New_York_September_2016_001.jpg/1920px-Red_Hook_Container_Terminal_New_York_September_2016_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Donald_Trump_official_portrait.jpg/1280px-Donald_Trump_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/David_Lisnard_Discours_14_Juillet_2024.jpg/1280px-David_Lisnard_Discours_14_Juillet_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/S%C3%A9bastien_Lecornu_2024_%282x3_crop%29.jpg/1280px-S%C3%A9bastien_Lecornu_2024_%282x3_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/S%C3%A9bastien_Lecornu_2024_%282x3_crop%29.jpg/1280px-S%C3%A9bastien_Lecornu_2024_%282x3_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Marco_Rubio_%2822086263123%29.jpg/1280px-Marco_Rubio_%2822086263123%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -20708,11 +20820,6 @@
    "container port cranes"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/City_Lights_of_the_United_States_2012.jpg/1920px-City_Lights_of_the_United_States_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|ac8887f8": {
-    "s": 0,
-    "w": "satellite image of US at night",
-    "p": "photo is a satellite map/image, not a medical research facility or relevant to m"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/United_States_Capitol_Street_View.jpg/1920px-United_States_Capitol_Street_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|ac8887f8": {
     "s": 0,
     "w": "street scene with Capitol",
@@ -23207,6 +23314,11 @@
     "s": 4,
     "w": "shopping mall building in Ecuador",
     "p": "shows a building instead of floods or rescue action"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Marco_Rubio_%2822086263123%29.jpg/1280px-Marco_Rubio_%2822086263123%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Marco Rubio": {
+    "s": 10,
+    "w": "Marco Rubio speaking with microphone",
+    "p": ""
    }
   }
  },
@@ -23218,10 +23330,10 @@
   "2026-12-16": 31,
   "2026-12-17": 31,
   "2026-12-18": 31,
-  "2026-12-19": 3
+  "2026-12-19": 4
  },
- "last_auto_at": "2026-12-19T10:33:26.652763+00:00",
- "last_post_at": "2026-12-19T10:33:49.017156+00:00",
+ "last_auto_at": "2026-12-19T13:16:12.138646+00:00",
+ "last_post_at": "2026-12-19T13:16:18.026370+00:00",
  "reels_count": {
   "2026-12-12": 3,
   "2026-12-13": 3,
