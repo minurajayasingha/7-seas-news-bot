@@ -11784,8 +11784,6 @@
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/americas/chinese-nyc-chuck-schumer-zohran-mamdani-new-yorker-b3097230.html",
-  "https://www.upi.com/Top_News/US/2026/12/04/brooklyn-chef-subway-attack-NYC/8541796439756/",
   "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-putin-zelensky-uk-france-nato-nuclear-accident-b3097245.html",
   "https://www.france24.com/en/uk-and-france-accuse-russia-of-stooping-to-new-low-over-fake-transcript",
   "https://www.cbsnews.com/news/china-road-tunnel-fire-26-killed/",
@@ -13783,7 +13781,9 @@
   "https://thehill.com/newsletters/defense-national-security/6292420-trump-ndaa-needed-to-finish-the-job-in-iran/",
   "https://www.independent.co.uk/news/world/americas/us-politics/melania-rejects-trump-un-job-offer-b3105518.html",
   "https://www.washingtonexaminer.com/news/4840409/minnesota-legislature-drops-easter-calendar/",
-  "https://www.foxnews.com/politics/minnesota-legislature-drops-easter-official-calendar-keeping-eid-passover-breaks"
+  "https://www.foxnews.com/politics/minnesota-legislature-drops-easter-official-calendar-keeping-eid-passover-breaks",
+  "https://www.washingtonexaminer.com/policy/foreign-policy/4840422/state-department-sidesteps-congress-approval-weapons-sale-israel/",
+  "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html"
  ],
  "recent_topics": [
   [
@@ -17161,19 +17161,45 @@
     "religiou"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-19T04:30:57.429509+00:00",
+   [
+    "administration",
+    "advanc",
+    "approval",
+    "arm",
+    "billion",
+    "book",
+    "bypass",
+    "claim",
+    "congress",
+    "congressional",
+    "department",
+    "doj",
+    "israel",
+    "jack",
+    "nearly",
+    "need",
+    "permission",
+    "publish",
+    "sal",
+    "sidestep",
+    "smith",
+    "stat",
+    "trump",
+    "weapon"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-19T04:16:06.080357+00:00",
+ "last_draft_at": "2026-12-19T04:30:43.616028+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-19T03:45:42.573134+00:00",
  "run_log": [
-  "12-19 02:00:41 run start",
-  "12-19 02:01:00 listening 11 min",
-  "12-19 02:12:19 listening done",
-  "12-19 02:12:19 run end after 697 s",
   "12-19 02:15:38 run start",
   "12-19 02:16:13 listening 11 min",
   "12-19 02:27:06 listening done",
@@ -17209,7 +17235,11 @@
   "12-19 04:16:05 run start",
   "12-19 04:16:07 listening 11 min",
   "12-19 04:27:52 listening done",
-  "12-19 04:27:52 run end after 706 s"
+  "12-19 04:27:52 run end after 706 s",
+  "12-19 04:30:43 run start",
+  "12-19 04:30:57 listening 11 min",
+  "12-19 04:42:17 listening done",
+  "12-19 04:42:17 run end after 694 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
