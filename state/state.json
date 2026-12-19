@@ -11879,8 +11879,6 @@
   }
  },
  "seen_links": [
-  "https://www.nbcnews.com/news/us-news/second-child-dies-measles-new-york-us-death-toll-16-rcna612843",
-  "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
   "https://thehill.com/homenews/house/6260900-read-huangs-over-250-page-testimony-from-his-closed-door-house-hearing/",
   "https://www.cbsnews.com/news/jensen-huang-transcript-release/",
   "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released",
@@ -13878,7 +13876,9 @@
   "https://www.npr.org/2026/12/18/nx-s1-6078571/the-nvidia-scandal-is-coming-for-the-trump-administration",
   "https://www.nbcnews.com/politics/politics-news/trump-administration-cant-escape-nvidia-politics-desk-rcna615403",
   "https://www.nbcnews.com/politics/justice-department/trump-administration-claims-jack-smith-needs-doj-permission-publish-bo-rcna615434",
-  "https://thehill.com/homenews/administration/6291981-doj-warns-smith-manuscript/"
+  "https://thehill.com/homenews/administration/6291981-doj-warns-smith-manuscript/",
+  "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+  "https://www.washingtonpost.com/politics/2026/12/18/ethics-panel-refers-rep-cory-mills-doj-over-mysterious-payments-after-inquiry/"
  ],
  "recent_topics": [
   [
@@ -17279,19 +17279,35 @@
     "without"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-19T00:01:05.777452+00:00",
+   [
+    "alleg",
+    "cash",
+    "cory",
+    "doj",
+    "ethic",
+    "inquiry",
+    "mill",
+    "misconduct",
+    "mysteriou",
+    "panel",
+    "payment",
+    "refer",
+    "referr",
+    "rep"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-18T23:46:52.210724+00:00",
+ "last_draft_at": "2026-12-19T00:00:55.351899+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-18T23:45:37.289780+00:00",
  "run_log": [
-  "12-18 21:34:46 run start",
-  "12-18 21:34:48 listening 11 min",
-  "12-18 21:46:33 listening done",
-  "12-18 21:46:33 run end after 706 s",
   "12-18 21:47:09 run start",
   "12-18 21:49:23 listening 9 min",
   "12-18 21:58:37 listening done",
@@ -17327,7 +17343,11 @@
   "12-18 23:45:36 run start",
   "12-18 23:47:07 listening 10 min",
   "12-18 23:57:10 listening done",
-  "12-18 23:57:10 run end after 693 s"
+  "12-18 23:57:10 run end after 693 s",
+  "12-19 00:00:54 run start",
+  "12-19 00:01:05 listening 11 min",
+  "12-19 00:12:25 listening done",
+  "12-19 00:12:25 run end after 690 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
