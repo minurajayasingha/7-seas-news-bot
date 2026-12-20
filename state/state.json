@@ -9569,11 +9569,98 @@
     "shares": 0
    },
    "stats_at": "2026-12-20T20:01:09.983725+00:00"
+  },
+  "42c2599013": {
+   "id": "42c2599013",
+   "headline": "Senators question Commerce Secretary Howard Lutnick over Nvidia",
+   "summary": "Lawmakers criticize Commerce Secretary Howard Lutnick regarding the Nvidia scandal following a Senate hearing. Republican Senator John Kennedy states lawmakers need answers, while Democratic Senator Andy Kim accuses Lutnick of selling out national security.",
+   "label": "US POLITICS",
+   "hook": "Should Commerce Secretary Howard Lutnick face calls to resign over the Nvidia scandal?",
+   "key_points": [
+    "Senator Kennedy says Lutnick is good at dodging questions.",
+    "Senator Kim hopes Lutnick is out of a job by the new year.",
+    "Lawmakers demand answers following a Senate hearing."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USPolitics",
+    "#HowardLutnick",
+    "#Nvidia"
+   ],
+   "sources": [
+    "CBS News",
+    "The Hill"
+   ],
+   "link": "https://www.cbsnews.com/news/john-kennedy-nividia-howard-lutnick-testimony-senate/",
+   "links": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/john-kennedy-nividia-howard-lutnick-testimony-senate/"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/policy/technology/6293412-senator-kim-calls-lutnick-resignation/"
+    ]
+   ],
+   "bg": {
+    "type": "people",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Howard_Lutnick_2025.jpg/1280px-Howard_Lutnick_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Daniel Torok / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "Howard Lutnick portrait"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Senators question Commerce Secretary Howard Lutnick over Nvidia",
+    "people": [
+     "Howard Lutnick"
+    ],
+    "image_query": "US Capitol building",
+    "image_queries": [
+     "Senate chamber",
+     "Capitol Hill",
+     "Department of Commerce",
+     "US Capitol dome"
+    ],
+    "image_style": "person",
+    "location": "Washington, US",
+    "nearby_city": "Washington, D.C.",
+    "event_query": "Senate hearing",
+    "topic_photo": "judge gavel",
+    "label": "US POLITICS",
+    "action_subject": "",
+    "news_time": "2026-12-20T17:32:23+00:00"
+   },
+   "created_at": "2026-12-20T20:15:44.642214+00:00",
+   "news_time": "2026-12-20T17:32:23+00:00",
+   "news_latest": "2026-12-20T19:08:15+00:00",
+   "importance": 6,
+   "caption": "Senators question Commerce Secretary Howard Lutnick over Nvidia\n\nLawmakers criticize Commerce Secretary Howard Lutnick regarding the Nvidia scandal following a Senate hearing. Republican Senator John Kennedy states lawmakers need answers, while Democratic Senator Andy Kim accuses Lutnick of selling out national security.\n\n💬 Should Commerce Secretary Howard Lutnick face calls to resign over the Nvidia scandal?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USPolitics #HowardLutnick #Nvidia #7SeasNews",
+   "photo_line": "📷 10/10 Howard Lutnick portrait",
+   "status": "posted",
+   "tg_message_id": 1821,
+   "tg_file_id": "AgACAgUAAxkDAAIHHWsoN3KQAbC6V8eswhGB1O1HQdElAAKMFGsb0sFBVfC5Otqz98EmAQADAgADdwADPQQ",
+   "queued_at": "2026-12-20T20:15:46.639809+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-20T20:15:46.639833+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122122245291548584",
+   "posted_at": "2026-12-20T20:15:46.925031+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 20 · 3:15 PM New York · 1:45 AM Sri Lanka\n\n<b>Senators question Commerce Secretary Howard Lutnick over Nvidia</b>\n<i>CBS News, The Hill</i>\n🟡 <b>Latest:</b> 12:38 AM Sri Lanka (1h 7m ago) · first reported 11:02 PM\n📷 10/10 Howard Lutnick portrait\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122122245291548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “Commerce Secretary Howard Lutnick faces Senate panel regarding chip controls”. Tap 🗑 Delete if it's the same news.</i>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1538,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122122245291548584_2005120860867483"
   }
  },
  "seen_links": [
-  "https://www.washingtonexaminer.com/news/senate/4824493/kennedy-lutnick-export-controls-nvidia-china-chips/",
-  "https://www.nytimes.com/2026/12/06/us/politics/howard-lutnick-republicans.html",
   "https://thehill.com/homenews/senate/6261996-kennedy-accuses-commerce-nvidia-leak/",
   "https://www.upi.com/Top_News/US/2026/12/06/arkansas-tornado-severe-weather/4041796583489/",
   "https://www.nbcnews.com/weather/tornadoes/tornado-damages-arkansas-city-rcna613088",
@@ -11571,24 +11658,11 @@
   "https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy/",
   "https://www.independent.co.uk/news/world/americas/us-politics/mike-johnson-trump-family-profits-b3105991.html",
   "https://thehill.com/homenews/house/6293322-johnson-dodges-trump-corruption-claims/",
-  "https://thehill.com/homenews/house/6293292-johnson-votes-epstein-transparency/"
+  "https://thehill.com/homenews/house/6293292-johnson-votes-epstein-transparency/",
+  "https://www.cbsnews.com/news/john-kennedy-nividia-howard-lutnick-testimony-senate/",
+  "https://thehill.com/policy/technology/6293412-senator-kim-calls-lutnick-resignation/"
  ],
  "recent_topics": [
-  [
-   "2026-12-17T20:16:28.956143+00:00",
-   [
-    "iranian",
-    "jail",
-    "journalist",
-    "lawyer",
-    "london-bas",
-    "prison",
-    "sentenc",
-    "spy",
-    "target"
-   ],
-   "de724a9b2e"
-  ],
   [
    "2026-12-17T21:07:01.797417+00:00",
    [
@@ -13817,19 +13891,34 @@
     "wak"
    ],
    "4106d6cae1"
+  ],
+  [
+   "2026-12-20T20:15:46.639686+00:00",
+   [
+    "accus",
+    "dodg",
+    "good",
+    "kennedy",
+    "kim",
+    "lutnick",
+    "national",
+    "nvidia",
+    "our",
+    "scandal",
+    "security",
+    "sell",
+    "sen"
+   ],
+   "42c2599013"
   ]
  ],
- "last_draft_at": "2026-12-20T20:01:37.286866+00:00",
+ "last_draft_at": "2026-12-20T20:15:32.197429+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-20T20:01:09.983725+00:00",
  "run_log": [
-  "12-20 17:57:35 run start",
-  "12-20 17:59:15 listening 10 min",
-  "12-20 18:09:19 listening done",
-  "12-20 18:09:19 run end after 704 s",
   "12-20 18:09:52 run start",
   "12-20 18:10:11 listening 11 min",
   "12-20 18:21:31 listening done",
@@ -13865,12 +13954,15 @@
   "12-20 20:01:09 run start",
   "12-20 20:01:38 listening 11 min",
   "12-20 20:12:55 listening done",
-  "12-20 20:12:55 run end after 706 s"
+  "12-20 20:12:55 run end after 706 s",
+  "12-20 20:15:31 run start",
+  "12-20 20:16:01 listening 11 min",
+  "12-20 20:27:19 listening done",
+  "12-20 20:27:19 run end after 707 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Tokyo_Main_Library_of_the_National_Diet_Library_20190202.jpg/1920px-Tokyo_Main_Library_of_the_National_Diet_Library_20190202.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/5/55/Wahlkabine_%28fcm%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Kevin_Hassett_official_photo.jpg/1280px-Kevin_Hassett_official_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Lisa_D._Cook%2C_Federal_Reserve_Governor.jpg/1280px-Lisa_D._Cook%2C_Federal_Reserve_Governor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -13909,7 +14001,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Example_voting_booth_from_USA_%28Connecticut%29.jpg/1920px-Example_voting_booth_from_USA_%28Connecticut%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Two_Israeli_police_officers_smile_for_the_camera.jpg/1920px-Two_Israeli_police_officers_smile_for_the_camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/d/db/Gadi_Eisenkot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Panorama_at_the_Capitol_Reflecting_Pool_%28September_2023%29_01.jpg/1920px-Panorama_at_the_Capitol_Reflecting_Pool_%28September_2023%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Panorama_at_the_Capitol_Reflecting_Pool_%28September_2023%29_01.jpg/1920px-Panorama_at_the_Capitol_Reflecting_Pool_%28September_2023%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Howard_Lutnick_2025.jpg/1280px-Howard_Lutnick_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -14410,7 +14503,7 @@
     "v": 2
    },
    "howard lutnick": {
-    "t": "2026-12-13T19:32:30.973063+00:00",
+    "t": "2026-12-20T20:15:44.641529+00:00",
     "photos": [
      {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Howard_Lutnick_2025.jpg/1280px-Howard_Lutnick_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -14432,11 +14525,18 @@
       "only": true
      },
      {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Howard_Lutnick_interviewed_in_Nothing_Left_Unsaid_Podcast_%282024%29_02.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "credit": "Tim Green - Nothing Left Unsaid / Wikimedia Commons (CC BY 3.0)",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Howard_Lutnick_2025_%28cropped%29_2.jpg/1280px-Howard_Lutnick_2025_%28cropped%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Daniel Torok / Wikimedia Commons (Public domain)",
       "short": "WIKIMEDIA COMMONS",
       "portrait": true,
-      "only": false
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Howard_Lutnick_2025_%28cropped%29.jpg/1280px-Howard_Lutnick_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Daniel Torok / Wikimedia Commons (CC BY 3.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
      },
      {
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Howard_Lutnick_interviewed_in_Nothing_Left_Unsaid_Podcast_%282024%29_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -14448,6 +14548,13 @@
      {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/JD_Vance_administers_the_oath_of_Howard_Lutnick_as_Commerce_Secretary_%282025%29.jpg/1280px-JD_Vance_administers_the_oath_of_Howard_Lutnick_as_Commerce_Secretary_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "The White House / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": false
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Visit_of_Howard_Lutnick%2C_US_Secretary_of_Commerce%2C_to_the_EC_%28P-068421-00-07%29.jpg/1280px-Visit_of_Howard_Lutnick%2C_US_Secretary_of_Commerce%2C_to_the_EC_%28P-068421-00-07%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Europäische Kommission - Audiovisueller Dienst, Christophe L / Wikimedia Commons (CC BY 4.0)",
       "short": "WIKIMEDIA COMMONS",
       "portrait": false,
       "only": false
@@ -20501,10 +20608,10 @@
   "2026-12-17": 31,
   "2026-12-18": 31,
   "2026-12-19": 16,
-  "2026-12-20": 11
+  "2026-12-20": 12
  },
- "last_auto_at": "2026-12-20T18:24:21.904487+00:00",
- "last_post_at": "2026-12-20T18:24:27.544877+00:00",
+ "last_auto_at": "2026-12-20T20:15:46.925031+00:00",
+ "last_post_at": "2026-12-20T20:15:51.972836+00:00",
  "reels_count": {
   "2026-12-13": 3,
   "2026-12-14": 3,
