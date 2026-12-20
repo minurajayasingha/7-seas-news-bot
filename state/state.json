@@ -8997,11 +8997,100 @@
     "shares": 0
    },
    "stats_at": "2026-12-20T23:15:34.154680+00:00"
+  },
+  "fba19814f3": {
+   "id": "fba19814f3",
+   "headline": "SpaceX halts Starship test flight after propellant leak detected",
+   "summary": "SpaceX postponed its 16th Starship test flight from a spaceport in Texas following the discovery of a ground-side propellant leak. The countdown was halted shortly before take-off.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "Countdown was halted over 20 minutes before take-off",
+    "Problem found in ground-side propellant system"
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#SpaceX",
+    "#Starship",
+    "#SpaceNews"
+   ],
+   "sources": [
+    "Euronews",
+    "UPI"
+   ],
+   "link": "https://www.upi.com/Top_News/US/2026/12/20/texas-starship-spacex-elon-musk/3291797807915/",
+   "links": [
+    [
+     "UPI",
+     "https://www.upi.com/Top_News/US/2026/12/20/texas-starship-spacex-elon-musk/3291797807915/"
+    ],
+    [
+     "Euronews",
+     "https://www.euronews.com/2026/12/20/spacex-postpones-starship-launch-after-leak-derails-latest-test-flight"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Full_speed_ahead_-_Artemis_1_launch_as_seen_from_the_launch_tower.jpg/1920px-Full_speed_ahead_-_Artemis_1_launch_as_seen_from_the_launch_tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "NASA/Chris Coleman and Kevin Davis / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 8,
+      "shows": "rocket launching from pad"
+     }
+    ],
+    "file_photo": true,
+    "_loaded": 1
+   },
+   "img_post": {
+    "headline": "SpaceX halts Starship test flight after propellant leak detected",
+    "people": [],
+    "image_query": "Texas spaceport launch pad",
+    "image_queries": [
+     "rocket launch pad",
+     "spacecraft assembly building",
+     "rocket engine test",
+     "control room monitors"
+    ],
+    "image_style": "scene",
+    "location": "Texas, US",
+    "nearby_city": "Austin, Texas",
+    "event_query": "SpaceX Starship test launch",
+    "topic_photo": "space rocket",
+    "label": "WORLD",
+    "action_subject": "rocket launch pad",
+    "news_time": "2026-12-20T22:06:26+00:00"
+   },
+   "created_at": "2026-12-20T23:31:14.050033+00:00",
+   "news_time": "2026-12-20T22:06:26+00:00",
+   "news_latest": "2026-12-20T23:17:44+00:00",
+   "importance": 6,
+   "caption": "🚨 BREAKING: SpaceX halts Starship test flight after propellant leak detected\n\nSpaceX postponed its 16th Starship test flight from a spaceport in Texas following the discovery of a ground-side propellant leak. The countdown was halted shortly before take-off.\n\nWhat we know so far:\n• Countdown was halted over 20 minutes before take-off\n• Problem found in ground-side propellant system\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#SpaceX #Starship #SpaceNews #7SeasNews",
+   "photo_line": "📷 8/10 rocket launching from pad · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1823,
+   "tg_file_id": "AgACAgUAAxkDAAIHH2soZUO3KPDkk2RHVctqt-5L95s6AAKYFGsb0sFBVSBmeWCzciL5AQADAgADdwADPQQ",
+   "queued_at": "2026-12-20T23:31:16.107060+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-20T23:31:16.107083+00:00",
+   "post_label": "🤖 Auto-posting + Reel",
+   "fb_post_id": "1413030521900096_122122276149548584",
+   "posted_at": "2026-12-20T23:31:16.428511+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 20 · 6:31 PM New York · 5:01 AM Sri Lanka\n\n<b>SpaceX halts Starship test flight after propellant leak detected</b>\n<i>Euronews, UPI</i>\n🟢 <b>Latest:</b> 4:47 AM Sri Lanka (13 min ago) · first reported 3:36 AM\n📷 8/10 rocket launching from pad · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122122276149548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1540,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122122276149548584_1903957374358378",
+   "fb_story_id": "2224176548485750",
+   "fb_reel_id": "1731574531643207",
+   "reel_status": "live"
   }
  },
  "seen_links": [
-  "https://www.cbsnews.com/news/parental-rights-dispute-supreme-court-washington-transgender-teenagers-runaway/",
-  "https://www.france24.com/en/tv-shows/spotlight/20261206-marine-le-pen-giorgia-meloni-who-gains-from-the-reunion",
   "https://www.france24.com/en/video/20261206-marine-le-pen-giorgia-meloni-who-gains-from-the-reunion",
   "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
   "https://thehill.com/policy/international/6262291-zelensky-questions-g20-exclusion/",
@@ -10999,7 +11088,9 @@
   "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
   "https://www.foxnews.com/politics/trump-faces-new-lawsuit-renaming-lake-ontario-lake-america",
   "https://www.newsweek.com/sports/nfl/bears-reuniting-with-veteran-db-amid-mounting-injuries-report-12844316",
-  "https://abcnews.com/Politics/wireStory/secondary-injuries-put-chicago-bears-tough-spot-139076731"
+  "https://abcnews.com/Politics/wireStory/secondary-injuries-put-chicago-bears-tough-spot-139076731",
+  "https://www.upi.com/Top_News/US/2026/12/20/texas-starship-spacex-elon-musk/3291797807915/",
+  "https://www.euronews.com/2026/12/20/spacex-postpones-starship-launch-after-leak-derails-latest-test-flight"
  ],
  "recent_topics": [
   [
@@ -13128,19 +13219,32 @@
     "veteran"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-20T23:31:16.106931+00:00",
+   [
+    "abort",
+    "derail",
+    "discover",
+    "flight",
+    "launch",
+    "leak",
+    "postpon",
+    "propellent",
+    "spacex",
+    "starship",
+    "test"
+   ],
+   "fba19814f3"
   ]
  ],
- "last_draft_at": "2026-12-20T23:15:55.162037+00:00",
+ "last_draft_at": "2026-12-20T23:30:38.189227+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-20T23:15:34.154680+00:00",
  "run_log": [
-  "12-20 21:16:18 run start",
-  "12-20 21:17:03 listening 11 min",
-  "12-20 21:27:58 listening done",
-  "12-20 21:27:58 run end after 699 s",
   "12-20 21:28:41 run start",
   "12-20 21:29:16 listening 11 min",
   "12-20 21:40:12 listening done",
@@ -13176,12 +13280,15 @@
   "12-20 23:15:33 run start",
   "12-20 23:16:26 listening 11 min",
   "12-20 23:27:19 listening done",
-  "12-20 23:27:19 run end after 705 s"
+  "12-20 23:27:19 run end after 705 s",
+  "12-20 23:30:37 run start",
+  "12-20 23:31:59 listening 10 min",
+  "12-20 23:42:27 listening done",
+  "12-20 23:42:27 run end after 710 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Kevin_Hassett_official_photo.jpg/1280px-Kevin_Hassett_official_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Lisa_D._Cook%2C_Federal_Reserve_Governor.jpg/1280px-Lisa_D._Cook%2C_Federal_Reserve_Governor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg/1920px-Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/7/7c/Joe_Wilson_official_congressional_photo_%28alt_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -13220,7 +13327,8 @@
    "https://upload.wikimedia.org/wikipedia/commons/d/db/Gadi_Eisenkot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Panorama_at_the_Capitol_Reflecting_Pool_%28September_2023%29_01.jpg/1920px-Panorama_at_the_Capitol_Reflecting_Pool_%28September_2023%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Howard_Lutnick_2025.jpg/1280px-Howard_Lutnick_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Northern_Tehran_skyline.jpg/1920px-Northern_Tehran_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Northern_Tehran_skyline.jpg/1920px-Northern_Tehran_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Full_speed_ahead_-_Artemis_1_launch_as_seen_from_the_launch_tower.jpg/1920px-Full_speed_ahead_-_Artemis_1_launch_as_seen_from_the_launch_tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -17302,7 +17410,6 @@
    }
   },
   "recent_ideas": [
-   "demonstrators with flags",
    "court building",
    "demonstrators with flags",
    "military soldiers",
@@ -17313,19 +17420,10 @@
    "voting booth",
    "police officers at work",
    "capitol reflecting pool",
-   "tehran skyline"
+   "tehran skyline",
+   "rocket launch pad"
   ],
   "checked": {
-   "https://upload.wikimedia.org/wikipedia/commons/e/e1/White_House_Washington.JPG|920aa767": {
-    "s": 10,
-    "w": "The White House in Washington",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Antrittsbesuch_des_Botschafters_von_Israel_Ron_Prosor_im_Rathaus_von_K%C3%B6ln-2416.jpg/1280px-Antrittsbesuch_des_Botschafters_von_Israel_Ron_Prosor_im_Rathaus_von_K%C3%B6ln-2416.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Ron Prosor": {
-    "s": 0,
-    "w": "woman speaking with scarf",
-    "p": "Wrong person shown (this is not Ron Prosor)."
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Antrittsbesuch_des_Botschafters_von_Israel_Ron_Prosor_im_Rathaus_von_K%C3%B6ln-2438.jpg/1280px-Antrittsbesuch_des_Botschafters_von_Israel_Ron_Prosor_im_Rathaus_von_K%C3%B6ln-2438.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Ron Prosor": {
     "s": 0,
     "w": "man signing book",
@@ -19815,6 +19913,16 @@
     "s": 10,
     "w": "Tehran skyline",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/SES-10_Launch_-_world%27s_first_reflight_of_an_orbital_class_rocket_%2833361035200%29.jpg/1920px-SES-10_Launch_-_world%27s_first_reflight_of_an_orbital_class_rocket_%2833361035200%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|c6277398": {
+    "s": 5,
+    "w": "spacex rocket launch pad",
+    "p": "shows a falcon 9 launch, not starship in texas"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Full_speed_ahead_-_Artemis_1_launch_as_seen_from_the_launch_tower.jpg/1920px-Full_speed_ahead_-_Artemis_1_launch_as_seen_from_the_launch_tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|c6277398": {
+    "s": 8,
+    "w": "rocket launching from pad",
+    "p": ""
    }
   }
  },
@@ -19826,10 +19934,10 @@
   "2026-12-17": 31,
   "2026-12-18": 31,
   "2026-12-19": 16,
-  "2026-12-20": 13
+  "2026-12-20": 14
  },
- "last_auto_at": "2026-12-20T21:16:46.386944+00:00",
- "last_post_at": "2026-12-20T21:16:52.046962+00:00",
+ "last_auto_at": "2026-12-20T23:31:16.428511+00:00",
+ "last_post_at": "2026-12-20T23:31:21.491931+00:00",
  "reels_count": {
   "2026-12-13": 3,
   "2026-12-14": 3,
@@ -19837,7 +19945,7 @@
   "2026-12-16": 3,
   "2026-12-17": 3,
   "2026-12-18": 3,
-  "2026-12-20": 1
+  "2026-12-20": 2
  },
  "roundup": {
   "2026-12-12": {
