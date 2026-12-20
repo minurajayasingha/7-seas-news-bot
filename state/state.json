@@ -12240,34 +12240,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-17T01:01:24.917213+00:00",
-   [
-    "agency",
-    "artillery",
-    "compound",
-    "facility",
-    "fir",
-    "forc",
-    "four",
-    "hit",
-    "inadvertently",
-    "israel",
-    "israeli",
-    "kill",
-    "know",
-    "military",
-    "mistak",
-    "outrag",
-    "peacekeeper",
-    "post",
-    "shell",
-    "southern",
-    "strik",
-    "syria"
-   ],
-   "f63375f613"
-  ],
-  [
    "2026-12-17T01:18:27.366754+00:00",
    [
     "charli",
@@ -14993,17 +14965,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-20T00:46:44.824328+00:00",
+ "last_draft_at": "2026-12-20T01:00:45.971655+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-20T00:46:16.144521+00:00",
  "run_log": [
-  "12-19 22:43:10 run start",
-  "12-19 22:43:42 listening 11 min",
-  "12-19 22:54:35 listening done",
-  "12-19 22:54:35 run end after 685 s",
   "12-19 22:55:06 run start",
   "12-19 22:55:17 listening 11 min",
   "12-19 23:06:35 listening done",
@@ -15039,7 +15007,11 @@
   "12-20 00:46:15 run start",
   "12-20 00:46:45 listening 11 min",
   "12-20 00:57:40 listening done",
-  "12-20 00:57:40 run end after 685 s"
+  "12-20 00:57:40 run end after 685 s",
+  "12-20 01:00:45 run start",
+  "12-20 01:01:05 listening 11 min",
+  "12-20 01:12:25 listening done",
+  "12-20 01:12:25 run end after 700 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
