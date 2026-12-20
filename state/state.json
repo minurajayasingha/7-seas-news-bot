@@ -10229,8 +10229,6 @@
   }
  },
  "seen_links": [
-  "https://www.newsweek.com/donald-trump-jr-young-republicans-2028-poll-12794046",
-  "https://www.france24.com/en/africa/20261206-scores-killed-in-north-central-nigeria-during-spate-of-violent-attacks",
   "https://abcnews.com/International/wireStory/72-people-killed-gunmen-simultaneous-attacks-north-central-138700687",
   "https://www.washingtonpost.com/politics/2026/12/06/trump-shares-rendering-transformed-neoclassical-kennedy-center/",
   "https://www.newsweek.com/trump-shares-before-and-after-kennedy-center-images-12797885",
@@ -12228,7 +12226,9 @@
   "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss",
   "https://www.france24.com/en/hezbollah-supporters-set-for-show-of-force-in-major-beirut-rally",
   "https://www.france24.com/en/hezbollah-holds-major-rally-in-beirut-amid-tensions-with-lebanese-government",
-  "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office"
+  "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
+  "https://www.newsweek.com/iran-ban-gta-6-sales-12843759",
+  "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
  ],
  "recent_topics": [
   [
@@ -14722,19 +14722,29 @@
     "weaken"
    ],
    "688a84bc54"
+  ],
+  [
+   "2026-12-20T12:45:59.198287+00:00",
+   [
+    "ban",
+    "becom",
+    "country",
+    "gta",
+    "iran",
+    "nudity",
+    "sal",
+    "violenc"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-20T12:30:39.906524+00:00",
+ "last_draft_at": "2026-12-20T12:45:57.189896+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-20T12:01:02.224152+00:00",
  "run_log": [
-  "12-20 10:15:38 run start",
-  "12-20 10:19:06 listening 8 min",
-  "12-20 10:27:04 listening done",
-  "12-20 10:27:04 run end after 685 s",
   "12-20 10:30:46 run start",
   "12-20 10:31:06 listening 11 min",
   "12-20 10:42:25 listening done",
@@ -14770,7 +14780,11 @@
   "12-20 12:30:38 run start",
   "12-20 12:30:49 listening 11 min",
   "12-20 12:42:07 listening done",
-  "12-20 12:42:07 run end after 689 s"
+  "12-20 12:42:07 run end after 689 s",
+  "12-20 12:45:56 run start",
+  "12-20 12:45:59 listening 11 min",
+  "12-20 12:57:45 listening done",
+  "12-20 12:57:45 run end after 708 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
