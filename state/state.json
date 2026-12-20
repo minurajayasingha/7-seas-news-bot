@@ -10229,8 +10229,6 @@
   }
  },
  "seen_links": [
-  "https://abcnews.com/International/wireStory/72-people-killed-gunmen-simultaneous-attacks-north-central-138700687",
-  "https://www.washingtonpost.com/politics/2026/12/06/trump-shares-rendering-transformed-neoclassical-kennedy-center/",
   "https://www.newsweek.com/trump-shares-before-and-after-kennedy-center-images-12797885",
   "https://www.aljazeera.com/video/newsfeed/2026/12/6/fighting-flares-in-battle-for-control-of-somalias-southern-city-of-baidoa?traffic_source=rss",
   "https://abcnews.com/International/wireStory/fighting-control-somalias-baidoa-city-flares-wounds-8-138700671",
@@ -12228,7 +12226,9 @@
   "https://www.france24.com/en/hezbollah-holds-major-rally-in-beirut-amid-tensions-with-lebanese-government",
   "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
   "https://www.newsweek.com/iran-ban-gta-6-sales-12843759",
-  "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+  "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+  "https://abcnews.com/International/wireStory/pope-welcomes-christmas-initiatives-cuba-prisoner-release-russia-139071829"
  ],
  "recent_topics": [
   [
@@ -14666,19 +14666,31 @@
     "violenc"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-20T14:22:14.636847+00:00",
+   [
+    "ceasefir",
+    "christma",
+    "cuba",
+    "initiativ",
+    "pop",
+    "prisoner",
+    "releas",
+    "russia",
+    "ukrain",
+    "welcom"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-20T14:02:07.209594+00:00",
+ "last_draft_at": "2026-12-20T14:21:57.856555+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-20T14:01:37.871816+00:00",
  "run_log": [
-  "12-20 12:01:01 run start",
-  "12-20 12:01:37 listening 11 min",
-  "12-20 12:12:30 listening done",
-  "12-20 12:12:30 run end after 688 s",
   "12-20 12:15:40 run start",
   "12-20 12:16:14 listening 11 min",
   "12-20 12:27:09 listening done",
@@ -14714,7 +14726,11 @@
   "12-20 14:01:37 run start",
   "12-20 14:02:25 listening 11 min",
   "12-20 14:13:23 listening done",
-  "12-20 14:13:23 run end after 706 s"
+  "12-20 14:13:23 run end after 706 s",
+  "12-20 14:21:57 run start",
+  "12-20 14:22:14 listening 11 min",
+  "12-20 14:33:32 listening done",
+  "12-20 14:33:32 run end after 695 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
