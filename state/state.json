@@ -10226,12 +10226,100 @@
     "shares": 0
    },
    "stats_at": "2026-12-20T14:01:37.871816+00:00"
+  },
+  "1728f6437c": {
+   "id": "1728f6437c",
+   "headline": "Senate passes resolution banning sexual relationships between senators and staff",
+   "summary": "The Senate unanimously approved a resolution to ban sexual relationships between senators and staff. Senators Katie Britt and Adam Schiff proposed the change to workplace policies.",
+   "label": "US POLITICS",
+   "hook": "Should rules like this apply to all levels of government?",
+   "key_points": [
+    "The change was approved early Sunday morning.",
+    "The House has had a more limited prohibition since 2018."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USPolitics",
+    "#Senate",
+    "#Congress"
+   ],
+   "sources": [
+    "The Hill",
+    "The Independent",
+    "Washington Post"
+   ],
+   "link": "https://thehill.com/homenews/senate/6293219-senate-bans-staff-relationships/",
+   "links": [
+    [
+     "The Hill",
+     "https://thehill.com/homenews/senate/6293219-senate-bans-staff-relationships/"
+    ],
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/politics/2026/12/20/senators-pass-rule-barring-sexual-relationships-with-staffers/"
+    ],
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/americas/us-politics/usa-senator-staff-relationships-banned-misconduct-b3105914.html"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/US_Capitol_Dome_High_Res_Jan_2006.jpg",
+      "credit": "Diliff / Wikimedia Commons (CC BY-SA 3.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 6,
+      "shows": "US Capitol dome"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Senate passes resolution banning sexual relationships between senators and staff",
+    "people": [],
+    "image_query": "US Capitol building",
+    "image_queries": [
+     "Senate chamber",
+     "Capitol Hill",
+     "voting booth",
+     "US Capitol dome"
+    ],
+    "image_style": "scene",
+    "location": "Washington, US",
+    "nearby_city": "Washington, D.C.",
+    "event_query": "Senate floor vote",
+    "topic_photo": "judge gavel",
+    "label": "US POLITICS",
+    "action_subject": "senators voting in chamber",
+    "news_time": "2026-12-20T14:00:35+00:00"
+   },
+   "created_at": "2026-12-20T14:50:25.914072+00:00",
+   "news_time": "2026-12-20T14:00:35+00:00",
+   "news_latest": "2026-12-20T14:40:03+00:00",
+   "importance": 7,
+   "caption": "Senate passes resolution banning sexual relationships between senators and staff\n\nThe Senate unanimously approved a resolution to ban sexual relationships between senators and staff. Senators Katie Britt and Adam Schiff proposed the change to workplace policies.\n\n💬 Should rules like this apply to all levels of government?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USPolitics #Senate #Congress #7SeasNews",
+   "photo_line": "📷 6/10 US Capitol dome",
+   "status": "posted",
+   "tg_message_id": 1814,
+   "tg_file_id": "AgACAgUAAxkDAAIHFmsn6zNEq6l2k9kAAWRCM5xgZzl7zgACPBZrG08yQFVvA70baP-pXQEAAwIAA3cAAz0E",
+   "queued_at": "2026-12-20T14:50:28.040693+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-20T14:50:28.040737+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122122172403548584",
+   "posted_at": "2026-12-20T14:50:28.330752+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 20 · 9:50 AM New York · 8:20 PM Sri Lanka\n\n<b>Senate passes resolution banning sexual relationships between senators and staff</b>\n<i>The Hill, The Independent, Washington Post</i>\n🟢 <b>Latest:</b> 8:10 PM Sri Lanka (10 min ago) · first reported 7:30 PM\n📷 6/10 US Capitol dome\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122122172403548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1531,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122122172403548584_1755030176146617"
   }
  },
  "seen_links": [
-  "https://www.newsweek.com/trump-shares-before-and-after-kennedy-center-images-12797885",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/6/fighting-flares-in-battle-for-control-of-somalias-southern-city-of-baidoa?traffic_source=rss",
-  "https://abcnews.com/International/wireStory/fighting-control-somalias-baidoa-city-flares-wounds-8-138700671",
   "https://www.theguardian.com/us-news/2026/dec/06/fort-hood-execution-nidal-hasan-reactions",
   "https://www.independent.co.uk/news/world/americas/crime/nidal-hasan-execution-fort-hood-witness-b3097506.html",
   "https://www.newsweek.com/trump-commerce-department-funding-threat-nvidia-scandal-lutnick-12798181",
@@ -12228,7 +12316,10 @@
   "https://www.newsweek.com/iran-ban-gta-6-sales-12843759",
   "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
   "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-  "https://abcnews.com/International/wireStory/pope-welcomes-christmas-initiatives-cuba-prisoner-release-russia-139071829"
+  "https://abcnews.com/International/wireStory/pope-welcomes-christmas-initiatives-cuba-prisoner-release-russia-139071829",
+  "https://thehill.com/homenews/senate/6293219-senate-bans-staff-relationships/",
+  "https://www.washingtonpost.com/politics/2026/12/20/senators-pass-rule-barring-sexual-relationships-with-staffers/",
+  "https://www.independent.co.uk/news/world/americas/us-politics/usa-senator-staff-relationships-banned-misconduct-b3105914.html"
  ],
  "recent_topics": [
   [
@@ -14682,19 +14773,35 @@
     "welcom"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-20T14:50:28.040527+00:00",
+   [
+    "bann",
+    "barr",
+    "misconduct",
+    "pass",
+    "relation",
+    "relationship",
+    "resolution",
+    "rul",
+    "scandal",
+    "senat",
+    "senator",
+    "sexual",
+    "staff",
+    "staffer"
+   ],
+   "1728f6437c"
   ]
  ],
- "last_draft_at": "2026-12-20T14:37:45.478360+00:00",
+ "last_draft_at": "2026-12-20T14:50:04.617918+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-20T14:01:37.871816+00:00",
  "run_log": [
-  "12-20 12:30:38 run start",
-  "12-20 12:30:49 listening 11 min",
-  "12-20 12:42:07 listening done",
-  "12-20 12:42:07 run end after 689 s",
   "12-20 12:45:56 run start",
   "12-20 12:45:59 listening 11 min",
   "12-20 12:57:45 listening done",
@@ -14730,12 +14837,15 @@
   "12-20 14:37:45 run start",
   "12-20 14:38:17 listening 11 min",
   "12-20 14:49:35 listening done",
-  "12-20 14:49:35 run end after 710 s"
+  "12-20 14:49:35 run end after 710 s",
+  "12-20 14:50:04 run start",
+  "12-20 14:50:44 listening 11 min",
+  "12-20 15:01:37 listening done",
+  "12-20 15:01:37 run end after 693 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Eisenhower_Executive_Office_Building_exterior_from_the_southeast.jpg/1920px-Eisenhower_Executive_Office_Building_exterior_from_the_southeast.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Elizabeth_Holmes_at_a_Nuclear_nonproliferation_discussion_in_2013_-_130417-D-NI589-107_%28cropped%29.jpg/1280px-Elizabeth_Holmes_at_a_Nuclear_nonproliferation_discussion_in_2013_-_130417-D-NI589-107_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Hudson_County_Courthouse_Jersey_City_August_2020_002.jpg/1920px-Hudson_County_Courthouse_Jersey_City_August_2020_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Pete_Hegseth_%2852251960853%29.jpg/1280px-Pete_Hegseth_%2852251960853%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -14774,7 +14884,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Donald_Trump_New_Hampshire_Town_Hall.jpg/1280px-Donald_Trump_New_Hampshire_Town_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Laney_College_Football_Stadium%2C_Oakland%2C_California%2C_US.jpg/1920px-Laney_College_Football_Stadium%2C_Oakland%2C_California%2C_US.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Jordan_Amman_Police_car.jpg/1920px-Jordan_Amman_Police_car.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Voters_receive_ballots_at_a_polling_station_in_Washington_DC%2C_5_Nov._2024.jpg/1920px-Voters_receive_ballots_at_a_polling_station_in_Washington_DC%2C_5_Nov._2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Voters_receive_ballots_at_a_polling_station_in_Washington_DC%2C_5_Nov._2024.jpg/1920px-Voters_receive_ballots_at_a_polling_station_in_Washington_DC%2C_5_Nov._2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://upload.wikimedia.org/wikipedia/commons/3/37/US_Capitol_Dome_High_Res_Jan_2006.jpg"
   ],
   "pools": {
    "donald trump": {
@@ -18828,7 +18939,6 @@
    }
   },
   "recent_ideas": [
-   "kyiv city",
    "emergency services of that city",
    "firefighters at work",
    "department of justice building",
@@ -18839,19 +18949,10 @@
    "military soldiers",
    "college football stadium",
    "emergency services of that city",
-   "voters at polling station"
+   "voters at polling station",
+   "us capitol dome"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Example_voting_booth.jpg/1920px-Example_voting_booth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|18427c0e": {
-    "s": 6,
-    "w": "mechanical voting machine",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Voting_booth_at_the_Madison_Parish_Courthouse.jpg/1920px-Voting_booth_at_the_Madison_Parish_Courthouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|18427c0e": {
-    "s": 10,
-    "w": "voting booth",
-    "p": ""
-   },
    "https://upload.wikimedia.org/wikipedia/commons/b/b1/Pr%C3%A4sident_des_Europ%C3%A4ischen_Parlamentes_im_K%C3%B6lner_Rathaus-8688-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|b463fbb0": {
     "s": 7,
     "w": "Martin Schulz speaking in parliament",
@@ -21341,6 +21442,16 @@
     "s": 2,
     "w": "Beirut square with cafe",
     "p": "shows a calm street and square instead of a major protest"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Vote-case-9982.jpg/1920px-Vote-case-9982.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|87e31237": {
+    "s": 6,
+    "w": "Russian ballot box",
+    "p": ""
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/3/37/US_Capitol_Dome_High_Res_Jan_2006.jpg|87e31237": {
+    "s": 6,
+    "w": "US Capitol dome",
+    "p": ""
    }
   }
  },
@@ -21352,10 +21463,10 @@
   "2026-12-17": 31,
   "2026-12-18": 31,
   "2026-12-19": 16,
-  "2026-12-20": 6
+  "2026-12-20": 7
  },
- "last_auto_at": "2026-12-20T11:46:32.451083+00:00",
- "last_post_at": "2026-12-20T11:46:39.108738+00:00",
+ "last_auto_at": "2026-12-20T14:50:28.330752+00:00",
+ "last_post_at": "2026-12-20T14:50:33.929612+00:00",
  "reels_count": {
   "2026-12-13": 3,
   "2026-12-14": 3,
