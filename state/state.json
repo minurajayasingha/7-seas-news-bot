@@ -10327,11 +10327,96 @@
     "shares": 0
    },
    "stats_at": "2026-12-20T04:00:48.720131+00:00"
+  },
+  "b7d67774d7": {
+   "id": "b7d67774d7",
+   "headline": "Australia department and businesses hit by cyberattacks",
+   "summary": "Australia's Department of Home Affairs and businesses including Aldi and Kmart face cyberattacks. The department took certain non-core online services offline as hacks continue.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "Department of Home Affairs apologized for the inconvenience.",
+    "Incidents affect a limited number of non-core online services.",
+    "Fallout follows AI-fuelled hacks across Australia."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Australia",
+    "#CyberSecurity",
+    "#WorldNews"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "The Guardian"
+   ],
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Perth_CBD_skyline%2C_Western_Australia%2C_2022%2C_14.jpg/1920px-Perth_CBD_skyline%2C_Western_Australia%2C_2022%2C_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Kgbo / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 5,
+      "shows": "Australia city skyline"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Australia department and businesses hit by cyberattacks",
+    "people": [],
+    "image_query": "Canberra skyline",
+    "image_queries": [
+     "Australian Parliament House",
+     "department of home affairs building",
+     "canberra city",
+     "computer server room"
+    ],
+    "image_style": "incident",
+    "location": "Australia",
+    "nearby_city": "Canberra, Australia",
+    "event_query": "Australia cyber attack",
+    "topic_photo": "computer keyboard",
+    "label": "WORLD",
+    "action_subject": "computer servers",
+    "news_time": "2026-12-20T00:29:45+00:00"
+   },
+   "created_at": "2026-12-20T04:16:47.694722+00:00",
+   "news_time": "2026-12-20T00:29:45+00:00",
+   "news_latest": "2026-12-20T03:55:02+00:00",
+   "importance": 6,
+   "caption": "Australia department and businesses hit by cyberattacks\n\nAustralia's Department of Home Affairs and businesses including Aldi and Kmart face cyberattacks. The department took certain non-core online services offline as hacks continue.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Australia #CyberSecurity #WorldNews #7SeasNews",
+   "photo_line": "📷 5/10 Australia city skyline",
+   "status": "posted",
+   "tg_message_id": 1804,
+   "tg_file_id": "AgACAgUAAxkDAAIHDGsnVrKWr5SijRBehjJMYfPb99aHAAKJE2sbTzI4VT7IThqZi6WMAQADAgADdwADPQQ",
+   "queued_at": "2026-12-20T04:16:50.679453+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-20T04:16:50.679482+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122121994731548584",
+   "posted_at": "2026-12-20T04:16:51.069078+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 19 · 11:16 PM New York · 9:46 AM Sri Lanka\n\n<b>Australia department and businesses hit by cyberattacks</b>\n<i>Al Jazeera, The Guardian</i>\n🟢 <b>Latest:</b> 9:25 AM Sri Lanka (21 min ago) · first reported 5:59 AM\n📷 5/10 Australia city skyline\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122121994731548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1522,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122121994731548584_2646182629215176"
   }
  },
  "seen_links": [
-  "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
-  "https://news.sky.com/story/human-remains-found-after-shark-attack-on-surfer-in-australia-13620642",
   "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
   "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza",
   "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
@@ -12329,26 +12414,11 @@
   "https://www.washingtonpost.com/politics/2026/12/19/what-know-about-epstein-files-transparency-act-ii/",
   "https://news.sky.com/story/melania-trump-hits-out-at-baseless-epstein-lies-from-republican-congressman-13625950",
   "https://www.washingtonexaminer.com/news/white-house/4840737/melania-trump-demand-massie-apologize-epstein-files-embarrassing/",
-  "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+  "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
  ],
  "recent_topics": [
-  [
-   "2026-12-17T04:15:55.115747+00:00",
-   [
-    "25",
-    "actively",
-    "back",
-    "harri",
-    "healthcar",
-    "kamala",
-    "minimum",
-    "run",
-    "think",
-    "universal",
-    "wag"
-   ],
-   "skipped"
-  ],
   [
    "2026-12-17T04:46:29.131035+00:00",
    [
@@ -14994,19 +15064,33 @@
     "trump"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-20T04:16:50.679305+00:00",
+   [
+    "affair",
+    "affect",
+    "aldi",
+    "among",
+    "australia",
+    "brac",
+    "cyber-attack",
+    "cyberattack",
+    "department",
+    "hit",
+    "hom",
+    "kmart"
+   ],
+   "b7d67774d7"
   ]
  ],
- "last_draft_at": "2026-12-20T04:01:29.730341+00:00",
+ "last_draft_at": "2026-12-20T04:16:00.030399+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-20T04:00:48.720131+00:00",
  "run_log": [
-  "12-20 01:53:01 run start",
-  "12-20 01:53:56 listening 11 min",
-  "12-20 02:04:49 listening done",
-  "12-20 02:04:49 run end after 707 s",
   "12-20 02:05:21 run start",
   "12-20 02:05:44 listening 11 min",
   "12-20 02:17:09 listening done",
@@ -15042,12 +15126,15 @@
   "12-20 04:00:48 run start",
   "12-20 04:01:38 listening 11 min",
   "12-20 04:12:35 listening done",
-  "12-20 04:12:35 run end after 707 s"
+  "12-20 04:12:35 run end after 707 s",
+  "12-20 04:15:59 run start",
+  "12-20 04:17:06 listening 10 min",
+  "12-20 04:27:35 listening done",
+  "12-20 04:27:35 run end after 696 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/20120823-Wreckage_%2833365598765%29.jpg/1920px-20120823-Wreckage_%2833365598765%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Cranes_at_the_Port_of_Halifax_%28Nova_Scotia%29.jpg/1920px-Cranes_at_the_Port_of_Halifax_%28Nova_Scotia%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Mark_Carney_neutral_background_%28blue%29.png/1280px-Mark_Carney_neutral_background_%28blue%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/SSG_Desiree_Palacios_makes_final_settings_on_her_camera_before_a_sortie_in_a_F-16D_Fighting_Falcon.jpg/1920px-SSG_Desiree_Palacios_makes_final_settings_on_her_camera_before_a_sortie_in_a_F-16D_Fighting_Falcon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -15086,7 +15173,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Tim_Scott_%2853298993894%29.jpg/1280px-Tim_Scott_%2853298993894%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/2019-07-21_City_Sightseeing_Kyiv_bus.jpg/1920px-2019-07-21_City_Sightseeing_Kyiv_bus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1920px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Flags_and_demonstrators_Protests_against_Netanyahu_2020_Jerusalem.jpg/1920px-Flags_and_demonstrators_Protests_against_Netanyahu_2020_Jerusalem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Flags_and_demonstrators_Protests_against_Netanyahu_2020_Jerusalem.jpg/1920px-Flags_and_demonstrators_Protests_against_Netanyahu_2020_Jerusalem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Perth_CBD_skyline%2C_Western_Australia%2C_2022%2C_14.jpg/1920px-Perth_CBD_skyline%2C_Western_Australia%2C_2022%2C_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -19154,21 +19242,6 @@
    "demonstrators with flags"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/A_courtroom_at_the_Cherokee_County_Courthouse_in_North_Carolina%2C_United_States_01.jpg/1920px-A_courtroom_at_the_Cherokee_County_Courthouse_in_North_Carolina%2C_United_States_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|e1a882fd": {
-    "s": 7,
-    "w": "courtroom interior",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Doors_Open_Milwaukee_2023_37_%28Federal_Building--courtroom_of_Hon._Lynn_Adelman%29.jpg/1920px-Doors_Open_Milwaukee_2023_37_%28Federal_Building--courtroom_of_Hon._Lynn_Adelman%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|e1a882fd": {
-    "s": 10,
-    "w": "courtroom interior",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/%C5%A0koda_Fabia_JP_Gradsko_stambeno-hitne_intervencije.jpg/1920px-%C5%A0koda_Fabia_JP_Gradsko_stambeno-hitne_intervencije.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|b3ab9381": {
-    "s": 0,
-    "w": "emergency vehicle in Belgrade",
-    "p": "Score is 0 because the photo shows a car, which falls under the rule: 'a car, fo"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Tune_it_safe%2C_EMS_2023%2C_Essen_%28P1170003%29.jpg/1920px-Tune_it_safe%2C_EMS_2023%2C_Essen_%28P1170003%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|b3ab9381": {
     "s": 0,
     "w": "German police concept van",
@@ -21653,6 +21726,21 @@
     "s": 9,
     "w": "protesters with Israeli flags",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Micron_MTC40F204681RC48BA1R_20240407_076.jpg/1920px-Micron_MTC40F204681RC48BA1R_20240407_076.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|1b8d6abd": {
+    "s": 0,
+    "w": "RAM stick",
+    "p": "close-up of a small object (RAM chip), not computer servers"
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/c/c0/Sidney_Australia_Skyline_1994.jpg|1b8d6abd": {
+    "s": 4,
+    "w": "Sydney Opera House and skyline",
+    "p": "Story is about cyberattacks, photo shows a city skyline"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Perth_CBD_skyline%2C_Western_Australia%2C_2022%2C_14.jpg/1920px-Perth_CBD_skyline%2C_Western_Australia%2C_2022%2C_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|1b8d6abd": {
+    "s": 5,
+    "w": "Australia city skyline",
+    "p": "City skyline for cyberattack story"
    }
   }
  },
@@ -21664,10 +21752,10 @@
   "2026-12-16": 31,
   "2026-12-17": 31,
   "2026-12-18": 31,
-  "2026-12-19": 15
+  "2026-12-19": 16
  },
- "last_auto_at": "2026-12-20T01:28:36.383688+00:00",
- "last_post_at": "2026-12-20T01:28:41.802999+00:00",
+ "last_auto_at": "2026-12-20T04:16:51.069078+00:00",
+ "last_post_at": "2026-12-20T04:16:56.497084+00:00",
  "reels_count": {
   "2026-12-12": 3,
   "2026-12-13": 3,
