@@ -10036,9 +10036,6 @@
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/americas/us-politics/us-government-plane-russia-visit-moscow-b3097613.html",
-  "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-  "https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count",
   "https://www.washingtonexaminer.com/news/senate/4824493/kennedy-lutnick-export-controls-nvidia-china-chips/",
   "https://www.nytimes.com/2026/12/06/us/politics/howard-lutnick-republicans.html",
   "https://thehill.com/homenews/senate/6261996-kennedy-accuses-commerce-nvidia-leak/",
@@ -12035,7 +12032,10 @@
   "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
   "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
   "https://thehill.com/homenews/senate/6293325-kennedy-nividia-national-security/",
-  "https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy/"
+  "https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy/",
+  "https://www.independent.co.uk/news/world/americas/us-politics/mike-johnson-trump-family-profits-b3105991.html",
+  "https://thehill.com/homenews/house/6293322-johnson-dodges-trump-corruption-claims/",
+  "https://thehill.com/homenews/house/6293292-johnson-votes-epstein-transparency/"
  ],
  "recent_topics": [
   [
@@ -14341,17 +14341,13 @@
    "4106d6cae1"
   ]
  ],
- "last_draft_at": "2026-12-20T18:34:39.091647+00:00",
+ "last_draft_at": "2026-12-20T18:46:54.687554+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-20T17:57:36.205212+00:00",
  "run_log": [
-  "12-20 16:30:40 run start",
-  "12-20 16:31:14 listening 11 min",
-  "12-20 16:42:07 listening done",
-  "12-20 16:42:07 run end after 687 s",
   "12-20 16:45:40 run start",
   "12-20 16:45:52 listening 11 min",
   "12-20 16:57:11 listening done",
@@ -14387,7 +14383,11 @@
   "12-20 18:34:38 run start",
   "12-20 18:34:40 listening 11 min",
   "12-20 18:46:23 listening done",
-  "12-20 18:46:23 run end after 704 s"
+  "12-20 18:46:23 run end after 704 s",
+  "12-20 18:46:54 run start",
+  "12-20 18:47:26 listening 11 min",
+  "12-20 18:58:44 listening done",
+  "12-20 18:58:44 run end after 710 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
