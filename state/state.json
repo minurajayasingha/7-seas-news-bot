@@ -10062,8 +10062,6 @@
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss",
-  "https://www.nbcnews.com/news/obituaries/marlyne-barrett-dead-age-48-rcna613079",
   "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
   "https://www.aljazeera.com/video/newsfeed/2026/12/6/irans-ski-resort-where-you-can-hit-the-slopes-before-work?traffic_source=rss",
@@ -12061,7 +12059,9 @@
   "https://www.newsweek.com/netanyahu-backed-protest-erupts-into-violence-in-israel-12843742",
   "https://www.nbcnews.com/meet-the-press/video/thomas-massie-defends-comments-that-the-epstein-files-are-embarrassing-for-melania-trump-275615301691",
   "https://www.nbcnews.com/meet-the-press/video/thomas-massie-says-the-republican-presidential-nominee-must-condemn-iran-war-to-win-in-2028-275616325551",
-  "https://www.npr.org/2026/12/20/nx-s1-6085578/politics-chat-republicans-break-with-trump-on-the-epstein-files"
+  "https://www.npr.org/2026/12/20/nx-s1-6085578/politics-chat-republicans-break-with-trump-on-the-epstein-files",
+  "https://www.newsweek.com/tim-scott-says-hes-losing-confidence-in-trump-admin-officials-12844013",
+  "https://www.nbcnews.com/politics/congress/tim-scott-howard-lutnick-nvidia-megaspeed-chip-smuggling-china-rcna615593"
  ],
  "recent_topics": [
   [
@@ -14529,19 +14529,39 @@
     "win"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-20T16:45:52.637835+00:00",
+   [
+    "admin",
+    "china",
+    "chip",
+    "confidenc",
+    "diversion",
+    "gav",
+    "hear",
+    "hes",
+    "howard",
+    "los",
+    "lutnick",
+    "official",
+    "scott",
+    "tim",
+    "trump",
+    "truth",
+    "unsur",
+    "whol"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-20T16:30:40.873153+00:00",
+ "last_draft_at": "2026-12-20T16:45:40.574011+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-20T16:00:47.665820+00:00",
  "run_log": [
-  "12-20 14:21:57 run start",
-  "12-20 14:22:14 listening 11 min",
-  "12-20 14:33:32 listening done",
-  "12-20 14:33:32 run end after 695 s",
   "12-20 14:37:45 run start",
   "12-20 14:38:17 listening 11 min",
   "12-20 14:49:35 listening done",
@@ -14577,7 +14597,11 @@
   "12-20 16:30:40 run start",
   "12-20 16:31:14 listening 11 min",
   "12-20 16:42:07 listening done",
-  "12-20 16:42:07 run end after 687 s"
+  "12-20 16:42:07 run end after 687 s",
+  "12-20 16:45:40 run start",
+  "12-20 16:45:52 listening 11 min",
+  "12-20 16:57:11 listening done",
+  "12-20 16:57:11 run end after 691 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
