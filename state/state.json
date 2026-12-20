@@ -12230,25 +12230,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-17T09:16:28.370258+00:00",
-   [
-    "15",
-    "bill",
-    "deal",
-    "defenc",
-    "defens",
-    "extension",
-    "fisa",
-    "hous",
-    "reach",
-    "reject",
-    "third",
-    "tim",
-    "trillion"
-   ],
-   "fea521a5f7"
-  ],
-  [
    "2026-12-17T09:29:17.669481+00:00",
    [
     "america",
@@ -14798,17 +14779,13 @@
    "8ee83aa284"
   ]
  ],
- "last_draft_at": "2026-12-20T09:01:20.645362+00:00",
+ "last_draft_at": "2026-12-20T09:15:36.631665+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-20T09:00:47.752513+00:00",
  "run_log": [
-  "12-20 07:00:20 run start",
-  "12-20 07:01:28 listening 10 min",
-  "12-20 07:11:58 listening done",
-  "12-20 07:11:58 run end after 698 s",
   "12-20 07:12:29 run start",
   "12-20 07:12:37 listening 11 min",
   "12-20 07:23:56 listening done",
@@ -14844,7 +14821,11 @@
   "12-20 09:00:47 run start",
   "12-20 09:01:28 listening 11 min",
   "12-20 09:12:23 listening done",
-  "12-20 09:12:23 run end after 696 s"
+  "12-20 09:12:23 run end after 696 s",
+  "12-20 09:15:36 run start",
+  "12-20 09:15:55 listening 11 min",
+  "12-20 09:27:13 listening done",
+  "12-20 09:27:13 run end after 697 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
