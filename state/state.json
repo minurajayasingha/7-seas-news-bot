@@ -9005,12 +9005,100 @@
     "shares": 0
    },
    "stats_at": "2026-12-21T07:17:26.101036+00:00"
+  },
+  "cd3c0e372f": {
+   "id": "cd3c0e372f",
+   "headline": "Ukraine launches fresh strikes on Crimean bridge",
+   "summary": "Ukraine claims responsibility for fresh strikes on the Crimean bridge, halting rail traffic across the crossing. According to reports, the structure connects Russia to the occupied Crimean Peninsula.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Strikes damaged the arch of the railway section.",
+    "Officials inspected the structure for damage.",
+    "Destroying the structure is one of Ukraine's main objectives."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#UkraineRussiaWar",
+    "#CrimeanBridge",
+    "#WorldNews"
+   ],
+   "sources": [
+    "BBC",
+    "New York Times",
+    "The Independent"
+   ],
+   "link": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-kerch-bridge-attack-crimea-putin-zelensky-b3106111.html",
+   "links": [
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-kerch-bridge-attack-crimea-putin-zelensky-b3106111.html"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "New York Times",
+     "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Ukraine",
+    "lat": 50.45,
+    "lon": 30.51666667,
+    "country": "Ukraine",
+    "state": "",
+    "pin": false,
+    "fit": true
+   },
+   "img_post": {
+    "headline": "Ukraine launches fresh strikes on Crimean bridge",
+    "people": [],
+    "image_query": "Crimean bridge",
+    "image_queries": [
+     "Kerch Strait bridge",
+     "railway bridge crossing",
+     "Crimean coastline",
+     "bridge structure damage"
+    ],
+    "image_style": "incident",
+    "location": "Crimea",
+    "nearby_city": "Simferopol, Crimea",
+    "event_query": "Crimean bridge attack",
+    "topic_photo": "railway bridge",
+    "label": "CONFLICT",
+    "action_subject": "damaged railway bridge",
+    "news_time": "2026-12-21T02:50:08+00:00"
+   },
+   "created_at": "2026-12-21T07:46:16.459592+00:00",
+   "news_time": "2026-12-21T02:50:08+00:00",
+   "news_latest": "2026-12-21T07:23:22+00:00",
+   "importance": 9,
+   "caption": "Ukraine launches fresh strikes on Crimean bridge\n\nUkraine claims responsibility for fresh strikes on the Crimean bridge, halting rail traffic across the crossing. According to reports, the structure connects Russia to the occupied Crimean Peninsula.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#UkraineRussiaWar #CrimeanBridge #WorldNews #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1830,
+   "tg_file_id": "AgACAgUAAxkDAAIHJmso2UriDwHnV78EUluyaOmQYYeMAAKGE2sb0sFJVeI8-Z61K-XWAQADAgADdwADPQQ",
+   "queued_at": "2026-12-21T07:46:18.771293+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-21T07:46:18.771330+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122122355757548584",
+   "posted_at": "2026-12-21T07:46:19.131482+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 21 · 2:46 AM New York · 1:16 PM Sri Lanka\n\n<b>Ukraine launches fresh strikes on Crimean bridge</b>\n<i>BBC, New York Times, The Independent</i>\n🟢 <b>Latest:</b> 12:53 PM Sri Lanka (23 min ago) · first reported 8:20 AM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122122355757548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1550,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122122355757548584_1740080857528127"
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
-  "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
-  "https://kyivindependent.com/ukraine-now-shooting-down-80-of-russias-jet-powered-drones-drapatyi-says/",
   "https://www.cbsnews.com/news/chuck-schumer-retiring-2028-senate-democrats/",
   "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retire-senate.html",
   "https://www.foxnews.com/politics/singham-tied-socialist-groups-protest-schumer-dem-announces-retirement",
@@ -11007,29 +11095,12 @@
   "https://abcnews.com/International/wireStory/key-partner-malaysia-anwars-government-pulls-support-ministers-139084236",
   "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
   "https://www.independent.co.uk/news/world/europe/russia-ukraine-ceasefire-trump-putin-christmas-b3106135.html",
-  "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength"
+  "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength",
+  "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-kerch-bridge-attack-crimea-putin-zelensky-b3106111.html",
+  "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+  "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
  ],
  "recent_topics": [
-  [
-   "2026-12-18T07:46:50.278197+00:00",
-   [
-    "16",
-    "advanc",
-    "avila",
-    "beat",
-    "copa",
-    "del",
-    "last",
-    "madrid",
-    "reach",
-    "real",
-    "rey",
-    "spain",
-    "strik",
-    "viniciu"
-   ],
-   "skipped"
-  ],
   [
    "2026-12-18T08:30:57.893539+00:00",
    [
@@ -13199,19 +13270,41 @@
     "support"
    ],
    "1fc80b1fb5"
+  ],
+  [
+   "2026-12-21T07:46:18.771167+00:00",
+   [
+    "another",
+    "bridg",
+    "claim",
+    "crimea",
+    "crimean",
+    "destruction",
+    "fresh",
+    "halt",
+    "key",
+    "kyiv",
+    "launch",
+    "priz",
+    "putin",
+    "rail",
+    "section",
+    "strik",
+    "traffic",
+    "ukrain",
+    "ukraine-russia",
+    "war"
+   ],
+   "cd3c0e372f"
   ]
  ],
- "last_draft_at": "2026-12-21T07:30:47.919921+00:00",
+ "last_draft_at": "2026-12-21T07:45:40.168313+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-21T07:17:26.101036+00:00",
  "run_log": [
-  "12-21 05:30:42 run start",
-  "12-21 05:32:22 listening 10 min",
-  "12-21 05:42:24 listening done",
-  "12-21 05:42:24 run end after 701 s",
   "12-21 05:45:39 run start",
   "12-21 05:45:48 listening 11 min",
   "12-21 05:57:07 listening done",
@@ -13247,7 +13340,11 @@
   "12-21 07:30:47 run start",
   "12-21 07:30:57 listening 11 min",
   "12-21 07:42:17 listening done",
-  "12-21 07:42:17 run end after 690 s"
+  "12-21 07:42:17 run end after 690 s",
+  "12-21 07:45:39 run start",
+  "12-21 07:46:32 listening 11 min",
+  "12-21 07:57:26 listening done",
+  "12-21 07:57:26 run end after 706 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -17380,21 +17477,6 @@
    "aircraft carrier"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/United_Nations_General_Assembly_Hall_-_Closeup_of_Emblem.jpg/1920px-United_Nations_General_Assembly_Hall_-_Closeup_of_Emblem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|d9ad9c65": {
-    "s": 0,
-    "w": "United Nations General Assembly Hall",
-    "p": "wrong location and event for a G20 summit in Miami"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Freedom_Tower%2C_Miami%2C_Southeast_view_20160709_1.jpg/1920px-Freedom_Tower%2C_Miami%2C_Southeast_view_20160709_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|d9ad9c65": {
-    "s": 6,
-    "w": "Freedom Tower in Miami",
-    "p": "Generic building in Miami instead of G20 summit"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Downtown_Port_au_Prince_%284312195974%29.jpg/1920px-Downtown_Port_au_Prince_%284312195974%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|1dbec456": {
-    "s": 5,
-    "w": "street scene in Haiti",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Vladimir_Putin_on_CSTO_summit_%282012-05-15%29.jpg/1280px-Vladimir_Putin_on_CSTO_summit_%282012-05-15%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Vladimir Putin": {
     "s": 10,
     "w": "Vladimir Putin sitting at table",
@@ -19879,6 +19961,21 @@
     "s": 10,
     "w": "Anwar Ibrahim shaking hands",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Most_nad_Prutem.jpg/1920px-Most_nad_Prutem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|7e6dddeb": {
+    "s": 0,
+    "w": "railway bridge over river",
+    "p": "Wrong location (not Crimea)"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Damaged_railway_bridge_at_Sigatoka.jpg/1920px-Damaged_railway_bridge_at_Sigatoka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|7e6dddeb": {
+    "s": 0,
+    "w": "bridge over a river",
+    "p": "wrong location (not Crimea)"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Crimea._Yevpatoria._Revolution_street_P9161359_2600.jpg/1920px-Crimea._Yevpatoria._Revolution_street_P9161359_2600.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|7e6dddeb": {
+    "s": 0,
+    "w": "street tram in city",
+    "p": "Wrong place and subject: shows a street tram, not the Crimean bridge."
    }
   }
  },
@@ -19890,10 +19987,10 @@
   "2026-12-18": 31,
   "2026-12-19": 16,
   "2026-12-20": 16,
-  "2026-12-21": 3
+  "2026-12-21": 4
  },
- "last_auto_at": "2026-12-21T06:53:54.246437+00:00",
- "last_post_at": "2026-12-21T06:53:59.621518+00:00",
+ "last_auto_at": "2026-12-21T07:46:19.131482+00:00",
+ "last_post_at": "2026-12-21T07:46:23.268277+00:00",
  "reels_count": {
   "2026-12-14": 3,
   "2026-12-15": 3,
