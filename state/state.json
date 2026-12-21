@@ -8767,8 +8767,6 @@
   }
  },
  "seen_links": [
-  "https://abcnews.com/International/wireStory/pope-leo-xiv-visit-croatia-slovenia-confirmed-trips-138717636",
-  "https://www.theguardian.com/world/2026/dec/07/far-right-afd-germany-saxony-anhalt-state-premier-vote",
   "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
   "https://www.france24.com/en/tv-shows/focus/20261207-germany-s-far-right-afd-party-seeks-to-end-church-asylum-in-saxony-anhalt",
   "https://www.france24.com/en/video/20261207-sad-and-angry-killing-of-chinese-chef-sparks-anger-in-new-york-and-beijing",
@@ -10766,7 +10764,9 @@
   "https://kyivindependent.com/poland-foils-russian-plot-to-set-fire-to-tires-destined-for-ukrainian-military-vehicles/",
   "https://www.france24.com/en/europe/20261221-polish-authorities-arrest-four-for-alleged-sabotage-on-behalf-of-russia",
   "https://www.cbsnews.com/news/mexico-claudia-sheinbaum-warns-military-intervention-cuba-us-pressure/",
-  "https://www.washingtonpost.com/politics/2026/12/21/top-democrat-says-trump-needs-congresss-approval-any-military-action-cuba/"
+  "https://www.washingtonpost.com/politics/2026/12/21/top-democrat-says-trump-needs-congresss-approval-any-military-action-cuba/",
+  "https://www.washingtonexaminer.com/policy/healthcare/4841457/what-to-know-three-mers-cases-china/",
+  "https://www.upi.com/Top_News/World-News/2026/12/21/MERS/3851797853946/"
  ],
  "recent_topics": [
   [
@@ -13079,17 +13079,13 @@
    "d2487a8d65"
   ]
  ],
- "last_draft_at": "2026-12-21T18:46:01.424537+00:00",
+ "last_draft_at": "2026-12-21T19:00:42.773869+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-21T18:15:46.482313+00:00",
  "run_log": [
-  "12-21 16:35:23 run start",
-  "12-21 16:35:42 listening 11 min",
-  "12-21 16:47:02 listening done",
-  "12-21 16:47:02 run end after 698 s",
   "12-21 16:47:31 run start",
   "12-21 16:47:43 listening 11 min",
   "12-21 16:59:03 listening done",
@@ -13125,7 +13121,11 @@
   "12-21 18:46:00 run start",
   "12-21 18:46:02 listening 11 min",
   "12-21 18:57:47 listening done",
-  "12-21 18:57:47 run end after 706 s"
+  "12-21 18:57:47 run end after 706 s",
+  "12-21 19:00:42 run start",
+  "12-21 19:01:08 listening 11 min",
+  "12-21 19:12:26 listening done",
+  "12-21 19:12:26 run end after 703 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
