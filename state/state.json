@@ -11003,24 +11003,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-18T10:31:05.439881+00:00",
-   [
-    "11",
-    "arrest",
-    "attack",
-    "israel",
-    "media",
-    "pro-netanyahu",
-    "protect",
-    "protest",
-    "right-w",
-    "turn",
-    "violent",
-    "vow"
-   ],
-   "fcae913a52"
-  ],
-  [
    "2026-12-18T11:10:37.188711+00:00",
    [
     "deal",
@@ -13276,17 +13258,13 @@
    "0cfa0018bb"
   ]
  ],
- "last_draft_at": "2026-12-21T10:18:54.786844+00:00",
+ "last_draft_at": "2026-12-21T10:30:57.020104+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-21T10:18:16.824853+00:00",
  "run_log": [
-  "12-21 08:00:59 run start",
-  "12-21 08:01:19 listening 11 min",
-  "12-21 08:12:39 listening done",
-  "12-21 08:12:39 run end after 699 s",
   "12-21 08:15:47 run start",
   "12-21 08:16:29 listening 11 min",
   "12-21 08:27:23 listening done",
@@ -13322,7 +13300,11 @@
   "12-21 10:18:16 run start",
   "12-21 10:19:53 listening 10 min",
   "12-21 10:29:57 listening done",
-  "12-21 10:29:57 run end after 700 s"
+  "12-21 10:29:57 run end after 700 s",
+  "12-21 10:30:52 run start",
+  "12-21 10:31:05 listening 11 min",
+  "12-21 10:42:23 listening done",
+  "12-21 10:42:23 run end after 691 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
