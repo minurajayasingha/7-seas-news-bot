@@ -9178,11 +9178,6 @@
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkots-new-government-will-be-more-stable-than-people?traffic_source=rss",
-  "https://www.france24.com/en/video/20261207-us-senate-democratic-leader-chuck-schumer-to-step-down-in-2028",
-  "https://www.washingtonpost.com/politics/2026/12/07/schumer-goes-out-top-unlike-many-aging-leaders/",
-  "https://www.france24.com/en/video/20261207-twister-tears-through-arkansas-as-us-south-hit-by-multiple-tornadoes",
-  "https://www.independent.co.uk/news/world/americas/tornado-siloam-springs-arkansas-damage-b3097937.html",
   "https://www.nbcnews.com/weather/tornadoes/tornado-injures-least-25-arkansas-dangerous-storm-system-pushes-south-rcna613237",
   "https://www.euronews.com/video/2026/12/07/ukraine-facial-prostheses-help-soldiers-and-civilians-rebuild-their-lives",
   "https://kyivindependent.com/german-intelligence-to-help-ukraine-target-sites-in-russia-public-broadcaster-says/",
@@ -11177,7 +11172,12 @@
   "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
   "https://www.aljazeera.com/news/2026/12/21/netanyahus-strategy-turn-violent-protests-into-a-path-back-to-power?traffic_source=rss",
   "https://abcnews.com/International/wireStory/18-killed-2-separate-bus-crashes-south-africa-139087501",
-  "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12?traffic_source=rss"
+  "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12?traffic_source=rss",
+  "https://www.upi.com/Top_News/World-News/2026/12/21/iran-assassination-car-explosion/1471797800870/",
+  "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss",
+  "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
+  "https://www.france24.com/en/video/20261221-france-s-barrot-first-fm-to-enter-gaza-since-war",
+  "https://www.france24.com/en/france/20261221-france-s-barrot-says-enters-gaza-briefly-first-foreign-minister-since-war"
  ],
  "recent_topics": [
   [
@@ -13465,17 +13465,13 @@
    "67362ba259"
   ]
  ],
- "last_draft_at": "2026-12-21T12:45:41.876146+00:00",
+ "last_draft_at": "2026-12-21T13:00:48.832456+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-21T12:15:49.344463+00:00",
  "run_log": [
-  "12-21 10:30:52 run start",
-  "12-21 10:31:05 listening 11 min",
-  "12-21 10:42:23 listening done",
-  "12-21 10:42:23 run end after 691 s",
   "12-21 10:45:41 run start",
   "12-21 10:45:59 listening 11 min",
   "12-21 10:57:18 listening done",
@@ -13511,7 +13507,11 @@
   "12-21 12:45:41 run start",
   "12-21 12:46:01 listening 11 min",
   "12-21 12:57:20 listening done",
-  "12-21 12:57:20 run end after 698 s"
+  "12-21 12:57:20 run end after 698 s",
+  "12-21 13:00:47 run start",
+  "12-21 13:03:16 listening 9 min",
+  "12-21 13:12:29 listening done",
+  "12-21 13:12:29 run end after 701 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -21723,7 +21723,11 @@
     "Floods and landslides kill at least 19 people in Ecuador",
     "Israeli Prime Minister Gadi Eisenkot condemns protest violence injuring police",
     "Drone strikes kill people at displacement camp in Sudan"
-   ]
+   ],
+   "done": {
+    "tt1": true,
+    "log1": true
+   }
   }
  },
  "run_once_done": [
