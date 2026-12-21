@@ -7596,12 +7596,11 @@
    "importance": 7,
    "caption": "Congress works through priorities while protests turn violent\n\nSenators worked through the weekend to finish a slate of priorities before Democrats take control of Congress. Meanwhile, some protests against Israel's new government turned violent.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Congress #Israel #WorldNews #7SeasNews",
    "photo_line": "📷 no fitting photo (brand design)",
-   "status": "pending",
+   "status": "expired",
    "tg_message_id": 1839,
    "tg_file_id": "AgACAgUAAxkDAAIHL2spGK7WcbVjn9rdpn1SjFDUIZngAAIaFGsb0sFJVTg0DLjPkceNAQADAgADdwADPQQ",
-   "extra_msgs": [
-    1840
-   ]
+   "extra_msgs": [],
+   "cleared": true
   },
   "67362ba259": {
    "id": "67362ba259",
@@ -13009,17 +13008,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-21T19:49:26.325681+00:00",
+ "last_draft_at": "2026-12-21T20:01:29.255136+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-21T19:15:39.306752+00:00",
  "run_log": [
-  "12-21 17:31:06 run start",
-  "12-21 17:31:55 listening 11 min",
-  "12-21 17:42:49 listening done",
-  "12-21 17:42:49 run end after 703 s",
   "12-21 17:45:40 run start",
   "12-21 17:46:37 listening 11 min",
   "12-21 17:57:05 listening done",
@@ -13055,7 +13050,11 @@
   "12-21 19:49:25 run start",
   "12-21 19:50:01 listening 11 min",
   "12-21 20:00:56 listening done",
-  "12-21 20:00:56 run end after 690 s"
+  "12-21 20:00:56 run end after 690 s",
+  "12-21 20:01:28 run start",
+  "12-21 20:01:47 listening 11 min",
+  "12-21 20:13:08 listening done",
+  "12-21 20:13:08 run end after 699 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
