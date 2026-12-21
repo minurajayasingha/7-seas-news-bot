@@ -9080,8 +9080,6 @@
   }
  },
  "seen_links": [
-  "https://kyivindependent.com/german-intelligence-to-help-ukraine-target-sites-in-russia-public-broadcaster-says/",
-  "https://www.upi.com/Top_News/US/2026/12/07/extended-market-trading-hours-start/9401796634641/",
   "https://www.independent.co.uk/news/world/asia/wall-street-asian-investors-us-stocks-nasdaq-b3097800.html",
   "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss",
   "https://www.independent.co.uk/news/world/americas/thomas-begay-navajo-code-talker-b3097782.html",
@@ -11079,7 +11077,9 @@
   "https://www.france24.com/en/video/20261221-france-s-barrot-first-fm-to-enter-gaza-since-war",
   "https://www.france24.com/en/france/20261221-france-s-barrot-says-enters-gaza-briefly-first-foreign-minister-since-war",
   "https://thehill.com/homenews/house/6294055-thomas-massie-donald-trump-jeffrey-epstein-files-veto-override/",
-  "https://www.independent.co.uk/news/world/americas/us-politics/thomas-massie-melania-trump-epstein-files-veto-b3105975.html"
+  "https://www.independent.co.uk/news/world/americas/us-politics/thomas-massie-melania-trump-epstein-files-veto-b3105975.html",
+  "https://www.today.com/video/jd-vance-hits-back-at-hecklers-during-conservative-conference-275638853965",
+  "https://www.newsweek.com/poll-republican-party-radicalized-jd-vance-12845384"
  ],
  "recent_topics": [
   [
@@ -13344,19 +13344,32 @@
     "uae"
    ],
    "67362ba259"
+  ],
+  [
+   "2026-12-21T13:31:20.374250+00:00",
+   [
+    "becom",
+    "boo",
+    "frustration",
+    "grow",
+    "party",
+    "poll",
+    "radicaliz",
+    "republican",
+    "too",
+    "vanc",
+    "within"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-21T13:16:24.205530+00:00",
+ "last_draft_at": "2026-12-21T13:31:13.998670+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-21T13:15:41.048114+00:00",
  "run_log": [
-  "12-21 11:00:52 run start",
-  "12-21 11:01:12 listening 11 min",
-  "12-21 11:12:30 listening done",
-  "12-21 11:12:30 run end after 697 s",
   "12-21 11:15:37 run start",
   "12-21 11:17:07 listening 10 min",
   "12-21 11:27:10 listening done",
@@ -13392,7 +13405,11 @@
   "12-21 13:15:40 run start",
   "12-21 13:17:11 listening 10 min",
   "12-21 13:27:14 listening done",
-  "12-21 13:27:14 run end after 693 s"
+  "12-21 13:27:14 run end after 693 s",
+  "12-21 13:31:13 run start",
+  "12-21 13:31:20 listening 11 min",
+  "12-21 13:42:40 listening done",
+  "12-21 13:42:40 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
