@@ -9272,8 +9272,6 @@
   }
  },
  "seen_links": [
-  "https://abcnews.com/International/wireStory/convicted-murderer-swaps-places-daughter-escape-belgian-prison-138720851",
-  "https://www.independent.co.uk/news/world/europe/belgium-prisoner-escapes-jessica-lancini-b3098075.html",
   "https://www.france24.com/en/video/20261207-vincent-bollor%C3%A9-french-media-tycoon-slapped-while-entering-court",
   "https://www.aljazeera.com/video/newsfeed/2026/12/7/french-billionaire-bollore-slapped-as-he-arrives-at-court-for-trial?traffic_source=rss",
   "https://www.france24.com/en/video/20261207-french-billionaire-vincent-bollor%C3%A9-slapped-as-he-enters-court-for-trial",
@@ -11271,7 +11269,9 @@
   "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
   "https://www.france24.com/en/technology/20261221-openai-halts-experiment-after-ai-agents-go-rogue-host-group-wedding",
   "https://www.newsweek.com/john-mcentees-chances-of-winning-gop-presidential-nomination-12845824",
-  "https://thehill.com/homenews/campaign/6294226-john-mcentee-tpusa-2028-white-house/"
+  "https://thehill.com/homenews/campaign/6294226-john-mcentee-tpusa-2028-white-house/",
+  "https://www.newsweek.com/abdul-el-sayed-gets-2028-boost-in-new-college-student-poll-12846272",
+  "https://www.cbsnews.com/news/el-sayed-senate-oath-michigan-oldest-known-quran/"
  ],
  "recent_topics": [
   [
@@ -13612,19 +13612,36 @@
     "world"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-21T16:47:43.858432+00:00",
+   [
+    "abdul",
+    "boost",
+    "colleg",
+    "el-say",
+    "get",
+    "january",
+    "known",
+    "michigan",
+    "oath",
+    "oldest",
+    "poll",
+    "quran",
+    "student",
+    "tak",
+    "using"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-21T16:35:24.057094+00:00",
+ "last_draft_at": "2026-12-21T16:47:32.361400+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-21T16:11:14.373100+00:00",
  "run_log": [
-  "12-21 14:31:25 run start",
-  "12-21 14:31:27 listening 11 min",
-  "12-21 14:43:12 listening done",
-  "12-21 14:43:12 run end after 706 s",
   "12-21 14:45:36 run start",
   "12-21 14:46:35 listening 11 min",
   "12-21 14:57:04 listening done",
@@ -13660,7 +13677,11 @@
   "12-21 16:35:23 run start",
   "12-21 16:35:42 listening 11 min",
   "12-21 16:47:02 listening done",
-  "12-21 16:47:02 run end after 698 s"
+  "12-21 16:47:02 run end after 698 s",
+  "12-21 16:47:31 run start",
+  "12-21 16:47:43 listening 11 min",
+  "12-21 16:59:03 listening done",
+  "12-21 16:59:03 run end after 691 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
