@@ -1,96 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "66b63dff8e": {
-   "id": "66b63dff8e",
-   "headline": "Prosecutors invoke anti-terrorism law over New York City subway attacks",
-   "summary": "U.S. prosecutors used a 9/11 anti-terrorism law to bring charges against two individuals accused of violence on the New York City subway system. Meanwhile, the FBI announced the launch of Operation Safe Passage to address violent crime on the transit network.",
-   "label": "US POLITICS",
-   "hook": "",
-   "key_points": [
-    "Charges brought against two people for subway attacks",
-    "Operation Safe Passage launched by the FBI",
-    "Anti-terrorism law from post-9/11 used in prosecution"
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#NewYork",
-    "#Subway",
-    "#USNews"
-   ],
-   "sources": [
-    "Newsweek",
-    "The Independent"
-   ],
-   "link": "https://www.newsweek.com/fbi-announces-charges-as-it-launches-operation-safe-passage-on-nyc-subway-12833921",
-   "links": [
-    [
-     "Newsweek",
-     "https://www.newsweek.com/fbi-announces-charges-as-it-launches-operation-safe-passage-on-nyc-subway-12833921"
-    ],
-    [
-     "The Independent",
-     "https://www.independent.co.uk/news/world/americas/crime/nyc-subway-federal-terrorism-liang-b3104320.html"
-    ]
-   ],
-   "bg": {
-    "type": "map",
-    "photos": [],
-    "location": "New York City, United States",
-    "lat": 40.7128,
-    "lon": -74.0061,
-    "country": "United States of America",
-    "state": ""
-   },
-   "img_post": {
-    "headline": "Prosecutors invoke anti-terrorism law over New York City subway attacks",
-    "people": [],
-    "image_query": "New York City subway station",
-    "image_queries": [
-     "New York subway entrance",
-     "FBI headquarters building",
-     "NYC transit police",
-     "Manhattan street view"
-    ],
-    "image_style": "incident",
-    "location": "New York City, United States",
-    "nearby_city": "New York, New York",
-    "event_query": "New York City subway attack",
-    "topic_photo": "subway station",
-    "label": "US POLITICS",
-    "action_subject": "police officers at work",
-    "news_time": "2026-12-17T08:00:17+00:00"
-   },
-   "created_at": "2026-12-17T11:50:41.556872+00:00",
-   "news_time": "2026-12-17T08:00:17+00:00",
-   "news_latest": "2026-12-17T11:10:53+00:00",
-   "importance": 8,
-   "caption": "Prosecutors invoke anti-terrorism law over New York City subway attacks\n\nU.S. prosecutors used a 9/11 anti-terrorism law to bring charges against two individuals accused of violence on the New York City subway system. Meanwhile, the FBI announced the launch of Operation Safe Passage to address violent crime on the transit network.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#NewYork #Subway #USNews #7SeasNews",
-   "photo_line": "📷 news map (no fitting photo)",
-   "status": "posted",
-   "tg_message_id": 1724,
-   "tg_file_id": "AgACAgUAAxkDAAIGvGsjzJNaCQe53uF-LkTbEHq7x9hKAAK_FGsbhscgVRD5JYig0LA5AQADAgADdwADPQQ",
-   "queued_at": "2026-12-17T11:50:44.052861+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-17T11:50:44.052885+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122121150789548584",
-   "posted_at": "2026-12-17T11:50:44.490789+00:00",
-   "log_text": "✅ <b>Published</b> · Dec 17 · 6:50 AM New York · 5:20 PM Sri Lanka\n\n<b>Prosecutors invoke anti-terrorism law over New York City subway attacks</b>\n<i>Newsweek, The Independent</i>\n🟢 <b>Latest:</b> 4:40 PM Sri Lanka (39 min ago) · first reported 1:30 PM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122121150789548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “Teenager pleads not guilty to murder in New York subway attack”. Tap 🗑 Delete if it's the same news.</i>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 1440,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122121150789548584_2042562506704277",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-20T11:00:40.754095+00:00"
-  },
   "335ac78dfc": {
    "id": "335ac78dfc",
    "headline": "European Union leaders support Ukrainian President Volodymyr Zelenskyy",
@@ -9095,13 +9005,98 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122122398159548584_1073592059095132"
+  },
+  "cb1ba4fe50": {
+   "id": "cb1ba4fe50",
+   "headline": "French prosecutor arrests two people over foiled attack plot",
+   "summary": "French authorities have thwarted a potential attack targeting political figures and media. A French prosecutor states that two individuals have been arrested in connection with the foiled plot.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "Two people were arrested by French authorities.",
+    "The thwarted plot targeted politicians and media."
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#France",
+    "#WorldNews",
+    "#Security"
+   ],
+   "sources": [
+    "ABC News",
+    "The Independent"
+   ],
+   "link": "https://abcnews.com/International/wireStory/french-prosecutor-2-arrested-foiled-attack-plot-targets-139086476",
+   "links": [
+    [
+     "ABC News",
+     "https://abcnews.com/International/wireStory/french-prosecutor-2-arrested-foiled-attack-plot-targets-139086476"
+    ],
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/europe/french-france-paris-fbi-europe-b3106317.html"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "France",
+    "lat": 47.0,
+    "lon": 2.0,
+    "country": "France",
+    "state": "",
+    "pin": false,
+    "fit": true,
+    "_loaded": 0
+   },
+   "img_post": {
+    "headline": "French prosecutor arrests two people over foiled attack plot",
+    "people": [],
+    "image_query": "Paris city skyline",
+    "image_queries": [
+     "French police vehicle",
+     "Paris street",
+     "French flag",
+     "courtroom"
+    ],
+    "image_style": "incident",
+    "location": "France",
+    "nearby_city": "Paris, France",
+    "event_query": "French police operation",
+    "topic_photo": "police car",
+    "label": "WORLD",
+    "action_subject": "police officers at work",
+    "news_time": "2026-12-21T11:03:28+00:00"
+   },
+   "created_at": "2026-12-21T11:46:59.436709+00:00",
+   "news_time": "2026-12-21T11:03:28+00:00",
+   "news_latest": "2026-12-21T11:36:09+00:00",
+   "importance": 7,
+   "caption": "🚨 BREAKING: French prosecutor arrests two people over foiled attack plot\n\nFrench authorities have thwarted a potential attack targeting political figures and media. A French prosecutor states that two individuals have been arrested in connection with the foiled plot.\n\nWhat we know so far:\n• Two people were arrested by French authorities.\n• The thwarted plot targeted politicians and media.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#France #WorldNews #Security #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1838,
+   "tg_file_id": "AgACAgUAAxkDAAIHLmspEbVE30BE8a8AAWwS-4vf2lAZnwACBhRrG9LBSVVW7MyWO1nZegEAAwIAA3cAAz0E",
+   "queued_at": "2026-12-21T11:47:01.740708+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-21T11:47:01.740727+00:00",
+   "post_label": "🤖 Auto-posting + Reel",
+   "fb_post_id": "1413030521900096_122122410237548584",
+   "posted_at": "2026-12-21T11:47:03.147331+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 21 · 6:47 AM New York · 5:17 PM Sri Lanka\n\n<b>French prosecutor arrests two people over foiled attack plot</b>\n<i>ABC News, The Independent</i>\n🟢 <b>Latest:</b> 5:06 PM Sri Lanka (10 min ago) · first reported 4:33 PM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122122410237548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1557,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122122410237548584_1695664401969163",
+   "fb_story_id": "40687740180869401",
+   "fb_reel_id": "1904079167613803",
+   "reel_status": "live"
   }
  },
  "seen_links": [
-  "https://www.france24.com/en/video/20261207-irresponsible-rhetoric-netanyahu-accuses-eisenkot-of-treason-for-proposing-a-minority-government",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/7/ben-gvir-accuses-eisenkot-of-joining-with-terror?traffic_source=rss",
-  "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
-  "https://www.independent.co.uk/news/world/europe/putin-zelensky-britain-markets-ukraine-war-russia-b3097784.html",
   "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
   "https://www.npr.org/2026/12/07/nx-s1-6065244/nvidia-ceo-faces-hearing-with-house-intelligence-committee",
   "https://thehill.com/policy/technology/6262733-hugging-face-ceo-jensen-huang-scandal/",
@@ -11097,7 +11092,11 @@
   "https://thehill.com/homenews/senate/6292217-gop-fear-democrat-senate-control/",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-republicans-impeachment-graveyard-meme-b3106213.html",
   "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss",
-  "https://www.france24.com/en/emmanuel-macron-to-visit-soldiers-in-lebanon"
+  "https://www.france24.com/en/emmanuel-macron-to-visit-soldiers-in-lebanon",
+  "https://abcnews.com/International/wireStory/french-prosecutor-2-arrested-foiled-attack-plot-targets-139086476",
+  "https://www.independent.co.uk/news/world/europe/french-france-paris-fbi-europe-b3106317.html",
+  "https://abcnews.com/International/wireStory/police-kill-polar-bears-mother-cub-iceland-139086730",
+  "https://www.newsweek.com/polar-bears-shot-dead-iceland-issues-stay-indoors-warning-12845037"
  ],
  "recent_topics": [
   [
@@ -13346,19 +13345,50 @@
     "visit"
    ],
    "9ae0493560"
+  ],
+  [
+   "2026-12-21T11:47:01.740592+00:00",
+   [
+    "arrest",
+    "attack",
+    "foil",
+    "french",
+    "includ",
+    "plot",
+    "politician",
+    "prosecutor",
+    "target"
+   ],
+   "cb1ba4fe50"
+  ],
+  [
+   "2026-12-21T11:47:03.147311+00:00",
+   [
+    "bear",
+    "cub",
+    "dead",
+    "iceland",
+    "kill",
+    "likely",
+    "mother",
+    "polar",
+    "polic",
+    "prompt",
+    "shot",
+    "stay-indoor",
+    "trip",
+    "warn"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-21T11:30:40.064319+00:00",
+ "last_draft_at": "2026-12-21T11:46:07.484739+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-21T11:15:37.400797+00:00",
  "run_log": [
-  "12-21 09:15:46 run start",
-  "12-21 09:16:33 listening 11 min",
-  "12-21 09:27:28 listening done",
-  "12-21 09:27:28 run end after 702 s",
   "12-21 09:30:55 run start",
   "12-21 09:33:04 listening 9 min",
   "12-21 09:42:44 listening done",
@@ -13394,7 +13424,11 @@
   "12-21 11:30:39 run start",
   "12-21 11:30:58 listening 11 min",
   "12-21 11:42:16 listening done",
-  "12-21 11:42:16 run end after 696 s"
+  "12-21 11:42:16 run end after 696 s",
+  "12-21 11:46:06 run start",
+  "12-21 11:47:56 listening 10 min",
+  "12-21 11:57:35 listening done",
+  "12-21 11:57:35 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -17527,36 +17561,6 @@
    "beirut, lebanon"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Protest_at_the_Wisconsin_State_Capitol_on_May_13%2C_2011_10966_%286801121666%29.jpg/1920px-Protest_at_the_Wisconsin_State_Capitol_on_May_13%2C_2011_10966_%286801121666%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|b2ccd5de": {
-    "s": 7,
-    "w": "protest crowd with flags",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/008_Blizna.jpg/1920px-008_Blizna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|7adcdb75": {
-    "s": 2,
-    "w": "missile monument at night",
-    "p": "photo shows a monument rather than actual missiles"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Sistema_antia%C3%A9reo_M163_VADS_%28Vulcan_Air_Defense_System%29.jpg/1920px-Sistema_antia%C3%A9reo_M163_VADS_%28Vulcan_Air_Defense_System%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|7adcdb75": {
-    "s": 9,
-    "w": "air defense system",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/MSC_HARMONY_III_%28container_ship%2C_2006%29_in_Port_Koper_%28SIKOP%2C_2024%29.jpg/1920px-MSC_HARMONY_III_%28container_ship%2C_2006%29_in_Port_Koper_%28SIKOP%2C_2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|85247eee": {
-    "s": 0,
-    "w": "container ship docked in port",
-    "p": "wrong story topic, photo shows a container ship instead of a diplomatic meeting"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Donald_Trump_at_Fort_Drum_2018_06.jpg/1280px-Donald_Trump_at_Fort_Drum_2018_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Donald Trump": {
-    "s": 0,
-    "w": "Donald Trump with US soldiers",
-    "p": "shows soldiers instead of meeting Xi Jinping"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Xi_jinping_Brazil_2013.png/1280px-Xi_jinping_Brazil_2013.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Xi Jinping": {
-    "s": 10,
-    "w": "Xi Jinping portrait",
-    "p": ""
-   },
    "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI1LTA0L2RpZ2l0YWxjd2NvbW1vbndlYWx0aGtwNzhnajk3bS1pbWFnZS5qcGc.jpg|85247eee": {
     "s": 0,
     "w": "postcard of United Nations Headquarters",
@@ -20026,6 +20030,36 @@
     "s": 10,
     "w": "Beirut promenade in Lebanon",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Bruneian_police_officer_in_Belait.jpg/1920px-Bruneian_police_officer_in_Belait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|f8049cc2": {
+    "s": 0,
+    "w": "Brunei police officer",
+    "p": "Wrong country and police force (Brunei instead of France)"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Police_car-IMG_6194.jpg/1920px-Police_car-IMG_6194.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|f8049cc2": {
+    "s": 6,
+    "w": "police car parked on street",
+    "p": ""
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/1/17/Paris%2C_France_Skyline_%285987326828%29.jpg|f8049cc2": {
+    "s": 3,
+    "w": "city skyline in France",
+    "p": "shows calm skyline instead of police action"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Downtown%2C_29200_Brest%2C_France_-_panoramio_%2817%29.jpg/1920px-Downtown%2C_29200_Brest%2C_France_-_panoramio_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|f8049cc2": {
+    "s": 2,
+    "w": "French street scene",
+    "p": "No police or action visible"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Rouen_France_Market-Square-01.jpg/1920px-Rouen_France_Market-Square-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|f8049cc2": {
+    "s": 3,
+    "w": "historical buildings on a square",
+    "p": "shows buildings instead of police work or attack plot arrests"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Paris_Skyline_in_July_2022.jpg/1920px-Paris_Skyline_in_July_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|f8049cc2": {
+    "s": 0,
+    "w": "Paris skyline with rooftops",
+    "p": "shows city skyline instead of police action regarding foiled attack"
    }
   }
  },
@@ -20037,10 +20071,10 @@
   "2026-12-18": 31,
   "2026-12-19": 16,
   "2026-12-20": 16,
-  "2026-12-21": 10
+  "2026-12-21": 11
  },
- "last_auto_at": "2026-12-21T11:16:41.518143+00:00",
- "last_post_at": "2026-12-21T11:16:59.720684+00:00",
+ "last_auto_at": "2026-12-21T11:47:03.147331+00:00",
+ "last_post_at": "2026-12-21T11:47:07.931202+00:00",
  "reels_count": {
   "2026-12-14": 3,
   "2026-12-15": 3,
@@ -20048,7 +20082,7 @@
   "2026-12-17": 3,
   "2026-12-18": 3,
   "2026-12-20": 3,
-  "2026-12-21": 2
+  "2026-12-21": 3
  },
  "roundup": {
   "2026-12-13": {
