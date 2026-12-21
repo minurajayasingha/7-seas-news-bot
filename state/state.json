@@ -11003,24 +11003,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-18T05:08:24.833575+00:00",
-   [
-    "americafest",
-    "amfest",
-    "erika",
-    "gop",
-    "hopeful",
-    "kirk",
-    "notic",
-    "open",
-    "put",
-    "republican",
-    "stark",
-    "warn"
-   ],
-   "skipped"
-  ],
-  [
    "2026-12-18T05:20:32.091925+00:00",
    [
     "accus",
@@ -13249,17 +13231,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-21T04:46:04.954338+00:00",
+ "last_draft_at": "2026-12-21T05:01:07.510857+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-21T04:17:00.317098+00:00",
  "run_log": [
-  "12-21 02:31:03 run start",
-  "12-21 02:31:04 listening 11 min",
-  "12-21 02:42:50 listening done",
-  "12-21 02:42:50 run end after 707 s",
   "12-21 03:00:47 run start",
   "12-21 03:01:22 listening 11 min",
   "12-21 03:12:15 listening done",
@@ -13295,7 +13273,11 @@
   "12-21 04:46:04 run start",
   "12-21 04:46:05 listening 11 min",
   "12-21 04:57:51 listening done",
-  "12-21 04:57:51 run end after 707 s"
+  "12-21 04:57:51 run end after 707 s",
+  "12-21 05:00:45 run start",
+  "12-21 05:01:25 listening 11 min",
+  "12-21 05:12:23 listening done",
+  "12-21 05:12:23 run end after 697 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -19959,154 +19941,6 @@
   "2026-12-20": 3
  },
  "roundup": {
-  "2026-12-12": {
-   "status": "built",
-   "plan": {
-    "parts": [
-     {
-      "name": "US NEWS",
-      "tag": "#usnews",
-      "stories": [
-       16,
-       10,
-       6,
-       14
-      ],
-      "hook": "Trump hosts G20 in Miami. Prosecutors seek life term.",
-      "title": "Trump Hosts G20 in Miami as Mangione Faces Life Sentence",
-      "question": "How will the Miami G20 summit shape US foreign policy?",
-      "hashtags": [
-       "#trump",
-       "#g20"
-      ],
-      "tags": [
-       "trump g20",
-       "g20 summit",
-       "luigi mangione",
-       "louisiana runoffs",
-       "us politics",
-       "donald trump"
-      ],
-      "of": 2
-     },
-     {
-      "name": "WORLD NEWS",
-      "tag": "#worldnews",
-      "stories": [
-       11,
-       7,
-       3,
-       4,
-       2,
-       13,
-       8,
-       9,
-       17
-      ],
-      "hook": "Belgian prime minister quits. AfD wins German state.",
-      "title": "Belgian PM Resigns and AfD Wins German State Election",
-      "question": "What does the Belgian government collapse mean for Europe?",
-      "hashtags": [
-       "#belgium",
-       "#germany"
-      ],
-      "tags": [
-       "belgium prime minister",
-       "bart de wever",
-       "afd germany",
-       "puigdemont",
-       "malaysia china",
-       "world news"
-      ],
-      "of": 2
-     }
-    ],
-    "dropped": [
-     {
-      "n": 1,
-      "why": "duplicate of item 2"
-     },
-     {
-      "n": 5,
-      "why": "duplicate of item 6"
-     },
-     {
-      "n": 12,
-      "why": "filler item about discussions"
-     },
-     {
-      "n": 15,
-      "why": "used in yesterday's roundup"
-     }
-    ],
-    "ids": [
-     "17d5aa0fd4",
-     "b515fe0524",
-     "e5fd9008c4",
-     "39456f75d5",
-     "2f21a5ff2e",
-     "6710893158",
-     "c09ac696c1",
-     "8b576dd550",
-     "11fa03b33c",
-     "8c7e05a40e",
-     "fee141db2d",
-     "d5be3771d2",
-     "3a6e8553d0",
-     "d185743526",
-     "055a1d3f1f",
-     "59d0e1edd9",
-     "f0dee5f1a9"
-    ]
-   },
-   "heads": [
-    "Explosions occur at defense plant in Belgrade, Serbia",
-    "Explosions at Serbian factory injure multiple people and force evacuations",
-    "Former Catalan President Puigdemont returns to Barcelona",
-    "Malaysia opens Beijing-backed rail link as Anwar Ibrahim praises China",
-    "Donald Trump endorses candidates in Louisiana House runoffs",
-    "Louisiana holds final House runoffs of the year",
-    "Alternative for Germany wins control of Saxony-Anhalt state",
-    "Airstrike on Houthi run prison in Yemen kills 41 people",
-    "Israeli attacks kill five people and baby is delivered in Gaza",
-    "Federal prosecutors seek life sentence for Luigi Mangione",
-    "Belgian Prime Minister Bart De Wever resigns after budget deadlock",
-    "UK treasury officials visit Washington to discuss debt deal",
-    "Israeli leader Eisenkot names Ron Prosor ambassador to US",
-    "Trump responds to Zelensky invitation to visit Ukraine",
-    "Shooter kills one person during Milwaukee mosque attack",
-    "Donald Trump hosts G20 summit at Miami resort",
-    "Haiti evacuates thousands from Carrefour as forces fight gangs"
-   ],
-   "asked_at": "2026-12-13T05:01:26.891086+00:00",
-   "test": false,
-   "msg_id": 1563,
-   "approved_by": "auto",
-   "approved_at": "2026-12-13T08:15:41.680165+00:00",
-   "dispatch_at": "2026-12-13T08:15:41.680171+00:00",
-   "dispatch_tries": 1,
-   "headlines": [
-    "Donald Trump hosts G20 summit at Miami resort",
-    "Federal prosecutors seek life sentence for Luigi Mangione",
-    "Louisiana holds final House runoffs of the year",
-    "Trump responds to Zelensky invitation to visit Ukraine",
-    "Belgian Prime Minister Bart De Wever resigns after budget deadlock",
-    "Alternative for Germany wins control of Saxony-Anhalt state",
-    "Former Catalan President Puigdemont returns to Barcelona",
-    "Malaysia opens Beijing-backed rail link as Anwar Ibrahim praises China",
-    "Explosions at Serbian factory injure multiple people and force evacuations",
-    "Israeli leader Eisenkot names Ron Prosor ambassador to US",
-    "Airstrike on Houthi run prison in Yemen kills 41 people",
-    "Israeli attacks kill five people and baby is delivered in Gaza",
-    "Haiti evacuates thousands from Carrefour as forces fight gangs"
-   ],
-   "done": {
-    "tt1": true,
-    "log1": true,
-    "tt2": true,
-    "log2": true
-   }
-  },
   "2026-12-13": {
    "status": "built",
    "plan": {
@@ -21554,6 +21388,93 @@
     "tt3": true,
     "log3": true
    }
+  },
+  "2026-12-20": {
+   "status": "asked",
+   "plan": {
+    "parts": [
+     {
+      "name": "US NEWS",
+      "tag": "#usnews",
+      "stories": [
+       3,
+       5,
+       7,
+       8,
+       11,
+       12,
+       15
+      ],
+      "hook": "Congress reforms sports. Senate blocks defense bill.",
+      "title": "Congress approves sweeping overhaul of college sports legisl",
+      "question": "",
+      "hashtags": [],
+      "tags": [],
+      "of": 2
+     },
+     {
+      "name": "WORLD NEWS",
+      "tag": "#worldnews",
+      "stories": [
+       1,
+       2,
+       4,
+       6,
+       13,
+       14,
+       16,
+       9,
+       10
+      ],
+      "hook": "NATO strengthens defenses. Trump seals oil deal.",
+      "title": "NATO focuses on strengthening defenses near Russia and Ukrai",
+      "question": "",
+      "hashtags": [],
+      "tags": [],
+      "of": 2
+     }
+    ],
+    "dropped": [],
+    "ids": [
+     "8ee83aa284",
+     "1d0c9ccc9c",
+     "d3e894f18e",
+     "c6f2289b90",
+     "250281b950",
+     "688a84bc54",
+     "1728f6437c",
+     "611fd31128",
+     "63c25053ad",
+     "77cc1c0f81",
+     "4106d6cae1",
+     "42c2599013",
+     "aff324e62d",
+     "fba19814f3",
+     "9e631ab8ec",
+     "61958d3b11"
+    ]
+   },
+   "heads": [
+    "NATO focuses on strengthening defenses near Russia and Ukraine",
+    "Trump reaches deal with Venezuelan billionaire over oil control",
+    "Congress approves sweeping overhaul of college sports legislation",
+    "Jordan executes nine people including three convicted of church attack",
+    "Senate Defeats $1.15 Trillion Defense Policy Bill",
+    "Hezbollah supporters hold major protest in Beirut",
+    "Senate passes resolution banning sexual relationships between senators and staff",
+    "US Senate confirms more than 100 executive branch nominees",
+    "Israeli Prime Minister Gadi Eisenkot condemns protest violence injuring police",
+    "Drone strikes kill people at displacement camp in Sudan",
+    "Senate passes chip export control bill after Nvidia controversy",
+    "Senators question Commerce Secretary Howard Lutnick over Nvidia",
+    "Iran orders nationwide government shutdown to conserve fuel supplies",
+    "SpaceX halts Starship test flight after propellant leak detected",
+    "Vice President JD Vance heckled at Turning Point conference in Phoenix",
+    "Floods and landslides kill at least 19 people in Ecuador"
+   ],
+   "asked_at": "2026-12-21T05:01:06.960305+00:00",
+   "test": false,
+   "msg_id": 1826
   }
  },
  "run_once_done": [
