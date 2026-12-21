@@ -8994,8 +8994,6 @@
   }
  },
  "seen_links": [
-  "https://abcnews.com/International/wireStory/5-children-killed-heavy-rains-ecuador-unleash-landslide-138706425",
-  "https://thehill.com/homenews/senate/6262427-gop-aims-new-york-flip/",
   "https://www.foxnews.com/politics/hitchhikers-guide-how-schumers-retirement-really-about-ocasio-cortez",
   "https://thehill.com/homenews/senate/6262335-mark-warner-commends-schumer-retirement/",
   "https://www.upi.com/Top_News/US/2026/12/06/china-space-weapon/3301796598786/",
@@ -10993,7 +10991,9 @@
   "https://www.washingtonexaminer.com/news/campaigns/presidential/4841013/newsom-doesnt-understand-politics-hasnt-impressed-voters-dingell/",
   "https://thehill.com/homenews/house/6293756-debbie-dingell-criticizes-gavin-newsom-presidential-run/",
   "https://www.upi.com/Top_News/World-News/2026/12/20/latam-ecuador-president-views-flooded-coastal-towns-El-Nio-rains/7241797808489/",
-  "https://www.independent.co.uk/news/world/europe/el-nino-ecuador-quito-orlando-pacific-b3106045.html"
+  "https://www.independent.co.uk/news/world/europe/el-nino-ecuador-quito-orlando-pacific-b3106045.html",
+  "https://www.newsweek.com/pataki-rips-mamdani-over-subway-violence-spike-even-as-nyc-murders-plunge-12844603",
+  "https://www.foxnews.com/politics/mamdanis-anti-rich-push-backfires-wealthy-cash-nyc-home-sales"
  ],
  "recent_topics": [
   [
@@ -13181,19 +13181,38 @@
     "view"
    ],
    "61958d3b11"
+  ],
+  [
+   "2026-12-21T01:07:43.373601+00:00",
+   [
+    "anti-rich",
+    "backfir",
+    "cash",
+    "even",
+    "hom",
+    "mamdani",
+    "murder",
+    "nyc",
+    "pataki",
+    "plung",
+    "push",
+    "rip",
+    "sal",
+    "spik",
+    "subway",
+    "violenc",
+    "wealthy"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-21T00:55:12.366961+00:00",
+ "last_draft_at": "2026-12-21T01:07:32.965264+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-21T00:15:39.865204+00:00",
  "run_log": [
-  "12-20 22:45:34 run start",
-  "12-20 22:45:53 listening 11 min",
-  "12-20 22:57:13 listening done",
-  "12-20 22:57:13 run end after 699 s",
   "12-20 23:00:57 run start",
   "12-20 23:01:08 listening 11 min",
   "12-20 23:12:26 listening done",
@@ -13229,7 +13248,11 @@
   "12-21 00:55:12 run start",
   "12-21 00:55:44 listening 11 min",
   "12-21 01:07:02 listening done",
-  "12-21 01:07:02 run end after 710 s"
+  "12-21 01:07:02 run end after 710 s",
+  "12-21 01:07:32 run start",
+  "12-21 01:07:43 listening 11 min",
+  "12-21 01:19:15 listening done",
+  "12-21 01:19:15 run end after 702 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
