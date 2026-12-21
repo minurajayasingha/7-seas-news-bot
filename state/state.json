@@ -9000,9 +9000,6 @@
   }
  },
  "seen_links": [
-  "https://www.foxnews.com/politics/hitchhikers-guide-how-schumers-retirement-really-about-ocasio-cortez",
-  "https://thehill.com/homenews/senate/6262335-mark-warner-commends-schumer-retirement/",
-  "https://www.upi.com/Top_News/US/2026/12/06/china-space-weapon/3301796598786/",
   "https://www.foxnews.com/politics/top-us-military-official-surprised-chinas-brazen-testing-space-based-weapons",
   "https://thehill.com/policy/defense/6262548-u-s-military-disables-tanker-iran-naval-blockade/",
   "https://www.foxnews.com/world/us-strikes-iran-linked-tanker-gulf-oman-crew-repeatedly-ignores-blockade-warnings",
@@ -10999,7 +10996,10 @@
   "https://www.upi.com/Top_News/World-News/2026/12/20/latam-ecuador-president-views-flooded-coastal-towns-El-Nio-rains/7241797808489/",
   "https://www.independent.co.uk/news/world/europe/el-nino-ecuador-quito-orlando-pacific-b3106045.html",
   "https://www.newsweek.com/pataki-rips-mamdani-over-subway-violence-spike-even-as-nyc-murders-plunge-12844603",
-  "https://www.foxnews.com/politics/mamdanis-anti-rich-push-backfires-wealthy-cash-nyc-home-sales"
+  "https://www.foxnews.com/politics/mamdanis-anti-rich-push-backfires-wealthy-cash-nyc-home-sales",
+  "https://www.nbcnews.com/politics/congress/democrats-praise-timothee-chalamets-plea-ai-guardrails-snl-rcna615716",
+  "https://www.nbcnews.com/nightly-news/video/timothee-chalamet-calls-for-a-i-guardrails-while-hosting-snl-275625029756",
+  "https://www.washingtonpost.com/entertainment/tv/2026/12/20/timothe-chalamets-snl-plea-ai-guardrails-gets-traction-with-democrats/"
  ],
  "recent_topics": [
   [
@@ -13210,19 +13210,32 @@
     "wealthy"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-21T03:01:22.682439+00:00",
+   [
+    "around",
+    "call",
+    "chalamet",
+    "democrat",
+    "guardrail",
+    "host",
+    "plea",
+    "prais",
+    "rally",
+    "snl",
+    "timothe"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-21T02:31:03.733264+00:00",
+ "last_draft_at": "2026-12-21T03:00:48.061188+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-21T02:15:38.454382+00:00",
  "run_log": [
-  "12-21 00:30:40 run start",
-  "12-21 00:31:12 listening 11 min",
-  "12-21 00:42:11 listening done",
-  "12-21 00:42:11 run end after 691 s",
   "12-21 00:42:56 run start",
   "12-21 00:42:58 listening 11 min",
   "12-21 00:54:44 listening done",
@@ -13258,7 +13271,11 @@
   "12-21 02:31:03 run start",
   "12-21 02:31:04 listening 11 min",
   "12-21 02:42:50 listening done",
-  "12-21 02:42:50 run end after 707 s"
+  "12-21 02:42:50 run end after 707 s",
+  "12-21 03:00:47 run start",
+  "12-21 03:01:22 listening 11 min",
+  "12-21 03:12:15 listening done",
+  "12-21 03:12:15 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
