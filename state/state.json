@@ -9169,11 +9169,97 @@
     "shares": 0
    },
    "stats_at": "2026-12-22T03:30:40.066597+00:00"
+  },
+  "63026883ed": {
+   "id": "63026883ed",
+   "headline": "Drone strike in Iraq kills several Iranians",
+   "summary": "A drone strike in Iraq killed several Iranians and damaged a civilian vehicle. Iraq's prime minister condemned the attack as a violation of the country's sovereignty without naming a party responsible. Meanwhile, Kataib Hezbollah blamed the Zionist-American enemy.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "The attack targeted a civilian vehicle in southern Iraq.",
+    "Kataib Hezbollah blamed the Zionist-American enemy.",
+    "Iraq's prime minister condemned the sovereignty violation."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Iraq",
+    "#DroneStrike",
+    "#WorldNews"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "New York Times"
+   ],
+   "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+   "links": [
+    [
+     "New York Times",
+     "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/DJI_-_Drohne_Mavic_Air_2.JPG/1920px-DJI_-_Drohne_Mavic_Air_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "C.Stadler/Bwag / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 8,
+      "shows": "drone in flight"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "Drone strike in Iraq kills several Iranians",
+    "people": [],
+    "image_query": "Baghdad cityscape",
+    "image_queries": [
+     "Baghdad streets",
+     "Iraqi flag",
+     "Southern Iraq landscape",
+     "Government palace Baghdad"
+    ],
+    "image_style": "incident",
+    "location": "Iraq",
+    "nearby_city": "Baghdad, Iraq",
+    "event_query": "Iraq drone strike aftermath",
+    "topic_photo": "military drone",
+    "label": "CONFLICT",
+    "action_subject": "damaged civilian vehicle",
+    "news_time": "2026-12-21T23:38:01+00:00"
+   },
+   "created_at": "2026-12-22T03:46:35.340575+00:00",
+   "news_time": "2026-12-21T23:38:01+00:00",
+   "news_latest": "2026-12-22T03:32:58+00:00",
+   "importance": 9,
+   "caption": "Drone strike in Iraq kills several Iranians\n\nA drone strike in Iraq killed several Iranians and damaged a civilian vehicle. Iraq's prime minister condemned the attack as a violation of the country's sovereignty without naming a party responsible. Meanwhile, Kataib Hezbollah blamed the Zionist-American enemy.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Iraq #DroneStrike #WorldNews #7SeasNews",
+   "photo_line": "📷 8/10 drone in flight · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1864,
+   "tg_file_id": "AgACAgUAAxkDAAIHSGsp8qXRLPGy54rBejjMUUWn3ShUAALgFWsb0sFRVXn0BCN3SBE2AQADAgADdwADPQQ",
+   "queued_at": "2026-12-22T03:46:46.196484+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-22T03:46:46.196504+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122122616991548584",
+   "posted_at": "2026-12-22T03:46:46.555908+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 21 · 10:46 PM New York · 9:16 AM Sri Lanka\n\n<b>Drone strike in Iraq kills several Iranians</b>\n<i>Al Jazeera, New York Times</i>\n🟢 <b>Latest:</b> 9:02 AM Sri Lanka (13 min ago) · first reported 5:08 AM\n📷 8/10 drone in flight · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122122616991548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “Drone strikes kill people at displacement camp in Sudan”. Tap 🗑 Delete if it's the same news.</i>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1582,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122122616991548584_1501168944677229"
   }
  },
  "seen_links": [
-  "https://www.nbcnews.com/sports/nba/president-trump-nba-championship-ring-jersey-knicks-james-dolan-rcna613381",
-  "https://www.washingtonpost.com/politics/2026/12/07/trump-will-attend-kennedy-center-honors-white-house-confirms/",
   "https://thehill.com/newsletters/business-economy/6264526-what-to-know-about-23-5-stock-trading/",
   "https://www.nbcnews.com/business/markets/wall-street-begins-trading-23-hours-day-5-days-week-rcna613322",
   "https://www.france24.com/en/americas/20261207-nasa-roman-space-telescope-universe-images",
@@ -11171,7 +11257,9 @@
   "https://www.washingtonexaminer.com/policy/national-security/4842272/rubio-nine-visas-revoked-chinese-influence/",
   "https://thehill.com/policy/international/6296054-rubio-revokes-chinese-influence-visas/",
   "https://www.newsweek.com/eric-trump-pledged-free-charity-venues-trump-properties-charged-about-900k-12846915",
-  "https://www.independent.co.uk/news/world/americas/us-politics/eric-trump-cancer-charity-payments-mar-a-lago-b3106688.html"
+  "https://www.independent.co.uk/news/world/americas/us-politics/eric-trump-cancer-charity-payments-mar-a-lago-b3106688.html",
+  "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss"
  ],
  "recent_topics": [
   [
@@ -13492,19 +13580,30 @@
     "venuestrump"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-22T03:46:46.196322+00:00",
+   [
+    "assassination",
+    "condemn",
+    "dron",
+    "iranian",
+    "iraq",
+    "kill",
+    "several",
+    "strik",
+    "suspicion"
+   ],
+   "63026883ed"
   ]
  ],
- "last_draft_at": "2026-12-22T03:31:05.491544+00:00",
+ "last_draft_at": "2026-12-22T03:46:15.080772+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-22T03:30:40.066597+00:00",
  "run_log": [
-  "12-22 01:15:38 run start",
-  "12-22 01:16:11 listening 11 min",
-  "12-22 01:27:07 listening done",
-  "12-22 01:27:07 run end after 688 s",
   "12-22 01:30:44 run start",
   "12-22 01:31:53 listening 10 min",
   "12-22 01:42:22 listening done",
@@ -13540,12 +13639,15 @@
   "12-22 03:30:39 run start",
   "12-22 03:31:14 listening 11 min",
   "12-22 03:42:08 listening done",
-  "12-22 03:42:08 run end after 689 s"
+  "12-22 03:42:08 run end after 689 s",
+  "12-22 03:46:14 run start",
+  "12-22 03:47:05 listening 11 min",
+  "12-22 03:58:01 listening done",
+  "12-22 03:58:01 run end after 707 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://upload.wikimedia.org/wikipedia/commons/3/37/US_Capitol_Dome_High_Res_Jan_2006.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Example_voting_booth_from_USA_%28Connecticut%29.jpg/1920px-Example_voting_booth_from_USA_%28Connecticut%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Two_Israeli_police_officers_smile_for_the_camera.jpg/1920px-Two_Israeli_police_officers_smile_for_the_camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/d/db/Gadi_Eisenkot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -13584,7 +13686,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Donald_Trump_official_portrait.jpg/1280px-Donald_Trump_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Bureau_of_Land_Management_Phoenix_District_Office_building_%2854963919109%29.jpg/1920px-Bureau_of_Land_Management_Phoenix_District_Office_building_%2854963919109%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/0/0a/Courtroom_at_the_United_States_Courthouse_in_Augusta%2C_GA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Catherine_Pollard%2C_Arkady_Rzegocki.jpg/1280px-Catherine_Pollard%2C_Arkady_Rzegocki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Catherine_Pollard%2C_Arkady_Rzegocki.jpg/1280px-Catherine_Pollard%2C_Arkady_Rzegocki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/DJI_-_Drohne_Mavic_Air_2.JPG/1920px-DJI_-_Drohne_Mavic_Air_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -17664,7 +17767,6 @@
    }
   },
   "recent_ideas": [
-   "police officers at work",
    "political conference stage",
    "beirut, lebanon",
    "child care center",
@@ -17675,14 +17777,10 @@
    "marine one",
    "judge gavel",
    "bureau of land management building",
-   "courtroom"
+   "courtroom",
+   "drone in flight"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Magna_Carta_replica_and_display_in_the_rotunda_of_the_United_States_Capitol%2C_Washington%2C_DC_-_20070517.jpg/1920px-Magna_Carta_replica_and_display_in_the_rotunda_of_the_United_States_Capitol%2C_Washington%2C_DC_-_20070517.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|d2f514fc": {
-    "s": 0,
-    "w": "gold box artifact",
-    "p": "close-up of an artifact, not the US Capitol rotunda"
-   },
    "https://upload.wikimedia.org/wikipedia/commons/5/5a/US_Capitol_dome_Jan_2006.jpg|d2f514fc": {
     "s": 7,
     "w": "US Capitol dome",
@@ -20177,6 +20275,11 @@
     "s": 0,
     "w": "concrete stairs in a park",
     "p": "photo shows stairs, completely unrelated to diplomacy or US visa revocation"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/DJI_-_Drohne_Mavic_Air_2.JPG/1920px-DJI_-_Drohne_Mavic_Air_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|2fea4ac3": {
+    "s": 8,
+    "w": "drone in flight",
+    "p": ""
    }
   }
  },
@@ -20188,10 +20291,10 @@
   "2026-12-18": 31,
   "2026-12-19": 16,
   "2026-12-20": 16,
-  "2026-12-21": 32
+  "2026-12-21": 33
  },
- "last_auto_at": "2026-12-22T02:47:06.719843+00:00",
- "last_post_at": "2026-12-22T02:47:11.892953+00:00",
+ "last_auto_at": "2026-12-22T03:46:46.555908+00:00",
+ "last_post_at": "2026-12-22T03:46:56.589812+00:00",
  "reels_count": {
   "2026-12-14": 3,
   "2026-12-15": 3,
