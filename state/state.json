@@ -8900,16 +8900,93 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122122792377548584_4752826505042188"
+  },
+  "e6202bbb3c": {
+   "id": "e6202bbb3c",
+   "headline": "New export controls push global AI chip industry lower",
+   "summary": "Strict new export control laws targeting high-powered AI semiconductors push tech stocks lower. Meanwhile, current and former officials describe the Commerce Department's export control office as mired in dysfunction.",
+   "label": "ECONOMY",
+   "hook": "Should export control offices face stricter oversight by Congress?",
+   "key_points": [
+    "New export controls target high-powered AI semiconductors",
+    "Fears of trade partner retaliation impact tech markets",
+    "Bureau of Industry and Security officials cite internal dysfunction"
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#AI",
+    "#Economy",
+    "#TechNews"
+   ],
+   "sources": [
+    "NBC News",
+    "NPR"
+   ],
+   "link": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947",
+   "links": [
+    [
+     "NBC News",
+     "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947"
+    ],
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Washington, DC, US",
+    "lat": 38.90472222,
+    "lon": -77.01638889,
+    "country": "United States of America",
+    "state": "District of Columbia"
+   },
+   "img_post": {
+    "headline": "New export controls push global AI chip industry lower",
+    "people": [],
+    "image_query": "US Department of Commerce building",
+    "image_queries": [
+     "computer microchips",
+     "Wall Street stock exchange",
+     "semiconductor factory",
+     "US Capitol dome"
+    ],
+    "image_style": "scene",
+    "location": "Washington, DC, US",
+    "nearby_city": "Washington, DC",
+    "event_query": "",
+    "topic_photo": "microchip",
+    "label": "ECONOMY",
+    "action_subject": "computer microchips",
+    "news_time": "2026-12-22T13:30:00+00:00"
+   },
+   "created_at": "2026-12-22T17:19:50.925919+00:00",
+   "news_time": "2026-12-22T13:30:00+00:00",
+   "news_latest": "2026-12-22T16:17:24+00:00",
+   "importance": 7,
+   "caption": "New export controls push global AI chip industry lower\n\nStrict new export control laws targeting high-powered AI semiconductors push tech stocks lower. Meanwhile, current and former officials describe the Commerce Department's export control office as mired in dysfunction.\n\n💬 Should export control offices face stricter oversight by Congress?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#AI #Economy #TechNews #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1882,
+   "tg_file_id": "AgACAgUAAxkDAAIHWmsqsTnbDOMNTRzulOlqEYG_mhUTAAJWF2sbkm1ZVRZyFpl3oYi7AQADAgADdwADPQQ",
+   "queued_at": "2026-12-22T17:19:53.437396+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-22T17:19:53.437420+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122122800747548584",
+   "posted_at": "2026-12-22T17:19:53.784615+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 22 · 12:19 PM New York · 10:49 PM Sri Lanka\n\n<b>New export controls push global AI chip industry lower</b>\n<i>NBC News, NPR</i>\n🟡 <b>Latest:</b> 9:47 PM Sri Lanka (1h 2m ago) · first reported 7:00 PM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122122800747548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “Senate passes chip export control bill after Nvidia controversy”. Tap 🗑 Delete if it's the same news.</i>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1599,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122122800747548584_1697365078849106"
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/news/2026/12/8/palestine-weekly-eisenkot-announces-new-coalition-amid-settler-pogroms?traffic_source=rss",
-  "https://www.aljazeera.com/news/2026/12/8/hegseth-v-the-facts-us-navy-confirms-14-suicides-124-attempts-by-sailors?traffic_source=rss",
-  "https://www.independent.co.uk/news/world/americas/us-politics/navy-suicides-iran-war-hung-cao-b3098609.html",
-  "https://abcnews.com/International/wireStory/testimony-begins-thailand-trial-australian-accused-killing-17-138747590",
-  "https://www.independent.co.uk/news/world/australasia/thai-suitcase-murder-trial-open-b3098533.html",
-  "https://www.today.com/video/nvidia-lawyer-testifies-i-don-t-know-what-jensen-was-thinking-274848325888",
-  "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
   "https://www.cbsnews.com/news/nancy-pelosi-farewell-address-house-of-representatives/",
   "https://www.politico.com/video/2026/12/08/nancy-pelosis-farewell-2250206",
   "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
@@ -10902,7 +10979,14 @@
   "https://thehill.com/policy/defense/6297076-reed-calls-pentagon-iran-hearings/",
   "https://www.washingtonpost.com/politics/2026/12/22/hegseth-summoned-congressional-testimony-iran-war/",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-mount-rushmore-ballroom-construction-b3107192.html",
-  "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents"
+  "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
+  "https://thehill.com/homenews/house/6297417-mccaul-predicts-cuba-military-action/",
+  "https://www.cbsnews.com/news/united-states-cuba-military-activity-havana/",
+  "https://www.cbsnews.com/video/us-conducts-training-exercises-near-cuba/",
+  "https://thehill.com/homenews/administration/6295214-trump-administration-name-changing-tool-married-gsa-ssa/",
+  "https://www.washingtonexaminer.com/news/white-house/4842405/america-gov-launches-new-hub-newlywed-change-name/",
+  "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947",
+  "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule"
  ],
  "recent_topics": [
   [
@@ -13383,19 +13467,57 @@
     "vanity"
    ],
    "b5710680eb"
+  ],
+  [
+   "2026-12-22T17:16:14.182152+00:00",
+   [
+    "action",
+    "activity",
+    "conduct",
+    "cuba",
+    "exercis",
+    "futur",
+    "gop",
+    "havana",
+    "mccaul",
+    "military",
+    "near",
+    "predict",
+    "ramp",
+    "tension",
+    "train"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-22T17:19:53.437243+00:00",
+   [
+    "chip",
+    "control",
+    "dysfunction",
+    "edg",
+    "export",
+    "global",
+    "highlight",
+    "industry",
+    "market",
+    "offic",
+    "put",
+    "rattl",
+    "rul",
+    "secretiv",
+    "stall"
+   ],
+   "e6202bbb3c"
   ]
  ],
- "last_draft_at": "2026-12-22T17:01:11.753894+00:00",
+ "last_draft_at": "2026-12-22T17:15:48.467274+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-22T16:46:10.582277+00:00",
  "run_log": [
-  "12-22 14:45:46 run start",
-  "12-22 14:46:43 listening 11 min",
-  "12-22 14:57:12 listening done",
-  "12-22 14:57:12 run end after 686 s",
   "12-22 15:01:24 run start",
   "12-22 15:02:15 listening 11 min",
   "12-22 15:13:11 listening done",
@@ -13431,7 +13553,11 @@
   "12-22 17:01:10 run start",
   "12-22 17:01:21 listening 11 min",
   "12-22 17:12:41 listening done",
-  "12-22 17:12:41 run end after 691 s"
+  "12-22 17:12:41 run end after 691 s",
+  "12-22 17:15:47 run start",
+  "12-22 17:20:09 listening 7 min",
+  "12-22 17:27:17 listening done",
+  "12-22 17:27:17 run end after 689 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -17539,21 +17665,6 @@
    "capitol at night"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Skylight_in_the_abandoned_City_Hall_Station_%2832155%29.jpg/1920px-Skylight_in_the_abandoned_City_Hall_Station_%2832155%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|71a1755d": {
-    "s": 0,
-    "w": "ceiling vault with skylight",
-    "p": "photo does not show a city hall or place relevant to the story"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Nithya_Raman%2C_2022.jpg/1280px-Nithya_Raman%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Nithya Raman": {
-    "s": 0,
-    "w": "Nithya Raman portrait",
-    "p": "wrong person"
-   },
-   "https://upload.wikimedia.org/wikipedia/commons/b/b6/New_York_City_Hall_exterior%2C_October_2016.jpg|71a1755d": {
-    "s": 0,
-    "w": "New York City Hall",
-    "p": "shows New York City Hall instead of Los Angeles City Hall / Nithya Raman"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Alameda_City_Hall%2C_exterior_%28March_2024%29_02.jpg/1920px-Alameda_City_Hall%2C_exterior_%28March_2024%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|71a1755d": {
     "s": 0,
     "w": "red brick building",
@@ -20038,6 +20149,21 @@
     "s": 7,
     "w": "US Capitol at night",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Architectural_ornament_-_Sofitel_Washington_DC_Lafayette_Square_Hotel_-_806_15th_Street_NW_-_Washington%2C_DC_-_DSC04106.jpg/1920px-Architectural_ornament_-_Sofitel_Washington_DC_Lafayette_Square_Hotel_-_806_15th_Street_NW_-_Washington%2C_DC_-_DSC04106.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|abb207ec": {
+    "s": 0,
+    "w": "building facade with relief sculpture",
+    "p": "does not show computer microchips or AI chips"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Washington_dc_skyline.jpg/1920px-Washington_dc_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|abb207ec": {
+    "s": 0,
+    "w": "Washington DC skyline",
+    "p": "shows a city skyline instead of computer microchips"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Downtown_Washington_DC_near_Treasury.jpg/1920px-Downtown_Washington_DC_near_Treasury.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|abb207ec": {
+    "s": 0,
+    "w": "historic architecture buildings",
+    "p": "photo does not show computer microchips or AI chip industry"
    }
   }
  },
@@ -20049,10 +20175,10 @@
   "2026-12-19": 16,
   "2026-12-20": 16,
   "2026-12-21": 33,
-  "2026-12-22": 12
+  "2026-12-22": 13
  },
- "last_auto_at": "2026-12-22T16:47:22.563436+00:00",
- "last_post_at": "2026-12-22T16:47:28.134478+00:00",
+ "last_auto_at": "2026-12-22T17:19:53.784615+00:00",
+ "last_post_at": "2026-12-22T17:19:59.753068+00:00",
  "reels_count": {
   "2026-12-15": 3,
   "2026-12-16": 3,
