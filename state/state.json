@@ -9068,8 +9068,6 @@
   }
  },
  "seen_links": [
-  "https://www.foxnews.com/politics/roberts-catches-liberal-lawyer-off-guard-courtroom-erupts-laughter-i-have-to-admit",
-  "https://www.newsweek.com/supreme-court-transgender-rights-john-roberts-oral-arguments-12801268",
   "https://www.washingtonexaminer.com/news/campaigns/state/4825482/tate-reeves-calls-mississippi-special-session-legislative-redistricting/",
   "https://thehill.com/homenews/campaign/6264039-reeves-calls-legislative-redistricting-session/",
   "https://thehill.com/policy/defense/6264429-navy-suicide-deaths-cao/",
@@ -11067,29 +11065,11 @@
   "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
   "https://www.nytimes.com/2026/12/21/us/politics/organ-donors-insurance-house.html",
   "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns",
-  "https://thehill.com/homenews/house/6295891-boebert-resigns-congress/"
+  "https://thehill.com/homenews/house/6295891-boebert-resigns-congress/",
+  "https://www.upi.com/Top_News/World-News/2026/12/21/iceland-both-polar-bears-at-large-found-killed/5661797884523/",
+  "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss"
  ],
  "recent_topics": [
-  [
-   "2026-12-19T00:01:05.777452+00:00",
-   [
-    "alleg",
-    "cash",
-    "cory",
-    "doj",
-    "ethic",
-    "inquiry",
-    "mill",
-    "misconduct",
-    "mysteriou",
-    "panel",
-    "payment",
-    "refer",
-    "referr",
-    "rep"
-   ],
-   "skipped"
-  ],
   [
    "2026-12-19T00:37:40.258298+00:00",
    [
@@ -13392,19 +13372,32 @@
     "trump"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-21T23:54:38.524942+00:00",
+   [
+    "bear",
+    "both",
+    "country",
+    "found",
+    "iceland",
+    "kill",
+    "larg",
+    "peninsula",
+    "polar",
+    "rar",
+    "sight"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-21T23:42:27.056709+00:00",
+ "last_draft_at": "2026-12-21T23:54:21.781754+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-21T23:25:31.315434+00:00",
  "run_log": [
-  "12-21 21:27:09 listening done",
-  "12-21 21:27:09 run end after 692 s",
-  "12-21 21:30:43 run start",
-  "12-21 21:31:15 listening 11 min",
   "12-21 21:42:10 listening done",
   "12-21 21:42:10 run end after 686 s",
   "12-21 21:45:34 run start",
@@ -13440,7 +13433,11 @@
   "12-21 23:42:26 run start",
   "12-21 23:43:01 listening 11 min",
   "12-21 23:53:54 listening done",
-  "12-21 23:53:54 run end after 687 s"
+  "12-21 23:53:54 run end after 687 s",
+  "12-21 23:54:21 run start",
+  "12-21 23:54:38 listening 11 min",
+  "12-22 00:05:58 listening done",
+  "12-22 00:05:58 run end after 696 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
