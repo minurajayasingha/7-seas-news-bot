@@ -13443,17 +13443,13 @@
    "68c7200c98"
   ]
  ],
- "last_draft_at": "2026-12-22T08:00:52.495868+00:00",
+ "last_draft_at": "2026-12-22T08:16:23.046384+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-22T07:30:49.037635+00:00",
  "run_log": [
-  "12-22 05:47:12 run start",
-  "12-22 05:47:22 listening 11 min",
-  "12-22 05:58:42 listening done",
-  "12-22 05:58:42 run end after 690 s",
   "12-22 06:00:48 run start",
   "12-22 06:00:58 listening 11 min",
   "12-22 06:12:17 listening done",
@@ -13489,7 +13485,11 @@
   "12-22 08:00:52 run start",
   "12-22 08:01:25 listening 11 min",
   "12-22 08:12:19 listening done",
-  "12-22 08:12:19 run end after 687 s"
+  "12-22 08:12:19 run end after 687 s",
+  "12-22 08:16:21 run start",
+  "12-22 08:16:23 listening 11 min",
+  "12-22 08:28:09 listening done",
+  "12-22 08:28:09 run end after 707 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -21489,7 +21489,7 @@
    }
   },
   "2026-12-21": {
-   "status": "asked",
+   "status": "building",
    "plan": {
     "parts": [
      {
@@ -21668,7 +21668,43 @@
    ],
    "asked_at": "2026-12-22T05:00:56.295871+00:00",
    "test": false,
-   "msg_id": 1865
+   "msg_id": 1865,
+   "approved_by": "auto",
+   "approved_at": "2026-12-22T08:16:22.422949+00:00",
+   "dispatch_at": "2026-12-22T08:16:22.422955+00:00",
+   "dispatch_tries": 1,
+   "headlines": [
+    "Romania shoots down drone and accuses Russia of attacking ships",
+    "Ukraine launches fresh strikes on Crimean bridge",
+    "Drone strike in Iraq kills several Iranians",
+    "Israeli strikes kill seven in Gaza as Eisenkot meets Trump",
+    "French foreign minister Jean-Noel Barrot briefly enters Gaza",
+    "Lauren Boebert announces immediate resignation from Congress",
+    "President Donald Trump posts meme about Republicans who voted for impeachment",
+    "Young conservatives debate future of Republican party after midterms",
+    "Trump administration proposes paying married stay-at-home parents",
+    "Amy Klobuchar announces Kelly Morrison as Senate successor in Minnesota",
+    "New York Governor Kathy Hochul endorses Alexandria Ocasio-Cortez for Senate",
+    "Congress clears bill banning prediction market bets on wars and deaths",
+    "Jury convicts Payton Gendron of hate crimes in Buffalo shooting",
+    "White house staff departs under chief of staff Stephen Miller",
+    "Interior Department reorganizes National Park Service and other agencies",
+    "Federal judge blocks Trump administration family planning grant changes",
+    "Severe winter storm causes power outages and holiday travel delays in US",
+    "Four Seasons singer Frankie Valli dies at age 92",
+    "Malaysia political coalition withdraws support for Prime Minister Anwar Ibrahim",
+    "China confirms three MERS coronavirus cases to WHO",
+    "Judge issues arrest warrant for former army chief in Beirut",
+    "Two Saudi diplomats accused of rape flee the UK",
+    "French President Emmanuel Macron visits peacekeepers in Lebanon",
+    "French prosecutor arrests two people over foiled attack plot",
+    "Bus crashes kill people in South Africa and UAE",
+    "China warns of counter-measures against US export laws",
+    "Poland arrests four individuals in alleged Russian sabotage plot",
+    "Mexico warns against military action in Cuba amid pressure",
+    "Greenland Prime Minister Jens-Frederik Nielsen says government planned for US kidnapping",
+    "British court sentences Philip Young to life imprisonment"
+   ]
   }
  },
  "run_once_done": [
