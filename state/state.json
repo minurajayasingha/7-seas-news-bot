@@ -9080,8 +9080,6 @@
   }
  },
  "seen_links": [
-  "https://www.washingtonexaminer.com/policy/finance-and-economy/4825656/democrats-will-rewrite-the-tax-code-schumer-says-in-speech-laying-out-agenda/",
-  "https://thehill.com/the-120/6264371-schumer-lays-out-democratic-agenda/",
   "https://www.washingtonexaminer.com/news/crime/4825500/dc-council-governors-end-national-guard-deployment/",
   "https://www.aljazeera.com/news/2026/12/7/dc-lawmakers-call-on-new-democratic-governors-to-withdraw-us-national-guard?traffic_source=rss",
   "https://thehill.com/homenews/administration/6264323-vance-nvidia-ceo-scandal/",
@@ -11079,7 +11077,9 @@
   "https://www.washingtonexaminer.com/policy/healthcare/4842196/trump-administration-cuts-funding-new-york-adult-daycare-program/",
   "https://www.cbsnews.com/news/new-york-social-adult-daycare-shut-down-fraud/",
   "https://www.washingtonexaminer.com/policy/energy-and-environment/4842229/burgum-restructuring-national-park-service-interior-agencies/",
-  "https://thehill.com/newsletters/energy-environment/6295972-nps-other-interior-agencies-face-re-orgs/"
+  "https://thehill.com/newsletters/energy-environment/6295972-nps-other-interior-agencies-face-re-orgs/",
+  "https://www.upi.com/Top_News/US/2026/12/21/hearn-moves-to-sue-trump-admin-over-failed-case/6731797903988/",
+  "https://www.newsweek.com/lincoln-memorial-reflecting-pool-photos-as-olympian-sues-trump-admin-12848843"
  ],
  "recent_topics": [
   [
@@ -13357,19 +13357,39 @@
     "wildlif"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-22T02:01:26.754173+00:00",
+   [
+    "admin",
+    "administration",
+    "campaign",
+    "cas",
+    "ex-olympian",
+    "former",
+    "lincoln",
+    "memorial",
+    "million",
+    "mov",
+    "olympian",
+    "photo",
+    "pool",
+    "reflect",
+    "seek",
+    "smear",
+    "sue",
+    "trump"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-22T01:45:33.646989+00:00",
+ "last_draft_at": "2026-12-22T02:00:44.646636+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-22T01:30:45.392710+00:00",
  "run_log": [
-  "12-21 23:42:26 run start",
-  "12-21 23:43:01 listening 11 min",
-  "12-21 23:53:54 listening done",
-  "12-21 23:53:54 run end after 687 s",
   "12-21 23:54:21 run start",
   "12-21 23:54:38 listening 11 min",
   "12-22 00:05:58 listening done",
@@ -13405,7 +13425,11 @@
   "12-22 01:45:33 run start",
   "12-22 01:45:43 listening 11 min",
   "12-22 01:57:02 listening done",
-  "12-22 01:57:02 run end after 689 s"
+  "12-22 01:57:02 run end after 689 s",
+  "12-22 02:00:44 run start",
+  "12-22 02:01:26 listening 11 min",
+  "12-22 02:12:20 listening done",
+  "12-22 02:12:20 run end after 696 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
