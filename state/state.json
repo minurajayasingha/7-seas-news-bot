@@ -9079,8 +9079,6 @@
   }
  },
  "seen_links": [
-  "https://www.newsweek.com/every-time-trump-mentioned-nvidia-lawyer-testimony-read-in-full-12802015",
-  "https://www.nbcnews.com/business/corporations/nvidias-top-lawyer-dont-know-jensen-was-thinking-taking-devices-china-rcna613331",
   "https://www.washingtonexaminer.com/policy/infrastructure/4825673/bipartisan-aviation-preventive-safety-deal-tracking-technology-two-years-after-dc-midair-crash/",
   "https://www.nytimes.com/2026/12/07/us/politics/congress-air-safety-deal.html",
   "https://www.upi.com/Top_News/US/2026/12/07/bipartisan-rotor-act-aviation-safety-bill/7271796671612/",
@@ -11078,7 +11076,9 @@
   "https://www.independent.co.uk/news/world/americas/manuel-rocha-cuba-fbi-citizenship-b3106780.html",
   "https://www.cbsnews.com/news/victor-manuel-rocha-cuba-spy-us-citizenship/",
   "https://www.euronews.com/2026/12/22/north-koreas-leader-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting",
-  "https://abcnews.com/International/wireStory/north-korean-leader-kim-calls-expansion-nuclear-forces-139108560"
+  "https://abcnews.com/International/wireStory/north-korean-leader-kim-calls-expansion-nuclear-forces-139108560",
+  "https://www.newsweek.com/trump-celebrates-major-construction-milestone-at-white-house-ballroom-12850138",
+  "https://thehill.com/homenews/administration/6296218-trump-white-house-ballroom-construction/"
  ],
  "recent_topics": [
   [
@@ -13458,19 +13458,32 @@
     "year-end"
    ],
    "f34e6540f4"
+  ],
+  [
+   "2026-12-22T08:45:54.256139+00:00",
+   [
+    "ballroom",
+    "celebrat",
+    "column",
+    "construction",
+    "hous",
+    "major",
+    "mileston",
+    "photo",
+    "shar",
+    "trump",
+    "whit"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-22T08:31:41.432584+00:00",
+ "last_draft_at": "2026-12-22T08:45:40.546932+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-22T08:31:03.301939+00:00",
  "run_log": [
-  "12-22 06:16:20 run start",
-  "12-22 06:16:29 listening 11 min",
-  "12-22 06:27:49 listening done",
-  "12-22 06:27:49 run end after 689 s",
   "12-22 06:30:50 run start",
   "12-22 06:32:13 listening 10 min",
   "12-22 06:42:20 listening done",
@@ -13506,7 +13519,11 @@
   "12-22 08:31:02 run start",
   "12-22 08:32:31 listening 10 min",
   "12-22 08:42:35 listening done",
-  "12-22 08:42:35 run end after 692 s"
+  "12-22 08:42:35 run end after 692 s",
+  "12-22 08:45:39 run start",
+  "12-22 08:45:54 listening 11 min",
+  "12-22 08:57:12 listening done",
+  "12-22 08:57:12 run end after 692 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -21476,7 +21493,7 @@
    }
   },
   "2026-12-21": {
-   "status": "building",
+   "status": "built",
    "plan": {
     "parts": [
      {
@@ -21704,5 +21721,5 @@
   "roundup_preview:2026-11-16b",
   "roundup_real:2026-11-16b"
  ],
- "report_done": "2026-12-20"
+ "report_done": "2026-12-21"
 }
