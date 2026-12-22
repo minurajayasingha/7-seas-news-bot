@@ -1,98 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "cdfbfce243": {
-   "id": "cdfbfce243",
-   "headline": "Three people killed in Ukrainian strike near Crimea Bridge",
-   "summary": "Three people were killed following a Ukrainian strike on occupied territory near the Crimean Bridge. Social media footage showed Russian air defense systems operating close to the location.",
-   "label": "CONFLICT",
-   "hook": "",
-   "key_points": [
-    "Explosions were heard near the Crimean Bridge.",
-    "Footage showed Russian air defense systems active.",
-    "Previous strikes hit road and rail sections."
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#UkraineRussiaWar",
-    "#Crimea",
-    "#WorldNews"
-   ],
-   "sources": [
-    "Euronews",
-    "The Independent"
-   ],
-   "link": "https://www.euronews.com/2026/12/18/three-killed-in-ukrainian-strike-on-occupied-territory-as-explosions-heard-near-crimean-br",
-   "links": [
-    [
-     "Euronews",
-     "https://www.euronews.com/2026/12/18/three-killed-in-ukrainian-strike-on-occupied-territory-as-explosions-heard-near-crimean-br"
-    ],
-    [
-     "The Independent",
-     "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-crimea-bridge-b3105004.html"
-    ]
-   ],
-   "bg": {
-    "type": "map",
-    "photos": [],
-    "location": "Ukraine",
-    "lat": 50.45,
-    "lon": 30.51666667,
-    "country": "Ukraine",
-    "state": "",
-    "pin": false,
-    "fit": true
-   },
-   "img_post": {
-    "headline": "Three people killed in Ukrainian strike near Crimea Bridge",
-    "people": [],
-    "image_query": "Crimean Bridge",
-    "image_queries": [
-     "Kerch Strait bridge",
-     "Russian air defense",
-     "Black Sea coast",
-     "occupied territory"
-    ],
-    "image_style": "incident",
-    "location": "Crimea",
-    "nearby_city": "Sevastopol, Crimea",
-    "event_query": "Crimea Bridge explosion",
-    "topic_photo": "suspension bridge",
-    "label": "CONFLICT",
-    "action_subject": "missile launch",
-    "news_time": "2026-12-18T05:54:55+00:00"
-   },
-   "created_at": "2026-12-18T07:16:01.152813+00:00",
-   "news_time": "2026-12-18T05:54:55+00:00",
-   "news_latest": "2026-12-18T06:59:58+00:00",
-   "importance": 9,
-   "caption": "Three people killed in Ukrainian strike near Crimea Bridge\n\nThree people were killed following a Ukrainian strike on occupied territory near the Crimean Bridge. Social media footage showed Russian air defense systems operating close to the location.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#UkraineRussiaWar #Crimea #WorldNews #7SeasNews",
-   "photo_line": "📷 news map (no fitting photo)",
-   "status": "posted",
-   "tg_message_id": 1754,
-   "tg_file_id": "AgACAgUAAxkDAAIG2msk3bNmAxjIrU08RpU6o_qjwnxjAAKUEmsbepEoVRyOCTGx_sPwAQADAgADdwADPQQ",
-   "queued_at": "2026-12-18T07:16:03.343053+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-18T07:16:03.343070+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122121427719548584",
-   "posted_at": "2026-12-18T07:16:03.682861+00:00",
-   "log_text": "✅ <b>Published</b> · Dec 18 · 2:16 AM New York · 12:46 PM Sri Lanka\n\n<b>Three people killed in Ukrainian strike near Crimea Bridge</b>\n<i>Euronews, The Independent</i>\n🟢 <b>Latest:</b> 12:29 PM Sri Lanka (16 min ago) · first reported 11:24 AM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122121427719548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “US military strike kills three people on boat in Caribbean”. Tap 🗑 Delete if it's the same news.</i>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 1472,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122121427719548584_1165244469827250",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-21T06:15:38.956260+00:00"
-  },
   "7951b5435c": {
    "id": "7951b5435c",
    "headline": "Elizabeth Holmes seeks to vacate fraud conviction and sentence",
@@ -13523,17 +13431,13 @@
    "68c7200c98"
   ]
  ],
- "last_draft_at": "2026-12-22T07:00:45.264524+00:00",
+ "last_draft_at": "2026-12-22T07:15:39.123661+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-22T06:30:51.123822+00:00",
  "run_log": [
-  "12-22 04:47:14 run start",
-  "12-22 04:47:33 listening 11 min",
-  "12-22 04:58:51 listening done",
-  "12-22 04:58:51 run end after 697 s",
   "12-22 05:00:53 run start",
   "12-22 05:01:05 listening 11 min",
   "12-22 05:12:23 listening done",
@@ -13569,7 +13473,11 @@
   "12-22 07:00:44 run start",
   "12-22 07:00:53 listening 11 min",
   "12-22 07:12:11 listening done",
-  "12-22 07:12:11 run end after 686 s"
+  "12-22 07:12:11 run end after 686 s",
+  "12-22 07:15:38 run start",
+  "12-22 07:15:57 listening 11 min",
+  "12-22 07:27:15 listening done",
+  "12-22 07:27:15 run end after 697 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
