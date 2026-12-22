@@ -1,98 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "5e68c4bcf6": {
-   "id": "5e68c4bcf6",
-   "headline": "UN warns Equatorial Guinea may deport Eritrean man to home country",
-   "summary": "United Nations experts state that an Eritrean man deported from the US to Equatorial Guinea faces another deportation back to his home country. Filimon Ghirmay previously received protection against removal from a US judge due to persecution risks.",
-   "label": "WORLD",
-   "hook": "Should countries be allowed to deport individuals despite persecution risks in their home nations?",
-   "key_points": [
-    "Ghirmay previously sought refuge in the United States.",
-    "The UN refugee agency previously issued documents to him.",
-    "Equatorial Guinea authorities booked a flight for his return."
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#WorldNews",
-    "#UnitedNations",
-    "#Refugees"
-   ],
-   "sources": [
-    "ABC News",
-    "The Guardian"
-   ],
-   "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-   "links": [
-    [
-     "The Guardian",
-     "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation"
-    ],
-    [
-     "ABC News",
-     "https://abcnews.com/International/wireStory/eritrean-man-deported-us-equatorial-guinea-told-hell-139042797"
-    ]
-   ],
-   "bg": {
-    "type": "map",
-    "photos": [],
-    "location": "Eritrea",
-    "lat": 15.0,
-    "lon": 39.0,
-    "country": "Eritrea",
-    "state": "",
-    "pin": false,
-    "fit": true
-   },
-   "img_post": {
-    "headline": "UN warns Equatorial Guinea may deport Eritrean man to home country",
-    "people": [],
-    "image_query": "United Nations headquarters",
-    "image_queries": [
-     "Malabo cityscape",
-     "UN building Geneva",
-     "commercial airliner flight",
-     "international airport terminal"
-    ],
-    "image_style": "person",
-    "location": "Malabo, Equatorial Guinea",
-    "nearby_city": "Malabo, Equatorial Guinea",
-    "event_query": "United Nations press briefing",
-    "topic_photo": "judge gavel",
-    "label": "WORLD",
-    "action_subject": "commercial airliner",
-    "news_time": "2026-12-18T18:48:58+00:00"
-   },
-   "created_at": "2026-12-18T20:16:33.515009+00:00",
-   "news_time": "2026-12-18T18:48:58+00:00",
-   "news_latest": "2026-12-18T20:06:26+00:00",
-   "importance": 6,
-   "caption": "UN warns Equatorial Guinea may deport Eritrean man to home country\n\nUnited Nations experts state that an Eritrean man deported from the US to Equatorial Guinea faces another deportation back to his home country. Filimon Ghirmay previously received protection against removal from a US judge due to persecution risks.\n\n💬 Should countries be allowed to deport individuals despite persecution risks in their home nations?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#WorldNews #UnitedNations #Refugees #7SeasNews",
-   "photo_line": "📷 news map (no fitting photo)",
-   "status": "posted",
-   "tg_message_id": 1772,
-   "tg_file_id": "AgACAgUAAxkDAAIG7GsllKPT02xs0dyW1-3J1QlpYiDfAALkFWsbepEwVUEWzBY6sW_5AQADAgADdwADPQQ",
-   "queued_at": "2026-12-18T20:16:35.625124+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-18T20:16:35.625153+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122121594591548584",
-   "posted_at": "2026-12-18T20:16:35.951968+00:00",
-   "log_text": "✅ <b>Published</b> · Dec 18 · 3:16 PM New York · 1:46 AM Sri Lanka\n\n<b>UN warns Equatorial Guinea may deport Eritrean man to home country</b>\n<i>ABC News, The Guardian</i>\n🟢 <b>Latest:</b> 1:36 AM Sri Lanka (10 min ago) · first reported 12:18 AM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122121594591548584\">Open on Facebook</a>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 1491,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122121594591548584_1730925835063334",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-21T20:16:06.538601+00:00"
-  },
   "b0dc382ed1": {
    "id": "b0dc382ed1",
    "headline": "United Nations Security Council adopts resolution for gradual UNIFIL withdrawal",
@@ -13676,17 +13584,13 @@
    "0001cc48e5"
   ]
  ],
- "last_draft_at": "2026-12-22T20:01:22.631259+00:00",
+ "last_draft_at": "2026-12-22T20:15:46.588094+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-22T20:00:50.387081+00:00",
  "run_log": [
-  "12-22 17:59:35 run start",
-  "12-22 17:59:55 listening 11 min",
-  "12-22 18:11:16 listening done",
-  "12-22 18:11:16 run end after 701 s",
   "12-22 18:11:58 run start",
   "12-22 18:12:40 listening 11 min",
   "12-22 18:23:34 listening done",
@@ -13722,7 +13626,11 @@
   "12-22 20:00:49 run start",
   "12-22 20:02:23 listening 10 min",
   "12-22 20:12:28 listening done",
-  "12-22 20:12:28 run end after 698 s"
+  "12-22 20:12:28 run end after 698 s",
+  "12-22 20:15:46 run start",
+  "12-22 20:15:56 listening 11 min",
+  "12-22 20:27:15 listening done",
+  "12-22 20:27:15 run end after 689 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
