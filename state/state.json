@@ -8979,8 +8979,6 @@
   }
  },
  "seen_links": [
-  "https://www.today.com/video/microsoft-calls-for-laws-on-most-dangerous-ai-capabilities-274849349767",
-  "https://www.foxnews.com/politics/house-dem-backtracks-after-using-word-genocide-describe-israels-actions-gaza",
   "https://www.aljazeera.com/features/2026/12/8/gazas-people-with-disabilities-fight-israels-genocide-through-art?traffic_source=rss",
   "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
   "https://www.washingtonexaminer.com/policy/defense/4826130/pentagon-plans-remove-canada-military-joint-exercises/",
@@ -10978,7 +10976,9 @@
   "https://www.independent.co.uk/life-style/lauren-boebert-trump-only-fans-farrah-abraham-b3107154.html",
   "https://www.nytimes.com/2026/12/21/us/politics/lauren-boebert-resign-congress.html",
   "https://www.upi.com/Top_News/US/2026/12/22/new-york-boat-captain-pleads-guilty/6961797961404/",
-  "https://www.independent.co.uk/news/world/americas/crime/manuel-hernandez-boat-capsized-nyc-harbor-accident-b3107231.html"
+  "https://www.independent.co.uk/news/world/americas/crime/manuel-hernandez-boat-capsized-nyc-harbor-accident-b3107231.html",
+  "https://thehill.com/opinion/national-security/6296203-ai-chip-export-control-reform/",
+  "https://www.cbsnews.com/video/congress-passes-sweeping-measures-to-keep-ai-chips-out-of-china/"
  ],
  "recent_topics": [
   [
@@ -13555,17 +13555,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-22T18:11:58.559656+00:00",
+ "last_draft_at": "2026-12-22T18:24:30.745156+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-22T17:45:48.955201+00:00",
  "run_log": [
-  "12-22 16:00:55 run start",
-  "12-22 16:02:36 listening 10 min",
-  "12-22 16:12:40 listening done",
-  "12-22 16:12:40 run end after 705 s",
   "12-22 16:15:41 run start",
   "12-22 16:15:50 listening 11 min",
   "12-22 16:27:09 listening done",
@@ -13601,7 +13597,11 @@
   "12-22 18:11:58 run start",
   "12-22 18:12:40 listening 11 min",
   "12-22 18:23:34 listening done",
-  "12-22 18:23:34 run end after 695 s"
+  "12-22 18:23:34 run end after 695 s",
+  "12-22 18:24:30 run start",
+  "12-22 18:25:56 listening 10 min",
+  "12-22 18:36:02 listening done",
+  "12-22 18:36:02 run end after 692 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
