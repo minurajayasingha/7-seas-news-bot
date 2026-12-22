@@ -13573,17 +13573,13 @@
    "63026883ed"
   ]
  ],
- "last_draft_at": "2026-12-22T04:47:14.828647+00:00",
+ "last_draft_at": "2026-12-22T05:00:56.634780+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-22T04:35:14.187788+00:00",
  "run_log": [
-  "12-22 02:45:41 run start",
-  "12-22 02:47:25 listening 10 min",
-  "12-22 02:57:28 listening done",
-  "12-22 02:57:28 run end after 707 s",
   "12-22 03:00:50 run start",
   "12-22 03:01:24 listening 11 min",
   "12-22 03:12:17 listening done",
@@ -13619,7 +13615,11 @@
   "12-22 04:47:14 run start",
   "12-22 04:47:33 listening 11 min",
   "12-22 04:58:51 listening done",
-  "12-22 04:58:51 run end after 697 s"
+  "12-22 04:58:51 run end after 697 s",
+  "12-22 05:00:53 run start",
+  "12-22 05:01:05 listening 11 min",
+  "12-22 05:12:23 listening done",
+  "12-22 05:12:23 run end after 689 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -20281,232 +20281,6 @@
   "2026-12-21": 3
  },
  "roundup": {
-  "2026-12-13": {
-   "status": "built",
-   "plan": {
-    "parts": [
-     {
-      "name": "WAR & CONFLICT",
-      "tag": "#warnews",
-      "stories": [
-       4,
-       15,
-       29,
-       27,
-       12,
-       7,
-       11,
-       20,
-       13,
-       16
-      ],
-      "hook": "Ukrainians seize ship. Colombia hit by drone.",
-      "title": "Gadi Eisenkot assumes office as Israeli prime minister",
-      "question": "What will be Eisenkot's priority in office?",
-      "hashtags": [
-       "#israel",
-       "#ukraine"
-      ],
-      "tags": [
-       "israel government",
-       "ukraine war",
-       "middle east",
-       "colombia attack",
-       "russia conflict",
-       "gaza suffering"
-      ],
-      "of": 3
-     },
-     {
-      "name": "US NEWS",
-      "tag": "#usnews",
-      "stories": [
-       3,
-       18,
-       21,
-       24,
-       25,
-       26,
-       30
-      ],
-      "hook": "JD Vance speaks at G20. US Senate hears AI chips.",
-      "title": "JD Vance tells CEOs era of globalism is over",
-      "question": "Will Congress pass new AI chip restrictions?",
-      "hashtags": [
-       "#useconomy",
-       "#uspolitics"
-      ],
-      "tags": [
-       "jd vance",
-       "g20 summit",
-       "us politics",
-       "ai chips",
-       "los angeles mayor",
-       "2028 convention"
-      ],
-      "of": 3
-     },
-     {
-      "name": "WORLD NEWS",
-      "tag": "#worldnews",
-      "stories": [
-       32,
-       1,
-       8,
-       9,
-       31,
-       22,
-       6,
-       28,
-       23,
-       19,
-       17,
-       10,
-       5,
-       2
-      ],
-      "hook": "China quake kills many. Putin joins G20.",
-      "title": "Magnitude 5.8 earthquake kills 39 in northwestern China",
-      "question": "",
-      "hashtags": [
-       "#chinaquake",
-       "#worldnews"
-      ],
-      "tags": [
-       "china earthquake",
-       "g20 summit",
-       "pope leo",
-       "vladimir putin",
-       "indiana mall shooting",
-       "french elections"
-      ],
-      "of": 3
-     }
-    ],
-    "dropped": [
-     {
-      "n": 14,
-      "why": "Covered by prime minister update"
-     }
-    ],
-    "ids": [
-     "8465d8328f",
-     "3f68579da2",
-     "9b785661ea",
-     "4d8d9e404d",
-     "df80001fd1",
-     "8e1dae08a0",
-     "c3eeb11ab2",
-     "e9b947c64f",
-     "a6d280912f",
-     "4f5ebeee77",
-     "08f2522047",
-     "977ae0433d",
-     "f79a8e0aab",
-     "b0e782b9e9",
-     "a90c7a5545",
-     "41df6b61d0",
-     "6373fb0fd6",
-     "a9567e51dd",
-     "3035f7c986",
-     "d36c360a42",
-     "374187a37c",
-     "e262a81854",
-     "23a3b1a181",
-     "ccea47bfff",
-     "31458e60d8",
-     "135955ac4f",
-     "25c1253500",
-     "e03e164c0b",
-     "d126b5994e",
-     "3b3141f82c",
-     "a9825d1956",
-     "48bc6a712c"
-    ]
-   },
-   "heads": [
-    "President Trump says Vladimir Putin will join G20 summit virtually",
-    "French mayor David Lisnard holds presidential campaign rally in Lyon",
-    "JD Vance tells CEOs at G20 summit era of globalism is over",
-    "Ukrainians seize Russian research vessel Professor Molchanov",
-    "French Green party members approve alliance with Jean-Luc Melenchon",
-    "Rallies held nationwide following attack on Jacky Jie Cai Liang",
-    "Poland urges NATO to intercept missiles over Ukraine",
-    "Trump and Xi Jinping meet for G20 dinner in Miami",
-    "Pope Leo announces seven new cardinals including Paris archbishop",
-    "GiveSendGo removes fundraising campaign for Milwaukee mosque shooter family",
-    "Israel Foreign Minister Yair Lapid addresses Gaza suffering and diplomacy",
-    "Vladimir Putin issues new nuclear warning and claims missile enters active service",
-    "Benjamin Netanyahu vows continued political struggle against new Israeli government",
-    "Israeli Prime Minister Gadi Eisenkot plans inquiry into October 7 attacks",
-    "Gadi Eisenkot assumes office as prime minister of Israel",
-    "Police in Israel arrest people during protest against new government",
-    "Nationwide US protests follow fatal New York subway attack",
-    "Commerce Secretary Howard Lutnick to testify before Senate on AI chips",
-    "Off-duty US border patrol officer kills San Francisco woman",
-    "Gadi Eisenkot government announces return of Israeli ambassador to Spain",
-    "Jim Himes says House panel will seek Marco Rubio memo",
-    "Hundreds gather in Sydney to mark anniversary of Bondi Beach attack",
-    "TV actor Lee Majors dies at age 87",
-    "Nithya Raman is sworn in as Los Angeles mayor",
-    "Dan Crenshaw backs Trump foreign policy amid Iran military campaign",
-    "Democrats choose Philadelphia to host 2028 national convention",
-    "British intelligence says Russia likely to intensify Ukraine war",
-    "Former Canadian Prime Minister Paul Martin dies at 88",
-    "Six soldiers killed in northeastern Colombia drone attack",
-    "Mike Johnson questions future political influence and congressional term",
-    "Teenager killed in Indiana mall shooting as police search for suspect",
-    "Magnitude 5.8 earthquake kills at least 39 in northwestern China"
-   ],
-   "asked_at": "2026-12-14T05:00:47.262749+00:00",
-   "test": false,
-   "msg_id": 1599,
-   "approved_by": "auto",
-   "approved_at": "2026-12-14T08:15:36.313945+00:00",
-   "dispatch_at": "2026-12-14T08:15:36.313952+00:00",
-   "dispatch_tries": 1,
-   "headlines": [
-    "Ukrainians seize Russian research vessel Professor Molchanov",
-    "Gadi Eisenkot assumes office as prime minister of Israel",
-    "Six soldiers killed in northeastern Colombia drone attack",
-    "British intelligence says Russia likely to intensify Ukraine war",
-    "Vladimir Putin issues new nuclear warning and claims missile enters active service",
-    "Poland urges NATO to intercept missiles over Ukraine",
-    "Israel Foreign Minister Yair Lapid addresses Gaza suffering and diplomacy",
-    "Gadi Eisenkot government announces return of Israeli ambassador to Spain",
-    "Benjamin Netanyahu vows continued political struggle against new Israeli government",
-    "Police in Israel arrest people during protest against new government",
-    "JD Vance tells CEOs at G20 summit era of globalism is over",
-    "Commerce Secretary Howard Lutnick to testify before Senate on AI chips",
-    "Jim Himes says House panel will seek Marco Rubio memo",
-    "Nithya Raman is sworn in as Los Angeles mayor",
-    "Dan Crenshaw backs Trump foreign policy amid Iran military campaign",
-    "Democrats choose Philadelphia to host 2028 national convention",
-    "Mike Johnson questions future political influence and congressional term",
-    "Magnitude 5.8 earthquake kills at least 39 in northwestern China",
-    "President Trump says Vladimir Putin will join G20 summit virtually",
-    "Trump and Xi Jinping meet for G20 dinner in Miami",
-    "Pope Leo announces seven new cardinals including Paris archbishop",
-    "Teenager killed in Indiana mall shooting as police search for suspect",
-    "Hundreds gather in Sydney to mark anniversary of Bondi Beach attack",
-    "Rallies held nationwide following attack on Jacky Jie Cai Liang",
-    "Former Canadian Prime Minister Paul Martin dies at 88",
-    "TV actor Lee Majors dies at age 87",
-    "Off-duty US border patrol officer kills San Francisco woman",
-    "Nationwide US protests follow fatal New York subway attack",
-    "GiveSendGo removes fundraising campaign for Milwaukee mosque shooter family",
-    "French Green party members approve alliance with Jean-Luc Melenchon",
-    "French mayor David Lisnard holds presidential campaign rally in Lyon"
-   ],
-   "done": {
-    "tt1": true,
-    "log1": true,
-    "tt2": true,
-    "log2": true,
-    "tt3": true,
-    "log3": true
-   }
-  },
   "2026-12-14": {
    "status": "built",
    "plan": {
@@ -21843,6 +21617,188 @@
     "tt2": true,
     "log2": true
    }
+  },
+  "2026-12-21": {
+   "status": "asked",
+   "plan": {
+    "parts": [
+     {
+      "name": "WAR & CONFLICT",
+      "tag": "#warnews",
+      "stories": [
+       2,
+       4,
+       33,
+       28,
+       14
+      ],
+      "hook": "Romania downs drone. Gaza hit.",
+      "title": "Romania shoots down drone as fresh strikes hit Crimea and Gaza",
+      "question": "",
+      "hashtags": [
+       "#ukraine",
+       "#middleeast"
+      ],
+      "tags": [
+       "ukraine war",
+       "romania drone",
+       "crimea bridge",
+       "gaza strikes",
+       "middle east conflict",
+       "iraq drone"
+      ],
+      "of": 3
+     },
+     {
+      "name": "US NEWS",
+      "tag": "#usnews",
+      "stories": [
+       27,
+       9,
+       8,
+       15,
+       13,
+       18,
+       21,
+       24,
+       26,
+       29,
+       30
+      ],
+      "hook": "Boebert resigns. Trump memes.",
+      "title": "Lauren Boebert resigns as Trump proposes stay-at-home parent pay",
+      "question": "What is the impact of Boebert's resignation on Congress?",
+      "hashtags": [
+       "#congress",
+       "#uselections"
+      ],
+      "tags": [
+       "lauren boebert",
+       "donald trump",
+       "us politics",
+       "congress news",
+       "republican party",
+       "white house"
+      ],
+      "of": 3
+     },
+     {
+      "name": "WORLD NEWS",
+      "tag": "#worldnews",
+      "stories": [
+       17,
+       1,
+       3,
+       5,
+       6,
+       7,
+       10,
+       11,
+       12,
+       16,
+       19,
+       20,
+       22,
+       25
+      ],
+      "hook": "Winter storm hits US. Valli dies.",
+      "title": "Severe winter storm causes US power outages as singer Frankie Valli di",
+      "question": "How will utilities handle the severe winter storm?",
+      "hashtags": [
+       "#winterstorm",
+       "#worldnews"
+      ],
+      "tags": [
+       "winter storm",
+       "frankie valli",
+       "global news",
+       "weather delays",
+       "international news",
+       "power outages"
+      ],
+      "of": 3
+     }
+    ],
+    "dropped": [
+     {
+      "n": 23,
+      "why": "Minor roundtable event"
+     }
+    ],
+    "ids": [
+     "9ac9b54175",
+     "160f2324ea",
+     "1fc80b1fb5",
+     "cd3c0e372f",
+     "f364732d80",
+     "12b18e4077",
+     "1275fdb724",
+     "0cfa0018bb",
+     "3dde6265cf",
+     "9ae0493560",
+     "cb1ba4fe50",
+     "67362ba259",
+     "b12e89f15e",
+     "06651f30ab",
+     "2b1588654a",
+     "3a934a7c75",
+     "36ad2babf5",
+     "f7f9022c0a",
+     "9079a4e7cd",
+     "d2487a8d65",
+     "9dad5f2ca4",
+     "73588306d3",
+     "9e48f7a9b1",
+     "70eb208571",
+     "a4ca13f768",
+     "e754564154",
+     "f77f1adf95",
+     "7f0886fbf0",
+     "f235f1d3d5",
+     "986cb96f84",
+     "38be15cc06",
+     "a8af79f1c9",
+     "63026883ed"
+    ]
+   },
+   "heads": [
+    "Four Seasons singer Frankie Valli dies at age 92",
+    "Romania shoots down drone and accuses Russia of attacking ships",
+    "Malaysia political coalition withdraws support for Prime Minister Anwar Ibrahim",
+    "Ukraine launches fresh strikes on Crimean bridge",
+    "China confirms three MERS coronavirus cases to WHO",
+    "Judge issues arrest warrant for former army chief in Beirut",
+    "Two Saudi diplomats accused of rape flee the UK",
+    "Young conservatives debate future of Republican party after midterms",
+    "President Donald Trump posts meme about Republicans who voted for impeachment",
+    "French President Emmanuel Macron visits peacekeepers in Lebanon",
+    "French prosecutor arrests two people over foiled attack plot",
+    "Bus crashes kill people in South Africa and UAE",
+    "Amy Klobuchar announces Kelly Morrison as Senate successor in Minnesota",
+    "French foreign minister Jean-Noel Barrot briefly enters Gaza",
+    "Trump administration proposes paying married stay-at-home parents",
+    "China warns of counter-measures against US export laws",
+    "Severe winter storm causes power outages and holiday travel delays in US",
+    "New York Governor Kathy Hochul endorses Alexandria Ocasio-Cortez for Senate",
+    "Poland arrests four individuals in alleged Russian sabotage plot",
+    "Mexico warns against military action in Cuba amid pressure",
+    "Congress clears bill banning prediction market bets on wars and deaths",
+    "Greenland Prime Minister Jens-Frederik Nielsen says government planned for US kidnapping",
+    "Trump hosts roundtable to promote child investment accounts",
+    "Jury convicts Payton Gendron of hate crimes in Buffalo shooting",
+    "British court sentences Philip Young to life imprisonment",
+    "White house staff departs under chief of staff Stephen Miller",
+    "Lauren Boebert announces immediate resignation from Congress",
+    "Israeli strikes kill seven in Gaza as Eisenkot meets Trump",
+    "Interior Department reorganizes National Park Service and other agencies",
+    "Federal judge blocks Trump administration family planning grant changes",
+    "Security Council recommends Catherine Pollard as interim UN chief",
+    "US revokes nine visas over alleged Chinese influence",
+    "Drone strike in Iraq kills several Iranians"
+   ],
+   "asked_at": "2026-12-22T05:00:56.295871+00:00",
+   "test": false,
+   "msg_id": 1865
   }
  },
  "run_once_done": [
