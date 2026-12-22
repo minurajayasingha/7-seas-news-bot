@@ -8896,8 +8896,6 @@
   }
  },
  "seen_links": [
-  "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
-  "https://abcnews.com/International/wireStory/carneys-liberals-expand-majority-canadian-special-elections-face-138746398",
   "https://www.npr.org/2026/12/08/nx-s1-6069104/trump-kennedy-center-honors",
   "https://www.theguardian.com/culture/2026/dec/08/a-presidential-serenade-in-a-sports-arena-trump-appears-at-a-kennedy-center-honors-like-no-other",
   "https://abcnews.com/International/wireStory/kenyan-court-nullifies-25bn-america-health-deal-138747785",
@@ -10895,7 +10893,9 @@
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-ai-task-force-memo-laws-risks-b3107108.html",
   "https://thehill.com/policy/technology/6296863-xbox-service-outage-grand-theft-auto/",
   "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-  "https://www.newsweek.com/xbox-outage-latest-updates-sign-in-12852452"
+  "https://www.newsweek.com/xbox-outage-latest-updates-sign-in-12852452",
+  "https://www.independent.co.uk/news/world/europe/spain-luis-rubiales-jenni-hermoso-court-b3107139.html",
+  "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss"
  ],
  "recent_topics": [
   [
@@ -13407,19 +13407,36 @@
     "xbox"
    ],
    "852715cb9f"
+  ],
+  [
+   "2026-12-22T15:31:29.451106+00:00",
+   [
+    "assault",
+    "chief",
+    "conviction",
+    "court",
+    "disgrac",
+    "ex-football",
+    "football",
+    "kiss",
+    "lui",
+    "rubial",
+    "sexual",
+    "spain",
+    "spanish",
+    "suprem",
+    "uphold"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-22T15:15:47.044416+00:00",
+ "last_draft_at": "2026-12-22T15:31:08.723684+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-22T14:45:46.403626+00:00",
  "run_log": [
-  "12-22 13:00:51 run start",
-  "12-22 13:01:25 listening 11 min",
-  "12-22 13:12:19 listening done",
-  "12-22 13:12:19 run end after 687 s",
   "12-22 13:15:44 run start",
   "12-22 13:16:29 listening 11 min",
   "12-22 13:27:25 listening done",
@@ -13455,7 +13472,11 @@
   "12-22 15:15:46 run start",
   "12-22 15:17:46 listening 10 min",
   "12-22 15:27:25 listening done",
-  "12-22 15:27:25 run end after 698 s"
+  "12-22 15:27:25 run end after 698 s",
+  "12-22 15:31:08 run start",
+  "12-22 15:31:29 listening 11 min",
+  "12-22 15:42:48 listening done",
+  "12-22 15:42:48 run end after 699 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
