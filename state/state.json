@@ -9080,10 +9080,6 @@
   }
  },
  "seen_links": [
-  "https://www.washingtonexaminer.com/news/campaigns/state/4825482/tate-reeves-calls-mississippi-special-session-legislative-redistricting/",
-  "https://thehill.com/homenews/campaign/6264039-reeves-calls-legislative-redistricting-session/",
-  "https://thehill.com/policy/defense/6264429-navy-suicide-deaths-cao/",
-  "https://www.cbsnews.com/news/navy-14-suicides-carrier-strike-groups-iran-war/",
   "https://www.washingtonexaminer.com/policy/finance-and-economy/4825656/democrats-will-rewrite-the-tax-code-schumer-says-in-speech-laying-out-agenda/",
   "https://thehill.com/the-120/6264371-schumer-lays-out-democratic-agenda/",
   "https://www.washingtonexaminer.com/news/crime/4825500/dc-council-governors-end-national-guard-deployment/",
@@ -11079,30 +11075,13 @@
   "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns",
   "https://thehill.com/homenews/house/6295891-boebert-resigns-congress/",
   "https://www.upi.com/Top_News/World-News/2026/12/21/iceland-both-polar-bears-at-large-found-killed/5661797884523/",
-  "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+  "https://www.washingtonexaminer.com/policy/healthcare/4842196/trump-administration-cuts-funding-new-york-adult-daycare-program/",
+  "https://www.cbsnews.com/news/new-york-social-adult-daycare-shut-down-fraud/",
+  "https://www.washingtonexaminer.com/policy/energy-and-environment/4842229/burgum-restructuring-national-park-service-interior-agencies/",
+  "https://thehill.com/newsletters/energy-environment/6295972-nps-other-interior-agencies-face-re-orgs/"
  ],
  "recent_topics": [
-  [
-   "2026-12-19T01:02:03.014653+00:00",
-   [
-    "accus",
-    "american",
-    "deportation",
-    "fac",
-    "fail",
-    "integrat",
-    "mov",
-    "order",
-    "refuge",
-    "removal",
-    "rubio",
-    "society",
-    "somali",
-    "thousand",
-    "trump"
-   ],
-   "skipped"
-  ],
   [
    "2026-12-19T01:15:49.560292+00:00",
    [
@@ -13384,19 +13363,47 @@
     "sight"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-22T01:03:17.299773+00:00",
+   [
+    "agency",
+    "backlash",
+    "burgum",
+    "coal",
+    "draw",
+    "fac",
+    "fish",
+    "immediat",
+    "interior",
+    "min",
+    "mov",
+    "national",
+    "nps",
+    "order",
+    "other",
+    "park",
+    "plan",
+    "re-org",
+    "regulator",
+    "reorganiz",
+    "reorganization",
+    "restructur",
+    "servic",
+    "stupid",
+    "trump",
+    "wildlif"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-22T00:45:50.501069+00:00",
+ "last_draft_at": "2026-12-22T01:01:25.818237+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-22T00:30:55.829747+00:00",
  "run_log": [
-  "12-21 22:42:30 listening done",
-  "12-21 22:42:30 run end after 700 s",
-  "12-21 22:45:36 run start",
-  "12-21 22:45:46 listening 11 min",
   "12-21 22:57:05 listening done",
   "12-21 22:57:05 run end after 688 s",
   "12-21 22:57:40 run start",
@@ -13432,7 +13439,11 @@
   "12-22 00:45:50 run start",
   "12-22 00:46:09 listening 11 min",
   "12-22 00:57:29 listening done",
-  "12-22 00:57:29 run end after 699 s"
+  "12-22 00:57:29 run end after 699 s",
+  "12-22 01:01:25 run start",
+  "12-22 01:03:17 listening 10 min",
+  "12-22 01:13:10 listening done",
+  "12-22 01:13:10 run end after 704 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
