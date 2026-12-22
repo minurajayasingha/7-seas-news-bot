@@ -1,102 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "f90dda52f4": {
-   "id": "f90dda52f4",
-   "headline": "Trump plans North Korea meeting and threatens troop withdrawal",
-   "summary": "President Donald Trump announced plans to meet with North Korea's leader next year. Additionally, Trump stated that U.S. troops could be pulled from the North Korea border unless Seoul agrees to new terms.",
-   "label": "DIPLOMACY",
-   "hook": "",
-   "key_points": [
-    "Trump made the remarks during a press conference at Mar-a-Lago.",
-    "South Korean President Lee Jae Myung attended the press conference.",
-    "Trump reported having a very good relationship with Kim Jong Un."
-   ],
-   "breaking": true,
-   "hashtags": [
-    "#Trump",
-    "#NorthKorea",
-    "#SouthKorea"
-   ],
-   "sources": [
-    "Newsweek",
-    "Washington Examiner"
-   ],
-   "link": "https://www.newsweek.com/trump-threatens-withdraw-us-troops-south-korea-north-korea-12841856",
-   "links": [
-    [
-     "Newsweek",
-     "https://www.newsweek.com/trump-threatens-withdraw-us-troops-south-korea-north-korea-12841856"
-    ],
-    [
-     "Washington Examiner",
-     "https://www.washingtonexaminer.com/news/white-house/4840058/trump-to-meet-kim-jong-un-2027/"
-    ]
-   ],
-   "bg": {
-    "type": "people",
-    "photos": [
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Donald_Trump_official_portrait.jpg/1280px-Donald_Trump_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Shealeah Craighead / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "score": 10,
-      "shows": "Donald Trump portrait"
-     }
-    ]
-   },
-   "img_post": {
-    "headline": "Trump plans North Korea meeting and threatens troop withdrawal",
-    "people": [
-     "Donald Trump"
-    ],
-    "image_query": "Mar a Lago estate",
-    "image_queries": [
-     "Mar a Lago exterior",
-     "US military base South Korea",
-     "Demilitarized Zone Korea",
-     "White House press room"
-    ],
-    "image_style": "scene",
-    "location": "Palm Beach, United States",
-    "nearby_city": "Miami, Florida",
-    "event_query": "Trump press conference Mar a Lago",
-    "topic_photo": "diplomatic meeting",
-    "label": "DIPLOMACY",
-    "action_subject": "",
-    "news_time": "2026-12-18T22:02:52+00:00"
-   },
-   "created_at": "2026-12-18T22:16:20.533607+00:00",
-   "news_time": "2026-12-18T22:02:52+00:00",
-   "news_latest": "2026-12-18T22:14:13+00:00",
-   "importance": 8,
-   "caption": "🚨 BREAKING: Trump plans North Korea meeting and threatens troop withdrawal\n\nPresident Donald Trump announced plans to meet with North Korea's leader next year. Additionally, Trump stated that U.S. troops could be pulled from the North Korea border unless Seoul agrees to new terms.\n\nWhat we know so far:\n• Trump made the remarks during a press conference at Mar-a-Lago.\n• South Korean President Lee Jae Myung attended the press conference.\n• Trump reported having a very good relationship with Kim Jong Un.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Trump #NorthKorea #SouthKorea #7SeasNews",
-   "photo_line": "📷 10/10 Donald Trump portrait",
-   "status": "posted",
-   "tg_message_id": 1782,
-   "tg_file_id": "AgACAgUAAxkDAAIG9mslsLbnBzl6ukK_1ASNNWIlhAVzAAL4FWsbepEwVQmWy0A8VZ4lAQADAgADdwADPQQ",
-   "queued_at": "2026-12-18T22:16:23.055658+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-18T22:16:23.055688+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122121616689548584",
-   "posted_at": "2026-12-18T22:16:23.421982+00:00",
-   "log_text": "✅ <b>Published</b> · Dec 18 · 5:16 PM New York · 3:46 AM Sri Lanka\n\n<b>Trump plans North Korea meeting and threatens troop withdrawal</b>\n<i>Newsweek, Washington Examiner</i>\n🟢 <b>Latest:</b> 3:44 AM Sri Lanka (2 min ago) · first reported 3:32 AM\n📷 10/10 Donald Trump portrait\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122121616689548584\">Open on Facebook</a>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 1502,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122121616689548584_1900307164740376",
-   "fb_story_id": "2103766943619421",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-21T22:15:40.281260+00:00"
-  },
   "87640fda44": {
    "id": "87640fda44",
    "headline": "Drones strike three ships off Romania near Ukrainian border",
@@ -8245,11 +8149,98 @@
     "shares": 0
    },
    "stats_at": "2026-12-22T22:00:56.313634+00:00"
+  },
+  "8313561be6": {
+   "id": "8313561be6",
+   "headline": "Valeriy Zaluzhny resigns from UK ambassadorship",
+   "summary": "Ukraine's ambassador to the United Kingdom, Valeriy Zaluzhny, has resigned from his position. President Volodymyr Zelensky stated that the resignation occurred without advance notice.",
+   "label": "DIPLOMACY",
+   "hook": "",
+   "key_points": [
+    "Zaluzhny previously served as Ukraine armed forces commander",
+    "Zelensky dismissed Zaluzhny from military command in 2024",
+    "Zelensky previously appointed Zaluzhny as ambassador"
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Ukraine",
+    "#UnitedKingdom",
+    "#Diplomacy"
+   ],
+   "sources": [
+    "Washington Examiner",
+    "Washington Post"
+   ],
+   "link": "https://www.washingtonexaminer.com/news/world/4842887/ukraine-general-valery-zaluzhny-resigns-uk-ambassador/",
+   "links": [
+    [
+     "Washington Examiner",
+     "https://www.washingtonexaminer.com/news/world/4842887/ukraine-general-valery-zaluzhny-resigns-uk-ambassador/"
+    ],
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/world/2026/12/22/ukraines-war-hero-ambassador-uk-resigns-reopening-political-wounds/"
+    ]
+   ],
+   "bg": {
+    "type": "people",
+    "photos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Valeriy_Zaluzhny%2C_2020%2C_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Міністерство оборони України / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "Valeriy Zaluzhny supervising"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Valeriy Zaluzhny resigns from UK ambassadorship",
+    "people": [
+     "Valeriy Zaluzhny"
+    ],
+    "image_query": "London embassy building",
+    "image_queries": [
+     "Ukrainian embassy London",
+     "London street sign",
+     "British government building",
+     "Kyiv government building"
+    ],
+    "image_style": "person",
+    "location": "London, United Kingdom",
+    "nearby_city": "London, United Kingdom",
+    "event_query": "Valeriy Zaluzhny resignation UK",
+    "topic_photo": "official document",
+    "label": "DIPLOMACY",
+    "action_subject": "diplomatic meeting",
+    "news_time": "2026-12-22T17:30:00+00:00"
+   },
+   "created_at": "2026-12-22T22:16:32.473854+00:00",
+   "news_time": "2026-12-22T17:30:00+00:00",
+   "news_latest": "2026-12-22T22:13:14+00:00",
+   "importance": 8,
+   "caption": "Valeriy Zaluzhny resigns from UK ambassadorship\n\nUkraine's ambassador to the United Kingdom, Valeriy Zaluzhny, has resigned from his position. President Volodymyr Zelensky stated that the resignation occurred without advance notice.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Ukraine #UnitedKingdom #Diplomacy #7SeasNews",
+   "photo_line": "📷 10/10 Valeriy Zaluzhny supervising",
+   "status": "posted",
+   "tg_message_id": 1888,
+   "tg_file_id": "AgACAgUAAxkDAAIHYGsq9sKrWx8rz3PbakfHd2VBVFIgAAKSF2sbkm1ZVSL3C6U0jDvQAQADAgADdwADPQQ",
+   "queued_at": "2026-12-22T22:16:34.917472+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-22T22:16:34.917493+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122122849179548584",
+   "posted_at": "2026-12-22T22:16:35.269328+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 22 · 5:16 PM New York · 3:46 AM Sri Lanka\n\n<b>Valeriy Zaluzhny resigns from UK ambassadorship</b>\n<i>Washington Examiner, Washington Post</i>\n🟢 <b>Latest:</b> 3:43 AM Sri Lanka (3 min ago) · first reported 11:00 PM\n📷 10/10 Valeriy Zaluzhny supervising\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122122849179548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1607,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122122849179548584_1808379210432613"
   }
  },
  "seen_links": [
-  "https://www.foxnews.com/politics/mamdani-unveils-proposal-raise-new-yorks-already-high-taxes-fund-socialist-agenda",
-  "https://www.independent.co.uk/news/uk/home-news/qatar-lng-gas-britain-middle-east-strait-hormuz-b3098868.html",
   "https://news.sky.com/story/uk-receives-first-gas-tanker-loaded-since-iran-war-13621450",
   "https://www.newsweek.com/entertainment/frank-miller-dead-comic-book-batman-daredevil-12805095",
   "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
@@ -10247,7 +10238,9 @@
   "https://thehill.com/business/6298001-polymarket-bans-jeff-frese/",
   "https://www.washingtonexaminer.com/policy/space/4842982/spacex-first-successful-double-catch-starship/",
   "https://www.upi.com/Top_News/US/2026/12/22/starship-successfully-lands/1831797970417/",
-  "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+  "https://www.washingtonexaminer.com/news/world/4842887/ukraine-general-valery-zaluzhny-resigns-uk-ambassador/",
+  "https://www.washingtonpost.com/world/2026/12/22/ukraines-war-hero-ambassador-uk-resigns-reopening-political-wounds/"
  ],
  "recent_topics": [
   [
@@ -12879,19 +12872,34 @@
     "tim"
    ],
    "ff3d24f17a"
+  ],
+  [
+   "2026-12-22T22:16:34.917330+00:00",
+   [
+    "ambassador",
+    "ambassadorship",
+    "general",
+    "mov",
+    "political",
+    "reopen",
+    "resign",
+    "rift",
+    "threaten",
+    "ukrain",
+    "ukrainian",
+    "war-hero",
+    "wound"
+   ],
+   "8313561be6"
   ]
  ],
- "last_draft_at": "2026-12-22T22:01:31.099642+00:00",
+ "last_draft_at": "2026-12-22T22:16:25.314399+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-22T22:00:56.313634+00:00",
  "run_log": [
-  "12-22 19:42:14 listening done",
-  "12-22 19:42:14 run end after 689 s",
-  "12-22 19:45:38 run start",
-  "12-22 19:47:06 listening 10 min",
   "12-22 19:57:09 listening done",
   "12-22 19:57:09 run end after 691 s",
   "12-22 20:00:49 run start",
@@ -12927,12 +12935,15 @@
   "12-22 22:00:55 run start",
   "12-22 22:01:40 listening 11 min",
   "12-22 22:12:37 listening done",
-  "12-22 22:12:37 run end after 701 s"
+  "12-22 22:12:37 run end after 701 s",
+  "12-22 22:16:24 run start",
+  "12-22 22:16:51 listening 11 min",
+  "12-22 22:28:10 listening done",
+  "12-22 22:28:10 run end after 705 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Donald_Trump_RNC_July_2016.jpg/1280px-Donald_Trump_RNC_July_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Beirut_Corniche%2C_Beirut%2C_Lebanon.jpg/1920px-Beirut_Corniche%2C_Beirut%2C_Lebanon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Emmanuel_Macron_%2811_d%C3%A9cembre_2014%29_%282%29.jpg/1280px-Emmanuel_Macron_%2811_d%C3%A9cembre_2014%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Sharjah_Skyline_from_Noor_Mosque.jpg/1920px-Sharjah_Skyline_from_Noor_Mosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -12971,7 +12982,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Pete_Hegseth_%2852941918363%29.jpg/1280px-Pete_Hegseth_%2852941918363%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://live.staticflickr.com/4566/38715631702_b325cf387b_b.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/A_courtroom_at_the_Cherokee_County_Courthouse_in_North_Carolina%2C_United_States_02.jpg/1920px-A_courtroom_at_the_Cherokee_County_Courthouse_in_North_Carolina%2C_United_States_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/The_east_garden_of_the_White_House_in_Washington%2C_D.C._2.jpg/1920px-The_east_garden_of_the_White_House_in_Washington%2C_D.C._2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/The_east_garden_of_the_White_House_in_Washington%2C_D.C._2.jpg/1920px-The_east_garden_of_the_White_House_in_Washington%2C_D.C._2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://upload.wikimedia.org/wikipedia/commons/1/14/Valeriy_Zaluzhny%2C_2020%2C_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   ],
   "pools": {
    "donald trump": {
@@ -13612,94 +13624,6 @@
      {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Ambassador_Brian_McFeeters_courtesy_call_to_Leader_of_the_Opposition_Datuk_Sri_Anwar_Ibrahim_%2851564506008%29.jpg/1280px-Ambassador_Brian_McFeeters_courtesy_call_to_Leader_of_the_Opposition_Datuk_Sri_Anwar_Ibrahim_%2851564506008%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "United States Embassy Kuala Lumpur from Kuala Lumpur, Malays / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": false
-     }
-    ],
-    "v": 2
-   },
-   "ron prosor": {
-    "t": "2026-12-12T20:31:12.043231+00:00",
-    "photos": [
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Antrittsbesuch_des_Botschafters_von_Israel_Ron_Prosor_im_Rathaus_von_K%C3%B6ln-2443.jpg/1280px-Antrittsbesuch_des_Botschafters_von_Israel_Ron_Prosor_im_Rathaus_von_K%C3%B6ln-2443.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Raimond Spekking / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS"
-     },
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Ron_Prosor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "credit": "A.R.~hewiki / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Antrittsbesuch_des_Botschafters_von_Israel_Ron_Prosor_im_Rathaus_von_K%C3%B6ln-2416.jpg/1280px-Antrittsbesuch_des_Botschafters_von_Israel_Ron_Prosor_im_Rathaus_von_K%C3%B6ln-2416.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Raimond Spekking / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Verleihung_des_Europ%C3%A4ischen_Handwerkspreises_an_Ron_Prosor-6617.jpg/1280px-Verleihung_des_Europ%C3%A4ischen_Handwerkspreises_an_Ron_Prosor-6617.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Raimond Spekking / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Antrittsbesuch_des_Botschafters_von_Israel_Ron_Prosor_im_Rathaus_von_K%C3%B6ln-2438.jpg/1280px-Antrittsbesuch_des_Botschafters_von_Israel_Ron_Prosor_im_Rathaus_von_K%C3%B6ln-2438.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Raimond Spekking / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Verleihung_des_Europ%C3%A4ischen_Handwerkspreises_an_Ron_Prosor-6548.jpg/1280px-Verleihung_des_Europ%C3%A4ischen_Handwerkspreises_an_Ron_Prosor-6548.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Raimond Spekking / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Verleihung_des_Europ%C3%A4ischen_Handwerkspreises_an_Ron_Prosor-6567.jpg/1280px-Verleihung_des_Europ%C3%A4ischen_Handwerkspreises_an_Ron_Prosor-6567.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Raimond Spekking / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Antrittsbesuch_des_Botschafters_von_Israel_Ron_Prosor_im_Rathaus_von_K%C3%B6ln-2420.jpg/1280px-Antrittsbesuch_des_Botschafters_von_Israel_Ron_Prosor_im_Rathaus_von_K%C3%B6ln-2420.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Raimond Spekking / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Verleihung_des_Europ%C3%A4ischen_Handwerkspreises_an_Ron_Prosor-6610.jpg/1280px-Verleihung_des_Europ%C3%A4ischen_Handwerkspreises_an_Ron_Prosor-6610.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Raimond Spekking / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Verleihung_des_Europ%C3%A4ischen_Handwerkspreises_an_Ron_Prosor-6606.jpg/1280px-Verleihung_des_Europ%C3%A4ischen_Handwerkspreises_an_Ron_Prosor-6606.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Raimond Spekking / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Antrittsbesuch_des_Botschafters_von_Israel_Ron_Prosor_im_Rathaus_von_K%C3%B6ln-2421.jpg/1280px-Antrittsbesuch_des_Botschafters_von_Israel_Ron_Prosor_im_Rathaus_von_K%C3%B6ln-2421.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Raimond Spekking / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Antrittsbesuch_des_Botschafters_von_Israel_Ron_Prosor_im_Rathaus_von_K%C3%B6ln-2444.jpg/1280px-Antrittsbesuch_des_Botschafters_von_Israel_Ron_Prosor_im_Rathaus_von_K%C3%B6ln-2444.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Raimond Spekking / Wikimedia Commons (CC BY-SA 4.0)",
       "short": "WIKIMEDIA COMMONS",
       "portrait": false,
       "only": false
@@ -17018,6 +16942,38 @@
      }
     ],
     "v": 2
+   },
+   "valeriy zaluzhny": {
+    "t": "2026-12-22T22:16:31.040456+00:00",
+    "photos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Lieutenant_General_Valerii_Zaluzhnyi_%283x4_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Збройні сили України / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Valeriy_Zaluzhny%2C_2020%2C_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Міністерство оборони України / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": true
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Valeriy_Zaluzhny%2C_2020%2C_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Міністерство оборони України / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": true
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Valeriy_Zaluzhny%2C_2020%2C_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Міністерство оборони України / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": true
+     }
+    ],
+    "v": 2
    }
   },
   "recent_ideas": [
@@ -17035,11 +16991,6 @@
    "white house, washington"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Mitsubishi_L200_in_Bruneian_military_police_service.jpg/1920px-Mitsubishi_L200_in_Bruneian_military_police_service.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|ed6734ac": {
-    "s": 6,
-    "w": "military police pickup truck",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Stolperstein_Paul_Martin_Kreuzlinger_Strasse_8_Konstanz.jpg/1280px-Stolperstein_Paul_Martin_Kreuzlinger_Strasse_8_Konstanz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Paul Martin": {
     "s": 0,
     "w": "stolperstein memorial plaque",
@@ -19534,6 +19485,11 @@
     "s": 3,
     "w": "Austin downtown skyline",
     "p": "shows a city skyline instead of the SpaceX Starship rocket"
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/1/14/Valeriy_Zaluzhny%2C_2020%2C_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|person: Valeriy Zaluzhny": {
+    "s": 10,
+    "w": "Valeriy Zaluzhny supervising",
+    "p": ""
    }
   }
  },
@@ -19545,10 +19501,10 @@
   "2026-12-19": 16,
   "2026-12-20": 16,
   "2026-12-21": 33,
-  "2026-12-22": 18
+  "2026-12-22": 19
  },
- "last_auto_at": "2026-12-22T21:49:28.242127+00:00",
- "last_post_at": "2026-12-22T21:49:33.377556+00:00",
+ "last_auto_at": "2026-12-22T22:16:35.269328+00:00",
+ "last_post_at": "2026-12-22T22:16:40.290821+00:00",
  "reels_count": {
   "2026-12-15": 3,
   "2026-12-16": 3,
