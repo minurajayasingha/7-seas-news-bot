@@ -8895,8 +8895,6 @@
   }
  },
  "seen_links": [
-  "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
-  "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
   "https://www.newsweek.com/what-bidens-presidential-library-could-look-like-compared-to-trumps-12802416",
   "https://www.nytimes.com/2026/12/07/us/politics/biden-presidential-library-wilmington.html",
   "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
@@ -10894,7 +10892,9 @@
   "https://thehill.com/homenews/house/6295822-raskin-accuses-trump-g20-scam/",
   "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
   "https://www.france24.com/en/us-house-approves-chip-export-controls",
-  "https://www.independent.co.uk/news/world/americas/us-politics/house-nvidia-chip-export-china-b3106845.html"
+  "https://www.independent.co.uk/news/world/americas/us-politics/house-nvidia-chip-export-china-b3106845.html",
+  "https://thehill.com/homenews/house/6296427-lauren-boebert-cameo-account-resignation-congress/",
+  "https://www.washingtonpost.com/politics/2026/12/22/rep-lauren-boebert-resigns-house/"
  ],
  "recent_topics": [
   [
@@ -13331,19 +13331,30 @@
     "vot"
    ],
    "e61c792cf3"
+  ],
+  [
+   "2026-12-22T13:01:25.785132+00:00",
+   [
+    "account",
+    "boebert",
+    "cameo",
+    "hous",
+    "launch",
+    "lauren",
+    "rep",
+    "resign",
+    "resignation"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-22T12:46:20.336620+00:00",
+ "last_draft_at": "2026-12-22T13:00:52.568505+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-22T12:45:37.652411+00:00",
  "run_log": [
-  "12-22 10:45:35 run start",
-  "12-22 10:45:55 listening 11 min",
-  "12-22 10:57:13 listening done",
-  "12-22 10:57:13 run end after 698 s",
   "12-22 11:00:56 run start",
   "12-22 11:01:05 listening 11 min",
   "12-22 11:12:25 listening done",
@@ -13379,7 +13390,11 @@
   "12-22 12:45:37 run start",
   "12-22 12:47:17 listening 10 min",
   "12-22 12:57:20 listening done",
-  "12-22 12:57:20 run end after 702 s"
+  "12-22 12:57:20 run end after 702 s",
+  "12-22 13:00:51 run start",
+  "12-22 13:01:25 listening 11 min",
+  "12-22 13:12:19 listening done",
+  "12-22 13:12:19 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -21564,7 +21579,11 @@
     "Mexico warns against military action in Cuba amid pressure",
     "Greenland Prime Minister Jens-Frederik Nielsen says government planned for US kidnapping",
     "British court sentences Philip Young to life imprisonment"
-   ]
+   ],
+   "done": {
+    "tt1": true,
+    "log1": true
+   }
   }
  },
  "run_once_done": [
