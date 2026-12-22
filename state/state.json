@@ -8892,11 +8892,97 @@
     "shares": 0
    },
    "stats_at": "2026-12-22T18:50:43.312265+00:00"
+  },
+  "691366f641": {
+   "id": "691366f641",
+   "headline": "Mudslide in Peru kills at least 23 people",
+   "summary": "A mudslide swept away multiple vehicles, including two passenger buses, in Peru. According to officials, at least 23 people died and 38 others sustained injuries.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "Vehicles and passenger buses were swept away.",
+    "Children were among the victims.",
+    "Heavy rains accompanied the El Niño event."
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#Peru",
+    "#Mudslide",
+    "#WorldNews"
+   ],
+   "sources": [
+    "ABC News",
+    "UPI"
+   ],
+   "link": "https://www.upi.com/Top_News/World-News/2026/12/22/latam-peru-puno-mudslide-rescue/1341797967657/",
+   "links": [
+    [
+     "UPI",
+     "https://www.upi.com/Top_News/World-News/2026/12/22/latam-peru-puno-mudslide-rescue/1341797967657/"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/International/wireStory/landslide-kills-23-peru-el-nio-brings-heavy-139127392"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Puno, Peru",
+    "lat": -15.84333333,
+    "lon": -70.02361111,
+    "country": "Peru",
+    "state": "",
+    "_loaded": 0
+   },
+   "img_post": {
+    "headline": "Mudslide in Peru kills at least 23 people",
+    "people": [],
+    "image_query": "Puno Peru landscape",
+    "image_queries": [
+     "Andes mountains highway",
+     "Peruvian highway",
+     "emergency response vehicles",
+     "rescue operation scene"
+    ],
+    "image_style": "incident",
+    "location": "Puno, Peru",
+    "nearby_city": "Lima, Peru",
+    "event_query": "Peru mudslide disaster",
+    "topic_photo": "heavy rain",
+    "label": "WORLD",
+    "action_subject": "mudslide disaster response",
+    "news_time": "2026-12-22T19:01:34+00:00"
+   },
+   "created_at": "2026-12-22T19:46:23.284022+00:00",
+   "news_time": "2026-12-22T19:01:34+00:00",
+   "news_latest": "2026-12-22T19:37:57+00:00",
+   "importance": 8,
+   "caption": "🚨 BREAKING: Mudslide in Peru kills at least 23 people\n\nA mudslide swept away multiple vehicles, including two passenger buses, in Peru. According to officials, at least 23 people died and 38 others sustained injuries.\n\nWhat we know so far:\n• Vehicles and passenger buses were swept away.\n• Children were among the victims.\n• Heavy rains accompanied the El Niño event.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Peru #Mudslide #WorldNews #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1885,
+   "tg_file_id": "AgACAgUAAxkDAAIHXWsq05FNZdBx9esu8dXIzF-zw27dAAKBF2sbkm1ZVXBSGiD6mqJBAQADAgADdwADPQQ",
+   "queued_at": "2026-12-22T19:46:25.368643+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-22T19:46:25.368667+00:00",
+   "post_label": "🤖 Auto-posting + Reel",
+   "fb_post_id": "1413030521900096_122122823817548584",
+   "posted_at": "2026-12-22T19:46:25.678536+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 22 · 2:46 PM New York · 1:16 AM Sri Lanka\n\n<b>Mudslide in Peru kills at least 23 people</b>\n<i>ABC News, UPI</i>\n🟢 <b>Latest:</b> 1:07 AM Sri Lanka (8 min ago) · first reported 12:31 AM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122122823817548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “Floods and landslides kill at least 19 people in Ecuador”. Tap 🗑 Delete if it's the same news.</i>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1602,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122122823817548584_2666158327141078",
+   "fb_story_id": "2356273048557029",
+   "fb_reel_id": "1512045787522765",
+   "reel_status": "live"
   }
  },
  "seen_links": [
-  "https://www.washingtonexaminer.com/opinion/beltway-confidential/4822339/house-intelligence-committee-report-slams-cia-havana-syndrome/",
-  "https://www.cbsnews.com/news/lawmakers-havana-syndrome-medical-report/",
   "https://thehill.com/homenews/senate/6266007-democrats-investigate-trump-deportations/",
   "https://www.washingtonpost.com/politics/2026/12/08/us-fails-monitor-deportees-languishing-third-countries-report-says/",
   "https://thehill.com/homenews/campaign/6266009-trump-maga-inc-audit-midterms/",
@@ -10894,7 +10980,9 @@
   "https://kyivindependent.com/us-lawmakers-urge-selling-100-f-16s-to-ukraine-by-2030/",
   "https://kyivindependent.com/russia-aims-to-split-zaporizhzhia-into-2-parts-zelensky-says/",
   "https://www.upi.com/Top_News/World-News/2026/12/22/latam-mexico-vampire-novel-prosecution/4251797964320/",
-  "https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html"
+  "https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html",
+  "https://www.upi.com/Top_News/World-News/2026/12/22/latam-peru-puno-mudslide-rescue/1341797967657/",
+  "https://abcnews.com/International/wireStory/landslide-kills-23-peru-el-nio-brings-heavy-139127392"
  ],
  "recent_topics": [
   [
@@ -13453,19 +13541,34 @@
     "writer"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-22T19:46:25.368517+00:00",
+   [
+    "23",
+    "away",
+    "bring",
+    "heavy",
+    "kill",
+    "landslid",
+    "least",
+    "mudslid",
+    "nino",
+    "peru",
+    "rain",
+    "sweep",
+    "vehicl"
+   ],
+   "691366f641"
   ]
  ],
- "last_draft_at": "2026-12-22T19:30:45.750938+00:00",
+ "last_draft_at": "2026-12-22T19:45:39.157330+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-22T18:50:43.312265+00:00",
  "run_log": [
-  "12-22 17:31:36 run start",
-  "12-22 17:31:56 listening 11 min",
-  "12-22 17:43:16 listening done",
-  "12-22 17:43:16 run end after 699 s",
   "12-22 17:45:48 run start",
   "12-22 17:51:30 listening 6 min",
   "12-22 17:57:22 listening done",
@@ -13501,7 +13604,11 @@
   "12-22 19:30:45 run start",
   "12-22 19:31:20 listening 11 min",
   "12-22 19:42:14 listening done",
-  "12-22 19:42:14 run end after 689 s"
+  "12-22 19:42:14 run end after 689 s",
+  "12-22 19:45:38 run start",
+  "12-22 19:47:06 listening 10 min",
+  "12-22 19:57:09 listening done",
+  "12-22 19:57:09 run end after 691 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -17609,11 +17716,6 @@
    "courtroom"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/SSG_Desiree_Palacios_makes_final_settings_on_her_camera_before_a_sortie_in_a_F-16D_Fighting_Falcon.jpg/1920px-SSG_Desiree_Palacios_makes_final_settings_on_her_camera_before_a_sortie_in_a_F-16D_Fighting_Falcon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|2708e679": {
-    "s": 8,
-    "w": "fighter pilot in cockpit",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Dan_Crenshaw_by_Gage_Skidmore_2.jpg/1280px-Dan_Crenshaw_by_Gage_Skidmore_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Dan Crenshaw": {
     "s": 10,
     "w": "Dan Crenshaw portrait",
@@ -20108,6 +20210,11 @@
     "s": 7,
     "w": "courtroom",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Police_vehicle_-_PNP_-_COMISARIA_ALTO_PUNO_-_Puno_-_Peru_-_Nissan_Frontier.jpg/1920px-Police_vehicle_-_PNP_-_COMISARIA_ALTO_PUNO_-_Puno_-_Peru_-_Nissan_Frontier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|310e4c17": {
+    "s": 5,
+    "w": "Peruvian police pickup truck",
+    "p": "Generic file photo of emergency services in Puno, not showing a mudslide disaste"
    }
   }
  },
@@ -20119,10 +20226,10 @@
   "2026-12-19": 16,
   "2026-12-20": 16,
   "2026-12-21": 33,
-  "2026-12-22": 15
+  "2026-12-22": 16
  },
- "last_auto_at": "2026-12-22T17:51:02.598030+00:00",
- "last_post_at": "2026-12-22T17:51:21.889062+00:00",
+ "last_auto_at": "2026-12-22T19:46:25.678536+00:00",
+ "last_post_at": "2026-12-22T19:46:30.342305+00:00",
  "reels_count": {
   "2026-12-15": 3,
   "2026-12-16": 3,
@@ -20130,7 +20237,7 @@
   "2026-12-18": 3,
   "2026-12-20": 3,
   "2026-12-21": 3,
-  "2026-12-22": 1
+  "2026-12-22": 2
  },
  "roundup": {
   "2026-12-14": {
