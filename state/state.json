@@ -8721,10 +8721,6 @@
   }
  },
  "seen_links": [
-  "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-  "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
-  "https://www.euronews.com/video/2026/12/08/germany-hundreds-rally-against-prospect-of-first-afd-led-state-government",
-  "https://www.france24.com/en/europe/20261208-far-right-afd-on-brink-of-taking-power-in-east-german-state",
   "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
   "https://www.npr.org/2026/12/08/nx-s1-6054880/millions-of-syrians-celebrate-anniversary-of-assads-fall",
   "https://www.france24.com/en/middle-east/20261208-two-years-after-assad-fall-syrians-face-rebuilding-challenges",
@@ -10720,7 +10716,11 @@
   "https://www.washingtonexaminer.com/op-eds/4841749/turkey-f35-sale-israel-military-independence-arms-sales-guarantee-of-survival/",
   "https://www.newsweek.com/poll-america-relationship-israel-change-eisenkot-trump-12850795",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-jd-vance-video-socialist-b3107068.html",
-  "https://thehill.com/homenews/administration/6296455-donald-trump-mark-levin-jd-vance/"
+  "https://thehill.com/homenews/administration/6296455-donald-trump-mark-levin-jd-vance/",
+  "https://www.theguardian.com/us-news/2026/dec/22/pete-hegseth-testify-iran-senate",
+  "https://www.nytimes.com/2026/12/22/us/politics/hegseth-senate-hearing-iran.html",
+  "https://www.washingtonexaminer.com/policy/immigration/4842355/judge-orders-release-mexican-woman-ice-seattle-airport/",
+  "https://thehill.com/homenews/administration/6296635-judge-orders-ice-woman-released/"
  ],
  "recent_topics": [
   [
@@ -13162,19 +13162,33 @@
     "video"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-22T15:02:15.417416+00:00",
+   [
+    "airport",
+    "arrest",
+    "bridg",
+    "detain",
+    "ice",
+    "jet",
+    "judg",
+    "mexican",
+    "order",
+    "releas",
+    "seattl",
+    "woman"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-22T14:46:15.666502+00:00",
+ "last_draft_at": "2026-12-22T15:01:25.757030+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-22T14:45:46.403626+00:00",
  "run_log": [
-  "12-22 12:30:54 run start",
-  "12-22 12:31:13 listening 11 min",
-  "12-22 12:42:32 listening done",
-  "12-22 12:42:32 run end after 698 s",
   "12-22 12:45:37 run start",
   "12-22 12:47:17 listening 10 min",
   "12-22 12:57:20 listening done",
@@ -13210,7 +13224,11 @@
   "12-22 14:45:46 run start",
   "12-22 14:46:43 listening 11 min",
   "12-22 14:57:12 listening done",
-  "12-22 14:57:12 run end after 686 s"
+  "12-22 14:57:12 run end after 686 s",
+  "12-22 15:01:24 run start",
+  "12-22 15:02:15 listening 11 min",
+  "12-22 15:13:11 listening done",
+  "12-22 15:13:11 run end after 706 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -21398,7 +21416,9 @@
    ],
    "done": {
     "tt1": true,
-    "log1": true
+    "log1": true,
+    "tt2": true,
+    "log2": true
    }
   }
  },
