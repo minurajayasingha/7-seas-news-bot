@@ -1,97 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "87640fda44": {
-   "id": "87640fda44",
-   "headline": "Drones strike three ships off Romania near Ukrainian border",
-   "summary": "Three ships were struck by drones off the coast of Romania near the Ukrainian border. The attacks occurred in two waves close to the port of Sulina, leaving one captain missing, according to reports.",
-   "label": "CONFLICT",
-   "hook": "",
-   "key_points": [
-    "Attacks took place near the port of Sulina.",
-    "The Romanian Foreign Ministry called the action an irresponsible escalation.",
-    "One captain is missing following the drone strikes."
-   ],
-   "breaking": true,
-   "hashtags": [
-    "#Romania",
-    "#BlackSea",
-    "#WorldNews"
-   ],
-   "sources": [
-    "Al Jazeera",
-    "Kyiv Independent"
-   ],
-   "link": "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/",
-   "links": [
-    [
-     "Kyiv Independent",
-     "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/"
-    ],
-    [
-     "Al Jazeera",
-     "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss"
-    ]
-   ],
-   "bg": {
-    "type": "map",
-    "photos": [],
-    "location": "Sulina, Romania",
-    "lat": 45.15944444,
-    "lon": 29.65277778,
-    "country": "Romania",
-    "state": ""
-   },
-   "img_post": {
-    "headline": "Drones strike three ships off Romania near Ukrainian border",
-    "people": [],
-    "image_query": "Black Sea coast Romania",
-    "image_queries": [
-     "Black Sea port",
-     "Sulina port Romania",
-     "Black Sea cargo ships",
-     "Black Sea water"
-    ],
-    "image_style": "incident",
-    "location": "Sulina, Romania",
-    "nearby_city": "Bucharest, Romania",
-    "event_query": "Romania drone strike",
-    "topic_photo": "cargo ship",
-    "label": "CONFLICT",
-    "action_subject": "cargo ship",
-    "news_time": "2026-12-18T23:24:58+00:00"
-   },
-   "created_at": "2026-12-19T00:37:38.334623+00:00",
-   "news_time": "2026-12-18T23:24:58+00:00",
-   "news_latest": "2026-12-19T00:18:07+00:00",
-   "importance": 8,
-   "caption": "🚨 BREAKING: Drones strike three ships off Romania near Ukrainian border\n\nThree ships were struck by drones off the coast of Romania near the Ukrainian border. The attacks occurred in two waves close to the port of Sulina, leaving one captain missing, according to reports.\n\nWhat we know so far:\n• Attacks took place near the port of Sulina.\n• The Romanian Foreign Ministry called the action an irresponsible escalation.\n• One captain is missing following the drone strikes.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Romania #BlackSea #WorldNews #7SeasNews",
-   "photo_line": "📷 news map (no fitting photo)",
-   "status": "posted",
-   "tg_message_id": 1783,
-   "tg_file_id": "AgACAgUAAxkDAAIG92sl0dOd5K5Q3_3gfLPPbD84P8cmAAIJFmsbepEwVaqnzXcp6YVHAQADAgADdwADPQQ",
-   "queued_at": "2026-12-19T00:37:40.258447+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-19T00:37:40.258465+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122121636753548584",
-   "posted_at": "2026-12-19T00:37:40.573921+00:00",
-   "log_text": "✅ <b>Published</b> · Dec 18 · 7:37 PM New York · 6:07 AM Sri Lanka\n\n<b>Drones strike three ships off Romania near Ukrainian border</b>\n<i>Al Jazeera, Kyiv Independent</i>\n🟢 <b>Latest:</b> 5:48 AM Sri Lanka (19 min ago) · first reported 4:54 AM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122121636753548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “Three people killed in Ukrainian strike near Crimea Bridge”. Tap 🗑 Delete if it's the same news.</i>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 1503,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122121636753548584_2287522938868358",
-   "fb_story_id": "2045186592828716",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-22T00:30:55.829747+00:00"
-  },
   "2a8ed7eb9c": {
    "id": "2a8ed7eb9c",
    "headline": "Cannes mayor David Lisnard surges in French presidential race",
@@ -13210,17 +13119,13 @@
    "563281b72d"
   ]
  ],
- "last_draft_at": "2026-12-23T00:15:48.394864+00:00",
+ "last_draft_at": "2026-12-23T00:30:47.088943+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-23T00:02:49.987210+00:00",
  "run_log": [
-  "12-22 22:16:24 run start",
-  "12-22 22:16:51 listening 11 min",
-  "12-22 22:28:10 listening done",
-  "12-22 22:28:10 run end after 705 s",
   "12-22 22:31:29 run start",
   "12-22 22:32:08 listening 11 min",
   "12-22 22:43:03 listening done",
@@ -13256,7 +13161,11 @@
   "12-23 00:15:47 run start",
   "12-23 00:15:57 listening 11 min",
   "12-23 00:27:17 listening done",
-  "12-23 00:27:17 run end after 689 s"
+  "12-23 00:27:17 run end after 689 s",
+  "12-23 00:30:46 run start",
+  "12-23 00:30:55 listening 11 min",
+  "12-23 00:42:14 listening done",
+  "12-23 00:42:14 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
