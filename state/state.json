@@ -8820,9 +8820,6 @@
   }
  },
  "seen_links": [
-  "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html",
-  "https://www.upi.com/Top_News/World-News/2026/12/08/kenya-us-funding-deal-unconstitutional/5971796749139/",
-  "https://www.theguardian.com/us-news/2026/dec/08/cdc-measles-deaths",
   "https://www.independent.co.uk/news/health/cste-cdc-measles-death-definition-b3098762.html",
   "https://www.newsweek.com/the-aoc-alternatives-6-progressives-who-could-run-in-2028-12805563",
   "https://thehill.com/policy/sports-gaming/6266748-house-progressives-oppose-pcsa/",
@@ -10819,25 +10816,12 @@
   "https://www.cbsnews.com/news/jamie-raskin-letters-trump-insiders-preserve-evidence-corruption-investigations/",
   "https://thehill.com/homenews/house/6298320-jamie-raskin-probe-trump-allies/",
   "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-  "https://www.washingtonexaminer.com/policy/energy-and-environment/4841957/defense-supply-chain-not-ready-pentagon-looming-rare-earths-import-ban/"
+  "https://www.washingtonexaminer.com/policy/energy-and-environment/4841957/defense-supply-chain-not-ready-pentagon-looming-rare-earths-import-ban/",
+  "https://thehill.com/homenews/analysis/6298464-trump-administration-red-cross-deal/",
+  "https://www.washingtonpost.com/politics/2026/12/23/is-trumps-red-cross-property-deal-legalits-complicated/",
+  "https://www.axios.com/2026/12/23/democrats-trump-red-cross-white-house"
  ],
  "recent_topics": [
-  [
-   "2026-12-20T11:16:04.845444+00:00",
-   [
-    "attack",
-    "church",
-    "convict",
-    "deadly",
-    "execut",
-    "jordan",
-    "men",
-    "mideast",
-    "other",
-    "shoot"
-   ],
-   "c6f2289b90"
-  ],
   [
    "2026-12-20T11:16:16.261444+00:00",
    [
@@ -13576,19 +13560,36 @@
     "supply"
    ],
    "cb8529f90c"
+  ],
+  [
+   "2026-12-23T11:04:47.586326+00:00",
+   [
+    "complicat",
+    "cross",
+    "deal",
+    "defender",
+    "democrat",
+    "draw",
+    "few",
+    "find",
+    "legal",
+    "lin",
+    "memo",
+    "outsid",
+    "property",
+    "red",
+    "trump"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-23T10:52:16.514543+00:00",
+ "last_draft_at": "2026-12-23T11:04:37.238313+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-23T10:28:03.784432+00:00",
  "run_log": [
-  "12-23 08:45:46 run start",
-  "12-23 08:46:16 listening 11 min",
-  "12-23 08:57:34 listening done",
-  "12-23 08:57:34 run end after 708 s",
   "12-23 09:01:29 run start",
   "12-23 09:01:31 listening 11 min",
   "12-23 09:13:14 listening done",
@@ -13624,7 +13625,11 @@
   "12-23 10:52:16 run start",
   "12-23 10:52:35 listening 11 min",
   "12-23 11:03:55 listening done",
-  "12-23 11:03:55 run end after 699 s"
+  "12-23 11:03:55 run end after 699 s",
+  "12-23 11:04:36 run start",
+  "12-23 11:04:47 listening 11 min",
+  "12-23 11:16:07 listening done",
+  "12-23 11:16:07 run end after 690 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
