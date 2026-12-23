@@ -8642,11 +8642,93 @@
     "shares": 0
    },
    "stats_at": "2026-12-23T03:00:49.787637+00:00"
+  },
+  "51d3f18db5": {
+   "id": "51d3f18db5",
+   "headline": "Russian attacks kill six people in Zaporizhzhia",
+   "summary": "Russian strikes on Zaporizhzhia late on Dec. 22 killed six people and injured nine others, according to the State Emergency Service. Authorities stated the three-hour bombardment involved intensifying attacks on the front-line city, which also faced strikes alongside Kyiv.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "A child was among the nine injured.",
+    "Zaporizhzhia had a prewar population of 700,000.",
+    "President Zelenskyy stated the strikes aim to split the city."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Zaporizhzhia",
+    "#Ukraine",
+    "#WorldNews"
+   ],
+   "sources": [
+    "Kyiv Independent",
+    "The Guardian"
+   ],
+   "link": "https://kyivindependent.com/6-killed-9-injured-in-zaporizhzhia-as-city-faces-mounting-russian-attacks/",
+   "links": [
+    [
+     "Kyiv Independent",
+     "https://kyivindependent.com/6-killed-9-injured-in-zaporizhzhia-as-city-faces-mounting-russian-attacks/"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Zaporizhzhia, Ukraine",
+    "lat": 47.85,
+    "lon": 35.1175,
+    "country": "Ukraine",
+    "state": ""
+   },
+   "img_post": {
+    "headline": "Russian attacks kill six people in Zaporizhzhia",
+    "people": [],
+    "image_query": "Zaporizhzhia cityscape",
+    "image_queries": [
+     "Dnipro River bridge",
+     "Ukraine emergency services",
+     "Kyiv city",
+     "frontline city"
+    ],
+    "image_style": "incident",
+    "location": "Zaporizhzhia, Ukraine",
+    "nearby_city": "Kyiv, Ukraine",
+    "event_query": "Zaporizhzhia airstrike damage",
+    "topic_photo": "hospital corridor",
+    "label": "CONFLICT",
+    "action_subject": "emergency services at work",
+    "news_time": "2026-12-22T21:33:45+00:00"
+   },
+   "created_at": "2026-12-23T03:26:02.722758+00:00",
+   "news_time": "2026-12-22T21:33:45+00:00",
+   "news_latest": "2026-12-23T01:59:11+00:00",
+   "importance": 9,
+   "caption": "Russian attacks kill six people in Zaporizhzhia\n\nRussian strikes on Zaporizhzhia late on Dec. 22 killed six people and injured nine others, according to the State Emergency Service. Authorities stated the three-hour bombardment involved intensifying attacks on the front-line city, which also faced strikes alongside Kyiv.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Zaporizhzhia #Ukraine #WorldNews #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1894,
+   "tg_file_id": "AgACAgUAAxkDAAIHZmsrP0zDKPH1XFyk56_KQG-EoGgTAAIIFWsbkm1hVURPgHxByDDfAQADAgADdwADPQQ",
+   "queued_at": "2026-12-23T03:26:04.757068+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-23T03:26:04.757083+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122122915371548584",
+   "posted_at": "2026-12-23T03:26:05.081954+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 22 · 10:26 PM New York · 8:56 AM Sri Lanka\n\n<b>Russian attacks kill six people in Zaporizhzhia</b>\n<i>Kyiv Independent, The Guardian</i>\n🟡 <b>Latest:</b> 7:29 AM Sri Lanka (1h 26m ago) · first reported 3:03 AM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122122915371548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1613,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122122915371548584_1195104716428829"
   }
  },
  "seen_links": [
-  "https://www.upi.com/Top_News/US/2026/12/08/nsa-ai-foreign-intelligence-threats/8281796756428/",
-  "https://www.aljazeera.com/news/2026/12/8/us-surveillance-agency-pledges-to-work-with-ai-firms-against-foreign-actors?traffic_source=rss",
   "https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats",
   "https://thehill.com/homenews/media/6266694-dana-white-ufc-obama-apology/",
   "https://www.washingtonpost.com/politics/2026/12/08/ufcs-white-says-he-called-obama-apologize-after-fighter-insulted-his-wife/",
@@ -10644,7 +10726,9 @@
   "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
   "https://www.newsweek.com/corey-lewandowski-krist-noem-relationship-dhs-divorce-bryon-12857118",
   "https://www.nytimes.com/2026/12/22/us/politics/corey-lewandowski-homeland-security-video-noem.html",
-  "https://www.independent.co.uk/news/world/americas/us-politics/corey-lewandowski-kristi-noem-dhs-badge-hotel-b3107368.html"
+  "https://www.independent.co.uk/news/world/americas/us-politics/corey-lewandowski-kristi-noem-dhs-badge-hotel-b3107368.html",
+  "https://kyivindependent.com/6-killed-9-injured-in-zaporizhzhia-as-city-faces-mounting-russian-attacks/",
+  "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
  ],
  "recent_topics": [
   [
@@ -13353,19 +13437,33 @@
     "try"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-23T03:26:04.756933+00:00",
+   [
+    "attack",
+    "city",
+    "fac",
+    "hit",
+    "injur",
+    "kill",
+    "kyiv",
+    "least",
+    "mount",
+    "russian",
+    "six",
+    "zaporizhzhia"
+   ],
+   "51d3f18db5"
   ]
  ],
- "last_draft_at": "2026-12-23T03:13:11.655501+00:00",
+ "last_draft_at": "2026-12-23T03:25:06.891468+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-23T03:00:49.787637+00:00",
  "run_log": [
-  "12-23 01:00:47 run start",
-  "12-23 01:02:30 listening 10 min",
-  "12-23 01:12:34 listening done",
-  "12-23 01:12:34 run end after 706 s",
   "12-23 01:15:47 run start",
   "12-23 01:16:20 listening 11 min",
   "12-23 01:27:13 listening done",
@@ -13401,7 +13499,11 @@
   "12-23 03:13:11 run start",
   "12-23 03:13:20 listening 11 min",
   "12-23 03:24:39 listening done",
-  "12-23 03:24:39 run end after 687 s"
+  "12-23 03:24:39 run end after 687 s",
+  "12-23 03:25:06 run start",
+  "12-23 03:26:19 listening 10 min",
+  "12-23 03:36:47 listening done",
+  "12-23 03:36:47 run end after 700 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -17439,21 +17541,6 @@
    "judge gavel"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Colombia%2C_Cartagena%2C_Castillogrande_Lighthouse_and_Bocagrande%27s_Skyline.jpg/1920px-Colombia%2C_Cartagena%2C_Castillogrande_Lighthouse_and_Bocagrande%27s_Skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|624991a0": {
-    "s": 3,
-    "w": "Colombia skyline",
-    "p": "shows a calm city skyline instead of the military attack mentioned in the story"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Cartagena%2C_Colombia_street_scenes_%2824143543979%29.jpg/1920px-Cartagena%2C_Colombia_street_scenes_%2824143543979%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|624991a0": {
-    "s": 3,
-    "w": "street in Colombia",
-    "p": "shows a random tourist street instead of soldiers or attack aftermath"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Botero_Square%2C_Medellin%2C_Colombia.JPG/1920px-Botero_Square%2C_Medellin%2C_Colombia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|624991a0": {
-    "s": 0,
-    "w": "people in plaza with sculpture",
-    "p": "photo shows civilians in a square, not soldiers or a drone attack"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Speaker_Mike_Johnson_Official_Portrait.jpg/1280px-Speaker_Mike_Johnson_Official_Portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Mike Johnson": {
     "s": 10,
     "w": "Mike Johnson in Washington DC",
@@ -19938,6 +20025,21 @@
     "s": 10,
     "w": "Clint Eastwood smiling",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Gas_Service_Volkswagen_Crafter_%282nd_Gen%29_in_Izmail%2C_17.10.2021.jpg/1920px-Gas_Service_Volkswagen_Crafter_%282nd_Gen%29_in_Izmail%2C_17.10.2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|bb02460d": {
+    "s": 0,
+    "w": "Gas emergency van parked",
+    "p": "Not related to the Zaporizhzhia attacks"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/IMG7218_Notarzteinsatzfahrzeug_Wei%C3%9Fes_Kreuz_Bozen%2C_Mercedes-Benz_M-Class%2C_WK419%2C_Front_Left%2C_2019.jpg/1920px-IMG7218_Notarzteinsatzfahrzeug_Wei%C3%9Fes_Kreuz_Bozen%2C_Mercedes-Benz_M-Class%2C_WK419%2C_Front_Left%2C_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|bb02460d": {
+    "s": 0,
+    "w": "emergency vehicle",
+    "p": "Wrong country and city"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Rescue_workers_pass_through_Mundakai_and_Churalmala_landslide_area_in_Wayanad.jpg/1920px-Rescue_workers_pass_through_Mundakai_and_Churalmala_landslide_area_in_Wayanad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|bb02460d": {
+    "s": 0,
+    "w": "rescue workers near a river",
+    "p": "wrong disaster location"
    }
   }
  },
@@ -19949,10 +20051,10 @@
   "2026-12-19": 16,
   "2026-12-20": 16,
   "2026-12-21": 33,
-  "2026-12-22": 24
+  "2026-12-22": 25
  },
- "last_auto_at": "2026-12-23T02:16:29.388491+00:00",
- "last_post_at": "2026-12-23T02:16:35.084395+00:00",
+ "last_auto_at": "2026-12-23T03:26:05.081954+00:00",
+ "last_post_at": "2026-12-23T03:26:10.229047+00:00",
  "reels_count": {
   "2026-12-15": 3,
   "2026-12-16": 3,
