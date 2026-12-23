@@ -8826,12 +8826,6 @@
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/health/cste-cdc-measles-death-definition-b3098762.html",
-  "https://www.newsweek.com/the-aoc-alternatives-6-progressives-who-could-run-in-2028-12805563",
-  "https://thehill.com/policy/sports-gaming/6266748-house-progressives-oppose-pcsa/",
-  "https://www.theguardian.com/us-news/2026/dec/08/trump-assistant-natalie-harp-medical-history-claims",
-  "https://www.independent.co.uk/news/world/americas/us-politics/natalie-harp-cancer-diagnosis-claims-b3098357.html",
-  "https://www.upi.com/Top_News/US/2026/12/08/latam-us-cia-criticized-in-havana-syndrome-report/2331796761973/",
   "https://www.axios.com/2026/12/08/havana-syndrome-cia-cover-up-house-gop-report",
   "https://thehill.com/policy/international/6266838-netanyahu-opposes-eisenkot-coalition/",
   "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster?traffic_source=rss",
@@ -10825,7 +10819,13 @@
   "https://www.washingtonexaminer.com/policy/energy-and-environment/4841957/defense-supply-chain-not-ready-pentagon-looming-rare-earths-import-ban/",
   "https://thehill.com/homenews/analysis/6298464-trump-administration-red-cross-deal/",
   "https://www.washingtonpost.com/politics/2026/12/23/is-trumps-red-cross-property-deal-legalits-complicated/",
-  "https://www.axios.com/2026/12/23/democrats-trump-red-cross-white-house"
+  "https://www.axios.com/2026/12/23/democrats-trump-red-cross-white-house",
+  "https://abcnews.com/International/wireStory/beirut-christmas-tree-torched-hezbollah-supporters-block-roads-139142802",
+  "https://www.euronews.com/2026/12/23/lebanons-pm-criticises-hezbollah-supporters-for-blocking-beirut-roads-as-protests-against-",
+  "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+  "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss",
+  "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss"
  ],
  "recent_topics": [
   [
@@ -13522,17 +13522,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-23T11:45:38.473574+00:00",
+ "last_draft_at": "2026-12-23T12:00:50.570651+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-23T11:30:49.599301+00:00",
  "run_log": [
-  "12-23 09:45:46 run start",
-  "12-23 09:45:56 listening 11 min",
-  "12-23 09:57:16 listening done",
-  "12-23 09:57:16 run end after 689 s",
   "12-23 10:00:50 run start",
   "12-23 10:01:43 listening 11 min",
   "12-23 10:12:37 listening done",
@@ -13568,7 +13564,11 @@
   "12-23 11:45:38 run start",
   "12-23 11:46:11 listening 11 min",
   "12-23 11:57:04 listening done",
-  "12-23 11:57:04 run end after 686 s"
+  "12-23 11:57:04 run end after 686 s",
+  "12-23 12:00:50 run start",
+  "12-23 12:02:38 listening 10 min",
+  "12-23 12:12:16 listening done",
+  "12-23 12:12:16 run end after 686 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
