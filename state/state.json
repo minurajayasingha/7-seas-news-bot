@@ -10738,22 +10738,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-20T05:02:00.467550+00:00",
-   [
-    "activist",
-    "conferenc",
-    "conservativ",
-    "convention",
-    "heckl",
-    "jeer",
-    "president",
-    "speech",
-    "vanc",
-    "vic"
-   ],
-   "skipped"
-  ],
-  [
    "2026-12-20T08:02:14.722238+00:00",
    [
     "challeng",
@@ -13463,17 +13447,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-23T04:47:22.441235+00:00",
+ "last_draft_at": "2026-12-23T05:00:54.717829+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-23T04:22:29.734828+00:00",
  "run_log": [
-  "12-23 02:30:40 run start",
-  "12-23 02:31:01 listening 11 min",
-  "12-23 02:42:21 listening done",
-  "12-23 02:42:21 run end after 700 s",
   "12-23 02:46:10 run start",
   "12-23 02:46:11 listening 11 min",
   "12-23 02:57:56 listening done",
@@ -13509,7 +13489,11 @@
   "12-23 04:47:22 run start",
   "12-23 04:47:31 listening 11 min",
   "12-23 04:58:50 listening done",
-  "12-23 04:58:50 run end after 688 s"
+  "12-23 04:58:50 run end after 688 s",
+  "12-23 05:00:52 run start",
+  "12-23 05:01:14 listening 11 min",
+  "12-23 05:12:33 listening done",
+  "12-23 05:12:33 run end after 701 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -20071,232 +20055,6 @@
   "2026-12-22": 3
  },
  "roundup": {
-  "2026-12-14": {
-   "status": "built",
-   "plan": {
-    "parts": [
-     {
-      "name": "WAR & CONFLICT",
-      "tag": "#warnews",
-      "stories": [
-       2,
-       4,
-       10,
-       22,
-       32,
-       3,
-       9
-      ],
-      "hook": "Russia hit by UK cyber claim. Holiday truce declared.",
-      "title": "British accuse Russia of cyberattack as ceasefire declared",
-      "question": "Will the holiday ceasefire hold?",
-      "hashtags": [
-       "#cybersecurity",
-       "#conflict"
-      ],
-      "tags": [
-       "cyberattack",
-       "russia",
-       "ceasefire",
-       "uk",
-       "conflict",
-       "security"
-      ],
-      "of": 3
-     },
-     {
-      "name": "US NEWS",
-      "tag": "#usnews",
-      "stories": [
-       12,
-       28,
-       13,
-       16,
-       6,
-       11,
-       25,
-       27,
-       30,
-       24
-      ],
-      "hook": "Trump hosts G20 in Florida. Supreme Court rules.",
-      "title": "Trump hosts G20 summit in Florida as trade talks advance",
-      "question": "What will come out of the G20 summit?",
-      "hashtags": [
-       "#g20",
-       "#uselections"
-      ],
-      "tags": [
-       "trump",
-       "g20 summit",
-       "florida",
-       "white house",
-       "us politics",
-       "supreme court"
-      ],
-      "of": 3
-     },
-     {
-      "name": "WORLD NEWS",
-      "tag": "#worldnews",
-      "stories": [
-       1,
-       5,
-       7,
-       8,
-       15,
-       17,
-       18,
-       19,
-       20,
-       21,
-       23,
-       26,
-       29,
-       31
-      ],
-      "hook": "Meta reports global outage. BP sells assets.",
-      "title": "Meta suffers global platform outage as BP sells assets",
-      "question": "",
-      "hashtags": [
-       "#meta",
-       "#economy"
-      ],
-      "tags": [
-       "meta outage",
-       "bp",
-       "economy",
-       "world news",
-       "g20",
-       "mexico"
-      ],
-      "of": 3
-     }
-    ],
-    "dropped": [
-     {
-      "n": 14,
-      "why": "Tragedy detail, covered by general news"
-     }
-    ],
-    "ids": [
-     "da4242849b",
-     "cee96bd995",
-     "7138daeb69",
-     "a6f25709fa",
-     "6ac36479ca",
-     "af467d32ae",
-     "ee5b53aa92",
-     "6695729c47",
-     "b956977889",
-     "57dd85c082",
-     "afcdb5296a",
-     "0d2d2db3e4",
-     "de4cfb1220",
-     "05723beaa7",
-     "8d340e50a2",
-     "ab4a52669d",
-     "14d004ad9b",
-     "c9f5a9df0d",
-     "9ca1d6404e",
-     "a2e16073b4",
-     "98ce3b90e9",
-     "e652d09926",
-     "3ab69f70bd",
-     "e7d498c06c",
-     "b3a57ce993",
-     "b1b1e421d3",
-     "d679736bf1",
-     "233c64a773",
-     "b9bcb13941",
-     "037a0f2699",
-     "ca66fa5d9c",
-     "9fe9003c8b"
-    ]
-   },
-   "heads": [
-    "Users in US and Australia report Meta platform outage",
-    "British prime minister accuses Russia of energy sector cyberattack",
-    "Serbia increases security at military and defense facilities after deadly explosions",
-    "Government accuses Russia of cyber-attack on energy sector",
-    "Mexico and US push for interim trade deal",
-    "Education Department drops federal recognition of American Bar Association accrediting arm",
-    "BP agrees to sell North Sea operations for $3.6 billion",
-    "Japanese court sentences crime ringleader Luffy to death",
-    "European Union imposes new sanctions on Iranian cyber unit",
-    "Russia declares holiday ceasefire for Christmas and New Year",
-    "Supreme Court declines challenges over Ten Commandments in classrooms",
-    "Donald Trump and Xi Jinping meet at summit in Miami",
-    "White House admits Federal Reserve Governor Lisa Cook is not under investigation",
-    "Explosion at Baric explosives factory kills fourteen people",
-    "Andy Burnham begins G20 summit push for AI safety standards",
-    "Trump considers vetoing annual defense act over Iran limits",
-    "Vietnam approves Trump Tower before US trade deal",
-    "Teenager pleads not guilty to murder in New York subway attack",
-    "Amazonian Indigenous leader Raoni Metuktire dies at age 94",
-    "Vladimir Putin speaks to G20 leaders by video link",
-    "Melania Trump announces global nuclear science education initiative",
-    "Gunmen kill at least 13 people in Colombia",
-    "UK military chief Richard Knighton says defence capabilities face gaps",
-    "President Donald Trump shares picture of Eisenhower building revamp",
-    "Federal judge dismisses Trump administration case against James Comey",
-    "Leaders gather for group photograph at G20 summit events",
-    "Trump administration and federal unions reach settlement over layoffs",
-    "Donald Trump hosts the annual G20 summit in Florida",
-    "Morocco names first ambassador to Israel after Eisenkot appointment",
-    "California Supreme Court considers Gavin Newsom death sentence commutations",
-    "Delcy Rodriguez announces Venezuela presidential pardons for over 1,000 people",
-    "Syrian forces capture senior Islamic State operative in raid"
-   ],
-   "asked_at": "2026-12-15T05:01:03.186067+00:00",
-   "test": false,
-   "msg_id": 1642,
-   "approved_by": "auto",
-   "approved_at": "2026-12-15T08:12:02.483087+00:00",
-   "dispatch_at": "2026-12-15T08:12:02.483092+00:00",
-   "dispatch_tries": 1,
-   "headlines": [
-    "British prime minister accuses Russia of energy sector cyberattack",
-    "Government accuses Russia of cyber-attack on energy sector",
-    "Russia declares holiday ceasefire for Christmas and New Year",
-    "Gunmen kill at least 13 people in Colombia",
-    "Syrian forces capture senior Islamic State operative in raid",
-    "Serbia increases security at military and defense facilities after deadly explosions",
-    "European Union imposes new sanctions on Iranian cyber unit",
-    "Donald Trump and Xi Jinping meet at summit in Miami",
-    "Donald Trump hosts the annual G20 summit in Florida",
-    "White House admits Federal Reserve Governor Lisa Cook is not under investigation",
-    "Trump considers vetoing annual defense act over Iran limits",
-    "Education Department drops federal recognition of American Bar Association accrediting arm",
-    "Supreme Court declines challenges over Ten Commandments in classrooms",
-    "Federal judge dismisses Trump administration case against James Comey",
-    "Trump administration and federal unions reach settlement over layoffs",
-    "California Supreme Court considers Gavin Newsom death sentence commutations",
-    "President Donald Trump shares picture of Eisenhower building revamp",
-    "Users in US and Australia report Meta platform outage",
-    "Mexico and US push for interim trade deal",
-    "BP agrees to sell North Sea operations for $3.6 billion",
-    "Japanese court sentences crime ringleader Luffy to death",
-    "Andy Burnham begins G20 summit push for AI safety standards",
-    "Vietnam approves Trump Tower before US trade deal",
-    "Teenager pleads not guilty to murder in New York subway attack",
-    "Amazonian Indigenous leader Raoni Metuktire dies at age 94",
-    "Vladimir Putin speaks to G20 leaders by video link",
-    "Melania Trump announces global nuclear science education initiative",
-    "UK military chief Richard Knighton says defence capabilities face gaps",
-    "Leaders gather for group photograph at G20 summit events",
-    "Morocco names first ambassador to Israel after Eisenkot appointment",
-    "Delcy Rodriguez announces Venezuela presidential pardons for over 1,000 people"
-   ],
-   "done": {
-    "tt1": true,
-    "log1": true,
-    "tt2": true,
-    "log2": true,
-    "tt3": true,
-    "log3": true
-   }
-  },
   "2026-12-15": {
    "status": "built",
    "plan": {
@@ -21633,6 +21391,167 @@
     "tt3": true,
     "log3": true
    }
+  },
+  "2026-12-22": {
+   "status": "asked",
+   "plan": {
+    "parts": [
+     {
+      "name": "WAR & CONFLICT",
+      "tag": "#warnews",
+      "stories": [
+       2,
+       25,
+       5,
+       23,
+       4
+      ],
+      "hook": "US strikes Iraq. Russia kills six.",
+      "title": "US military strikes vehicle in Iraq amid Iran war flare-up",
+      "question": "How will the Iran war flare-up impact the region?",
+      "hashtags": [
+       "#conflict",
+       "#military"
+      ],
+      "tags": [
+       "us military",
+       "iraq strike",
+       "iran war",
+       "russia attacks",
+       "ukraine missile",
+       "north korea"
+      ],
+      "of": 3
+     },
+     {
+      "name": "US NEWS",
+      "tag": "#usnews",
+      "stories": [
+       11,
+       1,
+       6,
+       7,
+       9,
+       12,
+       14,
+       17,
+       22,
+       15,
+       3
+      ],
+      "hook": "Senate summons Hegseth. AI rules set.",
+      "title": "Senate committee summons Defense Secretary Pete Hegseth over Iran war",
+      "question": "What measures should the government take regarding AI chips?",
+      "hashtags": [
+       "#uspolitics",
+       "#congress"
+      ],
+      "tags": [
+       "us politics",
+       "pete hegseth",
+       "white house",
+       "ai chip exports",
+       "congress news",
+       "dhs secretary"
+      ],
+      "of": 3
+     },
+     {
+      "name": "WORLD NEWS",
+      "tag": "#worldnews",
+      "stories": [
+       24,
+       8,
+       13,
+       16,
+       18,
+       19,
+       20,
+       21,
+       10
+      ],
+      "hook": "Clint Eastwood dies at 96. Peru mudslide.",
+      "title": "Oscar-winning director and actor Clint Eastwood dies at 96",
+      "question": "",
+      "hashtags": [
+       "#worldnews",
+       "#clinteastwood"
+      ],
+      "tags": [
+       "clint eastwood",
+       "israeli prime minister",
+       "global economy",
+       "peru mudslide",
+       "spacex starship",
+       "social security"
+      ],
+      "of": 3
+     }
+    ],
+    "dropped": [
+     {
+      "n": 10,
+      "why": "Minor tech outage"
+     }
+    ],
+    "ids": [
+     "ad87daf5da",
+     "c9512424b1",
+     "68c7200c98",
+     "f34e6540f4",
+     "7861ffb527",
+     "c38a46b021",
+     "e61c792cf3",
+     "de764f95f2",
+     "18b097c9d7",
+     "852715cb9f",
+     "d3cc3239ec",
+     "b5710680eb",
+     "e6202bbb3c",
+     "2ef9903d1b",
+     "d382783321",
+     "691366f641",
+     "0001cc48e5",
+     "ff3d24f17a",
+     "8313561be6",
+     "b134fd0c4d",
+     "8d174482e5",
+     "563281b72d",
+     "208d657efd",
+     "9d703fb848",
+     "51d3f18db5"
+    ]
+   },
+   "heads": [
+    "Red Cross denies consultation on headquarters sale to Trump foundation",
+    "US military strikes vehicle in Iraq amid Iran war flare-up",
+    "Former US ambassador who spied for Cuba surrenders citizenship",
+    "North Korean leader Kim calls for expanding nuclear forces",
+    "Zelensky says Ukraine uses domestically produced ballistic missile",
+    "Democrat accuses Trump of violating Constitution by hosting G20 at resort",
+    "US House votes 331-0 to limit AI chip exports",
+    "Israeli Prime Minister Gadi Eisenkot meets President Donald Trump",
+    "White House releases legal framework to confront artificial intelligence dangers",
+    "Xbox outage locks players out of games for hours",
+    "Senate committee summons Defense Secretary Pete Hegseth over Iran war",
+    "119th Congress concludes work as Republican bills fail",
+    "New export controls push global AI chip industry lower",
+    "CDC unveils five-part strategy following measles outbreak",
+    "Georgia judge overturns Democratic state House victory",
+    "Mudslide in Peru kills at least 23 people",
+    "White House names Jarrod Agen as next communications director",
+    "SpaceX recovers both stages of Starship rocket in Texas",
+    "Valeriy Zaluzhny resigns from UK ambassadorship",
+    "University reports project Social Security funds will deplete sooner",
+    "Argentine court sentences members of Diego Maradona medical team",
+    "DHS Secretary Mullin sets self-deportation deadline for Somali refugees",
+    "U intelligence finds Nvidia chips in Iranian drones",
+    "Oscar-winning director and actor Clint Eastwood dies at 96",
+    "Russian attacks kill six people in Zaporizhzhia"
+   ],
+   "asked_at": "2026-12-23T05:00:54.346854+00:00",
+   "test": false,
+   "msg_id": 1895
   }
  },
  "run_once_done": [
