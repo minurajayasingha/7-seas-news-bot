@@ -8983,9 +8983,6 @@
   }
  },
  "seen_links": [
-  "https://www.foxnews.com/politics/trump-declares-2009-fort-hood-shooting-act-terrorism-updates-death-toll-14",
-  "https://www.newsweek.com/john-fetterman-aoc-senate-run-presidential-election-12806653",
-  "https://www.nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-decision.html",
   "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
   "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
   "https://www.upi.com/Top_News/US/2026/12/08/treasury-bessent-economic-pressure-iran/5841796767201/",
@@ -10982,7 +10979,10 @@
   "https://thehill.com/homenews/administration/6299597-navarro-trump-tariffs-legacy/",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-red-cross-dc-projects-legacy-b3107712.html",
   "https://www.upi.com/Top_News/World-News/2026/12/23/finland-drone-shot-down/9251798044196/",
-  "https://www.washingtonexaminer.com/news/world/4843476/suspicious-drone-intercepted-shot-down-finland-airspace/"
+  "https://www.washingtonexaminer.com/news/world/4843476/suspicious-drone-intercepted-shot-down-finland-airspace/",
+  "https://www.foxnews.com/world/taliban-provides-proof-american-death-years-denying-knowledge-fate",
+  "https://www.washingtonexaminer.com/policy/foreign-policy/4843547/taliban-dna-us-confirming-death-afghan-american-mahmood-habibi/",
+  "https://www.theguardian.com/world/2026/dec/23/missing-contractor-dead-taliban"
  ],
  "recent_topics": [
   [
@@ -13722,17 +13722,13 @@
    "75c6276c18"
   ]
  ],
- "last_draft_at": "2026-12-23T17:15:39.082383+00:00",
+ "last_draft_at": "2026-12-23T17:30:09.196294+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-23T16:45:46.312178+00:00",
  "run_log": [
-  "12-23 15:01:08 run start",
-  "12-23 15:01:29 listening 11 min",
-  "12-23 15:12:49 listening done",
-  "12-23 15:12:49 run end after 701 s",
   "12-23 15:15:41 run start",
   "12-23 15:16:20 listening 11 min",
   "12-23 15:27:13 listening done",
@@ -13768,7 +13764,11 @@
   "12-23 17:15:38 run start",
   "12-23 17:17:34 listening 10 min",
   "12-23 17:27:12 listening done",
-  "12-23 17:27:12 run end after 693 s"
+  "12-23 17:27:12 run end after 693 s",
+  "12-23 17:30:08 run start",
+  "12-23 17:30:19 listening 11 min",
+  "12-23 17:41:38 listening done",
+  "12-23 17:41:38 run end after 690 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
