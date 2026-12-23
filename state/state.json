@@ -8735,8 +8735,6 @@
   }
  },
  "seen_links": [
-  "https://thehill.com/homenews/administration/6266756-steven-cheung-trump-white-house-communications-director/",
-  "https://www.foxnews.com/politics/steven-cheung-leave-white-house-private-sector-start-new-year",
   "https://news.sky.com/story/trumps-director-of-communications-steven-cheung-to-leave-role-13621643",
   "https://thehill.com/homenews/campaign/6266721-rahm-emanuel-announces-book/",
   "https://www.washingtonpost.com/politics/2026/12/08/rahm-emanuel-exploring-2028-bid-announces-book-presidential-friendship/",
@@ -10734,7 +10732,9 @@
   "https://www.nbcnews.com/politics/elections/former-kansas-mayor-joe-ceballos-pardoned-governor-laura-kelly-rcna616072",
   "https://www.foxnews.com/politics/outgoing-democratic-governor-pardons-noncitizen-ex-mayor-who-illegally-voted-kansas-elections",
   "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
-  "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+  "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
+  "https://www.upi.com/Top_News/World-News/2026/12/23/latam-us-two-killed-boat-strike/3021798002336/"
  ],
  "recent_topics": [
   [
@@ -13466,17 +13466,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-23T07:00:51.301345+00:00",
+ "last_draft_at": "2026-12-23T07:16:05.239552+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-23T06:30:48.612396+00:00",
  "run_log": [
-  "12-23 04:47:22 run start",
-  "12-23 04:47:31 listening 11 min",
-  "12-23 04:58:50 listening done",
-  "12-23 04:58:50 run end after 688 s",
   "12-23 05:00:52 run start",
   "12-23 05:01:14 listening 11 min",
   "12-23 05:12:33 listening done",
@@ -13512,7 +13508,11 @@
   "12-23 07:00:50 run start",
   "12-23 07:01:00 listening 11 min",
   "12-23 07:12:18 listening done",
-  "12-23 07:12:18 run end after 687 s"
+  "12-23 07:12:18 run end after 687 s",
+  "12-23 07:16:04 run start",
+  "12-23 07:17:48 listening 10 min",
+  "12-23 07:27:50 listening done",
+  "12-23 07:27:50 run end after 705 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
