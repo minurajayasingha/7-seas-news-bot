@@ -8813,17 +8813,187 @@
     "shares": 0
    },
    "stats_at": "2026-12-23T13:41:46.683178+00:00"
+  },
+  "2911bdcc7c": {
+   "id": "2911bdcc7c",
+   "headline": "US military kills two people in Caribbean boat strike",
+   "summary": "The US military reports killing two people in a strike on a small boat in the Caribbean Sea. This marks the fourth time officials say they have targeted an alleged drug boat in the region, bringing total deaths to at least 259 since September 2025.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "The strike took place on Tuesday.",
+    "The Trump administration began targeting alleged narco-terrorists in September 2025.",
+    "The Pentagon announced the operation."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USMilitary",
+    "#Caribbean",
+    "#Pentagon"
+   ],
+   "sources": [
+    "CBS News",
+    "The Guardian"
+   ],
+   "link": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
+   "links": [
+    [
+     "The Guardian",
+     "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/us-caribbean-drug-boat-strike-military/"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Washington, DC",
+    "lat": 38.90472222,
+    "lon": -77.01638889,
+    "country": "United States of America",
+    "state": "District of Columbia"
+   },
+   "img_post": {
+    "headline": "US military kills two people in Caribbean boat strike",
+    "people": [],
+    "image_query": "Pentagon building",
+    "image_queries": [
+     "US Navy warship",
+     "Caribbean Sea view",
+     "defense department seal",
+     "military patrol boat"
+    ],
+    "image_style": "incident",
+    "location": "Caribbean Sea",
+    "nearby_city": "Washington, DC",
+    "event_query": "Caribbean Sea boat strike",
+    "topic_photo": "cargo ship",
+    "label": "CONFLICT",
+    "action_subject": "military patrol boat",
+    "news_time": "2026-12-23T09:38:00+00:00"
+   },
+   "created_at": "2026-12-23T14:04:24.616175+00:00",
+   "news_time": "2026-12-23T09:38:00+00:00",
+   "news_latest": "2026-12-23T13:35:13+00:00",
+   "importance": 7,
+   "caption": "US military kills two people in Caribbean boat strike\n\nThe US military reports killing two people in a strike on a small boat in the Caribbean Sea. This marks the fourth time officials say they have targeted an alleged drug boat in the region, bringing total deaths to at least 259 since September 2025.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USMilitary #Caribbean #Pentagon #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1904,
+   "tg_file_id": "AgACAgUAAxkDAAIHcGsr1O0svzXjLQsKqI17I_8otPqxAAKXFmsbkm1hVV5YEpbKh1ICAQADAgADdwADPQQ",
+   "queued_at": "2026-12-23T14:04:29.875750+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-23T14:04:29.875771+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122123041305548584",
+   "posted_at": "2026-12-23T14:05:18.958170+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 23 · 9:05 AM New York · 7:35 PM Sri Lanka\n\n<b>US military kills two people in Caribbean boat strike</b>\n<i>CBS News, The Guardian</i>\n🟢 <b>Latest:</b> 7:05 PM Sri Lanka (30 min ago) · first reported 3:08 PM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122123041305548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “Drone strikes kill people at displacement camp in Sudan”. Tap 🗑 Delete if it's the same news.</i>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1621,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122123041305548584_2457468658357201"
+  },
+  "8aa02eacd3": {
+   "id": "8aa02eacd3",
+   "headline": "UK renews calls for Jimmy Lai release after hospital report",
+   "summary": "The UK government faces renewed pressure from campaigners and politicians following reports that imprisoned Hong Kong media tycoon Jimmy Lai has been hospitalized. Lai, a 79-year-old British national, is serving a 20-year sentence under the city's national security law.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "Jimmy Lai founded the pro-democracy Apple Daily newspaper.",
+    "His family has repeatedly warned about his deteriorating health.",
+    "He turned 79 in prison two weeks ago."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#JimmyLai",
+    "#HongKong",
+    "#UK"
+   ],
+   "sources": [
+    "BBC",
+    "New York Times",
+    "The Guardian"
+   ],
+   "link": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html",
+   "links": [
+    [
+     "New York Times",
+     "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/HK_Central_Connaught_Road_Central_near_City_Hall_view_office_buildings_Cheung_Kong_Center_n_Bank_of_China_Tower_n_Hong_Kong_Club_March_2026_N13P_01.jpg/1920px-HK_Central_Connaught_Road_Central_near_City_Hall_view_office_buildings_Cheung_Kong_Center_n_Bank_of_China_Tower_n_Hong_Kong_Club_March_2026_N13P_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Luksongm MWLLOPPEE / Wikimedia Commons (CC0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 5,
+      "shows": "Hong Kong city center skyline"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "UK renews calls for Jimmy Lai release after hospital report",
+    "people": [
+     "Jimmy Lai"
+    ],
+    "image_query": "Hong Kong skyline",
+    "image_queries": [
+     "prison gate",
+     "courtroom building",
+     "hospital entrance",
+     "government building"
+    ],
+    "image_style": "person",
+    "location": "Hong Kong, China",
+    "nearby_city": "Hong Kong, China",
+    "event_query": "",
+    "topic_photo": "hospital corridor",
+    "label": "WORLD",
+    "action_subject": "",
+    "news_time": "2026-12-23T08:04:26+00:00"
+   },
+   "created_at": "2026-12-23T14:05:16.761872+00:00",
+   "news_time": "2026-12-23T08:04:26+00:00",
+   "news_latest": "2026-12-23T13:43:24+00:00",
+   "importance": 6,
+   "caption": "UK renews calls for Jimmy Lai release after hospital report\n\nThe UK government faces renewed pressure from campaigners and politicians following reports that imprisoned Hong Kong media tycoon Jimmy Lai has been hospitalized. Lai, a 79-year-old British national, is serving a 20-year sentence under the city's national security law.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#JimmyLai #HongKong #UK #7SeasNews",
+   "photo_line": "📷 5/10 Hong Kong city center skyline",
+   "status": "posted",
+   "tg_message_id": 1905,
+   "tg_file_id": "AgACAgUAAxkDAAIHcWsr1R4AAbu9gIyKMJ6lDCWVbGuTmAACmRZrG5JtYVUiAAGA8K3BDz0BAAMCAAN3AAM9BA",
+   "queued_at": "2026-12-23T14:05:18.659935+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-23T14:05:18.659971+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122123041491548584",
+   "posted_at": "2026-12-23T14:05:18.958170+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 23 · 9:05 AM New York · 7:35 PM Sri Lanka\n\n<b>UK renews calls for Jimmy Lai release after hospital report</b>\n<i>BBC, New York Times, The Guardian</i>\n🟢 <b>Latest:</b> 7:13 PM Sri Lanka (22 min ago) · first reported 1:34 PM\n📷 5/10 Hong Kong city center skyline\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122123041491548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1622,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122123041491548584_1481337656867926"
   }
  },
  "seen_links": [
-  "https://www.cbsnews.com/news/supreme-court-third-country-deportations/",
-  "https://www.aljazeera.com/news/2026/12/8/what-are-trumps-third-country-deportations-and-are-they-legal?traffic_source=rss",
-  "https://www.washingtonpost.com/politics/2026/12/08/all-three-black-women-senators-will-be-senate-democratic-leadership/",
-  "https://www.washingtonexaminer.com/news/senate/4827220/schumer-newly-created-role-juliana-stratton-freshman-senate-leadership-team/",
-  "https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten?traffic_source=rss",
-  "https://thehill.com/homenews/state-watch/6267226-nypd-national-guard-deployment-subway-killing/",
-  "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
-  "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss",
   "https://thehill.com/homenews/senate/6266139-senate-blocks-saudi-nuclear-deal/",
   "https://www.axios.com/2026/12/08/house-democrats-committee-term-limits-jeffries",
   "https://thehill.com/homenews/house/6267345-jeffries-committee-chair-term-limits-support/",
@@ -10815,7 +10985,15 @@
   "https://www.independent.co.uk/news/world/europe/finland-drone-air-force-shooting-b3107619.html",
   "https://abcnews.com/International/wireStory/finnish-fighter-jets-shoot-suspected-drone-flying-finlands-139143095",
   "https://www.washingtonexaminer.com/news/white-house/4837756/trump-political-exes-women-who-did-not-survive-second-term/",
-  "https://www.independent.co.uk/news/world/americas/us-politics/trump-gadi-eisenkot-handshake-mar-a-lago-b3107545.html"
+  "https://www.independent.co.uk/news/world/americas/us-politics/trump-gadi-eisenkot-handshake-mar-a-lago-b3107545.html",
+  "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
+  "https://www.cbsnews.com/news/us-caribbean-drug-boat-strike-military/",
+  "https://www.upi.com/Top_News/World-News/2026/12/23/Kenya-ebola-outbreak-over/2961798025768/",
+  "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case",
+  "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+  "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html",
+  "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
+  "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss"
  ],
  "recent_topics": [
   [
@@ -13554,19 +13732,55 @@
     "war"
    ],
    "fd7f343219"
+  ],
+  [
+   "2026-12-23T14:04:29.875626+00:00",
+   [
+    "alleg",
+    "boat",
+    "caribbean",
+    "drug",
+    "kill",
+    "military",
+    "pentagon",
+    "peopl",
+    "strik",
+    "traffick"
+   ],
+   "2911bdcc7c"
+  ],
+  [
+   "2026-12-23T14:05:18.659794+00:00",
+   [
+    "act",
+    "burnham",
+    "call",
+    "follow",
+    "hong",
+    "hospital",
+    "jail",
+    "jimmy",
+    "kong",
+    "lai",
+    "media",
+    "pro-democracy",
+    "releas",
+    "renew",
+    "reportedly",
+    "taken",
+    "tycoon",
+    "urg"
+   ],
+   "8aa02eacd3"
   ]
  ],
- "last_draft_at": "2026-12-23T13:42:26.831391+00:00",
+ "last_draft_at": "2026-12-23T14:04:02.976854+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-23T13:41:46.683178+00:00",
  "run_log": [
-  "12-23 11:28:34 listening done",
-  "12-23 11:28:34 run end after 697 s",
-  "12-23 11:30:49 run start",
-  "12-23 11:32:03 listening 10 min",
   "12-23 11:42:33 listening done",
   "12-23 11:42:33 run end after 704 s",
   "12-23 11:45:38 run start",
@@ -13602,12 +13816,15 @@
   "12-23 13:51:09 run start",
   "12-23 13:51:09 listening 11 min",
   "12-23 14:02:53 listening done",
-  "12-23 14:02:53 run end after 704 s"
+  "12-23 14:02:53 run end after 704 s",
+  "12-23 14:04:02 run start",
+  "12-23 14:05:49 listening 10 min",
+  "12-23 14:15:51 listening done",
+  "12-23 14:15:51 run end after 709 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://upload.wikimedia.org/wikipedia/commons/f/f6/California_Senate_chamber_p1080899.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Snow_removal_equipment.jpg/1920px-Snow_removal_equipment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Alexandria_Ocasio-Cortez_%40_SXSW_2019_%2846438132055%29_%28cropped%29.jpg/1280px-Alexandria_Ocasio-Cortez_%40_SXSW_2019_%2846438132055%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/e/e1/White_House_Washington.JPG",
@@ -13646,7 +13863,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Sky_above_the_Belgrade_city_center.jpg/1920px-Sky_above_the_Belgrade_city_center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Jamie_Raskin_at_GW_01.jpg/1280px-Jamie_Raskin_at_GW_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Clay_County_Courthouse_courtroom_in_2007.jpg/1920px-The_Clay_County_Courthouse_courtroom_in_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1920px-Exterior_of_Supreme_Court_Building_20240601.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1920px-Exterior_of_Supreme_Court_Building_20240601.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/HK_Central_Connaught_Road_Central_near_City_Hall_view_office_buildings_Cheung_Kong_Center_n_Bank_of_China_Tower_n_Hong_Kong_Club_March_2026_N13P_01.jpg/1920px-HK_Central_Connaught_Road_Central_near_City_Hall_view_office_buildings_Cheung_Kong_Center_n_Bank_of_China_Tower_n_Hong_Kong_Club_March_2026_N13P_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -14287,94 +14505,6 @@
      {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Ambassador_Brian_McFeeters_courtesy_call_to_Leader_of_the_Opposition_Datuk_Sri_Anwar_Ibrahim_%2851564506008%29.jpg/1280px-Ambassador_Brian_McFeeters_courtesy_call_to_Leader_of_the_Opposition_Datuk_Sri_Anwar_Ibrahim_%2851564506008%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "United States Embassy Kuala Lumpur from Kuala Lumpur, Malays / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": false
-     }
-    ],
-    "v": 2
-   },
-   "yair lapid": {
-    "t": "2026-12-13T15:01:45.131942+00:00",
-    "photos": [
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Yair_Lapid_%28D1237-011%29.jpg/1280px-Yair_Lapid_%28D1237-011%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Avi Ohayon / Wikimedia Commons (CC BY-SA 3.0)",
-      "short": "WIKIMEDIA COMMONS"
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Yair_Lapid_2012_%28cropped%29.jpg/1280px-Yair_Lapid_2012_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "מטה יש עתיד / Wikimedia Commons (CC BY-SA 3.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Yair_Lapid_-_portrait.jpg/1280px-Yair_Lapid_-_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Yair Lapid 2012.jpg : מטה יש עתיד derivative work: TheCuriou / Wikimedia Commons (CC BY-SA 3.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/2022_Israel_Yair_Lapid_%2851966576955%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "credit": "U.S. Department of State from United States / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Yair_Lapid_at_Reichman_University.jpg/1280px-Yair_Lapid_at_Reichman_University.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "דוד שי / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Yair_Lapid_%283x4_cropped%29.jpg/1280px-Yair_Lapid_%283x4_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Avi Ohayon / Wikimedia Commons (CC BY-SA 3.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Yair_Lapid_%28D1237-011%29_%28cropped%29.jpg/1280px-Yair_Lapid_%28D1237-011%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Avi Ohayon / Wikimedia Commons (CC BY-SA 3.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Yair_Lapid_%2816089140396%29.jpg/1280px-Yair_Lapid_%2816089140396%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Mark Nakasone from Haifa, Israel, Israel / Wikimedia Commons (CC BY 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Israeli_legislative_election%2C_2015%2C_Yair_Lapid.JPG/1280px-Israeli_legislative_election%2C_2015%2C_Yair_Lapid.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Avi1111 dr. avishai teicher / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Minister_of_Foreign_Affairs_Yair_Lapid_%282%29_%2851973982581%29.jpg/1280px-Minister_of_Foreign_Affairs_Yair_Lapid_%282%29_%2851973982581%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Governor Eric Holcomb / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Tel_Aviv_Stock_Exchange%2C_Yair_Lapid%2C_US_Ambassador%2C_Reception_%288720668086%29.jpg/1280px-Tel_Aviv_Stock_Exchange%2C_Yair_Lapid%2C_US_Ambassador%2C_Reception_%288720668086%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Maryland GovPics / Wikimedia Commons (CC BY 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Tel_Aviv_Stock_Exchange%2C_Yair_Lapid%2C_US_Ambassador%2C_Reception_%288720636834%29.jpg/1280px-Tel_Aviv_Stock_Exchange%2C_Yair_Lapid%2C_US_Ambassador%2C_Reception_%288720636834%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Maryland GovPics / Wikimedia Commons (CC BY 2.0)",
       "short": "WIKIMEDIA COMMONS",
       "portrait": false,
       "only": false
@@ -17623,6 +17753,94 @@
      }
     ],
     "v": 2
+   },
+   "jimmy lai": {
+    "t": "2026-12-23T14:04:51.989468+00:00",
+    "photos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Jimmy_Lai_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Office of Speaker Nancy Pelosi / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2026-02-09_Jimmy_Lai_Chee-ying_trial_12.png/1280px-2026-02-09_Jimmy_Lai_Chee-ying_trial_12.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Pakkin Leung / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/2026-02-09_Jimmy_Lai_Chee-ying_trial_16.png/1280px-2026-02-09_Jimmy_Lai_Chee-ying_trial_16.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Pakkin Leung / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Jimmy_Lai_in_Chains.jpg/1280px-Jimmy_Lai_in_Chains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Lower Shing Mun / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/2026-02-09_Jimmy_Lai_Chee-ying_trial_15.png/1280px-2026-02-09_Jimmy_Lai_Chee-ying_trial_15.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Pakkin Leung / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/2026-02-09_Jimmy_Lai_Chee-ying_trial_1.jpg/1280px-2026-02-09_Jimmy_Lai_Chee-ying_trial_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Pakkin Leung / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Jimmy_Lai_Chee-ying.jpg/1280px-Jimmy_Lai_Chee-ying.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "海彥, Voice of America / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/2026-02-09_Jimmy_Lai_Chee-ying_trial_13.png/1280px-2026-02-09_Jimmy_Lai_Chee-ying_trial_13.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Pakkin Leung / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/2026-02-09_Jimmy_Lai_Chee-ying_trial_14.png/1280px-2026-02-09_Jimmy_Lai_Chee-ying_trial_14.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Pakkin Leung / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/2026-02-09_Jimmy_Lai_Chee-ying_trial_11.png/1280px-2026-02-09_Jimmy_Lai_Chee-ying_trial_11.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Pakkin Leung / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/2026-02-09_Jimmy_Lai_Chee-ying_trial_8.png/1280px-2026-02-09_Jimmy_Lai_Chee-ying_trial_8.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Pakkin Leung / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/2026-02-09_Jimmy_Lai_Chee-ying_trial_9.png/1280px-2026-02-09_Jimmy_Lai_Chee-ying_trial_9.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Pakkin Leung / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": true
+     }
+    ],
+    "v": 2
    }
   },
   "recent_ideas": [
@@ -17640,31 +17858,6 @@
    "court building"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/National_Museum_of_Serbia_at_the_Republic_Square%2C_Belgrade_2022.jpg/1920px-National_Museum_of_Serbia_at_the_Republic_Square%2C_Belgrade_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|3a0a4589": {
-    "s": 3,
-    "w": "people in city square",
-    "p": "shows public square instead of military security"
-   },
-   "https://upload.wikimedia.org/wikipedia/commons/a/a2/Zrenjanin_-_Belgrade_road_%28%D0%97%D1%80%D0%B5%D1%9A%D0%B0%D0%BD%D0%B8%D0%BD%D1%81%D0%BA%D0%B8_%D0%BF%D1%83%D1%82%29%2C_12_km_from_downtown_Belgrade_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|3a0a4589": {
-    "s": 0,
-    "w": "road with sidewalk",
-    "p": "does not show military security or defense facilities"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Supreme_Court_of_the_United_Kingdom_Stairwell_2%2C_London%2C_UK_-_Diliff.jpg/1920px-Supreme_Court_of_the_United_Kingdom_Stairwell_2%2C_London%2C_UK_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4d9938e1": {
-    "s": 0,
-    "w": "ornate indoor staircase",
-    "p": "Photo shows an interior staircase, unrelated to a cyber-attack story."
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/City_of_London_skyline_from_London_City_Hall_-_Oct_2008.jpg/1920px-City_of_London_skyline_from_London_City_Hall_-_Oct_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4d9938e1": {
-    "s": 4,
-    "w": "London skyline",
-    "p": "City skyline for an attack story"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Baker_Street%2C_London%2C_England%2C_United_Kingdom_-_train.jpg/1920px-Baker_Street%2C_London%2C_England%2C_United_Kingdom_-_train.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4d9938e1": {
-    "s": 0,
-    "w": "train interior seating",
-    "p": "photo shows train interior, unrelated to cyber-attack story"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/London%2C_Trafalgar_Square%2C_Nelson%27s_Column_--_2016_--_4851.jpg/1920px-London%2C_Trafalgar_Square%2C_Nelson%27s_Column_--_2016_--_4851.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4d9938e1": {
     "s": 3,
     "w": "Nelson's Column, London",
@@ -20139,6 +20332,31 @@
     "s": 10,
     "w": "US Supreme Court building",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Washington_dc_skyline.jpg/1920px-Washington_dc_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|98303ec2": {
+    "s": 0,
+    "w": "Washington skyline",
+    "p": "wrong location, story is in Caribbean Sea"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/2026-02-09_Jimmy_Lai_Chee-ying_trial_15.png/1280px-2026-02-09_Jimmy_Lai_Chee-ying_trial_15.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Jimmy Lai": {
+    "s": 0,
+    "w": "people sleeping on floor",
+    "p": "does not show Jimmy Lai"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Jimmy_Lai_in_Chains.jpg/1280px-Jimmy_Lai_in_Chains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Jimmy Lai": {
+    "s": 0,
+    "w": "neon sign of Jimmy Lai",
+    "p": "drawing or neon sign, not a real photograph of Jimmy Lai"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2026-02-09_Jimmy_Lai_Chee-ying_trial_12.png/1280px-2026-02-09_Jimmy_Lai_Chee-ying_trial_12.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Jimmy Lai": {
+    "s": 0,
+    "w": "people sleeping on street",
+    "p": "Jimmy Lai is not visible in the image"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/HK_Central_Connaught_Road_Central_near_City_Hall_view_office_buildings_Cheung_Kong_Center_n_Bank_of_China_Tower_n_Hong_Kong_Club_March_2026_N13P_01.jpg/1920px-HK_Central_Connaught_Road_Central_near_City_Hall_view_office_buildings_Cheung_Kong_Center_n_Bank_of_China_Tower_n_Hong_Kong_Club_March_2026_N13P_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|d49862d1": {
+    "s": 5,
+    "w": "Hong Kong city center skyline",
+    "p": "Cityscape skyline, lacks the specific subject of the news story"
    }
   }
  },
@@ -20150,10 +20368,10 @@
   "2026-12-20": 16,
   "2026-12-21": 33,
   "2026-12-22": 25,
-  "2026-12-23": 6
+  "2026-12-23": 8
  },
- "last_auto_at": "2026-12-23T13:03:37.655633+00:00",
- "last_post_at": "2026-12-23T13:03:43.591986+00:00",
+ "last_auto_at": "2026-12-23T14:05:18.958170+00:00",
+ "last_post_at": "2026-12-23T14:05:40.374812+00:00",
  "reels_count": {
   "2026-12-15": 3,
   "2026-12-16": 3,
