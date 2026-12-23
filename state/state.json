@@ -8823,11 +8823,6 @@
   }
  },
  "seen_links": [
-  "https://thehill.com/homenews/house/6267345-jeffries-committee-chair-term-limits-support/",
-  "https://www.nbcnews.com/nightly-news/video/lawmakers-scramble-to-avoid-federal-government-shutdown-274906693561",
-  "https://www.independent.co.uk/news/world/americas/us-politics/christmas-travel-government-shutdown-airports-b3099031.html",
-  "https://www.washingtonexaminer.com/news/house/4827483/brandon-gill-lead-republicans-house-oversight-committee/",
-  "https://www.washingtonexaminer.com/news/house/4827377/republicans-top-committee-members-120th-congress/",
   "https://thehill.com/homenews/house/6267369-gop-selects-lee-gill-leadership/",
   "https://www.washingtonexaminer.com/news/house/4826873/nancy-pelosi-working-families-final-house-speech/",
   "https://www.newsweek.com/how-nancy-pelosis-net-worth-changed-during-her-time-in-congress-12806232",
@@ -10822,7 +10817,12 @@
   "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
   "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
   "https://www.washingtonexaminer.com/policy/finance-and-economy/4843434/emirati-sheikh-offloads-trump-crypto-investment-us-charity/",
-  "https://thehill.com/opinion/campaign/6296178-its-a-blue-christmas-for-president-trump/"
+  "https://thehill.com/opinion/campaign/6296178-its-a-blue-christmas-for-president-trump/",
+  "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+  "https://www.today.com/video/trump-says-there-are-no-immediate-plans-for-action-against-iran-275778629935",
+  "https://www.france24.com/en/us-president-no-immediate-plan-for-more-stikres-on-iran",
+  "https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html",
+  "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census"
  ],
  "recent_topics": [
   [
@@ -13496,19 +13496,33 @@
     "urg"
    ],
    "8aa02eacd3"
+  ],
+  [
+   "2026-12-23T15:16:00.678989+00:00",
+   [
+    "action",
+    "fall",
+    "immediat",
+    "iran",
+    "oil",
+    "plan",
+    "president",
+    "pric",
+    "stikr",
+    "strik",
+    "ther",
+    "trump"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-23T15:01:09.725278+00:00",
+ "last_draft_at": "2026-12-23T15:15:41.299701+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-23T14:45:42.842176+00:00",
  "run_log": [
-  "12-23 12:42:51 listening done",
-  "12-23 12:42:51 run end after 688 s",
-  "12-23 12:45:38 run start",
-  "12-23 12:45:57 listening 11 min",
   "12-23 12:57:15 listening done",
   "12-23 12:57:15 run end after 697 s",
   "12-23 13:01:08 run start",
@@ -13544,7 +13558,11 @@
   "12-23 15:01:08 run start",
   "12-23 15:01:29 listening 11 min",
   "12-23 15:12:49 listening done",
-  "12-23 15:12:49 run end after 701 s"
+  "12-23 15:12:49 run end after 701 s",
+  "12-23 15:15:41 run start",
+  "12-23 15:16:20 listening 11 min",
+  "12-23 15:27:13 listening done",
+  "12-23 15:27:13 run end after 692 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
