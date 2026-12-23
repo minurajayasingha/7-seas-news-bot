@@ -9456,8 +9456,6 @@
   }
  },
  "seen_links": [
-  "https://abcnews.com/International/wireStory/british-iranian-national-charged-carrying-surveillance-uk-foreign-138778320",
-  "https://www.france24.com/en/europe/20261209-iranian-british-man-charged-with-carrying-out-surveillance-for-tehran",
   "https://www.theguardian.com/uk-news/2026/dec/09/siavash-rastinifard-spying-uk-foreign-office-iran",
   "https://www.france24.com/en/video/20261209-lebanese-army-reopens-roads-blocked-by-hezbollah-supporters",
   "https://www.aljazeera.com/gallery/2026/12/9/photos-roads-blocked-in-beirut-as-hezbollah-calls-nationwide-shutdown?traffic_source=rss",
@@ -11455,7 +11453,9 @@
   "https://kyivindependent.com/canada-to-summon-russian-ambassador-after-strike-damages-diplomatic-accommodation-in-kyiv/",
   "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
   "https://www.upi.com/Top_News/US/2026/12/23/spacex-ukraine-internet-throttle/9171798053500/",
-  "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
+  "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+  "https://www.newsweek.com/donald-melania-trump-christmas-photos-through-years-2026-12864501",
+  "https://www.upi.com/Top_News/US/2026/12/23/president-donald-trump-melania-christmas-portrait-2026/1641798050805/"
  ],
  "recent_topics": [
   [
@@ -14339,17 +14339,13 @@
    "19f1ca20bf"
   ]
  ],
- "last_draft_at": "2026-12-23T19:47:49.983090+00:00",
+ "last_draft_at": "2026-12-23T20:00:46.391060+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-23T19:47:21.336496+00:00",
  "run_log": [
-  "12-23 17:42:36 run start",
-  "12-23 17:43:41 listening 10 min",
-  "12-23 17:54:11 listening done",
-  "12-23 17:54:11 run end after 694 s",
   "12-23 17:55:15 run start",
   "12-23 17:55:17 listening 11 min",
   "12-23 18:07:02 listening done",
@@ -14385,7 +14381,11 @@
   "12-23 19:47:21 run start",
   "12-23 19:49:32 listening 9 min",
   "12-23 19:59:10 listening done",
-  "12-23 19:59:10 run end after 709 s"
+  "12-23 19:59:10 run end after 709 s",
+  "12-23 20:00:45 run start",
+  "12-23 20:02:12 listening 10 min",
+  "12-23 20:12:16 listening done",
+  "12-23 20:12:16 run end after 690 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
