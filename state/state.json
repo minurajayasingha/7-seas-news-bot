@@ -9663,13 +9663,96 @@
     "shares": 0
    },
    "stats_at": "2026-12-23T23:00:47.455366+00:00"
+  },
+  "602c756ad3": {
+   "id": "602c756ad3",
+   "headline": "Three workers die in South Texas warehouse collapse",
+   "summary": "Three people died and at least two others sustained injuries when a warehouse collapsed in South Texas. Officials reported that workers were inside the structure when the incident occurred on Wednesday.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "The collapse occurred on Wednesday with workers inside.",
+    "At least two people were injured in the incident."
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#TexasNews",
+    "#WarehouseCollapse",
+    "#BreakingNews"
+   ],
+   "sources": [
+    "NBC News",
+    "UPI"
+   ],
+   "link": "https://www.upi.com/Top_News/US/2026/12/23/three-dead-in-texas-warehouse-collapse/6871798066910/",
+   "links": [
+    [
+     "UPI",
+     "https://www.upi.com/Top_News/US/2026/12/23/three-dead-in-texas-warehouse-collapse/6871798066910/"
+    ],
+    [
+     "NBC News",
+     "https://www.nbcnews.com/news/us-news/three-dead-two-injured-texas-warehouse-collapse-rcna616203"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "San Antonio, Texas",
+    "lat": 29.425,
+    "lon": -98.4939,
+    "country": "United States of America",
+    "state": "Texas",
+    "_loaded": 0
+   },
+   "img_post": {
+    "headline": "Three workers die in South Texas warehouse collapse",
+    "people": [],
+    "image_query": "South Texas landscape",
+    "image_queries": [
+     "warehouse building",
+     "industrial building exterior",
+     "emergency response vehicles",
+     "construction site"
+    ],
+    "image_style": "incident",
+    "location": "South Texas, US",
+    "nearby_city": "San Antonio, Texas",
+    "event_query": "Texas warehouse collapse",
+    "topic_photo": "warehouse exterior",
+    "label": "WORLD",
+    "action_subject": "collapsed building rescue",
+    "news_time": "2026-12-23T21:20:11+00:00"
+   },
+   "created_at": "2026-12-23T23:16:19.760737+00:00",
+   "news_time": "2026-12-23T21:20:11+00:00",
+   "news_latest": "2026-12-23T23:07:04+00:00",
+   "importance": 7,
+   "caption": "🚨 BREAKING: Three workers die in South Texas warehouse collapse\n\nThree people died and at least two others sustained injuries when a warehouse collapsed in South Texas. Officials reported that workers were inside the structure when the incident occurred on Wednesday.\n\nWhat we know so far:\n• The collapse occurred on Wednesday with workers inside.\n• At least two people were injured in the incident.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#TexasNews #WarehouseCollapse #BreakingNews #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1924,
+   "tg_file_id": "AgACAgUAAxkDAAIHhGssVkW9biy8FLW99Uq7HI-E7BwdAAKwE2sbSGRpVd5CtgcEImq7AQADAgADdwADPQQ",
+   "queued_at": "2026-12-23T23:16:21.640338+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-23T23:16:21.640366+00:00",
+   "post_label": "🤖 Auto-posting + Reel",
+   "fb_post_id": "1413030521900096_122123165721548584",
+   "posted_at": "2026-12-23T23:16:21.952469+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 23 · 6:16 PM New York · 4:46 AM Sri Lanka\n\n<b>Three workers die in South Texas warehouse collapse</b>\n<i>NBC News, UPI</i>\n🟢 <b>Latest:</b> 4:37 AM Sri Lanka (9 min ago) · first reported 2:50 AM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122123165721548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1643,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122123165721548584_1163245709942580",
+   "fb_story_id": "1481893027402464",
+   "fb_reel_id": "1766436508383056",
+   "reel_status": "live"
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/americas/kyiv-moscow-europe-jared-kushner-vladimir-putin-b3099471.html",
-  "https://thehill.com/homenews/analysis/6267295-progressives-face-presidential-void-ocasio-cortez-senate/",
-  "https://www.nytimes.com/2026/12/09/us/politics/left-wing-candidates-2028-election-aoc-senate.html",
-  "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
   "https://www.politico.com/video/2026/12/09/why-zelenskyy-doesnt-think-trump-wants-ukraine-to-win-2251490",
   "https://news.sky.com/story/australian-bank-and-supermarket-latest-to-be-hit-in-ai-fuelled-cyber-attacks-13621856",
   "https://www.independent.co.uk/news/world/australasia/australia-post-investigation-cyber-attack-b3099329.html",
@@ -11665,7 +11748,11 @@
   "https://www.cbsnews.com/news/cuba-american-exiles-detained-havana-prison/",
   "https://www.theguardian.com/us-news/commentisfree/2026/dec/23/the-guardian-view-on-us-threats-to-havana-trump-wants-an-easy-win-cubans-are-likely-to-lose-either-way",
   "https://www.independent.co.uk/news/world/americas/us-politics/troops-morale-iran-war-trump-hegseth-b3107821.html",
-  "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss"
+  "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
+  "https://www.newsweek.com/donald-trump-is-trying-to-provoke-a-third-impeachment-democrat-warns-12865212",
+  "https://www.washingtonpost.com/politics/2026/12/23/democrat-demands-fundraising-group-turn-over-details-trump-projects/",
+  "https://www.upi.com/Top_News/US/2026/12/23/three-dead-in-texas-warehouse-collapse/6871798066910/",
+  "https://www.nbcnews.com/news/us-news/three-dead-two-injured-texas-warehouse-collapse-rcna616203"
  ],
  "recent_topics": [
   [
@@ -14611,19 +14698,57 @@
     "war"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-23T23:16:07.032126+00:00",
+   [
+    "bill",
+    "chip",
+    "concern",
+    "congress",
+    "demand",
+    "democrat",
+    "detail",
+    "donald",
+    "economic",
+    "fundrais",
+    "group",
+    "impact",
+    "impeachment",
+    "national",
+    "project",
+    "provok",
+    "rais",
+    "security",
+    "third",
+    "trump",
+    "try",
+    "turn",
+    "warn"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-23T23:16:21.640212+00:00",
+   [
+    "collaps",
+    "dead",
+    "injur",
+    "least",
+    "south",
+    "texa",
+    "warehous"
+   ],
+   "602c756ad3"
   ]
  ],
- "last_draft_at": "2026-12-23T23:01:13.575248+00:00",
+ "last_draft_at": "2026-12-23T23:15:43.336921+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-23T23:00:47.455366+00:00",
  "run_log": [
-  "12-23 20:45:34 run start",
-  "12-23 20:46:55 listening 10 min",
-  "12-23 20:57:24 listening done",
-  "12-23 20:57:24 run end after 710 s",
   "12-23 21:01:21 run start",
   "12-23 21:01:22 listening 11 min",
   "12-23 21:13:08 listening done",
@@ -14659,7 +14784,11 @@
   "12-23 23:00:47 run start",
   "12-23 23:01:38 listening 11 min",
   "12-23 23:12:32 listening done",
-  "12-23 23:12:32 run end after 705 s"
+  "12-23 23:12:32 run end after 705 s",
+  "12-23 23:15:42 run start",
+  "12-23 23:17:06 listening 10 min",
+  "12-23 23:27:11 listening done",
+  "12-23 23:27:11 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -21207,10 +21336,10 @@
   "2026-12-20": 16,
   "2026-12-21": 33,
   "2026-12-22": 25,
-  "2026-12-23": 24
+  "2026-12-23": 25
  },
- "last_auto_at": "2026-12-23T22:18:54.855843+00:00",
- "last_post_at": "2026-12-23T22:19:29.975676+00:00",
+ "last_auto_at": "2026-12-23T23:16:21.952469+00:00",
+ "last_post_at": "2026-12-23T23:16:27.150506+00:00",
  "reels_count": {
   "2026-12-16": 3,
   "2026-12-17": 3,
@@ -21218,7 +21347,7 @@
   "2026-12-20": 3,
   "2026-12-21": 3,
   "2026-12-22": 3,
-  "2026-12-23": 2
+  "2026-12-23": 3
  },
  "roundup": {
   "2026-12-15": {
