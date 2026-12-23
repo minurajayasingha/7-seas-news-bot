@@ -8828,9 +8828,6 @@
   }
  },
  "seen_links": [
-  "https://www.washingtonpost.com/politics/2026/12/08/rahm-emanuel-exploring-2028-bid-announces-book-presidential-friendship/",
-  "https://www.newsweek.com/nancy-pelosis-legacy-looms-over-house-democrats-next-era-12805769",
-  "https://www.axios.com/2026/12/08/aoc-house-district-dsa-mamdani-queens-nyc-2028",
   "https://thehill.com/homenews/administration/6266789-jd-vance-wsj-op-ed-economic-populism-message/",
   "https://www.washingtonexaminer.com/news/campaigns/presidential/4826640/jd-vance-populist-message-2028-socialism-alabama-speech/",
   "https://thehill.com/homenews/senate/6266755-warren-slams-labor-department-rule/",
@@ -10827,7 +10824,10 @@
   "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
   "https://www.upi.com/Top_News/World-News/2026/12/23/latam-us-two-killed-boat-strike/3021798002336/",
   "https://www.euronews.com/2026/12/23/north-korea-threatens-to-target-japan-over-reckless-military-buildup-kcna-says",
-  "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy"
+  "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
+  "https://www.independent.co.uk/news/world/australasia/new-zealand-auckland-mayor-wayne-brown-b3107450.html",
+  "https://www.theguardian.com/world/2026/dec/23/new-zealand-mayor-auckland-wayne-brown-stop-drinking-threatening-journalist",
+  "https://abcnews.com/International/wireStory/new-zealand-mayor-censured-auckland-council-allegedly-threatening-139141161"
  ],
  "recent_topics": [
   [
@@ -13559,17 +13559,13 @@
    "7b84895133"
   ]
  ],
- "last_draft_at": "2026-12-23T08:31:31.943576+00:00",
+ "last_draft_at": "2026-12-23T08:45:46.962618+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-23T08:31:01.800870+00:00",
  "run_log": [
-  "12-23 06:15:37 run start",
-  "12-23 06:16:10 listening 11 min",
-  "12-23 06:27:03 listening done",
-  "12-23 06:27:03 run end after 685 s",
   "12-23 06:30:48 run start",
   "12-23 06:31:27 listening 11 min",
   "12-23 06:42:20 listening done",
@@ -13605,7 +13601,11 @@
   "12-23 08:31:01 run start",
   "12-23 08:31:32 listening 11 min",
   "12-23 08:42:50 listening done",
-  "12-23 08:42:50 run end after 709 s"
+  "12-23 08:42:50 run end after 709 s",
+  "12-23 08:45:46 run start",
+  "12-23 08:46:16 listening 11 min",
+  "12-23 08:57:34 listening done",
+  "12-23 08:57:34 run end after 708 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
