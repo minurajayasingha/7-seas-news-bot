@@ -8823,8 +8823,6 @@
   }
  },
  "seen_links": [
-  "https://thehill.com/homenews/senate/6266139-senate-blocks-saudi-nuclear-deal/",
-  "https://www.axios.com/2026/12/08/house-democrats-committee-term-limits-jeffries",
   "https://thehill.com/homenews/house/6267345-jeffries-committee-chair-term-limits-support/",
   "https://www.nbcnews.com/nightly-news/video/lawmakers-scramble-to-avoid-federal-government-shutdown-274906693561",
   "https://www.independent.co.uk/news/world/americas/us-politics/christmas-travel-government-shutdown-airports-b3099031.html",
@@ -10822,78 +10820,11 @@
   "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
   "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html",
   "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
-  "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+  "https://www.washingtonexaminer.com/policy/finance-and-economy/4843434/emirati-sheikh-offloads-trump-crypto-investment-us-charity/",
+  "https://thehill.com/opinion/campaign/6296178-its-a-blue-christmas-for-president-trump/"
  ],
  "recent_topics": [
-  [
-   "2026-12-20T15:03:43.510937+00:00",
-   [
-    "100",
-    "ahead",
-    "block",
-    "branch",
-    "confirm",
-    "congress",
-    "danger",
-    "deliver",
-    "democrat",
-    "even",
-    "executiv",
-    "get",
-    "gop",
-    "government",
-    "hand",
-    "los",
-    "majority",
-    "nomine",
-    "own",
-    "party",
-    "pick",
-    "senat",
-    "sign",
-    "tak",
-    "takeover",
-    "trump",
-    "watchdog"
-   ],
-   "611fd31128"
-  ],
-  [
-   "2026-12-20T15:03:45.249198+00:00",
-   [
-    "conspiracy",
-    "declassifi",
-    "deeper",
-    "election",
-    "fall",
-    "fraud",
-    "promis",
-    "releas",
-    "soon",
-    "submit",
-    "theory",
-    "trump"
-   ],
-   "skipped"
-  ],
-  [
-   "2026-12-20T15:04:04.738968+00:00",
-   [
-    "43",
-    "condemn",
-    "eisenkot",
-    "erupt",
-    "injur",
-    "israel",
-    "israeli",
-    "netanyahu-back",
-    "polic",
-    "protest",
-    "rightw",
-    "violenc"
-   ],
-   "63c25053ad"
-  ],
   [
    "2026-12-20T15:31:14.352560+00:00",
    [
@@ -13567,17 +13498,13 @@
    "8aa02eacd3"
   ]
  ],
- "last_draft_at": "2026-12-23T14:46:36.050073+00:00",
+ "last_draft_at": "2026-12-23T15:01:09.725278+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-23T14:45:42.842176+00:00",
  "run_log": [
-  "12-23 12:27:22 listening done",
-  "12-23 12:27:22 run end after 696 s",
-  "12-23 12:31:22 run start",
-  "12-23 12:31:56 listening 11 min",
   "12-23 12:42:51 listening done",
   "12-23 12:42:51 run end after 688 s",
   "12-23 12:45:38 run start",
@@ -13613,7 +13540,11 @@
   "12-23 14:45:42 run start",
   "12-23 14:46:55 listening 10 min",
   "12-23 14:57:25 listening done",
-  "12-23 14:57:25 run end after 703 s"
+  "12-23 14:57:25 run end after 703 s",
+  "12-23 15:01:08 run start",
+  "12-23 15:01:29 listening 11 min",
+  "12-23 15:12:49 listening done",
+  "12-23 15:12:49 run end after 701 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -21705,7 +21636,9 @@
    ],
    "done": {
     "tt1": true,
-    "log1": true
+    "log1": true,
+    "tt2": true,
+    "log2": true
    }
   }
  },
