@@ -8820,13 +8820,96 @@
     "shares": 0
    },
    "stats_at": "2026-12-23T15:45:38.367664+00:00"
+  },
+  "6295dc93b1": {
+   "id": "6295dc93b1",
+   "headline": "Hezbollah supporters block Beirut airport access and roads",
+   "summary": "Demonstrations in Beirut disrupt access to the city's airport and cripple traffic. Protesters block roads with roadblocks and burning tires amid mounting political tensions over the disarmament of Hezbollah.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Unrest grips Beirut with escalating political tensions.",
+    "Protesters oppose the disarmament of Hezbollah."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Beirut",
+    "#Hezbollah",
+    "#Lebanon"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "BBC"
+   ],
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Lebanese_Demonstrators_on_14_February.jpg/1920px-Lebanese_Demonstrators_on_14_February.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Elie Ghobeira / Wikimedia Commons (CC BY-SA 3.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "protest crowd with flags"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "Hezbollah supporters block Beirut airport access and roads",
+    "people": [],
+    "image_query": "Beirut street view",
+    "image_queries": [
+     "Beirut international airport",
+     "burning tires street",
+     "Beirut cityscape",
+     "traffic jam road"
+    ],
+    "image_style": "scene",
+    "location": "Beirut, Lebanon",
+    "nearby_city": "Beirut, Lebanon",
+    "event_query": "Beirut road protest",
+    "topic_photo": "airport terminal",
+    "label": "CONFLICT",
+    "action_subject": "protest crowd with flags",
+    "news_time": "2026-12-23T13:25:05+00:00"
+   },
+   "created_at": "2026-12-23T16:05:16.767001+00:00",
+   "news_time": "2026-12-23T13:25:05+00:00",
+   "news_latest": "2026-12-23T13:27:48+00:00",
+   "importance": 7,
+   "caption": "Hezbollah supporters block Beirut airport access and roads\n\nDemonstrations in Beirut disrupt access to the city's airport and cripple traffic. Protesters block roads with roadblocks and burning tires amid mounting political tensions over the disarmament of Hezbollah.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Beirut #Hezbollah #Lebanon #7SeasNews",
+   "photo_line": "📷 10/10 protest crowd with flags · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1907,
+   "tg_file_id": "AgACAgUAAxkDAAIHc2sr8U0RbsoqsQc7X6bk5U9AjmB9AAK0Fmsbkm1hVRpnYIb6FCklAQADAgADdwADPQQ",
+   "queued_at": "2026-12-23T16:05:33.496841+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-23T16:05:33.496865+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122123076375548584",
+   "posted_at": "2026-12-23T16:05:33.854344+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 23 · 11:05 AM New York · 9:35 PM Sri Lanka\n\n<b>Hezbollah supporters block Beirut airport access and roads</b>\n<i>Al Jazeera, BBC</i>\n🟡 <b>Latest:</b> 6:57 PM Sri Lanka (2h 37m ago) · first reported 6:55 PM\n📷 10/10 protest crowd with flags · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122123076375548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1624,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122123076375548584_1720042172993357"
   }
  },
  "seen_links": [
-  "https://www.washingtonpost.com/politics/2026/12/08/supreme-court-grapples-with-arizona-voting-laws-that-have-2028-implications/",
-  "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html",
-  "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
-  "https://www.independent.co.uk/news/world/americas/chatgpt-school-shooting-canada-tumbler-ridge-b3099182.html",
   "https://www.aljazeera.com/video/newsfeed/2026/12/9/syria-lights-night-sky-with-joy-two-years-after-assad-overthrow?traffic_source=rss",
   "https://www.nbcnews.com/world/syria/syria-joyful-crowds-mark-2-years-assads-fall-stubborn-economic-reality-rcna613580",
   "https://www.euronews.com/2026/12/08/celebrations-and-uncertainty-syria-two-years-after-assads-fall",
@@ -10822,7 +10905,11 @@
   "https://www.independent.co.uk/news/world/americas/us-politics/mahmood-shah-habibi-dead-taliban-dna-trump-b3107655.html",
   "https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html",
   "https://kyivindependent.com/buying-christmas-trees-in-a-city-russia-is-trying-to-destroy/",
-  "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
+  "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+  "https://www.washingtonexaminer.com/news/investigations/4843407/ice-fires-officer-fatal-maine-shooting-colombian/",
+  "https://www.cbsnews.com/news/ice-fires-officer-fatal-shooting-maine/",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
  ],
  "recent_topics": [
   [
@@ -13488,19 +13575,47 @@
     "trump"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-23T16:05:33.496673+00:00",
+   [
+    "access",
+    "airport",
+    "beirut",
+    "block",
+    "bring",
+    "christma",
+    "crippl",
+    "criticis",
+    "disarmament",
+    "disrupt",
+    "escalat",
+    "government",
+    "grow",
+    "hezbollah",
+    "intensify",
+    "lebanon",
+    "near",
+    "protest",
+    "road",
+    "roadblock",
+    "standoff",
+    "standstill",
+    "supporter",
+    "torch",
+    "traffic",
+    "tre"
+   ],
+   "6295dc93b1"
   ]
  ],
- "last_draft_at": "2026-12-23T15:46:09.937279+00:00",
+ "last_draft_at": "2026-12-23T16:02:58.228641+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-23T15:45:38.367664+00:00",
  "run_log": [
-  "12-23 13:27:49 listening done",
-  "12-23 13:27:49 run end after 699 s",
-  "12-23 13:41:46 run start",
-  "12-23 13:43:00 listening 10 min",
   "12-23 13:51:09 run start",
   "12-23 13:51:09 listening 11 min",
   "12-23 14:02:53 listening done",
@@ -13536,12 +13651,15 @@
   "12-23 15:45:38 run start",
   "12-23 15:46:18 listening 11 min",
   "12-23 15:57:12 listening done",
-  "12-23 15:57:12 run end after 694 s"
+  "12-23 15:57:12 run end after 694 s",
+  "12-23 16:02:57 run start",
+  "12-23 16:05:47 listening 9 min",
+  "12-23 16:14:34 listening done",
+  "12-23 16:14:34 run end after 696 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Snow_removal_equipment.jpg/1920px-Snow_removal_equipment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Alexandria_Ocasio-Cortez_%40_SXSW_2019_%2846438132055%29_%28cropped%29.jpg/1280px-Alexandria_Ocasio-Cortez_%40_SXSW_2019_%2846438132055%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/e/e1/White_House_Washington.JPG",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Virginia_voter_gets_election_materials_from_polling_station_worker_before_voting_in_US_presidential_election%2C_Nov._8%2C_2016.jpg/1920px-Virginia_voter_gets_election_materials_from_polling_station_worker_before_voting_in_US_presidential_election%2C_Nov._8%2C_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -13580,7 +13698,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Jamie_Raskin_at_GW_01.jpg/1280px-Jamie_Raskin_at_GW_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Clay_County_Courthouse_courtroom_in_2007.jpg/1920px-The_Clay_County_Courthouse_courtroom_in_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1920px-Exterior_of_Supreme_Court_Building_20240601.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/HK_Central_Connaught_Road_Central_near_City_Hall_view_office_buildings_Cheung_Kong_Center_n_Bank_of_China_Tower_n_Hong_Kong_Club_March_2026_N13P_01.jpg/1920px-HK_Central_Connaught_Road_Central_near_City_Hall_view_office_buildings_Cheung_Kong_Center_n_Bank_of_China_Tower_n_Hong_Kong_Club_March_2026_N13P_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/HK_Central_Connaught_Road_Central_near_City_Hall_view_office_buildings_Cheung_Kong_Center_n_Bank_of_China_Tower_n_Hong_Kong_Club_March_2026_N13P_01.jpg/1920px-HK_Central_Connaught_Road_Central_near_City_Hall_view_office_buildings_Cheung_Kong_Center_n_Bank_of_China_Tower_n_Hong_Kong_Club_March_2026_N13P_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Lebanese_Demonstrators_on_14_February.jpg/1920px-Lebanese_Demonstrators_on_14_February.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -17560,7 +17679,6 @@
    }
   },
   "recent_ideas": [
-   "us capitol dome",
    "senate chamber",
    "white house north portico",
    "us capitol building",
@@ -17571,14 +17689,10 @@
    "judge gavel",
    "pyongyang skyline",
    "courtroom",
-   "court building"
+   "court building",
+   "protest march"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/London%2C_Trafalgar_Square%2C_Nelson%27s_Column_--_2016_--_4851.jpg/1920px-London%2C_Trafalgar_Square%2C_Nelson%27s_Column_--_2016_--_4851.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4d9938e1": {
-    "s": 3,
-    "w": "Nelson's Column, London",
-    "p": "Generic landmark, does not show energy sector cyber-attack"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Speed_%28_Cargo_ship%29_MMSI_205332390.jpg/1920px-Speed_%28_Cargo_ship%29_MMSI_205332390.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|3a96b095": {
     "s": 5,
     "w": "cargo ship on water",
@@ -20073,6 +20187,11 @@
     "s": 5,
     "w": "Hong Kong city center skyline",
     "p": "Cityscape skyline, lacks the specific subject of the news story"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Lebanese_Demonstrators_on_14_February.jpg/1920px-Lebanese_Demonstrators_on_14_February.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|3b16341f": {
+    "s": 10,
+    "w": "protest crowd with flags",
+    "p": ""
    }
   }
  },
@@ -20084,10 +20203,10 @@
   "2026-12-20": 16,
   "2026-12-21": 33,
   "2026-12-22": 25,
-  "2026-12-23": 8
+  "2026-12-23": 9
  },
- "last_auto_at": "2026-12-23T14:05:18.958170+00:00",
- "last_post_at": "2026-12-23T14:05:40.374812+00:00",
+ "last_auto_at": "2026-12-23T16:05:33.854344+00:00",
+ "last_post_at": "2026-12-23T16:05:38.624132+00:00",
  "reels_count": {
   "2026-12-15": 3,
   "2026-12-16": 3,
