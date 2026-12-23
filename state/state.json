@@ -11471,22 +11471,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-20T21:16:46.018340+00:00",
-   [
-    "blockad",
-    "conserv",
-    "energy",
-    "fuel",
-    "government",
-    "iran",
-    "one-day",
-    "order",
-    "sav",
-    "shutdown"
-   ],
-   "aff324e62d"
-  ],
-  [
    "2026-12-20T21:29:16.791613+00:00",
    [
     "america",
@@ -14323,17 +14307,13 @@
    "36adfd1d86"
   ]
  ],
- "last_draft_at": "2026-12-23T21:01:21.996166+00:00",
+ "last_draft_at": "2026-12-23T21:15:40.926283+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-23T20:45:35.008120+00:00",
  "run_log": [
-  "12-23 18:45:42 run start",
-  "12-23 18:47:07 listening 10 min",
-  "12-23 18:57:10 listening done",
-  "12-23 18:57:10 run end after 687 s",
   "12-23 19:00:46 run start",
   "12-23 19:02:44 listening 10 min",
   "12-23 19:12:22 listening done",
@@ -14369,7 +14349,11 @@
   "12-23 21:01:21 run start",
   "12-23 21:01:22 listening 11 min",
   "12-23 21:13:08 listening done",
-  "12-23 21:13:08 run end after 706 s"
+  "12-23 21:13:08 run end after 706 s",
+  "12-23 21:15:40 run start",
+  "12-23 21:16:14 listening 11 min",
+  "12-23 21:27:07 listening done",
+  "12-23 21:27:07 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
