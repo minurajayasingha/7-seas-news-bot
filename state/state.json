@@ -8896,13 +8896,93 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122123092965548584_1147139464612014"
+  },
+  "75c6276c18": {
+   "id": "75c6276c18",
+   "headline": "Finnish air force shoots down drone in airspace",
+   "summary": "The Finnish military intercepted and shot down an unmanned aircraft near Havukkamaki on Wednesday. Fighter jets tracked the suspected drone in central Finland before destroying it.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Fighter jets tracked the aircraft for an extended period",
+    "The incident occurred on Wednesday",
+    "Military mobilized F/A Hornet jets"
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Finland",
+    "#WorldNews",
+    "#Military"
+   ],
+   "sources": [
+    "UPI",
+    "Washington Examiner"
+   ],
+   "link": "https://www.upi.com/Top_News/World-News/2026/12/23/finland-drone-shot-down/9251798044196/",
+   "links": [
+    [
+     "UPI",
+     "https://www.upi.com/Top_News/World-News/2026/12/23/finland-drone-shot-down/9251798044196/"
+    ],
+    [
+     "Washington Examiner",
+     "https://www.washingtonexaminer.com/news/world/4843476/suspicious-drone-intercepted-shot-down-finland-airspace/"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Helsinki, Finland",
+    "lat": 60.17083333,
+    "lon": 24.9375,
+    "country": "Finland",
+    "state": ""
+   },
+   "img_post": {
+    "headline": "Finnish air force shoots down drone in airspace",
+    "people": [],
+    "image_query": "Helsinki skyline",
+    "image_queries": [
+     "Finnish flag",
+     "military jet",
+     "radar screen",
+     "Baltic Sea coast"
+    ],
+    "image_style": "incident",
+    "location": "Havukkamaki, Finland",
+    "nearby_city": "Helsinki, Finland",
+    "event_query": "Finland drone shoot down",
+    "topic_photo": "radar screen",
+    "label": "CONFLICT",
+    "action_subject": "fighter jet",
+    "news_time": "2026-12-23T16:13:08+00:00"
+   },
+   "created_at": "2026-12-23T17:17:16.746239+00:00",
+   "news_time": "2026-12-23T16:13:08+00:00",
+   "news_latest": "2026-12-23T17:01:55+00:00",
+   "importance": 7,
+   "caption": "Finnish air force shoots down drone in airspace\n\nThe Finnish military intercepted and shot down an unmanned aircraft near Havukkamaki on Wednesday. Fighter jets tracked the suspected drone in central Finland before destroying it.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Finland #WorldNews #Military #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1911,
+   "tg_file_id": "AgACAgUAAxkDAAIHd2ssAh7iITzOJCAPTMFM2c83u8zXAAJUGmsbSGRhVU8seByGu1RvAQADAgADdwADPQQ",
+   "queued_at": "2026-12-23T17:17:18.639189+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-23T17:17:18.639213+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122123095623548584",
+   "posted_at": "2026-12-23T17:17:18.928630+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 23 · 12:17 PM New York · 10:47 PM Sri Lanka\n\n<b>Finnish air force shoots down drone in airspace</b>\n<i>UPI, Washington Examiner</i>\n🟢 <b>Latest:</b> 10:31 PM Sri Lanka (15 min ago) · first reported 9:43 PM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122123095623548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “Romania shoots down drone and accuses Russia of attacking ships”. Tap 🗑 Delete if it's the same news.</i>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1628,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122123095623548584_1933152991372370"
   }
  },
  "seen_links": [
-  "https://www.washingtonexaminer.com/news/justice/4827303/doj-navarro-conviction-legal-gambit/",
-  "https://www.washingtonpost.com/national-security/2026/12/08/justice-dept-moves-wipe-peter-navarros-convictions-over-jan-6-subpoena/",
-  "https://thehill.com/newsletters/defense-national-security/6267594-trump-declares-fort-hood-terrorism/",
-  "https://www.independent.co.uk/news/world/americas/us-politics/trump-fort-hood-terror-attack-death-toll-francheska-velez-unborn-baby-b3099146.html",
   "https://www.foxnews.com/politics/trump-declares-2009-fort-hood-shooting-act-terrorism-updates-death-toll-14",
   "https://www.newsweek.com/john-fetterman-aoc-senate-run-presidential-election-12806653",
   "https://www.nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-decision.html",
@@ -10898,7 +10978,11 @@
   "https://www.upi.com/Top_News/World-News/2026/12/23/latam-chile-anglo-american-pollution/8271798043504/",
   "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
   "https://www.theguardian.com/world/2026/dec/23/greece-pm-wiretapping-scandal-grigoris-dimitriadis-court-order-detention",
-  "https://abcnews.com/International/wireStory/greek-court-orders-prime-ministers-former-aide-detained-139146844"
+  "https://abcnews.com/International/wireStory/greek-court-orders-prime-ministers-former-aide-detained-139146844",
+  "https://thehill.com/homenews/administration/6299597-navarro-trump-tariffs-legacy/",
+  "https://www.independent.co.uk/news/world/americas/us-politics/trump-red-cross-dc-projects-legacy-b3107712.html",
+  "https://www.upi.com/Top_News/World-News/2026/12/23/finland-drone-shot-down/9251798044196/",
+  "https://www.washingtonexaminer.com/news/world/4843476/suspicious-drone-intercepted-shot-down-finland-airspace/"
  ],
  "recent_topics": [
   [
@@ -13613,19 +13697,38 @@
     "wiretapp"
    ],
    "c116284ed8"
+  ],
+  [
+   "2026-12-23T17:17:18.639037+00:00",
+   [
+    "airforc",
+    "airspac",
+    "down",
+    "dron",
+    "enter",
+    "fighter",
+    "finland",
+    "finnish",
+    "fir",
+    "fly",
+    "intercept",
+    "jet",
+    "open",
+    "shoot",
+    "shot",
+    "suspect",
+    "suspiciou"
+   ],
+   "75c6276c18"
   ]
  ],
- "last_draft_at": "2026-12-23T17:00:57.829052+00:00",
+ "last_draft_at": "2026-12-23T17:15:39.082383+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-23T16:45:46.312178+00:00",
  "run_log": [
-  "12-23 14:45:42 run start",
-  "12-23 14:46:55 listening 10 min",
-  "12-23 14:57:25 listening done",
-  "12-23 14:57:25 run end after 703 s",
   "12-23 15:01:08 run start",
   "12-23 15:01:29 listening 11 min",
   "12-23 15:12:49 listening done",
@@ -13661,7 +13764,11 @@
   "12-23 17:00:56 run start",
   "12-23 17:04:13 listening 8 min",
   "12-23 17:12:36 listening done",
-  "12-23 17:12:36 run end after 699 s"
+  "12-23 17:12:36 run end after 699 s",
+  "12-23 17:15:38 run start",
+  "12-23 17:17:34 listening 10 min",
+  "12-23 17:27:12 listening done",
+  "12-23 17:27:12 run end after 693 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -20209,10 +20316,10 @@
   "2026-12-20": 16,
   "2026-12-21": 33,
   "2026-12-22": 25,
-  "2026-12-23": 11
+  "2026-12-23": 12
  },
- "last_auto_at": "2026-12-23T17:03:57.420708+00:00",
- "last_post_at": "2026-12-23T17:04:03.278833+00:00",
+ "last_auto_at": "2026-12-23T17:17:18.928630+00:00",
+ "last_post_at": "2026-12-23T17:17:24.224994+00:00",
  "reels_count": {
   "2026-12-15": 3,
   "2026-12-16": 3,
