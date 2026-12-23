@@ -9174,11 +9174,94 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122123118009548584_2003992407242176"
+  },
+  "e8a7dc5881": {
+   "id": "e8a7dc5881",
+   "headline": "US new home sales hit four-year low in November",
+   "summary": "Sales of new single-family houses dropped to an annual rate of 562,000 last month, marking an 11.1 percent decline from October. According to the Census Bureau, high mortgage rates and affordability concerns continue to stall the housing market, with regional sales tumbling in the Northeast, West, and South.",
+   "label": "ECONOMY",
+   "hook": "Are high mortgage rates the main reason for the drop in new home sales?",
+   "key_points": [
+    "Sales declined 25.8 percent compared to the previous period.",
+    "The Midwest was the only region to see a rise in sales."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#HousingMarket",
+    "#Economy",
+    "#RealEstate"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "The Hill"
+   ],
+   "link": "https://thehill.com/business/6299768-new-home-sales-four-year-low/",
+   "links": [
+    [
+     "The Hill",
+     "https://thehill.com/business/6299768-new-home-sales-four-year-low/"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike?traffic_source=rss"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "United States",
+    "lat": 40.0,
+    "lon": -100.0,
+    "country": "United States of America",
+    "state": "",
+    "pin": false,
+    "fit": true
+   },
+   "img_post": {
+    "headline": "US new home sales hit four-year low in November",
+    "people": [],
+    "image_query": "US housing development",
+    "image_queries": [
+     "suburban neighborhood",
+     "real estate sign",
+     "housing construction",
+     "mortgage rates graph"
+    ],
+    "image_style": "scene",
+    "location": "United States",
+    "nearby_city": "Washington, D.C.",
+    "event_query": "US new home sales",
+    "topic_photo": "housing development",
+    "label": "ECONOMY",
+    "action_subject": "newly built houses",
+    "news_time": "2026-12-23T18:53:07+00:00"
+   },
+   "created_at": "2026-12-23T19:18:15.411859+00:00",
+   "news_time": "2026-12-23T18:53:07+00:00",
+   "news_latest": "2026-12-23T19:00:56+00:00",
+   "importance": 6,
+   "caption": "US new home sales hit four-year low in November\n\nSales of new single-family houses dropped to an annual rate of 562,000 last month, marking an 11.1 percent decline from October. According to the Census Bureau, high mortgage rates and affordability concerns continue to stall the housing market, with regional sales tumbling in the Northeast, West, and South.\n\n💬 Are high mortgage rates the main reason for the drop in new home sales?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#HousingMarket #Economy #RealEstate #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1916,
+   "tg_file_id": "AgACAgUAAxkDAAIHfGssHnmLn10QO0Aep3A8L6fVgE3TAAJiGmsbSGRhVQUIYutdjdCPAQADAgADdwADPQQ",
+   "queued_at": "2026-12-23T19:18:17.772322+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-23T19:18:17.772346+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122123121249548584",
+   "posted_at": "2026-12-23T19:18:18.100993+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 23 · 2:18 PM New York · 12:48 AM Sri Lanka\n\n<b>US new home sales hit four-year low in November</b>\n<i>Al Jazeera, The Hill</i>\n🟢 <b>Latest:</b> 12:30 AM Sri Lanka (17 min ago) · first reported 12:23 AM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122123121249548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1634,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122123121249548584_1178873948330523"
   }
  },
  "seen_links": [
-  "https://www.washingtonexaminer.com/policy/finance-and-economy/4827639/mamdani-musk-bezos-new-york-tax-the-rich-plan/",
-  "https://www.newsweek.com/mamdani-pushes-8b-tax-the-rich-plan-at-brooklyn-rally-what-to-know-12806663",
   "https://www.nbcnews.com/video/mamdani-talks-gov-hochul-s-tax-increase-proposal-criticizes-elon-musk-274922565567",
   "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
   "https://kyivindependent.com/europe-could-withstand-russian-air-attacks-on-scale-seen-in-ukraine-for-only-one-week-estonian-defense-minister-warns/",
@@ -11176,7 +11259,9 @@
   "https://thehill.com/homenews/administration/6299787-david-brouillette-ice-officer-fired-maine-shooting/",
   "https://www.nbcnews.com/news/us-news/ice-officer-fatally-shot-colombian-father-maine-fired-policy-violation-rcna616136",
   "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
-  "https://www.nbcnews.com/news/crime-courts/6-arrested-deaths-2-american-women-found-shot-panama-cacao-farm-rcna616117"
+  "https://www.nbcnews.com/news/crime-courts/6-arrested-deaths-2-american-women-found-shot-panama-cacao-farm-rcna616117",
+  "https://thehill.com/business/6299768-new-home-sales-four-year-low/",
+  "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike?traffic_source=rss"
  ],
  "recent_topics": [
   [
@@ -13998,19 +14083,33 @@
     "women"
    ],
    "4ec3653605"
+  ],
+  [
+   "2026-12-23T19:18:17.772184+00:00",
+   [
+    "congress",
+    "democrat",
+    "four-year",
+    "hit",
+    "hom",
+    "low",
+    "mortgag",
+    "prepar",
+    "rat",
+    "sal",
+    "spik",
+    "tak"
+   ],
+   "e8a7dc5881"
   ]
  ],
- "last_draft_at": "2026-12-23T19:00:46.873175+00:00",
+ "last_draft_at": "2026-12-23T19:15:47.083181+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-23T18:45:43.355205+00:00",
  "run_log": [
-  "12-23 17:00:56 run start",
-  "12-23 17:04:13 listening 8 min",
-  "12-23 17:12:36 listening done",
-  "12-23 17:12:36 run end after 699 s",
   "12-23 17:15:38 run start",
   "12-23 17:17:34 listening 10 min",
   "12-23 17:27:12 listening done",
@@ -14046,7 +14145,11 @@
   "12-23 19:00:46 run start",
   "12-23 19:02:44 listening 10 min",
   "12-23 19:12:22 listening done",
-  "12-23 19:12:22 run end after 696 s"
+  "12-23 19:12:22 run end after 696 s",
+  "12-23 19:15:46 run start",
+  "12-23 19:18:36 listening 9 min",
+  "12-23 19:27:24 listening done",
+  "12-23 19:27:24 run end after 697 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -18084,21 +18187,6 @@
    "ambulance crew"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Stained-glass_window_-_The_Courts%2C_Bristol_-_DSC_7655.jpg/1920px-Stained-glass_window_-_The_Courts%2C_Bristol_-_DSC_7655.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|0d50e367": {
-    "s": 0,
-    "w": "stained glass window",
-    "p": "drawing or illustration / close-up of an object instead of a courtroom"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Chicago_September_2016-14.jpg/1920px-Chicago_September_2016-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|0d50e367": {
-    "s": 0,
-    "w": "Chicago skyscrapers and clock tower",
-    "p": "Wrong city/location; shows Chicago buildings instead of a Washington DC court bu"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1920px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|0d50e367": {
-    "s": 10,
-    "w": "Supreme Court building Washington",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Lounge_at_the_Summit_Community_Center_in_Summit%2C_New_Jersey.jpg/1920px-Lounge_at_the_Summit_Community_Center_in_Summit%2C_New_Jersey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|6e9cf261": {
     "s": 0,
     "w": "waiting room interior",
@@ -20583,6 +20671,21 @@
     "s": 8,
     "w": "ambulance crew with helicopter",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/US_DEPT_OF_HOUSING_AND_URBAN_DEVELOPMENT-WASHINGTON_DC.jpg/1920px-US_DEPT_OF_HOUSING_AND_URBAN_DEVELOPMENT-WASHINGTON_DC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|c28f53a0": {
+    "s": 0,
+    "w": "modern government building exterior",
+    "p": "shows an office building instead of housing"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Times_Square_at_night-_Manhattan%2C_New_York_City%2C_United_States_of_America_%289867962883%29.jpg/1920px-Times_Square_at_night-_Manhattan%2C_New_York_City%2C_United_States_of_America_%289867962883%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|c28f53a0": {
+    "s": 0,
+    "w": "Times Square at night",
+    "p": "photo is of Times Square, not new home sales"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Skyline_from_Washington_National_Cathedral.jpg/1920px-Skyline_from_Washington_National_Cathedral.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|c28f53a0": {
+    "s": 0,
+    "w": "Washington skyline view",
+    "p": "Photo shows a landscape/skyline instead of new homes for sale"
    }
   }
  },
@@ -20594,10 +20697,10 @@
   "2026-12-20": 16,
   "2026-12-21": 33,
   "2026-12-22": 25,
-  "2026-12-23": 16
+  "2026-12-23": 17
  },
- "last_auto_at": "2026-12-23T19:02:13.846814+00:00",
- "last_post_at": "2026-12-23T19:02:34.996409+00:00",
+ "last_auto_at": "2026-12-23T19:18:18.100993+00:00",
+ "last_post_at": "2026-12-23T19:18:25.607408+00:00",
  "reels_count": {
   "2026-12-16": 3,
   "2026-12-17": 3,
