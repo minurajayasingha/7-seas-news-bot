@@ -8823,13 +8823,97 @@
     "shares": 0
    },
    "stats_at": "2026-12-23T11:30:49.599301+00:00"
+  },
+  "e614d707a9": {
+   "id": "e614d707a9",
+   "headline": "Court ruling reveals FBI broke domestic surveillance program rules",
+   "summary": "A newly released court ruling shows that the FBI used deficient procedures for searches under FISA Section 702. The Office of the Director of National Intelligence released the findings regarding the intercepted communications.",
+   "label": "US POLITICS",
+   "hook": "Should the FBI face stricter limits on Section 702 surveillance?",
+   "key_points": [
+    "The ruling covers FISA Section 702 rules.",
+    "The Office of the Director of National Intelligence released the document.",
+    "Procedures were deemed deficient under the surveillance program."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USPolitics",
+    "#Surveillance",
+    "#FBIRuling"
+   ],
+   "sources": [
+    "Fox News",
+    "Newsweek"
+   ],
+   "link": "https://www.newsweek.com/how-fbi-broke-americans-data-privacy-rules-revealed-in-court-ruling-section-702-12859801",
+   "links": [
+    [
+     "Newsweek",
+     "https://www.newsweek.com/how-fbi-broke-americans-data-privacy-rules-revealed-in-court-ruling-section-702-12859801"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/fbi-broke-section-702-domestic-surveillance-rules-newly-released-court-ruling-shows"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Clay_County_Courthouse_courtroom_in_2007.jpg/1920px-The_Clay_County_Courthouse_courtroom_in_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Harrison Keely / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 8,
+      "shows": "empty courtroom with wooden chairs"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "Court ruling reveals FBI broke domestic surveillance program rules",
+    "people": [],
+    "image_query": "Supreme Court building",
+    "image_queries": [
+     "US Capitol dome",
+     "Department of Justice building",
+     "Senate chamber",
+     "courtroom gavel"
+    ],
+    "image_style": "scene",
+    "location": "US",
+    "nearby_city": "Washington, DC",
+    "event_query": "",
+    "topic_photo": "judge gavel",
+    "label": "US POLITICS",
+    "action_subject": "courtroom",
+    "news_time": "2026-12-23T10:08:24+00:00"
+   },
+   "created_at": "2026-12-23T12:17:52.180562+00:00",
+   "news_time": "2026-12-23T10:08:24+00:00",
+   "news_latest": "2026-12-23T12:01:26+00:00",
+   "importance": 7,
+   "caption": "Court ruling reveals FBI broke domestic surveillance program rules\n\nA newly released court ruling shows that the FBI used deficient procedures for searches under FISA Section 702. The Office of the Director of National Intelligence released the findings regarding the intercepted communications.\n\n💬 Should the FBI face stricter limits on Section 702 surveillance?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USPolitics #Surveillance #FBIRuling #7SeasNews",
+   "photo_line": "📷 8/10 empty courtroom with wooden chairs · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1901,
+   "tg_file_id": "AgACAgUAAxkDAAIHbWsru_Lhondq_zHefXmR4jpXvljDAAKCFmsbkm1hVd_ZiXVLoxobAQADAgADdwADPQQ",
+   "queued_at": "2026-12-23T12:17:54.407899+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-23T12:17:54.407921+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122123015529548584",
+   "posted_at": "2026-12-23T12:17:54.728456+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 23 · 7:17 AM New York · 5:47 PM Sri Lanka\n\n<b>Court ruling reveals FBI broke domestic surveillance program rules</b>\n<i>Fox News, Newsweek</i>\n🟢 <b>Latest:</b> 5:31 PM Sri Lanka (16 min ago) · first reported 3:38 PM\n📷 8/10 empty courtroom with wooden chairs · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122123015529548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1618,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122123015529548584_1729765685523051"
   }
  },
  "seen_links": [
-  "https://www.axios.com/2026/12/08/havana-syndrome-cia-cover-up-house-gop-report",
-  "https://thehill.com/policy/international/6266838-netanyahu-opposes-eisenkot-coalition/",
-  "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster?traffic_source=rss",
-  "https://www.nbcnews.com/politics/politics-news/aoc-decides-play-long-game-politics-desk-rcna613577",
   "https://www.npr.org/2026/12/08/nx-s1-6069485/how-aoc-exploded-the-possibility-of-who-can-be-in-politics",
   "https://thehill.com/newsletters/business-economy/6267270-aoc-stakes-out-populist-lane-senate-bid/",
   "https://www.washingtonexaminer.com/news/campaigns/congressional/4827121/schumer-praises-aoc-stops-short-endorsing-her-bid-replace-him/",
@@ -10825,7 +10909,11 @@
   "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
   "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
   "https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss",
-  "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss"
+  "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
+  "https://www.axios.com/2026/12/23/trump-china-chips-veto",
+  "https://thehill.com/homenews/administration/6298447-trump-chip-export-bill-china/",
+  "https://www.newsweek.com/how-fbi-broke-americans-data-privacy-rules-revealed-in-court-ruling-section-702-12859801",
+  "https://www.foxnews.com/politics/fbi-broke-section-702-domestic-surveillance-rules-newly-released-court-ruling-shows"
  ],
  "recent_topics": [
   [
@@ -13520,19 +13608,36 @@
     "trump"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-23T12:17:54.407741+00:00",
+   [
+    "702",
+    "american",
+    "brok",
+    "court",
+    "data",
+    "domestic",
+    "fbi",
+    "newly",
+    "privacy",
+    "releas",
+    "reveal",
+    "rul",
+    "section",
+    "show",
+    "surveillanc"
+   ],
+   "e614d707a9"
   ]
  ],
- "last_draft_at": "2026-12-23T12:00:50.570651+00:00",
+ "last_draft_at": "2026-12-23T12:15:46.398562+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-23T11:30:49.599301+00:00",
  "run_log": [
-  "12-23 10:00:50 run start",
-  "12-23 10:01:43 listening 11 min",
-  "12-23 10:12:37 listening done",
-  "12-23 10:12:37 run end after 706 s",
   "12-23 10:15:52 run start",
   "12-23 10:17:56 listening 9 min",
   "12-23 10:27:34 listening done",
@@ -13568,12 +13673,15 @@
   "12-23 12:00:50 run start",
   "12-23 12:02:38 listening 10 min",
   "12-23 12:12:16 listening done",
-  "12-23 12:12:16 run end after 686 s"
+  "12-23 12:12:16 run end after 686 s",
+  "12-23 12:15:45 run start",
+  "12-23 12:18:09 listening 9 min",
+  "12-23 12:27:22 listening done",
+  "12-23 12:27:22 run end after 696 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Child_Care_Center_%2853526668176%29.jpg/1920px-Child_Care_Center_%2853526668176%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg/1280px-Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/f/f6/California_Senate_chamber_p1080899.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Snow_removal_equipment.jpg/1920px-Snow_removal_equipment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -13612,7 +13720,8 @@
    "https://upload.wikimedia.org/wikipedia/commons/3/35/Clint_Eastwood_1976_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Skyline_of_Pyongyang_16.JPG/1920px-Skyline_of_Pyongyang_16.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Sky_above_the_Belgrade_city_center.jpg/1920px-Sky_above_the_Belgrade_city_center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Jamie_Raskin_at_GW_01.jpg/1280px-Jamie_Raskin_at_GW_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Jamie_Raskin_at_GW_01.jpg/1280px-Jamie_Raskin_at_GW_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Clay_County_Courthouse_courtroom_in_2007.jpg/1920px-The_Clay_County_Courthouse_courtroom_in_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -17593,7 +17702,6 @@
   },
   "recent_ideas": [
    "air defense system",
-   "air defense system",
    "us capitol dome",
    "senate chamber",
    "white house north portico",
@@ -17603,14 +17711,10 @@
    "white house, washington",
    "university campus",
    "judge gavel",
-   "pyongyang skyline"
+   "pyongyang skyline",
+   "courtroom"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Sydney_skyline_at_night_2020.jpg/1920px-Sydney_skyline_at_night_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|fda04d87": {
-    "s": 6,
-    "w": "Sydney skyline at night",
-    "p": ""
-   },
    "https://upload.wikimedia.org/wikipedia/commons/d/df/Canary_Wharf_Skyline_2%2C_London_UK_-_Oct_2012.jpg|8a62c551": {
     "s": 5,
     "w": "London skyline at night",
@@ -20105,6 +20209,11 @@
     "s": 0,
     "w": "Manhattan Bridge street view",
     "p": "wrong location and unrelated to semiconductor chips"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Clay_County_Courthouse_courtroom_in_2007.jpg/1920px-The_Clay_County_Courthouse_courtroom_in_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|a2228fa4": {
+    "s": 8,
+    "w": "empty courtroom with wooden chairs",
+    "p": ""
    }
   }
  },
@@ -20116,10 +20225,10 @@
   "2026-12-20": 16,
   "2026-12-21": 33,
   "2026-12-22": 25,
-  "2026-12-23": 4
+  "2026-12-23": 5
  },
- "last_auto_at": "2026-12-23T10:41:24.438239+00:00",
- "last_post_at": "2026-12-23T10:41:29.925404+00:00",
+ "last_auto_at": "2026-12-23T12:17:54.728456+00:00",
+ "last_post_at": "2026-12-23T12:17:59.355137+00:00",
  "reels_count": {
   "2026-12-15": 3,
   "2026-12-16": 3,
