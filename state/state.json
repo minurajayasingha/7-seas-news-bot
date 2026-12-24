@@ -9870,8 +9870,6 @@
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/sports/2026/12/9/dani-alvess-rape-conviction-reversal-confirmed-by-spanish-supreme-court?traffic_source=rss",
-  "https://www.independent.co.uk/news/world/crime/dani-alves-sexual-assault-acquittal-spain-supreme-court-b3099642.html",
   "https://www.france24.com/en/video/20261209-israel-parliament-repeals-key-parts-of-netanyahu-s-judicial-overhaul",
   "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-israel-knesset-repeals-netanyahu-judicial-selection-law?traffic_source=rss",
   "https://www.nytimes.com/2026/12/09/us/politics/justices-will-weigh-whether-trump-policy-violates-anti-torture-laws.html",
@@ -11869,7 +11867,9 @@
   "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
   "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
   "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-christmas-truce-strikes-b3107395.html",
-  "https://news.sky.com/story/two-day-ukraine-russia-ceasefire-begins-as-both-sides-warn-they-will-respond-to-violations-13627170"
+  "https://news.sky.com/story/two-day-ukraine-russia-ceasefire-begins-as-both-sides-warn-they-will-respond-to-violations-13627170",
+  "https://www.washingtonpost.com/politics/2026/12/23/trump-wins-challenge-his-planned-presidential-library-miami/",
+  "https://www.nytimes.com/2026/12/23/us/politics/lawsuit-trump-presidential-library.html"
  ],
  "recent_topics": [
   [
@@ -14790,19 +14790,31 @@
     "zelenskyy"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-24T05:46:16.704477+00:00",
+   [
+    "challeng",
+    "dismiss",
+    "judg",
+    "lawsuit",
+    "library",
+    "miami",
+    "plann",
+    "presidential",
+    "throw",
+    "trump"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-24T05:30:50.484783+00:00",
+ "last_draft_at": "2026-12-24T05:45:44.199985+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-24T05:15:41.887701+00:00",
  "run_log": [
-  "12-24 03:19:06 run start",
-  "12-24 03:19:15 listening 11 min",
-  "12-24 03:30:35 listening done",
-  "12-24 03:30:35 run end after 688 s",
   "12-24 03:31:05 run start",
   "12-24 03:31:15 listening 11 min",
   "12-24 03:42:34 listening done",
@@ -14838,7 +14850,11 @@
   "12-24 05:30:50 run start",
   "12-24 05:31:00 listening 11 min",
   "12-24 05:42:19 listening done",
-  "12-24 05:42:19 run end after 689 s"
+  "12-24 05:42:19 run end after 689 s",
+  "12-24 05:45:43 run start",
+  "12-24 05:46:16 listening 11 min",
+  "12-24 05:57:09 listening done",
+  "12-24 05:57:09 run end after 686 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
