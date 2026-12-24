@@ -9754,13 +9754,95 @@
     "shares": 0
    },
    "stats_at": "2026-12-24T18:30:45.710639+00:00"
+  },
+  "ab229f3a46": {
+   "id": "ab229f3a46",
+   "headline": "Russia and Ukraine trade holiday truce violation accusations",
+   "summary": "Russia and Ukraine agreed to three brief holiday cease-fires brokered by President Trump. Both sides accused each other of violating the agreement during the respite.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Cease-fires were set for the Catholic and Orthodox Christmas and New Year period.",
+    "The agreement involved three 48-hour periods.",
+    "Many small-scale violations occurred during the truce."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Ukraine",
+    "#Russia",
+    "#WorldNews"
+   ],
+   "sources": [
+    "CBS News",
+    "New York Times"
+   ],
+   "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+   "links": [
+    [
+     "New York Times",
+     "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Ukraine",
+    "lat": 50.45,
+    "lon": 30.51666667,
+    "country": "Ukraine",
+    "state": "",
+    "pin": false,
+    "fit": true
+   },
+   "img_post": {
+    "headline": "Russia and Ukraine trade holiday truce violation accusations",
+    "people": [],
+    "image_query": "Kyiv city",
+    "image_queries": [
+     "military checkpoint",
+     "snowy landscape",
+     "border fence",
+     "empty street"
+    ],
+    "image_style": "incident",
+    "location": "Ukraine",
+    "nearby_city": "Kyiv, Ukraine",
+    "event_query": "Ukraine Russia conflict",
+    "topic_photo": "snowstorm",
+    "label": "CONFLICT",
+    "action_subject": "Ukrainian soldiers",
+    "news_time": "2026-12-24T17:54:25+00:00"
+   },
+   "created_at": "2026-12-24T19:01:13.487991+00:00",
+   "news_time": "2026-12-24T17:54:25+00:00",
+   "news_latest": "2026-12-24T18:10:23+00:00",
+   "importance": 8,
+   "caption": "Russia and Ukraine trade holiday truce violation accusations\n\nRussia and Ukraine agreed to three brief holiday cease-fires brokered by President Trump. Both sides accused each other of violating the agreement during the respite.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Ukraine #Russia #WorldNews #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1943,
+   "tg_file_id": "AgACAgUAAxkDAAIHl2sta_sVvh2aEXuBIyGQSY-bjpL8AAI-E2sbSGRxVRKiiWOrS0TnAQADAgADdwADPQQ",
+   "queued_at": "2026-12-24T19:01:15.535460+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-24T19:01:15.535495+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122123420391548584",
+   "posted_at": "2026-12-24T19:01:16.981163+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 24 · 2:01 PM New York · 12:31 AM Sri Lanka\n\n<b>Russia and Ukraine trade holiday truce violation accusations</b>\n<i>CBS News, New York Times</i>\n🟢 <b>Latest:</b> 11:40 PM Sri Lanka (50 min ago) · first reported 11:24 PM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122123420391548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1661,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122123420391548584_1159749740016888"
   }
  },
  "seen_links": [
-  "https://www.upi.com/Top_News/World-News/2026/12/09/andrew-tate-4-new-charges-teen-girl/9161796836327/",
-  "https://www.france24.com/en/china-serious-concern-at-report-cia-sharing-ai-intel-with-us-firms",
-  "https://www.independent.co.uk/news/world/americas/us-politics/cia-ai-intelligence-sharing-china-b3099783.html",
-  "https://www.bbc.co.uk/news/articles/cq0l32d8d664o?at_medium=RSS&at_campaign=rss",
   "https://www.independent.co.uk/news/world/americas/crime/d4vd-wrongful-death-lawsuit-dropped-celeste-rivas-hernandez-b3099813.html",
   "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html",
   "https://www.washingtonpost.com/politics/2026/12/09/salazar-can-sue-website-revealing-video-watching-history-supreme-court-rules/",
@@ -11756,7 +11838,11 @@
   "https://www.newsweek.com/an-unusually-optimistic-christmas-in-the-holy-land-12869284",
   "https://www.foxnews.com/world/huckabee-delivers-christmas-message-faith-hope-from-holy-land",
   "https://www.newsweek.com/epa-chief-lee-zeldin-hits-back-at-scientists-on-iowa-lead-explosion-12869484",
-  "https://www.independent.co.uk/news/world/americas/iowa-lead-detonation-safety-b3107860.html"
+  "https://www.independent.co.uk/news/world/americas/iowa-lead-detonation-safety-b3107860.html",
+  "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+  "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
+  "https://www.nbcnews.com/news/us-news/woman-charged-powder-attacks-pregnant-netflix-star-subway-rider-rcna616309",
+  "https://www.independent.co.uk/news/world/americas/crime/nyc-subway-attack-mother-b3108150.html"
  ],
  "recent_topics": [
   [
@@ -14578,19 +14664,53 @@
     "unusually"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-24T19:01:15.535301+00:00",
+   [
+    "accus",
+    "christma",
+    "each",
+    "far",
+    "hold",
+    "holiday",
+    "mostly",
+    "other",
+    "russia",
+    "truc",
+    "ukrain",
+    "violat"
+   ],
+   "ab229f3a46"
+  ],
+  [
+   "2026-12-24T19:01:16.981144+00:00",
+   [
+    "attack",
+    "charg",
+    "fear",
+    "kill",
+    "mom",
+    "netflix",
+    "nyc",
+    "powder",
+    "pregnant",
+    "rider",
+    "star",
+    "subway",
+    "teen",
+    "woman"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-24T18:45:39.506405+00:00",
+ "last_draft_at": "2026-12-24T19:00:50.129470+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-24T18:30:45.710639+00:00",
  "run_log": [
-  "12-24 16:45:37 run start",
-  "12-24 16:46:10 listening 11 min",
-  "12-24 16:57:04 listening done",
-  "12-24 16:57:04 run end after 687 s",
   "12-24 16:57:55 run start",
   "12-24 16:58:15 listening 11 min",
   "12-24 17:09:34 listening done",
@@ -14626,7 +14746,11 @@
   "12-24 18:45:39 run start",
   "12-24 18:45:57 listening 11 min",
   "12-24 18:57:16 listening done",
-  "12-24 18:57:16 run end after 696 s"
+  "12-24 18:57:16 run end after 696 s",
+  "12-24 19:00:49 run start",
+  "12-24 19:01:31 listening 11 min",
+  "12-24 19:12:24 listening done",
+  "12-24 19:12:24 run end after 694 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -21174,10 +21298,10 @@
   "2026-12-21": 33,
   "2026-12-22": 25,
   "2026-12-23": 28,
-  "2026-12-24": 10
+  "2026-12-24": 11
  },
- "last_auto_at": "2026-12-24T18:16:39.961692+00:00",
- "last_post_at": "2026-12-24T18:16:44.014042+00:00",
+ "last_auto_at": "2026-12-24T19:01:16.981163+00:00",
+ "last_post_at": "2026-12-24T19:01:21.141212+00:00",
  "reels_count": {
   "2026-12-16": 3,
   "2026-12-17": 3,
