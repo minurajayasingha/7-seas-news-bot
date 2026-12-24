@@ -9490,13 +9490,96 @@
     "shares": 0
    },
    "stats_at": "2026-12-24T13:15:41.108153+00:00"
+  },
+  "6d3049b440": {
+   "id": "6d3049b440",
+   "headline": "Congress plans scrutiny of Trump administration policies and finances",
+   "summary": "The new Congress plans to investigate policies and finances linked to Donald Trump. Democrats are preparing to examine the administration's refugee actions and financial records.",
+   "label": "US POLITICS",
+   "hook": "Should the new Congress investigate the administration's financial records?",
+   "key_points": [
+    "Refugees and advocates report running out of hope under the administration.",
+    "The new Congress is Democratically-controlled.",
+    "Probes involve UAE cash and a bank charter."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USPolitics",
+    "#Congress",
+    "#DonaldTrump"
+   ],
+   "sources": [
+    "The Independent",
+    "Washington Examiner"
+   ],
+   "link": "https://www.independent.co.uk/news/world/americas/us-politics/trump-refugees-stranded-democrats-congress-b3107657.html",
+   "links": [
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/americas/us-politics/trump-refugees-stranded-democrats-congress-b3107657.html"
+    ],
+    [
+     "Washington Examiner",
+     "https://www.washingtonexaminer.com/news/senate/4840255/democrats-scrutinize-trump-family-crypto-empire-next-congress/"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Virginia_House_of_Delegates_chamber_2017.jpg",
+      "credit": "Antony-22 / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 6,
+      "shows": "Virginia House chamber"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Congress plans scrutiny of Trump administration policies and finances",
+    "people": [],
+    "image_query": "US Capitol building",
+    "image_queries": [
+     "Senate chamber",
+     "Capitol Hill",
+     "voting booth",
+     "House of Representatives chamber"
+    ],
+    "image_style": "scene",
+    "location": "Washington, DC, US",
+    "nearby_city": "Washington, DC",
+    "event_query": "US Congress session",
+    "topic_photo": "judge gavel",
+    "label": "US POLITICS",
+    "action_subject": "courtroom",
+    "news_time": "2026-12-24T11:00:00+00:00"
+   },
+   "created_at": "2026-12-24T13:46:35.914939+00:00",
+   "news_time": "2026-12-24T11:00:00+00:00",
+   "news_latest": "2026-12-24T13:17:33+00:00",
+   "importance": 7,
+   "caption": "Congress plans scrutiny of Trump administration policies and finances\n\nThe new Congress plans to investigate policies and finances linked to Donald Trump. Democrats are preparing to examine the administration's refugee actions and financial records.\n\n💬 Should the new Congress investigate the administration's financial records?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USPolitics #Congress #DonaldTrump #7SeasNews",
+   "photo_line": "📷 6/10 Virginia House chamber",
+   "status": "posted",
+   "tg_message_id": 1933,
+   "tg_file_id": "AgACAgUAAxkDAAIHjWstIj9v0Zs-NDdpXSRvpmLtupgvAAJiFWsbSGRpVSU5Au0kkYbAAQADAgADdwADPQQ",
+   "queued_at": "2026-12-24T13:46:39.536332+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-24T13:46:39.536357+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122123353941548584",
+   "posted_at": "2026-12-24T13:46:39.912693+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 24 · 8:46 AM New York · 7:16 PM Sri Lanka\n\n<b>Congress plans scrutiny of Trump administration policies and finances</b>\n<i>The Independent, Washington Examiner</i>\n🟢 <b>Latest:</b> 6:47 PM Sri Lanka (29 min ago) · first reported 4:30 PM\n📷 6/10 Virginia House chamber\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122123353941548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1651,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122123353941548584_2368359247280166"
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/europe/canada-mark-carney-donald-trump-davos-toronto-b3099799.html",
-  "https://www.washingtonpost.com/politics/2026/12/09/ro-khanna-gains-2028-support-progressive-groups-aoc-eyes-senate/",
-  "https://www.foxnews.com/politics/aoc-rakes-2m-overnight-bid-claim-schumers-coveted-new-york-senate-seat",
-  "https://www.independent.co.uk/news/world/americas/us-politics/mitch-mcconnell-senate-departure-b3099815.html",
   "https://www.foxnews.com/politics/mcconnell-delivers-senate-floor-speech-first-time-months-speaking-from-wheelchair",
   "https://www.theguardian.com/news/2026/dec/09/andrew-tate-charged-with-further-four-sex-offences",
   "https://www.cbsnews.com/news/uk-police-charge-andrew-tate-alleged-sexual-activity-girl/",
@@ -11492,7 +11575,11 @@
   "https://www.washingtonpost.com/education/2026/12/24/college-republicans-mizzou-boost-focus-christian-nationalism/",
   "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
   "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
-  "https://thehill.com/opinion/national-security/6293627-weaponized-christmas-ukraine-war/"
+  "https://thehill.com/opinion/national-security/6293627-weaponized-christmas-ukraine-war/",
+  "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss",
+  "https://abcnews.com/International/wireStory/thousands-gather-christmas-bethlehem-cautious-hope-139163997",
+  "https://www.independent.co.uk/news/world/americas/us-politics/trump-refugees-stranded-democrats-congress-b3107657.html",
+  "https://www.washingtonexaminer.com/news/senate/4840255/democrats-scrutinize-trump-family-crypto-empire-next-congress/"
  ],
  "recent_topics": [
   [
@@ -14303,19 +14390,35 @@
     "zelenskyy"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-24T13:46:39.536191+00:00",
+   [
+    "can",
+    "congress",
+    "crypto",
+    "democrat",
+    "empir",
+    "family",
+    "next",
+    "plan",
+    "refuge",
+    "reunit",
+    "scrutiniz",
+    "strand",
+    "thousand",
+    "trump"
+   ],
+   "6d3049b440"
   ]
  ],
- "last_draft_at": "2026-12-24T13:30:46.728478+00:00",
+ "last_draft_at": "2026-12-24T13:45:58.754666+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-24T13:15:41.108153+00:00",
  "run_log": [
-  "12-24 11:15:42 run start",
-  "12-24 11:16:41 listening 11 min",
-  "12-24 11:27:10 listening done",
-  "12-24 11:27:10 run end after 688 s",
   "12-24 11:30:35 run start",
   "12-24 11:31:09 listening 11 min",
   "12-24 11:42:02 listening done",
@@ -14351,12 +14454,15 @@
   "12-24 13:30:46 run start",
   "12-24 13:30:55 listening 11 min",
   "12-24 13:42:14 listening done",
-  "12-24 13:42:14 run end after 687 s"
+  "12-24 13:42:14 run end after 687 s",
+  "12-24 13:45:58 run start",
+  "12-24 13:46:53 listening 11 min",
+  "12-24 13:57:47 listening done",
+  "12-24 13:57:47 run end after 709 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Volodymyr_Zelensky_2019_presidential_inauguration_20.jpg/1280px-Volodymyr_Zelensky_2019_presidential_inauguration_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/5/5a/US_Capitol_dome_Jan_2006.jpg",
    "https://upload.wikimedia.org/wikipedia/commons/4/4d/Oklahoma_State_Senate_chamber.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Gadi_Eisenkot_2_%28cropped2%29.jpg/1280px-Gadi_Eisenkot_2_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -14395,7 +14501,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg/1280px-Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Voting_booth_at_the_Madison_Parish_Courthouse.jpg/1920px-Voting_booth_at_the_Madison_Parish_Courthouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/DGzRS%2C_Eckernf%C3%B6rde_%28P1100637%29.jpg/1920px-DGzRS%2C_Eckernf%C3%B6rde_%28P1100637%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2019-09-04_13_12_20_View_north_along_U.S._Route_29_%28K_Street_Northwest%29_from_the_overpass_for_Washington_Circle_in_Washington%2C_D.C..jpg/1920px-2019-09-04_13_12_20_View_north_along_U.S._Route_29_%28K_Street_Northwest%29_from_the_overpass_for_Washington_Circle_in_Washington%2C_D.C..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2019-09-04_13_12_20_View_north_along_U.S._Route_29_%28K_Street_Northwest%29_from_the_overpass_for_Washington_Circle_in_Washington%2C_D.C..jpg/1920px-2019-09-04_13_12_20_View_north_along_U.S._Route_29_%28K_Street_Northwest%29_from_the_overpass_for_Washington_Circle_in_Washington%2C_D.C..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://upload.wikimedia.org/wikipedia/commons/6/67/Virginia_House_of_Delegates_chamber_2017.jpg"
   ],
   "pools": {
    "donald trump": {
@@ -18375,7 +18482,6 @@
    }
   },
   "recent_ideas": [
-   "voters at polling station",
    "ambulance crew",
    "missile launch",
    "military drone",
@@ -18386,14 +18492,10 @@
    "guatemala city skyline",
    "saint basil's cathedral",
    "voting booth",
-   "search and rescue boat"
+   "search and rescue boat",
+   "house chamber, united states capitol"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Diorama_at_the_G%C3%B6sgen_Nuclear_Power_Plant_visitor_centre%2C_D%C3%A4niken%2C_Solothurn.jpg/1920px-Diorama_at_the_G%C3%B6sgen_Nuclear_Power_Plant_visitor_centre%2C_D%C3%A4niken%2C_Solothurn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|97bb1de8": {
-    "s": 0,
-    "w": "museum exhibit about nuclear power",
-    "p": "photo is a museum exhibit/model, not a real nuclear power plant"
-   },
    "https://upload.wikimedia.org/wikipedia/commons/c/ce/First_Lady_Melania_Trump_and_Second_Lady_Usha_Vance_visit_Ellis_D_Parker_Elementary_School%2C_November_12%2C_2026_%2855657641922%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|person: Melania Trump": {
     "s": 10,
     "w": "Melania Trump smiling",
@@ -20888,6 +20990,11 @@
     "s": 5,
     "w": "Washington street underpass",
     "p": ""
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/6/67/Virginia_House_of_Delegates_chamber_2017.jpg|2a0b1aa3": {
+    "s": 6,
+    "w": "Virginia House chamber",
+    "p": ""
    }
   }
  },
@@ -20899,10 +21006,10 @@
   "2026-12-21": 33,
   "2026-12-22": 25,
   "2026-12-23": 28,
-  "2026-12-24": 2
+  "2026-12-24": 3
  },
- "last_auto_at": "2026-12-24T12:31:51.138249+00:00",
- "last_post_at": "2026-12-24T12:31:57.089352+00:00",
+ "last_auto_at": "2026-12-24T13:46:39.912693+00:00",
+ "last_post_at": "2026-12-24T13:46:44.432907+00:00",
  "reels_count": {
   "2026-12-16": 3,
   "2026-12-17": 3,
