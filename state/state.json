@@ -11780,45 +11780,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-21T08:31:29.781137+00:00",
-   [
-    "brand",
-    "edg",
-    "festival",
-    "fiery",
-    "gop",
-    "hat",
-    "left",
-    "lost",
-    "messag",
-    "peopl",
-    "point",
-    "pratt",
-    "republican",
-    "rip",
-    "speech",
-    "spencer",
-    "suck",
-    "turn",
-    "usa"
-   ],
-   "skipped"
-  ],
-  [
-   "2026-12-21T08:31:46.102589+00:00",
-   [
-    "cas",
-    "china",
-    "confirm",
-    "death",
-    "includ",
-    "mer",
-    "sinc",
-    "viru"
-   ],
-   "f364732d80"
-  ],
-  [
    "2026-12-21T09:02:04.765312+00:00",
    [
     "arrest",
@@ -14664,17 +14625,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-24T08:16:31.917015+00:00",
+ "last_draft_at": "2026-12-24T08:30:46.519612+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-24T08:15:46.760080+00:00",
  "run_log": [
-  "12-24 06:01:29 run start",
-  "12-24 06:01:34 listening 11 min",
-  "12-24 06:12:54 listening done",
-  "12-24 06:12:54 run end after 685 s",
   "12-24 06:15:38 run start",
   "12-24 06:16:28 listening 11 min",
   "12-24 06:27:21 listening done",
@@ -14710,7 +14667,11 @@
   "12-24 08:15:46 run start",
   "12-24 08:16:41 listening 11 min",
   "12-24 08:27:36 listening done",
-  "12-24 08:27:36 run end after 710 s"
+  "12-24 08:27:36 run end after 710 s",
+  "12-24 08:30:45 run start",
+  "12-24 08:31:05 listening 11 min",
+  "12-24 08:42:24 listening done",
+  "12-24 08:42:24 run end after 698 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -22586,7 +22547,7 @@
    }
   },
   "2026-12-23": {
-   "status": "building",
+   "status": "built",
    "plan": {
     "parts": [
      {
@@ -22800,5 +22761,5 @@
   "roundup_preview:2026-11-16b",
   "roundup_real:2026-11-16b"
  ],
- "report_done": "2026-12-22"
+ "report_done": "2026-12-23"
 }
