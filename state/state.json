@@ -9765,11 +9765,105 @@
     "shares": 0
    },
    "stats_at": "2026-12-24T02:00:46.502636+00:00"
+  },
+  "0744d68c3f": {
+   "id": "0744d68c3f",
+   "headline": "Donald Trump announces Russia Ukraine Christmas ceasefire in effect",
+   "summary": "President Donald Trump announced a Christmas ceasefire between Russia and Ukraine is in effect. The ceasefire runs through December 26, with planned pauses ahead for New Year's and Orthodox Christmas.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Ceasefire is in effect through December 26",
+    "New Year's and Orthodox Christmas pauses are ahead"
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#RussiaUkraine",
+    "#Ceasefire",
+    "#WorldNews"
+   ],
+   "sources": [
+    "Fox News",
+    "New York Times"
+   ],
+   "link": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
+   "links": [
+    [
+     "New York Times",
+     "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/world/trump-says-russia-ukraine-christmas-ceasefire-in-effect-now-calls-step-forward-toward-peace"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://live.staticflickr.com/305/19345522243_228edd7369_b.jpg",
+      "credit": "Jorge Lascar / Flickr (CC BY 2.0)",
+      "short": "FLICKR",
+      "score": 6,
+      "shows": "Saint Basil's Cathedral"
+     }
+    ],
+    "inset": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg/1280px-Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Master Sgt. Michel Sauret / Wikimedia Commons (Public domain)",
+     "short": "WIKIMEDIA COMMONS",
+     "score": 10,
+     "shows": "Donald Trump waving"
+    }
+   },
+   "img_post": {
+    "headline": "Donald Trump announces Russia Ukraine Christmas ceasefire in effect",
+    "people": [
+     "Donald Trump"
+    ],
+    "image_query": "White House",
+    "image_queries": [
+     "White House",
+     "Washington DC",
+     "US Capitol building",
+     "West Wing"
+    ],
+    "image_style": "scene",
+    "location": "",
+    "nearby_city": "",
+    "event_query": "",
+    "topic_photo": "peace sign",
+    "label": "CONFLICT",
+    "action_subject": "",
+    "news_time": "2026-12-24T01:07:52+00:00"
+   },
+   "created_at": "2026-12-24T02:43:24.857862+00:00",
+   "news_time": "2026-12-24T01:07:52+00:00",
+   "news_latest": "2026-12-24T01:09:32+00:00",
+   "importance": 9,
+   "caption": "🚨 BREAKING: Donald Trump announces Russia Ukraine Christmas ceasefire in effect\n\nPresident Donald Trump announced a Christmas ceasefire between Russia and Ukraine is in effect. The ceasefire runs through December 26, with planned pauses ahead for New Year's and Orthodox Christmas.\n\nWhat we know so far:\n• Ceasefire is in effect through December 26\n• New Year's and Orthodox Christmas pauses are ahead\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#RussiaUkraine #Ceasefire #WorldNews #7SeasNews",
+   "photo_line": "📷 6/10 Saint Basil's Cathedral",
+   "status": "posted",
+   "tg_message_id": 1926,
+   "tg_file_id": "AgACAgUAAxkDAAIHhmsshtPtkD5A4086yGzoj5F17sgSAALYE2sbSGRpVVxl41ulcfR5AQADAgADdwADPQQ",
+   "queued_at": "2026-12-24T02:43:31.524938+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-24T02:43:31.524970+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122123206911548584",
+   "posted_at": "2026-12-24T02:43:31.814865+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 23 · 9:43 PM New York · 8:13 AM Sri Lanka\n\n<b>Donald Trump announces Russia Ukraine Christmas ceasefire in effect</b>\n<i>Fox News, New York Times</i>\n🟡 <b>Latest:</b> 6:39 AM Sri Lanka (1h 34m ago) · first reported 6:37 AM\n📷 6/10 Saint Basil&#x27;s Cathedral\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122123206911548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1646,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122123206911548584_1228552743402287",
+   "fb_story_id": "3796860997131242"
   }
  },
  "seen_links": [
-  "https://thehill.com/homenews/house/6268117-fitzpatrick-trump-administration-ukraine-aid-shutdown/",
-  "https://www.newsweek.com/nasa-reveals-plans-for-new-base-on-the-moon-12808119",
   "https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal",
   "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch",
   "https://www.aljazeera.com/news/2026/12/9/eus-trade-kill-switch-a-deterrent-or-a-step-towards-a-trade-war?traffic_source=rss",
@@ -11767,7 +11861,9 @@
   "https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html",
   "https://www.upi.com/Top_News/US/2026/12/23/judge-pauses-attempt-to-deport-Somali-refugees/5181798055747/",
   "https://www.cbsnews.com/news/judge-somali-refugees-trump-administration-deportations/",
-  "https://www.independent.co.uk/news/world/americas/us-politics/somali-refugees-lawsuit-rubio-deport-b3107819.html"
+  "https://www.independent.co.uk/news/world/americas/us-politics/somali-refugees-lawsuit-rubio-deport-b3107819.html",
+  "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
+  "https://www.foxnews.com/world/trump-says-russia-ukraine-christmas-ceasefire-in-effect-now-calls-step-forward-toward-peace"
  ],
  "recent_topics": [
   [
@@ -14678,19 +14774,37 @@
     "visa"
    ],
    "e92673b8ce"
+  ],
+  [
+   "2026-12-24T02:43:31.524765+00:00",
+   [
+    "call",
+    "castro",
+    "ceasefir",
+    "christma",
+    "cuba",
+    "effect",
+    "forward",
+    "heir",
+    "leader",
+    "now",
+    "peac",
+    "push",
+    "russia-ukrain",
+    "step",
+    "toward",
+    "trump"
+   ],
+   "0744d68c3f"
   ]
  ],
- "last_draft_at": "2026-12-24T02:30:46.068362+00:00",
+ "last_draft_at": "2026-12-24T02:42:46.904651+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-24T02:00:46.502636+00:00",
  "run_log": [
-  "12-24 00:16:20 run start",
-  "12-24 00:16:23 listening 11 min",
-  "12-24 00:28:09 listening done",
-  "12-24 00:28:09 run end after 708 s",
   "12-24 00:30:42 run start",
   "12-24 00:31:14 listening 11 min",
   "12-24 00:42:07 listening done",
@@ -14726,13 +14840,15 @@
   "12-24 02:30:45 run start",
   "12-24 02:30:56 listening 11 min",
   "12-24 02:42:15 listening done",
-  "12-24 02:42:15 run end after 690 s"
+  "12-24 02:42:15 run end after 690 s",
+  "12-24 02:42:46 run start",
+  "12-24 02:43:48 listening 10 min",
+  "12-24 02:54:19 listening done",
+  "12-24 02:54:19 run end after 692 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI1LTA0L2RpZ2l0YWxjd2NvbW1vbndlYWx0aDZkNTcxMTQ2aC1pbWFnZS5qcGc.jpg",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Donald_Trump_official_portrait_%28cropped%29.jpg/1280px-Donald_Trump_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/A_courtroom_at_the_Cherokee_County_Courthouse_in_North_Carolina%2C_United_States_01.jpg/1920px-A_courtroom_at_the_Cherokee_County_Courthouse_in_North_Carolina%2C_United_States_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Kim_Jong-un_%282023-09-13%29_%28cropped%29.jpg/1280px-Kim_Jong-un_%282023-09-13%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Sistema_antia%C3%A9reo_M163_VADS_%28Vulcan_Air_Defense_System%29.jpg/1920px-Sistema_antia%C3%A9reo_M163_VADS_%28Vulcan_Air_Defense_System%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -14770,7 +14886,9 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Door_to_Senate_Chamber_MN_State_Capitol.jpg/1920px-Door_to_Senate_Chamber_MN_State_Capitol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Tour_et_Taxis_-_Brussels_Skyline_%28cropped%29.jpg/1920px-Tour_et_Taxis_-_Brussels_Skyline_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Boats_in_Havana_Harbor%2C_Cuba.jpg/1920px-Boats_in_Havana_Harbor%2C_Cuba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://upload.wikimedia.org/wikipedia/commons/1/17/Guatemala_City_Skyline_zone_14.jpg"
+   "https://upload.wikimedia.org/wikipedia/commons/1/17/Guatemala_City_Skyline_zone_14.jpg",
+   "https://live.staticflickr.com/305/19345522243_228edd7369_b.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg/1280px-Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -18750,7 +18868,6 @@
    }
   },
   "recent_ideas": [
-   "court building",
    "protest march",
    "signing legislation",
    "voters at polling station",
@@ -18761,14 +18878,10 @@
    "us treasury building",
    "senate chamber, united states capitol",
    "havana harbor",
-   "guatemala city skyline"
+   "guatemala city skyline",
+   "saint basil's cathedral"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Groceries_store_in_the_Pho_Truc_shopping_district_%282017%29.jpg/1920px-Groceries_store_in_the_Pho_Truc_shopping_district_%282017%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|9022ad31": {
-    "s": 0,
-    "w": "store storefront with bamboo plants",
-    "p": "shows a store storefront, not skyscraper construction or supermarket shoppers"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Hanoi_Vietnam_Transport-in-Hanoi-03.jpg/1920px-Hanoi_Vietnam_Transport-in-Hanoi-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|9022ad31": {
     "s": 0,
     "w": "man on overloaded motorbike",
@@ -21263,6 +21376,11 @@
     "s": 7,
     "w": "Guatemala City skyline",
     "p": ""
+   },
+   "https://live.staticflickr.com/305/19345522243_228edd7369_b.jpg|f5857b32": {
+    "s": 6,
+    "w": "Saint Basil's Cathedral",
+    "p": ""
    }
   }
  },
@@ -21274,10 +21392,10 @@
   "2026-12-20": 16,
   "2026-12-21": 33,
   "2026-12-22": 25,
-  "2026-12-23": 26
+  "2026-12-23": 27
  },
- "last_auto_at": "2026-12-24T01:31:32.086466+00:00",
- "last_post_at": "2026-12-24T01:31:36.433548+00:00",
+ "last_auto_at": "2026-12-24T02:43:31.814865+00:00",
+ "last_post_at": "2026-12-24T02:43:36.483728+00:00",
  "reels_count": {
   "2026-12-16": 3,
   "2026-12-17": 3,
