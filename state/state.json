@@ -9777,9 +9777,6 @@
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/uk/home-news/princess-diana-revenge-dress-auction-b3099802.html",
-  "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
-  "https://www.france24.com/en/video/20261209-princess-diana-s-revenge-dress-goes-up-for-auction",
   "https://www.euronews.com/2026/12/09/faulty-switches-could-shut-down-engines-on-thousands-of-airbus-jets-investigators-warn",
   "https://abcnews.com/International/wireStory/new-zealand-finds-design-problems-airbus-jet-switch-138787118",
   "https://www.independent.co.uk/news/world/americas/us-politics/doj-epstein-files-trump-steve-bannon-b3099814.html",
@@ -11776,7 +11773,10 @@
   "https://www.upi.com/Top_News/World-News/2026/12/24/netherlands-meta-smart-glasses-illegal/8661798120549/",
   "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
   "https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747",
-  "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+  "https://thehill.com/policy/international/6301082-singapore-to-charge-megaspeed/",
+  "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/",
+  "https://www.nbcnews.com/business/corporations/megaspeed-facing-criminal-charges-singapore-rcna616278"
  ],
  "recent_topics": [
   [
@@ -14658,17 +14658,13 @@
    "4eee31fee8"
   ]
  ],
- "last_draft_at": "2026-12-24T14:16:24.592720+00:00",
+ "last_draft_at": "2026-12-24T14:30:55.686325+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-24T14:15:50.014335+00:00",
  "run_log": [
-  "12-24 12:01:14 run start",
-  "12-24 12:02:05 listening 11 min",
-  "12-24 12:13:00 listening done",
-  "12-24 12:13:00 run end after 705 s",
   "12-24 12:15:41 run start",
   "12-24 12:16:34 listening 11 min",
   "12-24 12:27:27 listening done",
@@ -14704,7 +14700,11 @@
   "12-24 14:15:49 run start",
   "12-24 14:17:10 listening 10 min",
   "12-24 14:27:38 listening done",
-  "12-24 14:27:38 run end after 709 s"
+  "12-24 14:27:38 run end after 709 s",
+  "12-24 14:30:55 run start",
+  "12-24 14:31:33 listening 11 min",
+  "12-24 14:42:27 listening done",
+  "12-24 14:42:27 run end after 692 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
