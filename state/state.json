@@ -14810,17 +14810,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-24T04:45:33.524614+00:00",
+ "last_draft_at": "2026-12-24T05:00:51.289619+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-24T04:15:42.966395+00:00",
  "run_log": [
-  "12-24 02:42:46 run start",
-  "12-24 02:43:48 listening 10 min",
-  "12-24 02:54:19 listening done",
-  "12-24 02:54:19 run end after 692 s",
   "12-24 02:54:53 run start",
   "12-24 02:55:13 listening 11 min",
   "12-24 03:06:31 listening done",
@@ -14856,7 +14852,11 @@
   "12-24 04:45:33 run start",
   "12-24 04:45:51 listening 11 min",
   "12-24 04:57:10 listening done",
-  "12-24 04:57:10 run end after 697 s"
+  "12-24 04:57:10 run end after 697 s",
+  "12-24 05:00:48 run start",
+  "12-24 05:01:10 listening 11 min",
+  "12-24 05:12:30 listening done",
+  "12-24 05:12:30 run end after 702 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -21418,230 +21418,6 @@
   "2026-12-23": 3
  },
  "roundup": {
-  "2026-12-15": {
-   "status": "built",
-   "plan": {
-    "parts": [
-     {
-      "name": "WAR & CONFLICT",
-      "tag": "#warnews",
-      "stories": [
-       7,
-       18,
-       28,
-       17,
-       13,
-       2
-      ],
-      "hook": "Missiles hit Kyiv. Planes collide at JFK.",
-      "title": "Major airstrikes in Ukraine and JFK plane collision",
-      "question": "",
-      "hashtags": [
-       "#ukraine",
-       "#conflict"
-      ],
-      "tags": [
-       "ukraine war",
-       "russia strikes",
-       "kyiv missile",
-       "haiti violence",
-       "colombia explosion",
-       "jfk collision"
-      ],
-      "of": 3
-     },
-     {
-      "name": "US NEWS",
-      "tag": "#usnews",
-      "stories": [
-       1,
-       4,
-       6,
-       10,
-       21,
-       23,
-       25,
-       26,
-       27,
-       29
-      ],
-      "hook": "Senate reviews Lutnick. Aid funds halted.",
-      "title": "Senate scrutinizes Lutnick and Farm Bill advances",
-      "question": "Should the federal disaster aid funds for Minnesota be restored?",
-      "hashtags": [
-       "#uspolitics",
-       "#senate"
-      ],
-      "tags": [
-       "us politics",
-       "senate hearing",
-       "farm bill",
-       "house oversight",
-       "fisa vote",
-       "minnesota aid"
-      ],
-      "of": 3
-     },
-     {
-      "name": "WORLD NEWS",
-      "tag": "#worldnews",
-      "stories": [
-       3,
-       9,
-       19,
-       20,
-       24,
-       16,
-       15,
-       14,
-       12,
-       30
-      ],
-      "hook": "Eisenkot leads Israel. G20 summit meets.",
-      "title": "Gadi Eisenkot becomes Israel prime minister and G20 summit",
-      "question": "How will the new Trump Route Accords impact international diplomacy?",
-      "hashtags": [
-       "#worldnews",
-       "#diplomacy"
-      ],
-      "tags": [
-       "israel prime minister",
-       "g20 summit",
-       "trump and xi",
-       "fda cancer test",
-       "pope leo ai",
-       "world news"
-      ],
-      "of": 3
-     }
-    ],
-    "dropped": [
-     {
-      "n": 5,
-      "why": "Covered by broader diplomatic summaries."
-     },
-     {
-      "n": 8,
-      "why": "Vague statement on nuclear forces."
-     },
-     {
-      "n": 11,
-      "why": "Diplomatic rhetoric without new action."
-     },
-     {
-      "n": 22,
-      "why": "Redundant with prisoner exchange news."
-     }
-    ],
-    "ids": [
-     "cca41e87c3",
-     "1b680a6f77",
-     "a51d79beab",
-     "86b29ef167",
-     "4fd4f16b3d",
-     "7a8b0197df",
-     "5ce23a9fee",
-     "126084c43c",
-     "be8a573fa0",
-     "195acdde21",
-     "0163696eb2",
-     "ef4569c333",
-     "3de6c2db2c",
-     "a34e6a538c",
-     "e0e525b01b",
-     "43332025a8",
-     "9d24481e08",
-     "96db86181a",
-     "dbb96495ee",
-     "25d785e654",
-     "307acecbcd",
-     "6f155b7c6a",
-     "00d085dd56",
-     "b5c4dc6e75",
-     "58664e6223",
-     "ffe473b703",
-     "6f029ece31",
-     "6df20ea4fe",
-     "bed9f310db",
-     "5c09ff943f"
-    ]
-   },
-   "heads": [
-    "Howard Lutnick faces Senate scrutiny over Nvidia chip exports",
-    "Two passenger planes collide at John F. Kennedy International Airport",
-    "Gadi Eisenkot becomes Israel prime minister after defeating Benjamin Netanyahu",
-    "Justice Department asks appeals court to permit Washington arch construction",
-    "Colombia President Abelardo de la Espriella severs diplomatic ties",
-    "Senate advances Farm Bill as SNAP delay moves forward",
-    "Russia and Ukraine prepare largest prisoner exchange of war",
-    "North Korea announces plans to bolster nuclear forces",
-    "World leaders gather at Florida golf resort for summit",
-    "House Oversight Democrats release Jeffrey Epstein investigation roadmap",
-    "Israeli foreign minister says settler violence brings shame on us",
-    "International Criminal Court urges European Union to provide protection against US sanctions",
-    "Explosion at concert in Colombia injures over 50 people",
-    "Pope Leo urges world leaders not to use AI in warfare",
-    "Saxony-Anhalt premier Ulrich Siegmund announces new migrant policies",
-    "Top EU diplomat Kaja Kallas visits Jerusalem",
-    "UN official condemns Haiti raids killing nearly 300 people",
-    "Russian strikes in eastern Ukraine kill five and injure 46",
-    "Trump meets Xi at G20 summit amid trade tensions",
-    "Leaders sign Trump Route Accords and tech agreements",
-    "House Speaker Mike Johnson places members on 72-hour notice",
-    "Trump envoys plan to attend Ukraine-Russia prisoner exchange",
-    "Trump allies schedule vote on Lincoln Promenade project exemption",
-    "Donald Trump says US will sell fighter jets to Turkiye",
-    "Senator Jon Ossoff releases report on Florida immigration jail",
-    "Trump administration halts federal disaster aid funds for Minnesota",
-    "House Republican leadership pulls FISA reauthorization vote",
-    "Russian ballistic missiles hit Kyiv during prisoner exchange",
-    "Minnesota prosecutors charge immigration agent Jesus Ochoa with murder",
-    "FDA approves first multi-cancer detection blood test for adults"
-   ],
-   "asked_at": "2026-12-16T05:01:24.384078+00:00",
-   "test": false,
-   "msg_id": 1677,
-   "approved_by": "auto",
-   "approved_at": "2026-12-16T08:15:37.286903+00:00",
-   "dispatch_at": "2026-12-16T08:15:37.286909+00:00",
-   "dispatch_tries": 1,
-   "headlines": [
-    "Russia and Ukraine prepare largest prisoner exchange of war",
-    "Russian strikes in eastern Ukraine kill five and injure 46",
-    "Russian ballistic missiles hit Kyiv during prisoner exchange",
-    "UN official condemns Haiti raids killing nearly 300 people",
-    "Explosion at concert in Colombia injures over 50 people",
-    "Two passenger planes collide at John F. Kennedy International Airport",
-    "Howard Lutnick faces Senate scrutiny over Nvidia chip exports",
-    "Justice Department asks appeals court to permit Washington arch construction",
-    "Senate advances Farm Bill as SNAP delay moves forward",
-    "House Oversight Democrats release Jeffrey Epstein investigation roadmap",
-    "House Speaker Mike Johnson places members on 72-hour notice",
-    "Trump allies schedule vote on Lincoln Promenade project exemption",
-    "Senator Jon Ossoff releases report on Florida immigration jail",
-    "Trump administration halts federal disaster aid funds for Minnesota",
-    "House Republican leadership pulls FISA reauthorization vote",
-    "Minnesota prosecutors charge immigration agent Jesus Ochoa with murder",
-    "Gadi Eisenkot becomes Israel prime minister after defeating Benjamin Netanyahu",
-    "World leaders gather at Florida golf resort for summit",
-    "Trump meets Xi at G20 summit amid trade tensions",
-    "Leaders sign Trump Route Accords and tech agreements",
-    "Donald Trump says US will sell fighter jets to Turkiye",
-    "Top EU diplomat Kaja Kallas visits Jerusalem",
-    "Saxony-Anhalt premier Ulrich Siegmund announces new migrant policies",
-    "Pope Leo urges world leaders not to use AI in warfare",
-    "International Criminal Court urges European Union to provide protection against US sanctions",
-    "FDA approves first multi-cancer detection blood test for adults"
-   ],
-   "done": {
-    "tt1": true,
-    "log1": true,
-    "tt2": true,
-    "log2": true,
-    "tt3": true,
-    "log3": true
-   }
-  },
   "2026-12-16": {
    "status": "built",
    "plan": {
@@ -22954,6 +22730,176 @@
     "tt3": true,
     "log3": true
    }
+  },
+  "2026-12-23": {
+   "status": "asked",
+   "plan": {
+    "parts": [
+     {
+      "name": "WAR & CONFLICT",
+      "tag": "#warnews",
+      "stories": [
+       27,
+       18,
+       12,
+       19,
+       7,
+       9
+      ],
+      "hook": "Ukraine truce in effect. Drone shot down.",
+      "title": "Christmas ceasefire announced in Russia Ukraine conflict",
+      "question": "Will the Christmas ceasefire hold between Russia and Ukraine?",
+      "hashtags": [
+       "#ukraine",
+       "#conflict"
+      ],
+      "tags": [
+       "ukraine war",
+       "russia strike",
+       "christmas ceasefire",
+       "drone attack",
+       "military news",
+       "conflict update"
+      ],
+      "of": 3
+     },
+     {
+      "name": "US NEWS",
+      "tag": "#usnews",
+      "stories": [
+       13,
+       3,
+       5,
+       6,
+       22,
+       28,
+       15,
+       17
+      ],
+      "hook": "Farm bill to be signed. FBI rules broken.",
+      "title": "Trump to sign farm bill as Supreme Court adds defamation case",
+      "question": "How will the upcoming farm bill impact SNAP cuts?",
+      "hashtags": [
+       "#politics",
+       "#supremecourt"
+      ],
+      "tags": [
+       "trump farm bill",
+       "us politics",
+       "supreme court",
+       "fbi surveillance",
+       "justice department",
+       "home sales"
+      ],
+      "of": 3
+     },
+     {
+      "name": "WORLD NEWS",
+      "tag": "#worldnews",
+      "stories": [
+       4,
+       21,
+       14,
+       2,
+       8,
+       26,
+       10,
+       11,
+       16,
+       20,
+       23,
+       24,
+       1,
+       25
+      ],
+      "hook": "China trade truce extended. France poll early.",
+      "title": "US and China agree to six month trade truce extension",
+      "question": "Will the extended trade truce ease US China economic tensions?",
+      "hashtags": [
+       "#economy",
+       "#worldnews"
+      ],
+      "tags": [
+       "us china trade",
+       "france election",
+       "world economy",
+       "diplomacy",
+       "international news",
+       "global updates"
+      ],
+      "of": 3
+     }
+    ],
+    "dropped": [
+     {
+      "n": 1,
+      "why": "Minor diplomatic criticism"
+     }
+    ],
+    "ids": [
+     "7b84895133",
+     "078a77279f",
+     "b304ef62ad",
+     "cb8529f90c",
+     "e614d707a9",
+     "fd7f343219",
+     "2911bdcc7c",
+     "8aa02eacd3",
+     "6295dc93b1",
+     "65f1fbd88a",
+     "c116284ed8",
+     "75c6276c18",
+     "78c1cd3d4c",
+     "3a0d22506a",
+     "a21de7e2e7",
+     "4ec3653605",
+     "e8a7dc5881",
+     "3852317b62",
+     "19f1ca20bf",
+     "36adfd1d86",
+     "30661f388a",
+     "3de1b9e9ce",
+     "8af8bf504d",
+     "3df23ba65d",
+     "602c756ad3",
+     "e92673b8ce",
+     "0744d68c3f",
+     "f3e59b6c56"
+    ]
+   },
+   "heads": [
+    "North Korea criticizes Japan over national security strategy",
+    "Serbia student movement nominates Dejan Soskic for prime minister",
+    "Representative Raskin launches investigation into several Trump allies",
+    "China considers rare earth export ban over US chip curbs",
+    "Court ruling reveals FBI broke domestic surveillance program rules",
+    "Supreme Court adds defamation case involving Donald Trump to calendar",
+    "US military kills two people in Caribbean boat strike",
+    "UK renews calls for Jimmy Lai release after hospital report",
+    "Hezbollah supporters block Beirut airport access and roads",
+    "Santiago governor calls for Anglo American mining licence revocation",
+    "Greek court orders detention of prime minister's former aide",
+    "Finnish air force shoots down drone in airspace",
+    "Trump will sign farm bill after SNAP cuts delayed",
+    "France brings 2027 presidential election forward to April",
+    "Department of Homeland Security fires ICE officer in Maine",
+    "Six people arrested in Panama over deaths of two Americans",
+    "US new home sales hit four-year low in November",
+    "Russian strike damages Kyiv residential buildings and a school",
+    "SpaceX limits Starlink internet service in Ukraine over drone use",
+    "UAE investors leave Trump family crypto venture",
+    "US and China agree to six month trade truce extension",
+    "President Trump considers chip export bill passed by Congress",
+    "US ambassador warns Belgium over delayed F-35 jet purchase",
+    "American and five US residents detained after speedboat lands in Cuba",
+    "Three workers die in South Texas warehouse collapse",
+    "State Department revokes visas of twenty Guatemalan politicians",
+    "Donald Trump announces Russia Ukraine Christmas ceasefire in effect",
+    "Department of Justice seeks unredacted Texas voter roll"
+   ],
+   "asked_at": "2026-12-24T05:00:50.877250+00:00",
+   "test": false,
+   "msg_id": 1928
   }
  },
  "run_once_done": [
