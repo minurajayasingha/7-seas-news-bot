@@ -9942,8 +9942,6 @@
   }
  },
  "seen_links": [
-  "https://www.newsweek.com/trump-blames-sanctuary-policy-police-chief-killed-what-data-shows-12806263",
-  "https://www.independent.co.uk/news/world/americas/crime/police-chief-craig-bell-shooting-suspect-funeral-b3099984.html",
   "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
   "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
   "https://www.nbcnews.com/meet-the-press/video/rubio-100-confident-state-department-accurately-informed-government-on-ai-chip-dangers-274980933903",
@@ -11941,7 +11939,9 @@
   "https://www.cbsnews.com/news/nazareth-christmas-israel-new-government-hope/",
   "https://www.euronews.com/video/2026/12/24/christmas-traditions-bring-bethlehems-manger-square-to-life",
   "https://www.independent.co.uk/news/world/americas/pentagon-immigration-flights-hegseth-ice-b3108291.html",
-  "https://thehill.com/policy/defense/6301455-hegseth-authorizes-military-immigration-support/"
+  "https://thehill.com/policy/defense/6301455-hegseth-authorizes-military-immigration-support/",
+  "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+  "https://www.upi.com/Top_News/World-News/2026/12/24/ukraine-cease-fire-begins/4731798094583/"
  ],
  "recent_topics": [
   [
@@ -14744,19 +14744,37 @@
     "scrutiny"
    ],
    "a94b7562a7"
+  ],
+  [
+   "2026-12-24T21:45:46.207846+00:00",
+   [
+    "alert",
+    "alleg",
+    "begin",
+    "both",
+    "ceasefir",
+    "christma",
+    "combat",
+    "constant",
+    "front",
+    "lin",
+    "near",
+    "sid",
+    "ukrain",
+    "uneasy",
+    "violation",
+    "we'r"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-24T21:31:30.182168+00:00",
+ "last_draft_at": "2026-12-24T21:45:36.829379+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-24T21:31:04.092234+00:00",
  "run_log": [
-  "12-24 19:15:40 run start",
-  "12-24 19:16:52 listening 10 min",
-  "12-24 19:27:21 listening done",
-  "12-24 19:27:21 run end after 701 s",
   "12-24 19:30:45 run start",
   "12-24 19:31:57 listening 10 min",
   "12-24 19:42:26 listening done",
@@ -14792,7 +14810,11 @@
   "12-24 21:31:03 run start",
   "12-24 21:32:18 listening 10 min",
   "12-24 21:42:47 listening done",
-  "12-24 21:42:47 run end after 704 s"
+  "12-24 21:42:47 run end after 704 s",
+  "12-24 21:45:36 run start",
+  "12-24 21:45:46 listening 11 min",
+  "12-24 21:57:04 listening done",
+  "12-24 21:57:04 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
