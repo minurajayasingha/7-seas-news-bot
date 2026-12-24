@@ -9846,8 +9846,6 @@
   }
  },
  "seen_links": [
-  "https://thehill.com/homenews/senate/6269815-hawley-proposes-ai-data-center-moratorium/",
-  "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour",
   "https://www.aljazeera.com/video/newsfeed/2026/12/9/haiti-gang-violence-drives-families-from-their-homes-in-carrefour?traffic_source=rss",
   "https://abcnews.com/International/wireStory/hundreds-flee-critical-crossroads-haiti-forces-intensify-attack-138794331",
   "https://www.washingtonexaminer.com/news/justice/4828620/doj-drops-subpoenas-fbi-mar-a-lago-raid-investigation/",
@@ -11845,27 +11843,11 @@
   "https://www.upi.com/Top_News/World-News/2026/12/24/latam-paraguay-river-flood-record/1011798122936/",
   "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump",
   "https://www.upi.com/Top_News/World-News/2026/12/24/south-africa-lightning-kills-six-soccer-tournament/6531798130712/",
-  "https://abcnews.com/International/wireStory/lightning-strike-kills-6-injures-11-soccer-tournament-139168133"
+  "https://abcnews.com/International/wireStory/lightning-strike-kills-6-injures-11-soccer-tournament-139168133",
+  "https://www.upi.com/Top_News/World-News/2026/12/24/france-iran-macron-pezeshkian-phone-call/6301798144459/",
+  "https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian"
  ],
  "recent_topics": [
-  [
-   "2026-12-21T21:01:51.337417+00:00",
-   [
-    "account",
-    "child",
-    "children",
-    "elon",
-    "investment",
-    "mak",
-    "million",
-    "musk",
-    "pledg",
-    "push",
-    "trump",
-    "uber"
-   ],
-   "9e48f7a9b1"
-  ],
   [
    "2026-12-21T21:17:22.582053+00:00",
    [
@@ -14653,19 +14635,30 @@
     "tournament"
    ],
    "c61da89663"
+  ],
+  [
+   "2026-12-24T21:01:07.443319+00:00",
+   [
+    "action",
+    "call",
+    "condemn",
+    "franc",
+    "hostil",
+    "iranian",
+    "macron",
+    "president",
+    "tehran"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-24T20:46:02.022839+00:00",
+ "last_draft_at": "2026-12-24T21:00:56.743039+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-24T20:30:44.410442+00:00",
  "run_log": [
-  "12-24 18:30:45 run start",
-  "12-24 18:33:12 listening 9 min",
-  "12-24 18:42:25 listening done",
-  "12-24 18:42:25 run end after 699 s",
   "12-24 18:45:39 run start",
   "12-24 18:45:57 listening 11 min",
   "12-24 18:57:16 listening done",
@@ -14701,7 +14694,11 @@
   "12-24 20:46:01 run start",
   "12-24 20:46:10 listening 11 min",
   "12-24 20:57:31 listening done",
-  "12-24 20:57:31 run end after 689 s"
+  "12-24 20:57:31 run end after 689 s",
+  "12-24 21:00:56 run start",
+  "12-24 21:01:07 listening 11 min",
+  "12-24 21:12:27 listening done",
+  "12-24 21:12:27 run end after 690 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
