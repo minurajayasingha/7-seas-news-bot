@@ -9296,11 +9296,97 @@
     "shares": 0
    },
    "stats_at": "2026-12-24T11:15:42.840950+00:00"
+  },
+  "f942e0f6a3": {
+   "id": "f942e0f6a3",
+   "headline": "Three children found dead in missing boat search off Tasmania",
+   "summary": "Police found the bodies of three children during a search operation for a group of five people missing off Tasmania's east coast. The group had left Bicheno to check cray pots.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "Three children aged 11, 12 and 14 were on board.",
+    "Two men were also part of the group of five.",
+    "The boat failed to return from checking cray pots."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Tasmania",
+    "#Australia",
+    "#WorldNews"
+   ],
+   "sources": [
+    "The Guardian",
+    "The Independent"
+   ],
+   "link": "https://www.independent.co.uk/news/world/australasia/children-missing-tasmania-boat-b3108110.html",
+   "links": [
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/australasia/children-missing-tasmania-boat-b3108110.html"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/australia-news/2026/dec/24/three-bodies-found-in-search-for-missing-boat-carrying-children-off-tasmanias-east-coast"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/DGzRS%2C_Eckernf%C3%B6rde_%28P1100637%29.jpg/1920px-DGzRS%2C_Eckernf%C3%B6rde_%28P1100637%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Matti Blume / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 8,
+      "shows": "search and rescue boat"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "Three children found dead in missing boat search off Tasmania",
+    "people": [],
+    "image_query": "Tasmania east coast",
+    "image_queries": [
+     "Bicheno Tasmania",
+     "Tasmania coastline",
+     "rescue boat",
+     "Tasmania police"
+    ],
+    "image_style": "incident",
+    "location": "Tasmania, Australia",
+    "nearby_city": "Hobart, Australia",
+    "event_query": "Tasmania boat search",
+    "topic_photo": "fishing boat",
+    "label": "WORLD",
+    "action_subject": "search and rescue boat",
+    "news_time": "2026-12-24T08:50:31+00:00"
+   },
+   "created_at": "2026-12-24T12:01:47.793713+00:00",
+   "news_time": "2026-12-24T08:50:31+00:00",
+   "news_latest": "2026-12-24T11:46:37+00:00",
+   "importance": 7,
+   "caption": "Three children found dead in missing boat search off Tasmania\n\nPolice found the bodies of three children during a search operation for a group of five people missing off Tasmania's east coast. The group had left Bicheno to check cray pots.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Tasmania #Australia #WorldNews #7SeasNews",
+   "photo_line": "📷 8/10 search and rescue boat · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1930,
+   "tg_file_id": "AgACAgUAAxkDAAIHimstCa48V-xT2O8qdwWXQvu2vqjcAAIMFWsbSGRpVZn5xrvFbYuBAQADAgADdwADPQQ",
+   "queued_at": "2026-12-24T12:01:50.468251+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-24T12:01:50.468293+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122123322585548584",
+   "posted_at": "2026-12-24T12:01:50.816257+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 24 · 7:01 AM New York · 5:31 PM Sri Lanka\n\n<b>Three children found dead in missing boat search off Tasmania</b>\n<i>The Guardian, The Independent</i>\n🟢 <b>Latest:</b> 5:16 PM Sri Lanka (15 min ago) · first reported 2:20 PM\n📷 8/10 search and rescue boat · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122123322585548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1648,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122123322585548584_1695403545459429"
   }
  },
  "seen_links": [
-  "https://www.washingtonexaminer.com/op-eds/4826779/jacky-liang-murder-asian-american-voters-consider-your-loyalties/",
-  "https://www.washingtonexaminer.com/opinion/4827700/amanda-gorman-black-violence-jacky-liang-white-supremacy/",
   "https://www.france24.com/en/video/20261209-liang-jie-cai-murder-in-nyc-subway-local-community-rattled-by-deadly-attack",
   "https://kyivindependent.com/ukraine-reportedly-strikes-drone-factory-in-russias-taganrog-at-least-27-injured/",
   "https://www.newsweek.com/russia-looks-elsewhere-for-petrol-amid-ukraine-strikes-12808319",
@@ -11298,7 +11384,9 @@
   "https://www.independent.co.uk/news/world/norad-santa-tracker-watch-live-b3107591.html",
   "https://www.newsweek.com/us-border-protection-grants-entry-to-santa-as-norad-launches-live-tracker-12866600",
   "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-  "https://www.newsweek.com/white-christmas-map-shows-states-set-for-snow-as-warnings-issued-12867235"
+  "https://www.newsweek.com/white-christmas-map-shows-states-set-for-snow-as-warnings-issued-12867235",
+  "https://www.independent.co.uk/news/world/australasia/children-missing-tasmania-boat-b3108110.html",
+  "https://www.theguardian.com/australia-news/2026/dec/24/three-bodies-found-in-search-for-missing-boat-carrying-children-off-tasmanias-east-coast"
  ],
  "recent_topics": [
   [
@@ -14075,19 +14163,33 @@
     "whit"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-24T12:01:50.468083+00:00",
+   [
+    "boat",
+    "body",
+    "children",
+    "christma",
+    "coast",
+    "dead",
+    "east",
+    "eve",
+    "found",
+    "miss",
+    "search",
+    "tasmania"
+   ],
+   "f942e0f6a3"
   ]
  ],
- "last_draft_at": "2026-12-24T11:46:13.038381+00:00",
+ "last_draft_at": "2026-12-24T12:01:15.266839+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-24T11:15:42.840950+00:00",
  "run_log": [
-  "12-24 09:41:18 run start",
-  "12-24 09:41:28 listening 11 min",
-  "12-24 09:52:47 listening done",
-  "12-24 09:52:47 run end after 689 s",
   "12-24 09:53:20 run start",
   "12-24 09:53:30 listening 11 min",
   "12-24 10:04:49 listening done",
@@ -14123,12 +14225,15 @@
   "12-24 11:46:12 run start",
   "12-24 11:46:15 listening 11 min",
   "12-24 11:58:01 listening done",
-  "12-24 11:58:01 run end after 708 s"
+  "12-24 11:58:01 run end after 708 s",
+  "12-24 12:01:14 run start",
+  "12-24 12:02:05 listening 11 min",
+  "12-24 12:13:00 listening done",
+  "12-24 12:13:00 run end after 705 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Kim_Jong-un_%282023-09-13%29_%28cropped%29.jpg/1280px-Kim_Jong-un_%282023-09-13%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Sistema_antia%C3%A9reo_M163_VADS_%28Vulcan_Air_Defense_System%29.jpg/1920px-Sistema_antia%C3%A9reo_M163_VADS_%28Vulcan_Air_Defense_System%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Volodymyr_Zelensky_2019_presidential_inauguration_20.jpg/1280px-Volodymyr_Zelensky_2019_presidential_inauguration_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/5/5a/US_Capitol_dome_Jan_2006.jpg",
@@ -14167,7 +14272,8 @@
    "https://upload.wikimedia.org/wikipedia/commons/1/17/Guatemala_City_Skyline_zone_14.jpg",
    "https://live.staticflickr.com/305/19345522243_228edd7369_b.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg/1280px-Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Voting_booth_at_the_Madison_Parish_Courthouse.jpg/1920px-Voting_booth_at_the_Madison_Parish_Courthouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Voting_booth_at_the_Madison_Parish_Courthouse.jpg/1920px-Voting_booth_at_the_Madison_Parish_Courthouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/DGzRS%2C_Eckernf%C3%B6rde_%28P1100637%29.jpg/1920px-DGzRS%2C_Eckernf%C3%B6rde_%28P1100637%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -18147,7 +18253,6 @@
    }
   },
   "recent_ideas": [
-   "signing legislation",
    "voters at polling station",
    "ambulance crew",
    "missile launch",
@@ -18158,14 +18263,10 @@
    "havana harbor",
    "guatemala city skyline",
    "saint basil's cathedral",
-   "voting booth"
+   "voting booth",
+   "search and rescue boat"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/NYC_Polizist_beim_Aufschreiben-20090522-RM-125131.jpg/1920px-NYC_Polizist_beim_Aufschreiben-20090522-RM-125131.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|b393e502": {
-    "s": 7,
-    "w": "police officer writing a ticket",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Bruneian_police_officer_in_Belait.jpg/1920px-Bruneian_police_officer_in_Belait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|b393e502": {
     "s": 0,
     "w": "Brunei police officer",
@@ -20660,21 +20761,26 @@
     "s": 8,
     "w": "voting booth",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/DGzRS%2C_Eckernf%C3%B6rde_%28P1100637%29.jpg/1920px-DGzRS%2C_Eckernf%C3%B6rde_%28P1100637%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|46f31c1c": {
+    "s": 8,
+    "w": "search and rescue boat",
+    "p": ""
    }
   }
  },
  "comment_perm_told": true,
  "auto_count": {
-  "2026-12-17": 31,
   "2026-12-18": 31,
   "2026-12-19": 16,
   "2026-12-20": 16,
   "2026-12-21": 33,
   "2026-12-22": 25,
-  "2026-12-23": 28
+  "2026-12-23": 28,
+  "2026-12-24": 1
  },
- "last_auto_at": "2026-12-24T03:08:34.775554+00:00",
- "last_post_at": "2026-12-24T03:08:40.829885+00:00",
+ "last_auto_at": "2026-12-24T12:01:50.816257+00:00",
+ "last_post_at": "2026-12-24T12:01:55.858045+00:00",
  "reels_count": {
   "2026-12-16": 3,
   "2026-12-17": 3,
