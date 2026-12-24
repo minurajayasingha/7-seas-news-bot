@@ -9846,9 +9846,6 @@
   }
  },
  "seen_links": [
-  "https://www.theguardian.com/us-news/2026/dec/09/medicare-for-all-bill-bernie-sanders-ron-wyden",
-  "https://thehill.com/opinion/finance/6267623-competitive-tax-code-boosts-growth/",
-  "https://kyivindependent.com/ukraine-war-latest-russian-military-claims-capture-of-orikhiv-gets-mocked-by-ukraines-general-staff/",
   "https://kyivindependent.com/russian-military-claims-capture-of-orikhiv-gets-mocked-by-ukraines-general-staff/",
   "https://www.nbcnews.com/world/ukraine/russia-planning-storm-ukraines-zaporizhzhia-key-target-putins-war-rcna613661",
   "https://www.theguardian.com/us-news/2026/dec/09/congress-naza-screening-israel-funding",
@@ -11845,7 +11842,10 @@
   "https://www.euronews.com/2026/12/24/three-dead-seven-injured-in-damascus-taxi-explosion",
   "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
   "https://www.newsweek.com/ben-sasse-hits-back-after-trump-graveyard-post-not-dead-yet-12870074",
-  "https://www.washingtonexaminer.com/politics/4844319/not-dead-yet-ben-sasse-fires-back-at-trump-one-year-after-cancer-announcement/"
+  "https://www.washingtonexaminer.com/politics/4844319/not-dead-yet-ben-sasse-fires-back-at-trump-one-year-after-cancer-announcement/",
+  "https://thehill.com/blogs/in-the-know/6301476-clinton-chelsea-kremlin-home-alone/",
+  "https://www.independent.co.uk/news/world/americas/us-politics/hillary-clinton-home-alone-chelsea-kremlin-b3108203.html",
+  "https://thehill.com/policy/defense/6301026-hillary-clinton-cuba-military-action/"
  ],
  "recent_topics": [
   [
@@ -14659,19 +14659,38 @@
     "yet"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-24T17:35:16.316987+00:00",
+   [
+    "alon",
+    "chelsea",
+    "clinton",
+    "cuba",
+    "going",
+    "hillary",
+    "hom",
+    "kevin",
+    "kremlin",
+    "left",
+    "lik",
+    "moment",
+    "mov",
+    "onc",
+    "recall",
+    "they'r",
+    "think"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-24T17:23:18.016015+00:00",
+ "last_draft_at": "2026-12-24T17:34:52.051545+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-24T17:22:46.229110+00:00",
  "run_log": [
-  "12-24 15:15:38 run start",
-  "12-24 15:16:25 listening 11 min",
-  "12-24 15:27:22 listening done",
-  "12-24 15:27:22 run end after 703 s",
   "12-24 15:30:53 run start",
   "12-24 15:31:04 listening 11 min",
   "12-24 15:42:23 listening done",
@@ -14707,7 +14726,11 @@
   "12-24 17:22:45 run start",
   "12-24 17:23:20 listening 11 min",
   "12-24 17:34:15 listening done",
-  "12-24 17:34:15 run end after 689 s"
+  "12-24 17:34:15 run end after 689 s",
+  "12-24 17:34:51 run start",
+  "12-24 17:35:16 listening 11 min",
+  "12-24 17:46:34 listening done",
+  "12-24 17:46:34 run end after 703 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
