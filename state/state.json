@@ -10045,8 +10045,6 @@
   }
  },
  "seen_links": [
-  "https://www.cbsnews.com/news/house-trump-impeachment-al-green/",
-  "https://www.upi.com/Top_News/US/2026/12/09/trump-endorses-2-Louisiana-republicans/9051796839970/",
   "https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked?traffic_source=rss",
   "https://www.independent.co.uk/news/world/americas/us-politics/marco-rubio-uk-social-media-ban-tech-firms-b3099954.html",
   "https://abcnews.com/International/wireStory/ginette-kolinka-frances-prominent-remaining-survivor-auschwitz-dies-138801066",
@@ -12044,89 +12042,11 @@
   "https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-ice-detainees-online-locator-detention-center-b3108303.html",
   "https://www.independent.co.uk/news/world/americas/crime/trump-ice-detainees-online-locator-detention-center-b3108303.html",
-  "https://www.newsweek.com/judge-orders-ice-to-restore-tracking-of-thousands-of-immigrant-detainees-12871619"
+  "https://www.newsweek.com/judge-orders-ice-to-restore-tracking-of-thousands-of-immigrant-detainees-12871619",
+  "https://www.cbsnews.com/news/pentagon-memos-us-military-planes-national-guard-deportation/",
+  "https://abcnews.com/Politics/wireStory/us-military-support-immigration-enforcement-planes-national-guard-139173124"
  ],
  "recent_topics": [
-  [
-   "2026-12-21T23:26:24.035822+00:00",
-   [
-    "abortion",
-    "administration",
-    "bill",
-    "block",
-    "certificat",
-    "chang",
-    "effort",
-    "fail",
-    "family",
-    "federal",
-    "fund",
-    "given",
-    "grant",
-    "hop",
-    "iran",
-    "judg",
-    "limit",
-    "pentagon",
-    "plann",
-    "procedur",
-    "transgender",
-    "trump"
-   ],
-   "986cb96f84"
-  ],
-  [
-   "2026-12-21T23:26:45.428647+00:00",
-   [
-    "agre",
-    "appoint",
-    "caretaker",
-    "catherin",
-    "chief",
-    "council",
-    "crisi",
-    "guyana",
-    "interim",
-    "leader",
-    "loom",
-    "nation",
-    "official",
-    "pick",
-    "pollard",
-    "recommend",
-    "secretary-general",
-    "security",
-    "set",
-    "temporarily",
-    "unit"
-   ],
-   "38be15cc06"
-  ],
-  [
-   "2026-12-21T23:26:50.909983+00:00",
-   [
-    "bill",
-    "celebrat",
-    "chip",
-    "donor",
-    "export",
-    "lawmaker",
-    "leav",
-    "liv",
-    "measur",
-    "organ",
-    "overwhelm",
-    "passag",
-    "protect",
-    "support",
-    "tak",
-    "town",
-    "trump",
-    "uncertain",
-    "without"
-   ],
-   "skipped"
-  ],
   [
    "2026-12-21T23:43:01.134342+00:00",
    [
@@ -14766,19 +14686,40 @@
     "vanish"
    ],
    "de0518b15a"
+  ],
+  [
+   "2026-12-24T23:15:48.597143+00:00",
+   [
+    "assist",
+    "deportation",
+    "despit",
+    "effort",
+    "enforcement",
+    "flight",
+    "guard",
+    "ice",
+    "immigration",
+    "memo",
+    "military",
+    "national",
+    "pentagon",
+    "plan",
+    "provid",
+    "scrutiny",
+    "support",
+    "troop",
+    "trump"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-24T23:00:42.841043+00:00",
+ "last_draft_at": "2026-12-24T23:15:38.524127+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-24T22:33:43.841926+00:00",
  "run_log": [
-  "12-24 21:00:56 run start",
-  "12-24 21:01:07 listening 11 min",
-  "12-24 21:12:27 listening done",
-  "12-24 21:12:27 run end after 690 s",
   "12-24 21:16:16 run start",
   "12-24 21:16:47 listening 11 min",
   "12-24 21:27:42 listening done",
@@ -14814,7 +14755,11 @@
   "12-24 23:00:42 run start",
   "12-24 23:01:02 listening 11 min",
   "12-24 23:12:20 listening done",
-  "12-24 23:12:20 run end after 698 s"
+  "12-24 23:12:20 run end after 698 s",
+  "12-24 23:15:38 run start",
+  "12-24 23:15:48 listening 11 min",
+  "12-24 23:27:06 listening done",
+  "12-24 23:27:06 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
