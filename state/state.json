@@ -9842,12 +9842,102 @@
     "shares": 0
    },
    "stats_at": "2026-12-25T04:30:39.645837+00:00"
+  },
+  "ebc5f6a75f": {
+   "id": "ebc5f6a75f",
+   "headline": "Christmas Eve storms bring floods and travel disruption across US",
+   "summary": "Heavy rain and storms on Christmas Eve brought flood warnings and travel disruption to areas from the Jersey Shore to the Deep South. Parts of Connecticut and coastal regions in Canada also faced flood warnings while Californians dealt with a fireplace ban.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "Millions face flood and wind alerts.",
+    "Snow is expected across parts of the Great Lakes.",
+    "California issued a Christmas Eve fireplace ban."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USNews",
+    "#Weather",
+    "#ChristmasEve"
+   ],
+   "sources": [
+    "BBC",
+    "NBC News",
+    "Newsweek"
+   ],
+   "link": "https://www.nbcnews.com/nightly-news/video/powerful-storm-brings-severe-flooding-on-christmas-eve-275880005531",
+   "links": [
+    [
+     "NBC News",
+     "https://www.nbcnews.com/nightly-news/video/powerful-storm-brings-severe-flooding-on-christmas-eve-275880005531"
+    ],
+    [
+     "Newsweek",
+     "https://www.newsweek.com/california-issues-christmas-eve-fireplace-ban-what-to-know-12872005"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Flooded_walnut_orchard_in_Butte_County%2C_California-L1001234.jpg/1920px-Flooded_walnut_orchard_in_Butte_County%2C_California-L1001234.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Frank Schulenburg / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 8,
+      "shows": "flooded orchard"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "Christmas Eve storms bring floods and travel disruption across US",
+    "people": [],
+    "image_query": "US coastline",
+    "image_queries": [
+     "airport terminal",
+     "highway traffic",
+     "coastal flooding",
+     "snow covered landscape"
+    ],
+    "image_style": "incident",
+    "location": "United States",
+    "nearby_city": "Washington, D.C.",
+    "event_query": "Christmas Eve storm flooding",
+    "topic_photo": "heavy rain",
+    "label": "WORLD",
+    "action_subject": "floodwater in neighborhoods",
+    "news_time": "2026-12-25T01:21:15+00:00"
+   },
+   "created_at": "2026-12-25T04:46:21.060432+00:00",
+   "news_time": "2026-12-25T01:21:15+00:00",
+   "news_latest": "2026-12-25T03:21:59+00:00",
+   "importance": 7,
+   "caption": "Christmas Eve storms bring floods and travel disruption across US\n\nHeavy rain and storms on Christmas Eve brought flood warnings and travel disruption to areas from the Jersey Shore to the Deep South. Parts of Connecticut and coastal regions in Canada also faced flood warnings while Californians dealt with a fireplace ban.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USNews #Weather #ChristmasEve #7SeasNews",
+   "photo_line": "📷 8/10 flooded orchard · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1949,
+   "tg_file_id": "AgACAgUAAxkDAAIHnWst9R9FBGdmGkKvO7AzPlQYLeeWAAIEFGsbSGRxVaCLS3yCxyn7AQADAgADdwADPQQ",
+   "queued_at": "2026-12-25T04:46:24.041931+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-25T04:46:24.041956+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122123508537548584",
+   "posted_at": "2026-12-25T04:46:24.378281+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 24 · 11:46 PM New York · 10:16 AM Sri Lanka\n\n<b>Christmas Eve storms bring floods and travel disruption across US</b>\n<i>BBC, NBC News, Newsweek</i>\n🟡 <b>Latest:</b> 8:51 AM Sri Lanka (1h 24m ago) · first reported 6:51 AM\n📷 8/10 flooded orchard · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122123508537548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “Winter weather brings travel disruptions across the United States”. Tap 🗑 Delete if it's the same news.</i>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1667,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122123508537548584_2422559795170564"
   }
  },
  "seen_links": [
-  "https://www.upi.com/Top_News/US/2026/12/09/utah-high-court-hears-arguments-in-petito-lawsuit/9321796859631/",
-  "https://www.newsweek.com/gabby-petito-lawsuit-revives-debate-over-police-domestic-violence-response-12810284",
-  "https://www.washingtonpost.com/politics/2026/12/09/house-passes-bill-banning-stock-trading-all-branches-government/",
   "https://www.theguardian.com/us-news/2026/dec/09/house-stock-trading-restrictions-government-officials",
   "https://thehill.com/homenews/administration/6270516-vance-backs-rnc-chair-gruters/",
   "https://www.politico.com/news/2026/12/09/vance-gruters-rnc-chair-fight-01203573",
@@ -11844,7 +11934,10 @@
   "https://www.upi.com/Top_News/US/2026/12/24/judge-man-arrested-ICE-Seattle-airport-rights-violated/3341798146600/",
   "https://www.independent.co.uk/news/world/americas/ice-seattle-airport-arrest-violated-rights-b3108293.html",
   "https://www.washingtonexaminer.com/policy/technology/4844617/elon-musk-calls-jimmy-panetta-traitor-inquiry-ukraine-starlink-disruptions/",
-  "https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/"
+  "https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/",
+  "https://www.nbcnews.com/nightly-news/video/powerful-storm-brings-severe-flooding-on-christmas-eve-275880005531",
+  "https://www.newsweek.com/california-issues-christmas-eve-fireplace-ban-what-to-know-12872005",
+  "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
  ],
  "recent_topics": [
   [
@@ -14441,19 +14534,36 @@
     "unit"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-25T04:46:24.041801+00:00",
+   [
+    "ban",
+    "bring",
+    "california",
+    "chao",
+    "christma",
+    "eve",
+    "fireplac",
+    "flight",
+    "flood",
+    "issu",
+    "know",
+    "powerful",
+    "sever",
+    "storm",
+    "warn"
+   ],
+   "ebc5f6a75f"
   ]
  ],
- "last_draft_at": "2026-12-25T04:31:01.396421+00:00",
+ "last_draft_at": "2026-12-25T04:45:39.274774+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-25T04:30:39.645837+00:00",
  "run_log": [
-  "12-25 02:27:41 run start",
-  "12-25 02:29:03 listening 10 min",
-  "12-25 02:39:08 listening done",
-  "12-25 02:39:08 run end after 686 s",
   "12-25 02:39:36 run start",
   "12-25 02:40:10 listening 11 min",
   "12-25 02:51:04 listening done",
@@ -14489,12 +14599,15 @@
   "12-25 04:30:39 run start",
   "12-25 04:31:32 listening 11 min",
   "12-25 04:42:26 listening done",
-  "12-25 04:42:26 run end after 706 s"
+  "12-25 04:42:26 run end after 706 s",
+  "12-25 04:45:38 run start",
+  "12-25 04:46:40 listening 10 min",
+  "12-25 04:57:08 listening done",
+  "12-25 04:57:08 run end after 690 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/The_east_garden_of_the_White_House_in_Washington%2C_D.C._2.jpg/1920px-The_east_garden_of_the_White_House_in_Washington%2C_D.C._2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/1/14/Valeriy_Zaluzhny%2C_2020%2C_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Stanford_University_campus_in_2016.jpg/1920px-Stanford_University_campus_in_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg/1920px-Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -14533,7 +14646,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Jefferson_Memorial_Washington_April_2017_002.jpg/1920px-Jefferson_Memorial_Washington_April_2017_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Pete_Hegseth_Official_Portrait.jpg/1280px-Pete_Hegseth_Official_Portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Doors_Open_Milwaukee_2023_37_%28Federal_Building--courtroom_of_Hon._Lynn_Adelman%29.jpg/1920px-Doors_Open_Milwaukee_2023_37_%28Federal_Building--courtroom_of_Hon._Lynn_Adelman%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1920px-US_Supreme_Court.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1920px-US_Supreme_Court.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Flooded_walnut_orchard_in_Butte_County%2C_California-L1001234.jpg/1920px-Flooded_walnut_orchard_in_Butte_County%2C_California-L1001234.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -18513,7 +18627,6 @@
    }
   },
   "recent_ideas": [
-   "guatemala city skyline",
    "saint basil's cathedral",
    "voting booth",
    "search and rescue boat",
@@ -18524,19 +18637,10 @@
    "department of the interior building",
    "washington, d.c., us",
    "courtroom",
-   "court building"
+   "court building",
+   "flooded street"
   ],
   "checked": {
-   "https://upload.wikimedia.org/wikipedia/commons/b/be/Garden_at_the_United_Nations_Headquarters%2C_New_York_City_-_panoramio_-_Colin_W_%281%29.jpg|71f46764": {
-    "s": 0,
-    "w": "statue in park",
-    "p": "wrong city and event"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Porsche_FARA_race_Miami_Speedway_8358.jpg/1920px-Porsche_FARA_race_Miami_Speedway_8358.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|71f46764": {
-    "s": 0,
-    "w": "racing car on track",
-    "p": "shows a race car instead of the G20 summit"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Miami_skyline_northern_Brickell_20100206.jpg/1920px-Miami_skyline_northern_Brickell_20100206.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|71f46764": {
     "s": 10,
     "w": "Miami skyline",
@@ -21026,6 +21130,16 @@
     "s": 7,
     "w": "US Supreme Court building",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/NOLALow9th7Feb06FordTruckFloodlinesBentHouse.jpg/1920px-NOLALow9th7Feb06FordTruckFloodlinesBentHouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|08b703e7": {
+    "s": 0,
+    "w": "damaged truck and house",
+    "p": "photo does not show floodwater"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Flooded_walnut_orchard_in_Butte_County%2C_California-L1001234.jpg/1920px-Flooded_walnut_orchard_in_Butte_County%2C_California-L1001234.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|08b703e7": {
+    "s": 8,
+    "w": "flooded orchard",
+    "p": ""
    }
   }
  },
@@ -21037,10 +21151,10 @@
   "2026-12-21": 33,
   "2026-12-22": 25,
   "2026-12-23": 28,
-  "2026-12-24": 16
+  "2026-12-24": 17
  },
- "last_auto_at": "2026-12-25T00:32:01.608352+00:00",
- "last_post_at": "2026-12-25T00:32:06.123882+00:00",
+ "last_auto_at": "2026-12-25T04:46:24.378281+00:00",
+ "last_post_at": "2026-12-25T04:46:29.970364+00:00",
  "reels_count": {
   "2026-12-16": 3,
   "2026-12-17": 3,
