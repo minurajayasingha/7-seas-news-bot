@@ -1,99 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "3a934a7c75": {
-   "id": "3a934a7c75",
-   "headline": "China warns of counter-measures against US export laws",
-   "summary": "China warned of counter-measures against United States export laws expected to be adopted by Congress. The development follows national security fallout from the Nvidia scandal, which included questions directed at Jensen Huang regarding chip smuggling.",
-   "label": "DIPLOMACY",
-   "hook": "Will US export restrictions successfully prevent advanced chips from reaching China?",
-   "key_points": [
-    "China warned of counter-measures against US export laws.",
-    "Congress is expected to adopt the new export restrictions.",
-    "Nvidia's Jensen Huang was questioned by Congress about smuggled chips."
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#China",
-    "#USCongress",
-    "#ExportControls"
-   ],
-   "sources": [
-    "BBC",
-    "UPI"
-   ],
-   "link": "https://www.upi.com/Top_News/World-News/2026/12/21/threatens-retaliations-against-US-chip-export-restrictions/1911797860392/",
-   "links": [
-    [
-     "UPI",
-     "https://www.upi.com/Top_News/World-News/2026/12/21/threatens-retaliations-against-US-chip-export-restrictions/1911797860392/"
-    ],
-    [
-     "BBC",
-     "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
-    ]
-   ],
-   "bg": {
-    "type": "photo",
-    "photos": [
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/California_Senate_chamber_p1080899.jpg",
-      "credit": "David Monniaux / Wikimedia Commons (CC BY-SA 3.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "score": 6,
-      "shows": "Senate chamber"
-     }
-    ]
-   },
-   "img_post": {
-    "headline": "China warns of counter-measures against US export laws",
-    "people": [],
-    "image_query": "US Capitol building",
-    "image_queries": [
-     "Senate chamber",
-     "Capitol Hill",
-     "computer processor chips",
-     "White House"
-    ],
-    "image_style": "scene",
-    "location": "Washington, D.C., US",
-    "nearby_city": "Washington, D.C.",
-    "event_query": "US Congress session",
-    "topic_photo": "computer processor chips",
-    "label": "DIPLOMACY",
-    "action_subject": "",
-    "news_time": "2026-12-21T14:30:59+00:00"
-   },
-   "created_at": "2026-12-21T15:46:26.766175+00:00",
-   "news_time": "2026-12-21T14:30:59+00:00",
-   "news_latest": "2026-12-21T15:43:10+00:00",
-   "importance": 7,
-   "caption": "China warns of counter-measures against US export laws\n\nChina warned of counter-measures against United States export laws expected to be adopted by Congress. The development follows national security fallout from the Nvidia scandal, which included questions directed at Jensen Huang regarding chip smuggling.\n\n💬 Will US export restrictions successfully prevent advanced chips from reaching China?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#China #USCongress #ExportControls #7SeasNews",
-   "photo_line": "📷 6/10 Senate chamber",
-   "status": "posted",
-   "tg_message_id": 1847,
-   "tg_file_id": "AgACAgUAAxkDAAIHN2spSdUI_NObgyX8tBzoGgzvhtJXAAKSFGsb0sFJVVQme0tFVF5IAQADAgADdwADPQQ",
-   "queued_at": "2026-12-21T15:46:29.709346+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-21T15:46:29.709385+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122122482057548584",
-   "posted_at": "2026-12-21T15:46:30.955034+00:00",
-   "log_text": "✅ <b>Published</b> · Dec 21 · 10:46 AM New York · 9:16 PM Sri Lanka\n\n<b>China warns of counter-measures against US export laws</b>\n<i>BBC, UPI</i>\n🟢 <b>Latest:</b> 9:13 PM Sri Lanka (3 min ago) · first reported 8:00 PM\n📷 6/10 Senate chamber\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122122482057548584\">Open on Facebook</a>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 1565,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122122482057548584_1154360747365750",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-24T15:15:40.319628+00:00"
-  },
   "36ad2babf5": {
    "id": "36ad2babf5",
    "headline": "Severe winter storm causes power outages and holiday travel delays in US",
@@ -13044,17 +12951,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-25T15:30:46.009540+00:00",
+ "last_draft_at": "2026-12-25T15:45:36.497161+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-25T15:00:49.764275+00:00",
  "run_log": [
-  "12-25 13:15:53 run start",
-  "12-25 13:16:12 listening 11 min",
-  "12-25 13:27:32 listening done",
-  "12-25 13:27:32 run end after 698 s",
   "12-25 13:31:08 run start",
   "12-25 13:31:09 listening 11 min",
   "12-25 13:42:55 listening done",
@@ -13090,7 +12993,11 @@
   "12-25 15:30:45 run start",
   "12-25 15:31:04 listening 11 min",
   "12-25 15:42:22 listening done",
-  "12-25 15:42:22 run end after 697 s"
+  "12-25 15:42:22 run end after 697 s",
+  "12-25 15:45:36 run start",
+  "12-25 15:45:45 listening 11 min",
+  "12-25 15:57:04 listening done",
+  "12-25 15:57:04 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
