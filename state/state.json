@@ -1,103 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "cd3c0e372f": {
-   "id": "cd3c0e372f",
-   "headline": "Ukraine launches fresh strikes on Crimean bridge",
-   "summary": "Ukraine claims responsibility for fresh strikes on the Crimean bridge, halting rail traffic across the crossing. According to reports, the structure connects Russia to the occupied Crimean Peninsula.",
-   "label": "CONFLICT",
-   "hook": "",
-   "key_points": [
-    "Strikes damaged the arch of the railway section.",
-    "Officials inspected the structure for damage.",
-    "Destroying the structure is one of Ukraine's main objectives."
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#UkraineRussiaWar",
-    "#CrimeanBridge",
-    "#WorldNews"
-   ],
-   "sources": [
-    "BBC",
-    "New York Times",
-    "The Independent"
-   ],
-   "link": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-kerch-bridge-attack-crimea-putin-zelensky-b3106111.html",
-   "links": [
-    [
-     "The Independent",
-     "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-kerch-bridge-attack-crimea-putin-zelensky-b3106111.html"
-    ],
-    [
-     "BBC",
-     "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
-    ],
-    [
-     "New York Times",
-     "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
-    ]
-   ],
-   "bg": {
-    "type": "map",
-    "photos": [],
-    "location": "Ukraine",
-    "lat": 50.45,
-    "lon": 30.51666667,
-    "country": "Ukraine",
-    "state": "",
-    "pin": false,
-    "fit": true
-   },
-   "img_post": {
-    "headline": "Ukraine launches fresh strikes on Crimean bridge",
-    "people": [],
-    "image_query": "Crimean bridge",
-    "image_queries": [
-     "Kerch Strait bridge",
-     "railway bridge crossing",
-     "Crimean coastline",
-     "bridge structure damage"
-    ],
-    "image_style": "incident",
-    "location": "Crimea",
-    "nearby_city": "Simferopol, Crimea",
-    "event_query": "Crimean bridge attack",
-    "topic_photo": "railway bridge",
-    "label": "CONFLICT",
-    "action_subject": "damaged railway bridge",
-    "news_time": "2026-12-21T02:50:08+00:00"
-   },
-   "created_at": "2026-12-21T07:46:16.459592+00:00",
-   "news_time": "2026-12-21T02:50:08+00:00",
-   "news_latest": "2026-12-21T07:23:22+00:00",
-   "importance": 9,
-   "caption": "Ukraine launches fresh strikes on Crimean bridge\n\nUkraine claims responsibility for fresh strikes on the Crimean bridge, halting rail traffic across the crossing. According to reports, the structure connects Russia to the occupied Crimean Peninsula.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#UkraineRussiaWar #CrimeanBridge #WorldNews #7SeasNews",
-   "photo_line": "📷 news map (no fitting photo)",
-   "status": "posted",
-   "tg_message_id": 1830,
-   "tg_file_id": "AgACAgUAAxkDAAIHJmso2UriDwHnV78EUluyaOmQYYeMAAKGE2sb0sFJVeI8-Z61K-XWAQADAgADdwADPQQ",
-   "queued_at": "2026-12-21T07:46:18.771293+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-21T07:46:18.771330+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122122355757548584",
-   "posted_at": "2026-12-21T07:46:19.131482+00:00",
-   "log_text": "✅ <b>Published</b> · Dec 21 · 2:46 AM New York · 1:16 PM Sri Lanka\n\n<b>Ukraine launches fresh strikes on Crimean bridge</b>\n<i>BBC, New York Times, The Independent</i>\n🟢 <b>Latest:</b> 12:53 PM Sri Lanka (23 min ago) · first reported 8:20 AM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122122355757548584\">Open on Facebook</a>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 1550,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122122355757548584_1740080857528127",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-24T07:17:16.782858+00:00"
-  },
   "f364732d80": {
    "id": "f364732d80",
    "headline": "China confirms three MERS coronavirus cases to WHO",
@@ -14215,17 +14118,13 @@
    "ebc5f6a75f"
   ]
  ],
- "last_draft_at": "2026-12-25T07:31:16.366632+00:00",
+ "last_draft_at": "2026-12-25T07:46:02.202399+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-25T07:30:40.832207+00:00",
  "run_log": [
-  "12-25 05:16:15 run start",
-  "12-25 05:16:17 listening 11 min",
-  "12-25 05:28:02 listening done",
-  "12-25 05:28:02 run end after 706 s",
   "12-25 05:30:41 run start",
   "12-25 05:31:26 listening 11 min",
   "12-25 05:42:20 listening done",
@@ -14261,7 +14160,11 @@
   "12-25 07:30:40 run start",
   "12-25 07:31:25 listening 11 min",
   "12-25 07:42:19 listening done",
-  "12-25 07:42:19 run end after 698 s"
+  "12-25 07:42:19 run end after 698 s",
+  "12-25 07:46:01 run start",
+  "12-25 07:46:03 listening 11 min",
+  "12-25 07:57:48 listening done",
+  "12-25 07:57:48 run end after 706 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
