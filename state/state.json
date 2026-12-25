@@ -14118,17 +14118,13 @@
    "ebc5f6a75f"
   ]
  ],
- "last_draft_at": "2026-12-25T08:00:55.081489+00:00",
+ "last_draft_at": "2026-12-25T08:15:44.463802+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-25T07:30:40.832207+00:00",
  "run_log": [
-  "12-25 05:45:43 run start",
-  "12-25 05:45:53 listening 11 min",
-  "12-25 05:57:13 listening done",
-  "12-25 05:57:13 run end after 690 s",
   "12-25 06:00:46 run start",
   "12-25 06:00:56 listening 11 min",
   "12-25 06:12:15 listening done",
@@ -14164,7 +14160,11 @@
   "12-25 08:00:54 run start",
   "12-25 08:01:04 listening 11 min",
   "12-25 08:12:24 listening done",
-  "12-25 08:12:24 run end after 689 s"
+  "12-25 08:12:24 run end after 689 s",
+  "12-25 08:15:43 run start",
+  "12-25 08:15:54 listening 11 min",
+  "12-25 08:27:13 listening done",
+  "12-25 08:27:13 run end after 689 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -22030,7 +22030,7 @@
    }
   },
   "2026-12-24": {
-   "status": "asked",
+   "status": "building",
    "plan": {
     "parts": [
      {
@@ -22117,7 +22117,30 @@
    ],
    "asked_at": "2026-12-25T05:03:12.073760+00:00",
    "test": false,
-   "msg_id": 1950
+   "msg_id": 1950,
+   "approved_by": "auto",
+   "approved_at": "2026-12-25T08:15:44.001644+00:00",
+   "dispatch_at": "2026-12-25T08:15:44.001651+00:00",
+   "dispatch_tries": 1,
+   "headlines": [
+    "Senate Republicans plan to block Donald Trump Red Cross deal",
+    "Congress plans scrutiny of Trump administration policies and finances",
+    "US wildlife officials surprised by endangered species law proposal",
+    "Defense Secretary Pete Hegseth approves Pentagon assistance to ICE",
+    "Judge blocks ICE from removing online locator for detainees",
+    "Judges rule against ICE in separate detention and arrest cases",
+    "Talk of potential US military action against Cuba increases",
+    "Three children found dead in missing boat search off Tasmania",
+    "UK announces funding for mothers and newborn babies in Gaza and the West Bank",
+    "Dutch court bans Meta smart glasses in the Netherlands",
+    "Bolivian rescuers free twenty-six miners trapped underground for two days",
+    "Singapore faces criminal charges against Megaspeed in chip scandal",
+    "Winter weather brings travel disruptions across the United States",
+    "Zimbabwe activist Rutendo Matinyarare killed in South Africa double murder",
+    "Lightning strike kills six people in South Africa",
+    "Christmas Eve storms bring floods and travel disruption across US",
+    "Russia and Ukraine trade holiday truce violation accusations"
+   ]
   }
  },
  "run_once_done": [
