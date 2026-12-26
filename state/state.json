@@ -1,100 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "63026883ed": {
-   "id": "63026883ed",
-   "headline": "Drone strike in Iraq kills several Iranians",
-   "summary": "A drone strike in Iraq killed several Iranians and damaged a civilian vehicle. Iraq's prime minister condemned the attack as a violation of the country's sovereignty without naming a party responsible. Meanwhile, Kataib Hezbollah blamed the Zionist-American enemy.",
-   "label": "CONFLICT",
-   "hook": "",
-   "key_points": [
-    "The attack targeted a civilian vehicle in southern Iraq.",
-    "Kataib Hezbollah blamed the Zionist-American enemy.",
-    "Iraq's prime minister condemned the sovereignty violation."
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#Iraq",
-    "#DroneStrike",
-    "#WorldNews"
-   ],
-   "sources": [
-    "Al Jazeera",
-    "New York Times"
-   ],
-   "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
-   "links": [
-    [
-     "New York Times",
-     "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html"
-    ],
-    [
-     "Al Jazeera",
-     "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss"
-    ]
-   ],
-   "bg": {
-    "type": "photo",
-    "photos": [
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/DJI_-_Drohne_Mavic_Air_2.JPG/1920px-DJI_-_Drohne_Mavic_Air_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "C.Stadler/Bwag / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "score": 8,
-      "shows": "drone in flight"
-     }
-    ],
-    "file_photo": true
-   },
-   "img_post": {
-    "headline": "Drone strike in Iraq kills several Iranians",
-    "people": [],
-    "image_query": "Baghdad cityscape",
-    "image_queries": [
-     "Baghdad streets",
-     "Iraqi flag",
-     "Southern Iraq landscape",
-     "Government palace Baghdad"
-    ],
-    "image_style": "incident",
-    "location": "Iraq",
-    "nearby_city": "Baghdad, Iraq",
-    "event_query": "Iraq drone strike aftermath",
-    "topic_photo": "military drone",
-    "label": "CONFLICT",
-    "action_subject": "damaged civilian vehicle",
-    "news_time": "2026-12-21T23:38:01+00:00"
-   },
-   "created_at": "2026-12-22T03:46:35.340575+00:00",
-   "news_time": "2026-12-21T23:38:01+00:00",
-   "news_latest": "2026-12-22T03:32:58+00:00",
-   "importance": 9,
-   "caption": "Drone strike in Iraq kills several Iranians\n\nA drone strike in Iraq killed several Iranians and damaged a civilian vehicle. Iraq's prime minister condemned the attack as a violation of the country's sovereignty without naming a party responsible. Meanwhile, Kataib Hezbollah blamed the Zionist-American enemy.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Iraq #DroneStrike #WorldNews #7SeasNews",
-   "photo_line": "📷 8/10 drone in flight · FILE PHOTO",
-   "status": "posted",
-   "tg_message_id": 1864,
-   "tg_file_id": "AgACAgUAAxkDAAIHSGsp8qXRLPGy54rBejjMUUWn3ShUAALgFWsb0sFRVXn0BCN3SBE2AQADAgADdwADPQQ",
-   "queued_at": "2026-12-22T03:46:46.196484+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-22T03:46:46.196504+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122122616991548584",
-   "posted_at": "2026-12-22T03:46:46.555908+00:00",
-   "log_text": "✅ <b>Published</b> · Dec 21 · 10:46 PM New York · 9:16 AM Sri Lanka\n\n<b>Drone strike in Iraq kills several Iranians</b>\n<i>Al Jazeera, New York Times</i>\n🟢 <b>Latest:</b> 9:02 AM Sri Lanka (13 min ago) · first reported 5:08 AM\n📷 8/10 drone in flight · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122122616991548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “Drone strikes kill people at displacement camp in Sudan”. Tap 🗑 Delete if it's the same news.</i>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 1582,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122122616991548584_1501168944677229",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-25T03:31:21.303653+00:00"
-  },
   "ad87daf5da": {
    "id": "ad87daf5da",
    "headline": "Red Cross denies consultation on headquarters sale to Trump foundation",
@@ -11401,17 +11307,13 @@
    "c89fbb4aa1"
   ]
  ],
- "last_draft_at": "2026-12-26T03:30:50.261911+00:00",
+ "last_draft_at": "2026-12-26T03:45:37.337273+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-26T03:01:49.626753+00:00",
  "run_log": [
-  "12-26 01:30:39 run start",
-  "12-26 01:30:59 listening 11 min",
-  "12-26 01:42:17 listening done",
-  "12-26 01:42:17 run end after 698 s",
   "12-26 01:45:34 run start",
   "12-26 01:45:43 listening 11 min",
   "12-26 01:57:01 listening done",
@@ -11447,7 +11349,11 @@
   "12-26 03:30:49 run start",
   "12-26 03:31:08 listening 11 min",
   "12-26 03:42:28 listening done",
-  "12-26 03:42:28 run end after 699 s"
+  "12-26 03:42:28 run end after 699 s",
+  "12-26 03:45:36 run start",
+  "12-26 03:45:56 listening 11 min",
+  "12-26 03:57:15 listening done",
+  "12-26 03:57:15 run end after 698 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
