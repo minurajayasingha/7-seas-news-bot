@@ -1,100 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "691366f641": {
-   "id": "691366f641",
-   "headline": "Mudslide in Peru kills at least 23 people",
-   "summary": "A mudslide swept away multiple vehicles, including two passenger buses, in Peru. According to officials, at least 23 people died and 38 others sustained injuries.",
-   "label": "WORLD",
-   "hook": "",
-   "key_points": [
-    "Vehicles and passenger buses were swept away.",
-    "Children were among the victims.",
-    "Heavy rains accompanied the El Niño event."
-   ],
-   "breaking": true,
-   "hashtags": [
-    "#Peru",
-    "#Mudslide",
-    "#WorldNews"
-   ],
-   "sources": [
-    "ABC News",
-    "UPI"
-   ],
-   "link": "https://www.upi.com/Top_News/World-News/2026/12/22/latam-peru-puno-mudslide-rescue/1341797967657/",
-   "links": [
-    [
-     "UPI",
-     "https://www.upi.com/Top_News/World-News/2026/12/22/latam-peru-puno-mudslide-rescue/1341797967657/"
-    ],
-    [
-     "ABC News",
-     "https://abcnews.com/International/wireStory/landslide-kills-23-peru-el-nio-brings-heavy-139127392"
-    ]
-   ],
-   "bg": {
-    "type": "map",
-    "photos": [],
-    "location": "Puno, Peru",
-    "lat": -15.84333333,
-    "lon": -70.02361111,
-    "country": "Peru",
-    "state": "",
-    "_loaded": 0
-   },
-   "img_post": {
-    "headline": "Mudslide in Peru kills at least 23 people",
-    "people": [],
-    "image_query": "Puno Peru landscape",
-    "image_queries": [
-     "Andes mountains highway",
-     "Peruvian highway",
-     "emergency response vehicles",
-     "rescue operation scene"
-    ],
-    "image_style": "incident",
-    "location": "Puno, Peru",
-    "nearby_city": "Lima, Peru",
-    "event_query": "Peru mudslide disaster",
-    "topic_photo": "heavy rain",
-    "label": "WORLD",
-    "action_subject": "mudslide disaster response",
-    "news_time": "2026-12-22T19:01:34+00:00"
-   },
-   "created_at": "2026-12-22T19:46:23.284022+00:00",
-   "news_time": "2026-12-22T19:01:34+00:00",
-   "news_latest": "2026-12-22T19:37:57+00:00",
-   "importance": 8,
-   "caption": "🚨 BREAKING: Mudslide in Peru kills at least 23 people\n\nA mudslide swept away multiple vehicles, including two passenger buses, in Peru. According to officials, at least 23 people died and 38 others sustained injuries.\n\nWhat we know so far:\n• Vehicles and passenger buses were swept away.\n• Children were among the victims.\n• Heavy rains accompanied the El Niño event.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Peru #Mudslide #WorldNews #7SeasNews",
-   "photo_line": "📷 news map (no fitting photo)",
-   "status": "posted",
-   "tg_message_id": 1885,
-   "tg_file_id": "AgACAgUAAxkDAAIHXWsq05FNZdBx9esu8dXIzF-zw27dAAKBF2sbkm1ZVXBSGiD6mqJBAQADAgADdwADPQQ",
-   "queued_at": "2026-12-22T19:46:25.368643+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-22T19:46:25.368667+00:00",
-   "post_label": "🤖 Auto-posting + Reel",
-   "fb_post_id": "1413030521900096_122122823817548584",
-   "posted_at": "2026-12-22T19:46:25.678536+00:00",
-   "log_text": "✅ <b>Published</b> · Dec 22 · 2:46 PM New York · 1:16 AM Sri Lanka\n\n<b>Mudslide in Peru kills at least 23 people</b>\n<i>ABC News, UPI</i>\n🟢 <b>Latest:</b> 1:07 AM Sri Lanka (8 min ago) · first reported 12:31 AM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122122823817548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “Floods and landslides kill at least 19 people in Ecuador”. Tap 🗑 Delete if it's the same news.</i>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 1602,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122122823817548584_2666158327141078",
-   "fb_story_id": "2356273048557029",
-   "fb_reel_id": "1512045787522765",
-   "reel_status": "live",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-25T19:00:57.223056+00:00"
-  },
   "0001cc48e5": {
    "id": "0001cc48e5",
    "headline": "White House names Jarrod Agen as next communications director",
@@ -7141,11 +7047,106 @@
     "shares": 0
    },
    "stats_at": "2026-12-26T19:31:04.014893+00:00"
+  },
+  "264e820c38": {
+   "id": "264e820c38",
+   "headline": "Trump announces plans to sign chip export control bill",
+   "summary": "President Trump says he will sign a bill to restrict China's access to advanced computer chips. The Trump administration is also weighing possible military action in Cuba, according to reports.",
+   "label": "US POLITICS",
+   "hook": "Can the US successfully block access to advanced computer chips?",
+   "key_points": [
+    "Trump plans to sign the export control legislation.",
+    "The Pentagon is weighing action in Cuba.",
+    "China's access to computer chips is restricted."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USPolitics",
+    "#China",
+    "#Technology"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "CBS News"
+   ],
+   "link": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Silicon_chip_from_a_computer_laser_mouse_under_a_microscope_50%D1%85.jpg/1920px-Silicon_chip_from_a_computer_laser_mouse_under_a_microscope_50%D1%85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Original: Alexander Klepnev Derivative work: IamMM / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 8,
+      "shows": "computer chip microcircuits"
+     }
+    ],
+    "file_photo": true,
+    "inset": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg/1280px-January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Daniel Torok / Wikimedia Commons (Public domain)",
+     "short": "WIKIMEDIA COMMONS",
+     "score": 7,
+     "shows": "portrait of Donald Trump"
+    }
+   },
+   "img_post": {
+    "headline": "Trump announces plans to sign chip export control bill",
+    "people": [
+     "Donald Trump"
+    ],
+    "image_query": "US Capitol building",
+    "image_queries": [
+     "Pentagon building",
+     "computer processor chips",
+     "White House",
+     "Capitol Hill"
+    ],
+    "image_style": "scene",
+    "location": "Washington, US",
+    "nearby_city": "Washington, DC",
+    "event_query": "US Congress building",
+    "topic_photo": "microchip",
+    "label": "US POLITICS",
+    "action_subject": "computer chips",
+    "news_time": "2026-12-26T15:50:00+00:00"
+   },
+   "created_at": "2026-12-26T19:43:26.845144+00:00",
+   "news_time": "2026-12-26T15:50:00+00:00",
+   "news_latest": "2026-12-26T19:04:00+00:00",
+   "importance": 7,
+   "caption": "Trump announces plans to sign chip export control bill\n\nPresident Trump says he will sign a bill to restrict China's access to advanced computer chips. The Trump administration is also weighing possible military action in Cuba, according to reports.\n\n💬 Can the US successfully block access to advanced computer chips?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USPolitics #China #Technology #7SeasNews",
+   "photo_line": "📷 7/10 portrait of Donald Trump · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1975,
+   "tg_file_id": "AgACAgUAAxkDAAIHt2swGOBLQXwfIfiME4VDs2e6rMxAAAL2FmsbwqOBVZ5ZUB8aMxx6AQADAgADdwADPQQ",
+   "queued_at": "2026-12-26T19:43:29.309849+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-26T19:43:29.309883+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122123949453548584",
+   "posted_at": "2026-12-26T19:43:29.601225+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 26 · 2:43 PM New York · 1:13 AM Sri Lanka\n\n<b>Trump announces plans to sign chip export control bill</b>\n<i>Al Jazeera, CBS News</i>\n🟢 <b>Latest:</b> 12:34 AM Sri Lanka (39 min ago) · first reported 9:20 PM\n📷 7/10 portrait of Donald Trump · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122123949453548584\">Open on Facebook</a>\n\n⚠️ <i>Looks like an earlier post: “President Trump considers chip export bill passed by Congress”. Tap 🗑 Delete if it's the same news.</i>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1696,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122123949453548584_1683169556623343"
   }
  },
  "seen_links": [
-  "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
-  "https://www.washingtonexaminer.com/news/4829669/trump-china-trade-truce-continue-buy-more-soybeans/",
   "https://thehill.com/homenews/senate/6271911-schumer-endorses-house-funding-bill/",
   "https://www.foxnews.com/politics/1-15t-pentagon-bill-jeopardy-house-senate-dig",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-files-transparency-act-b3100568.html",
@@ -9143,51 +9144,11 @@
   "https://www.independent.co.uk/news/world/americas/four-dead-christmas-stabbing-family-children-b3108678.html",
   "https://www.nbcnews.com/news/us-news/four-dead-florida-man-told-911-killed-family-stabbing-christmas-weeken-rcna616315",
   "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss"
+  "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
+  "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+  "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/"
  ],
  "recent_topics": [
-  [
-   "2026-12-23T19:48:49.594145+00:00",
-   [
-    "accommodation",
-    "ambassador",
-    "build",
-    "canada",
-    "damag",
-    "deadly",
-    "diplomatic",
-    "kyiv",
-    "residential",
-    "russian",
-    "school",
-    "strik",
-    "summon"
-   ],
-   "3852317b62"
-  ],
-  [
-   "2026-12-23T19:49:08.133564+00:00",
-   [
-    "becaus",
-    "claim",
-    "commercial",
-    "defend",
-    "down",
-    "dron",
-    "extensively",
-    "restriction",
-    "slow",
-    "spacex",
-    "spe",
-    "starlink",
-    "terminal",
-    "ukrain",
-    "unauthoriz",
-    "use",
-    "used"
-   ],
-   "19f1ca20bf"
-  ],
   [
    "2026-12-23T20:16:44.220264+00:00",
    [
@@ -10938,19 +10899,36 @@
     "turkey"
    ],
    "48bf71ab20"
+  ],
+  [
+   "2026-12-26T19:43:29.309734+00:00",
+   [
+    "access",
+    "action",
+    "bill",
+    "block",
+    "can",
+    "china",
+    "chip",
+    "cuba",
+    "export",
+    "he'll",
+    "pentagon",
+    "restrict",
+    "sign",
+    "trump",
+    "weigh"
+   ],
+   "264e820c38"
   ]
  ],
- "last_draft_at": "2026-12-26T19:31:19.910661+00:00",
+ "last_draft_at": "2026-12-26T19:43:09.538945+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-26T19:31:04.014893+00:00",
  "run_log": [
-  "12-26 17:12:21 listening done",
-  "12-26 17:12:21 run end after 698 s",
-  "12-26 17:15:50 run start",
-  "12-26 17:18:34 listening 9 min",
   "12-26 17:27:22 listening done",
   "12-26 17:27:22 run end after 692 s",
   "12-26 17:30:50 run start",
@@ -10986,13 +10964,15 @@
   "12-26 19:31:03 run start",
   "12-26 19:31:20 listening 11 min",
   "12-26 19:42:38 listening done",
-  "12-26 19:42:38 run end after 695 s"
+  "12-26 19:42:38 run end after 695 s",
+  "12-26 19:43:09 run start",
+  "12-26 19:43:46 listening 11 min",
+  "12-26 19:54:40 listening done",
+  "12-26 19:54:40 run end after 691 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1920px-Exterior_of_Supreme_Court_Building_20240601.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/HK_Central_Connaught_Road_Central_near_City_Hall_view_office_buildings_Cheung_Kong_Center_n_Bank_of_China_Tower_n_Hong_Kong_Club_March_2026_N13P_01.jpg/1920px-HK_Central_Connaught_Road_Central_near_City_Hall_view_office_buildings_Cheung_Kong_Center_n_Bank_of_China_Tower_n_Hong_Kong_Club_March_2026_N13P_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Lebanese_Demonstrators_on_14_February.jpg/1920px-Lebanese_Demonstrators_on_14_February.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Skyline_of_Santiago_with_San_Crist%C3%B3bal_hill_at_the_back_%28Northeast_view_02%29.JPG/1920px-Skyline_of_Santiago_with_San_Crist%C3%B3bal_hill_at_the_back_%28Northeast_view_02%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Athens%2C_Greece_Skyline_from_Mount_Lycabettus_%285987127852%29.jpg/1920px-Athens%2C_Greece_Skyline_from_Mount_Lycabettus_%285987127852%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -11030,11 +11010,13 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1920px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/National_Museum_of_Serbia_at_the_Republic_Square%2C_Belgrade_2022.jpg/1920px-National_Museum_of_Serbia_at_the_Republic_Square%2C_Belgrade_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/FEMA_-_34519_-_A_large_animal_rescue_group_attempt_to_heard_stranded_cattle_in_Missouri.jpg/1920px-FEMA_-_34519_-_A_large_animal_rescue_group_attempt_to_heard_stranded_cattle_in_Missouri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/NYC_Polizist_beim_Aufschreiben-20090522-RM-125131.jpg/1920px-NYC_Polizist_beim_Aufschreiben-20090522-RM-125131.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/NYC_Polizist_beim_Aufschreiben-20090522-RM-125131.jpg/1920px-NYC_Polizist_beim_Aufschreiben-20090522-RM-125131.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Silicon_chip_from_a_computer_laser_mouse_under_a_microscope_50%D1%85.jpg/1920px-Silicon_chip_from_a_computer_laser_mouse_under_a_microscope_50%D1%85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg/1280px-January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
-    "t": "2026-12-17T18:02:17.371822+00:00",
+    "t": "2026-12-26T19:43:24.470125+00:00",
     "photos": [
      {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -11056,15 +11038,22 @@
       "only": true
      },
      {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg/1280px-January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Daniel Torok / Wikimedia Commons (Public domain)",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Donald_Trump_August_19%2C_2015_rotated.jpg/1280px-Donald_Trump_August_19%2C_2015_rotated.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Michael Vadon / Wikimedia Commons (CC BY-SA 2.0)",
       "short": "WIKIMEDIA COMMONS",
       "portrait": true,
       "only": true
      },
      {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Donald_Trump_rally_in_Huntington_%28a%29_.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "credit": "Office of the President of the United States / Wikimedia Commons (Public domain)",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Donald_Trump_August_19%2C_2015.jpg/1280px-Donald_Trump_August_19%2C_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Michael Vadon / Wikimedia Commons (CC BY-SA 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg/1280px-January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Daniel Torok / Wikimedia Commons (Public domain)",
       "short": "WIKIMEDIA COMMONS",
       "portrait": true,
       "only": true
@@ -11077,8 +11066,8 @@
       "only": true
      },
      {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Donald_Trump_in_Ypsilanti_%2833998674940%29.jpg/1280px-Donald_Trump_in_Ypsilanti_%2833998674940%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "The White House from Washington, DC / Wikimedia Commons (Public domain)",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Donald_Trump_at_Fort_Drum_2018_06.jpg/1280px-Donald_Trump_at_Fort_Drum_2018_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "U.S. Army photo by Sgt. Thomas Scaggs / Wikimedia Commons (Public domain)",
       "short": "WIKIMEDIA COMMONS",
       "portrait": false,
       "only": true
@@ -11091,8 +11080,8 @@
       "only": true
      },
      {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg/1280px-Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Master Sgt. Michel Sauret / Wikimedia Commons (Public domain)",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Donald_Trump_New_Hampshire_Town_Hall.jpg/1280px-Donald_Trump_New_Hampshire_Town_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Michael Vadon / Wikimedia Commons (CC BY-SA 2.0)",
       "short": "WIKIMEDIA COMMONS",
       "portrait": false,
       "only": false
@@ -11105,8 +11094,8 @@
       "only": false
      },
      {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Donald_Trump_New_Hampshire_Town_Hall.jpg/1280px-Donald_Trump_New_Hampshire_Town_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Michael Vadon / Wikimedia Commons (CC BY-SA 2.0)",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg/1280px-Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Master Sgt. Michel Sauret / Wikimedia Commons (Public domain)",
       "short": "WIKIMEDIA COMMONS",
       "portrait": false,
       "only": false
@@ -15068,7 +15057,6 @@
    }
   },
   "recent_ideas": [
-   "department of the interior building",
    "washington, d.c., us",
    "courtroom",
    "court building",
@@ -15079,19 +15067,10 @@
    "military patrol vehicles",
    "united states",
    "flood rescue boat",
-   "police officers at work"
+   "police officers at work",
+   "computer chips"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Mount_Washington_Hotel_Resort_golf_course.JPG/1920px-Mount_Washington_Hotel_Resort_golf_course.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|bccd1275": {
-    "s": 0,
-    "w": "geese on golf course",
-    "p": "photo shows a golf course with geese, not a Florida resort summit"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Doral%2C_FL%2C_USA_-_panoramio.jpg/1920px-Doral%2C_FL%2C_USA_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|bccd1275": {
-    "s": 0,
-    "w": "American flag and palm trees",
-    "p": "photo does not show a summit or political meeting"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Democratic_National_Convention_-_Invesco_during_Teresa_Asenap%27s_remarks_%282808849337%29.jpg/1920px-Democratic_National_Convention_-_Invesco_during_Teresa_Asenap%27s_remarks_%282808849337%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|1f7a27ea": {
     "s": 0,
     "w": "crowd at stadium",
@@ -17581,6 +17560,16 @@
     "s": 0,
     "w": "person looking out aircraft window",
     "p": "photo does not show police or emergency crew"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Silicon_chip_from_a_computer_laser_mouse_under_a_microscope_50%D1%85.jpg/1920px-Silicon_chip_from_a_computer_laser_mouse_under_a_microscope_50%D1%85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|8d72d4d3": {
+    "s": 8,
+    "w": "computer chip microcircuits",
+    "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg/1280px-January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Donald Trump": {
+    "s": 7,
+    "w": "portrait of Donald Trump",
+    "p": ""
    }
   }
  },
@@ -17592,10 +17581,10 @@
   "2026-12-23": 28,
   "2026-12-24": 17,
   "2026-12-25": 8,
-  "2026-12-26": 12
+  "2026-12-26": 13
  },
- "last_auto_at": "2026-12-26T19:16:22.369912+00:00",
- "last_post_at": "2026-12-26T19:16:28.072774+00:00",
+ "last_auto_at": "2026-12-26T19:43:29.601225+00:00",
+ "last_post_at": "2026-12-26T19:43:34.965831+00:00",
  "reels_count": {
   "2026-12-18": 3,
   "2026-12-20": 3,
