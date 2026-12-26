@@ -7045,11 +7045,93 @@
     "shares": 0
    },
    "stats_at": "2026-12-26T20:32:52.964279+00:00"
+  },
+  "f30ca5530b": {
+   "id": "f30ca5530b",
+   "headline": "Houthi drone strike kills seven civilians in Taiz",
+   "summary": "Authorities report that a Houthi drone strike killed seven civilians and wounded 60 others at a Yemeni school. Meanwhile, Saudi authorities report two deaths in Riyadh following an earlier international airport attack.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "A drone struck a school hosting displaced people in Taiz.",
+    "The school attack left 60 others wounded, according to authorities.",
+    "Riyadh experienced two deaths during a recent Houthi attack."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Yemen",
+    "#Taiz",
+    "#Conflict"
+   ],
+   "sources": [
+    "New York Times",
+    "The Guardian"
+   ],
+   "link": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+   "links": [
+    [
+     "New York Times",
+     "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Sana'a, Yemen",
+    "lat": 15.34833333,
+    "lon": 44.20638889,
+    "country": "Yemen",
+    "state": ""
+   },
+   "img_post": {
+    "headline": "Houthi drone strike kills seven civilians in Taiz",
+    "people": [],
+    "image_query": "Taiz city street",
+    "image_queries": [
+     "Yemeni school building",
+     "Riyadh city skyline",
+     "Yemeni government office",
+     "residential area damage"
+    ],
+    "image_style": "incident",
+    "location": "Taiz, Yemen",
+    "nearby_city": "Sana'a, Yemen",
+    "event_query": "Taiz school drone strike",
+    "topic_photo": "school building",
+    "label": "CONFLICT",
+    "action_subject": "military drone",
+    "news_time": "2026-12-26T16:23:08+00:00"
+   },
+   "created_at": "2026-12-26T21:01:19.856263+00:00",
+   "news_time": "2026-12-26T16:23:08+00:00",
+   "news_latest": "2026-12-26T20:45:09+00:00",
+   "importance": 9,
+   "caption": "Houthi drone strike kills seven civilians in Taiz\n\nAuthorities report that a Houthi drone strike killed seven civilians and wounded 60 others at a Yemeni school. Meanwhile, Saudi authorities report two deaths in Riyadh following an earlier international airport attack.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Yemen #Taiz #Conflict #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1976,
+   "tg_file_id": "AgACAgUAAxkDAAIHuGswKyEOzoVbnW2klvLkfeCTt069AAIRF2sbwqOBVbT520C1CAX7AQADAgADdwADPQQ",
+   "queued_at": "2026-12-26T21:01:21.664773+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-26T21:01:21.664794+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122123963205548584",
+   "posted_at": "2026-12-26T21:01:21.960085+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 26 · 4:01 PM New York · 2:31 AM Sri Lanka\n\n<b>Houthi drone strike kills seven civilians in Taiz</b>\n<i>New York Times, The Guardian</i>\n🟢 <b>Latest:</b> 2:15 AM Sri Lanka (16 min ago) · first reported 9:53 PM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122123963205548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1697,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122123963205548584_1476006807952799"
   }
  },
  "seen_links": [
-  "https://thehill.com/homenews/senate/6271911-schumer-endorses-house-funding-bill/",
-  "https://www.foxnews.com/politics/1-15t-pentagon-bill-jeopardy-house-senate-dig",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-files-transparency-act-b3100568.html",
   "https://www.washingtonexaminer.com/news/white-house/4829857/trump-better-things-to-do-sign-epstein-bill/",
   "https://www.euronews.com/2026/12/10/video-shows-crocodiles-gang-allegedly-used-to-disappear-victims-in-ecuador",
@@ -9047,7 +9129,9 @@
   "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
   "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
   "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-  "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/"
+  "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/",
+  "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+  "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
  ],
  "recent_topics": [
   [
@@ -10796,19 +10880,35 @@
     "weigh"
    ],
    "264e820c38"
+  ],
+  [
+   "2026-12-26T21:01:21.664641+00:00",
+   [
+    "attack",
+    "authority",
+    "capital",
+    "city",
+    "dron",
+    "houthi",
+    "kill",
+    "reportedly",
+    "saudi",
+    "school",
+    "seven",
+    "strik",
+    "taiz",
+    "yemeni"
+   ],
+   "f30ca5530b"
   ]
  ],
- "last_draft_at": "2026-12-26T20:45:42.816435+00:00",
+ "last_draft_at": "2026-12-26T21:00:43.303667+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-26T20:32:52.964279+00:00",
  "run_log": [
-  "12-26 18:48:46 run start",
-  "12-26 18:49:48 listening 10 min",
-  "12-26 19:00:15 listening done",
-  "12-26 19:00:15 run end after 689 s",
   "12-26 19:00:43 run start",
   "12-26 19:00:52 listening 11 min",
   "12-26 19:12:11 listening done",
@@ -10844,7 +10944,11 @@
   "12-26 20:45:42 run start",
   "12-26 20:46:02 listening 11 min",
   "12-26 20:57:21 listening done",
-  "12-26 20:57:21 run end after 699 s"
+  "12-26 20:57:21 run end after 699 s",
+  "12-26 21:00:42 run start",
+  "12-26 21:01:37 listening 11 min",
+  "12-26 21:12:30 listening done",
+  "12-26 21:12:30 run end after 707 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -17457,10 +17561,10 @@
   "2026-12-23": 28,
   "2026-12-24": 17,
   "2026-12-25": 8,
-  "2026-12-26": 13
+  "2026-12-26": 14
  },
- "last_auto_at": "2026-12-26T19:43:29.601225+00:00",
- "last_post_at": "2026-12-26T19:43:34.965831+00:00",
+ "last_auto_at": "2026-12-26T21:01:21.960085+00:00",
+ "last_post_at": "2026-12-26T21:01:26.672152+00:00",
  "reels_count": {
   "2026-12-18": 3,
   "2026-12-20": 3,
