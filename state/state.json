@@ -9362,24 +9362,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-23T08:16:31.242157+00:00",
-   [
-    "accus",
-    "buildup",
-    "escalat",
-    "japan",
-    "kcna",
-    "korea",
-    "military",
-    "north",
-    "reckless",
-    "target",
-    "tension",
-    "threaten"
-   ],
-   "7b84895133"
-  ],
-  [
    "2026-12-23T10:01:29.572578+00:00",
    [
     "aftermath",
@@ -11352,17 +11334,13 @@
    "8a2f18fbdb"
   ]
  ],
- "last_draft_at": "2026-12-26T08:01:23.092596+00:00",
+ "last_draft_at": "2026-12-26T08:16:05.097599+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-26T08:00:49.211274+00:00",
  "run_log": [
-  "12-26 05:30:43 run start",
-  "12-26 05:31:16 listening 11 min",
-  "12-26 05:42:09 listening done",
-  "12-26 05:42:09 run end after 685 s",
   "12-26 06:06:01 run start",
   "12-26 06:08:47 listening 9 min",
   "12-26 06:17:34 listening done",
@@ -11398,7 +11376,11 @@
   "12-26 08:00:48 run start",
   "12-26 08:01:32 listening 11 min",
   "12-26 08:12:27 listening done",
-  "12-26 08:12:27 run end after 698 s"
+  "12-26 08:12:27 run end after 698 s",
+  "12-26 08:16:04 run start",
+  "12-26 08:16:05 listening 11 min",
+  "12-26 08:27:48 listening done",
+  "12-26 08:27:48 run end after 704 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
