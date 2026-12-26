@@ -6959,8 +6959,6 @@
   }
  },
  "seen_links": [
-  "https://abcnews.com/International/wireStory/canada-create-foreign-spy-service-gather-intelligence-trade-138819326",
-  "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html",
   "https://www.washingtonpost.com/politics/2026/12/10/michigan-gov-gretchen-whitmer-rules-out-presidential-run/",
   "https://www.independent.co.uk/news/world/americas/us-politics/alexandria-ocasio-cortez-senate-democrats-2028-b3100362.html",
   "https://thehill.com/homenews/senate/6271842-senate-set-vote-shutdown/",
@@ -8958,7 +8956,9 @@
   "https://www.nbcnews.com/weather/storms/post-christmas-travel-and-weather-rcna616486",
   "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
   "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
-  "https://www.washingtonexaminer.com/policy/defense/4844877/lawmakers-both-parties-oppose-military-operation-cuba/"
+  "https://www.washingtonexaminer.com/policy/defense/4844877/lawmakers-both-parties-oppose-military-operation-cuba/",
+  "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss"
  ],
  "recent_topics": [
   [
@@ -10742,19 +10742,33 @@
     "warn"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-26T18:36:36.309723+00:00",
+   [
+    "again",
+    "airport",
+    "beirut",
+    "block",
+    "christma",
+    "hezbollah",
+    "hit",
+    "paus",
+    "protest",
+    "resum",
+    "road",
+    "supporter"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-26T18:25:06.713892+00:00",
+ "last_draft_at": "2026-12-26T18:36:34.307228+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-26T18:24:44.959872+00:00",
  "run_log": [
-  "12-26 16:04:03 listening done",
-  "12-26 16:04:03 run end after 707 s",
-  "12-26 16:04:33 run start",
-  "12-26 16:04:43 listening 11 min",
   "12-26 16:16:02 listening done",
   "12-26 16:16:02 run end after 688 s",
   "12-26 16:16:31 run start",
@@ -10790,7 +10804,11 @@
   "12-26 18:13:06 listening done",
   "12-26 18:13:06 run end after 707 s",
   "12-26 18:24:44 run start",
-  "12-26 18:25:17 listening 11 min"
+  "12-26 18:25:17 listening 11 min",
+  "12-26 18:36:33 run start",
+  "12-26 18:36:36 listening 11 min",
+  "12-26 18:48:20 listening done",
+  "12-26 18:48:20 run end after 706 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
