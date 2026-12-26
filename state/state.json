@@ -7236,11 +7236,97 @@
     "shares": 0
    },
    "stats_at": "2026-12-26T14:15:39.749750+00:00"
+  },
+  "79b1ea711a": {
+   "id": "79b1ea711a",
+   "headline": "Iraq deploys security forces in Baghdad after militia threat",
+   "summary": "Iraq's interior ministry deployed security forces across Baghdad after the Iran-backed militia Kataib Hezbollah threatened the United States embassy. Interior Minister Yasser al-Maliki directed the large-scale security response.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Kataib Hezbollah warned residents to stay away from the embassy.",
+    "The interior ministry issued a heavy security response.",
+    "Forces deployed in large numbers across the capital."
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#Iraq",
+    "#Baghdad",
+    "#MiddleEast"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "The Hill"
+   ],
+   "link": "https://thehill.com/policy/international/6302624-iraq-security-force-response-baghdad/",
+   "links": [
+    [
+     "The Hill",
+     "https://thehill.com/policy/international/6302624-iraq-security-force-response-baghdad/"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Baghdad, Iraq",
+    "lat": 33.31527778,
+    "lon": 44.36611111,
+    "country": "Iraq",
+    "state": "",
+    "_loaded": 0
+   },
+   "img_post": {
+    "headline": "Iraq deploys security forces in Baghdad after militia threat",
+    "people": [],
+    "image_query": "Baghdad skyline",
+    "image_queries": [
+     "US Embassy Baghdad",
+     "Baghdad streets",
+     "Iraqi security forces",
+     "Green Zone Baghdad"
+    ],
+    "image_style": "incident",
+    "location": "Baghdad, Iraq",
+    "nearby_city": "Baghdad, Iraq",
+    "event_query": "Baghdad security deployment",
+    "topic_photo": "police checkpoint",
+    "label": "CONFLICT",
+    "action_subject": "Iraqi security forces on patrol",
+    "news_time": "2026-12-26T12:38:46+00:00"
+   },
+   "created_at": "2026-12-26T15:01:14.072400+00:00",
+   "news_time": "2026-12-26T12:38:46+00:00",
+   "news_latest": "2026-12-26T14:58:04+00:00",
+   "importance": 8,
+   "caption": "🚨 BREAKING: Iraq deploys security forces in Baghdad after militia threat\n\nIraq's interior ministry deployed security forces across Baghdad after the Iran-backed militia Kataib Hezbollah threatened the United States embassy. Interior Minister Yasser al-Maliki directed the large-scale security response.\n\nWhat we know so far:\n• Kataib Hezbollah warned residents to stay away from the embassy.\n• The interior ministry issued a heavy security response.\n• Forces deployed in large numbers across the capital.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Iraq #Baghdad #MiddleEast #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 1969,
+   "tg_file_id": "AgACAgUAAxkDAAIHsWsv1rt6Pi9LS-a4YwzgT4-7XasUAAKjFWsb-n54VXAi7rQHsngmAQADAgADdwADPQQ",
+   "queued_at": "2026-12-26T15:01:16.212034+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-26T15:01:16.212063+00:00",
+   "post_label": "🤖 Auto-posting + Reel",
+   "fb_post_id": "1413030521900096_122123889003548584",
+   "posted_at": "2026-12-26T15:01:16.523019+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 26 · 10:01 AM New York · 8:31 PM Sri Lanka\n\n<b>Iraq deploys security forces in Baghdad after militia threat</b>\n<i>Al Jazeera, The Hill</i>\n🟢 <b>Latest:</b> 8:28 PM Sri Lanka (3 min ago) · first reported 6:08 PM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122123889003548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1689,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122123889003548584_30263101406640833",
+   "fb_story_id": "1189193697303252",
+   "fb_reel_id": "2236337753759231",
+   "reel_status": "live"
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/americas/us-politics/trump-special-title-time-person-of-the-year-loss-b3100429.html",
-  "https://kyivindependent.com/scientists-developing-experimental-military-technology-killed-in-russian-nuclear-plant-blast-reuters-reports/",
   "https://www.independent.co.uk/news/world/europe/sarov-nuclear-explosion-russia-weapons-b3100223.html",
   "https://www.foxnews.com/politics/hawley-force-vote-stock-trading-ban-house-passes-similar-bill",
   "https://www.nbcnews.com/video/house-passes-bill-to-ban-stock-purchases-by-lawmakers-275030597708",
@@ -9238,7 +9324,9 @@
   "https://www.theguardian.com/us-news/2026/dec/26/rupert-murdoch-vance-trump",
   "https://thehill.com/homenews/campaign/6301630-rubio-vance-desantis-sanders-cruz/",
   "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-robots-evacuation-kalynove-b3108588.html",
-  "https://abcnews.com/International/wireStory/ukrainian-soldiers-ground-robot-evacuate-4-civilians-front-139183756"
+  "https://abcnews.com/International/wireStory/ukrainian-soldiers-ground-robot-evacuate-4-civilians-front-139183756",
+  "https://thehill.com/policy/international/6302624-iraq-security-force-response-baghdad/",
+  "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss"
  ],
  "recent_topics": [
   [
@@ -11132,19 +11220,36 @@
     "villag"
    ],
    "11324d7dac"
+  ],
+  [
+   "2026-12-26T15:01:16.211910+00:00",
+   [
+    "across",
+    "baghdad",
+    "deploy",
+    "embassy",
+    "fighter",
+    "forc",
+    "iran-back",
+    "iraq",
+    "issu",
+    "militia",
+    "security",
+    "target",
+    "threat",
+    "threaten",
+    "tighten"
+   ],
+   "79b1ea711a"
   ]
  ],
- "last_draft_at": "2026-12-26T14:45:42.517301+00:00",
+ "last_draft_at": "2026-12-26T15:00:52.077216+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-26T14:15:39.749750+00:00",
  "run_log": [
-  "12-26 12:30:43 run start",
-  "12-26 12:30:53 listening 11 min",
-  "12-26 12:42:12 listening done",
-  "12-26 12:42:12 run end after 688 s",
   "12-26 12:45:33 run start",
   "12-26 12:46:06 listening 11 min",
   "12-26 12:57:00 listening done",
@@ -11180,7 +11285,11 @@
   "12-26 14:45:42 run start",
   "12-26 14:45:51 listening 11 min",
   "12-26 14:57:11 listening done",
-  "12-26 14:57:11 run end after 689 s"
+  "12-26 14:57:11 run end after 689 s",
+  "12-26 15:00:51 run start",
+  "12-26 15:02:08 listening 10 min",
+  "12-26 15:12:36 listening done",
+  "12-26 15:12:36 run end after 704 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -17786,10 +17895,10 @@
   "2026-12-23": 28,
   "2026-12-24": 17,
   "2026-12-25": 8,
-  "2026-12-26": 6
+  "2026-12-26": 7
  },
- "last_auto_at": "2026-12-26T12:18:18.763025+00:00",
- "last_post_at": "2026-12-26T12:18:36.002407+00:00",
+ "last_auto_at": "2026-12-26T15:01:16.523019+00:00",
+ "last_post_at": "2026-12-26T15:01:21.221129+00:00",
  "reels_count": {
   "2026-12-18": 3,
   "2026-12-20": 3,
@@ -17797,7 +17906,7 @@
   "2026-12-22": 3,
   "2026-12-23": 3,
   "2026-12-25": 3,
-  "2026-12-26": 2
+  "2026-12-26": 3
  },
  "roundup": {
   "2026-12-18": {
