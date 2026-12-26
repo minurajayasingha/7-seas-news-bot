@@ -7242,11 +7242,101 @@
     "shares": 0
    },
    "stats_at": "2026-12-26T11:15:42.748116+00:00"
+  },
+  "09670392f8": {
+   "id": "09670392f8",
+   "headline": "Boko Haram attack kills 56 Chadian soldiers",
+   "summary": "According to the army, an assault by Boko Haram in the Lake Chad region killed 56 Chadian soldiers. The armed group stormed a military patrol on Thursday.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "The assault took place on Thursday.",
+    "The attack targeted a military patrol.",
+    "Chad faces a heavy threat from transborder armed groups."
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#Chad",
+    "#BokoHaram",
+    "#WorldNews"
+   ],
+   "sources": [
+    "CBS News",
+    "NPR"
+   ],
+   "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+   "links": [
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/boko-haram-attack-chad/"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/KH-27_Patrol_Boats_%28Brunei_2024%29.jpg/1920px-KH-27_Patrol_Boats_%28Brunei_2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Chin Yu Chu / Wikimedia Commons (CC BY-SA 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 8,
+      "shows": "military patrol boat on trailer"
+     }
+    ],
+    "file_photo": true,
+    "_loaded": 1
+   },
+   "img_post": {
+    "headline": "Boko Haram attack kills 56 Chadian soldiers",
+    "people": [],
+    "image_query": "Lake Chad region landscape",
+    "image_queries": [
+     "Lake Chad landscape",
+     "military checkpoint",
+     "African savanna landscape",
+     "patrol vehicle"
+    ],
+    "image_style": "incident",
+    "location": "Lake Chad, Chad",
+    "nearby_city": "N'Djamena, Chad",
+    "event_query": "Lake Chad military patrol attack",
+    "topic_photo": "military patrol",
+    "label": "CONFLICT",
+    "action_subject": "military patrol vehicles",
+    "news_time": "2026-12-26T10:49:23+00:00"
+   },
+   "created_at": "2026-12-26T11:46:23.349349+00:00",
+   "news_time": "2026-12-26T10:49:23+00:00",
+   "news_latest": "2026-12-26T11:32:03+00:00",
+   "importance": 8,
+   "caption": "🚨 BREAKING: Boko Haram attack kills 56 Chadian soldiers\n\nAccording to the army, an assault by Boko Haram in the Lake Chad region killed 56 Chadian soldiers. The armed group stormed a military patrol on Thursday.\n\nWhat we know so far:\n• The assault took place on Thursday.\n• The attack targeted a military patrol.\n• Chad faces a heavy threat from transborder armed groups.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Chad #BokoHaram #WorldNews #7SeasNews",
+   "photo_line": "📷 8/10 military patrol boat on trailer · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 1966,
+   "tg_file_id": "AgACAgUAAxkDAAIHrmsvqRHKVa-Uzo8EM2aAXG-M1KGSAAJgFWsb-n54VZNjYHlAfjj-AQADAgADdwADPQQ",
+   "queued_at": "2026-12-26T11:46:25.902355+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-26T11:46:25.902395+00:00",
+   "post_label": "🤖 Auto-posting + Reel",
+   "fb_post_id": "1413030521900096_122123843325548584",
+   "posted_at": "2026-12-26T11:46:26.218562+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 26 · 6:46 AM New York · 5:16 PM Sri Lanka\n\n<b>Boko Haram attack kills 56 Chadian soldiers</b>\n<i>CBS News, NPR</i>\n🟢 <b>Latest:</b> 5:02 PM Sri Lanka (14 min ago) · first reported 4:19 PM\n📷 8/10 military patrol boat on trailer · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122123843325548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1685,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122123843325548584_30212290511735799",
+   "fb_story_id": "1186772067187059",
+   "fb_reel_id": "1525292856234430",
+   "reel_status": "live"
   }
  },
  "seen_links": [
-  "https://www.axios.com/2026/12/10/cpi-inflation-november-fed",
-  "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
   "https://www.nbcnews.com/business/economy/november-cpi-inflation-cooled-slightly-rcna613373",
   "https://www.independent.co.uk/news/world/europe/nobel-peace-prize-winner-navi-pillay-trump-b3100450.html",
   "https://www.aljazeera.com/sports/2026/12/10/fifa-peace-prize-wont-be-awarded-this-year-amid-uncertain-future-reports?traffic_source=rss",
@@ -9244,7 +9334,9 @@
   "https://abcnews.com/International/wireStory/death-toll-congos-ebola-outbreak-surpasses-7000-people-139184347",
   "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
   "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
-  "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html"
+  "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+  "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+  "https://www.cbsnews.com/news/boko-haram-attack-chad/"
  ],
  "recent_topics": [
   [
@@ -11173,19 +11265,38 @@
     "trump"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-26T11:46:25.902224+00:00",
+   [
+    "50",
+    "56",
+    "army",
+    "attack",
+    "boko",
+    "border",
+    "chad",
+    "chadian",
+    "dozen",
+    "haram",
+    "jihadist",
+    "kill",
+    "near",
+    "niger",
+    "soldier",
+    "surg",
+    "violenc"
+   ],
+   "09670392f8"
   ]
  ],
- "last_draft_at": "2026-12-26T11:30:38.684681+00:00",
+ "last_draft_at": "2026-12-26T11:45:40.741128+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-26T11:15:42.748116+00:00",
  "run_log": [
-  "12-26 09:18:53 run start",
-  "12-26 09:19:11 listening 11 min",
-  "12-26 09:30:30 listening done",
-  "12-26 09:30:30 run end after 696 s",
   "12-26 09:31:04 run start",
   "12-26 09:33:16 listening 9 min",
   "12-26 09:42:31 listening done",
@@ -11221,12 +11332,15 @@
   "12-26 11:30:38 run start",
   "12-26 11:30:57 listening 11 min",
   "12-26 11:42:15 listening done",
-  "12-26 11:42:15 run end after 697 s"
+  "12-26 11:42:15 run end after 697 s",
+  "12-26 11:45:40 run start",
+  "12-26 11:47:06 listening 10 min",
+  "12-26 11:57:10 listening done",
+  "12-26 11:57:10 run end after 690 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Skyline_of_Pyongyang_16.JPG/1920px-Skyline_of_Pyongyang_16.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Sky_above_the_Belgrade_city_center.jpg/1920px-Sky_above_the_Belgrade_city_center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Jamie_Raskin_at_GW_01.jpg/1280px-Jamie_Raskin_at_GW_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Clay_County_Courthouse_courtroom_in_2007.jpg/1920px-The_Clay_County_Courthouse_courtroom_in_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -11265,7 +11379,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Havana_street_view.jpg/1920px-Havana_street_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Rep._Robert_Garcia_-_118th_Congress.jpg/1280px-Rep._Robert_Garcia_-_118th_Congress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Starstreak_launcher_on_Dartmoor.jpg/1920px-Starstreak_launcher_on_Dartmoor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Parque_Nacional_das_Emas_Mario_Barroso_1.jpg/1920px-Parque_Nacional_das_Emas_Mario_Barroso_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Parque_Nacional_das_Emas_Mario_Barroso_1.jpg/1920px-Parque_Nacional_das_Emas_Mario_Barroso_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/KH-27_Patrol_Boats_%28Brunei_2024%29.jpg/1920px-KH-27_Patrol_Boats_%28Brunei_2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -15303,7 +15418,6 @@
    }
   },
   "recent_ideas": [
-   "house chamber, united states capitol",
    "courtroom",
    "havana skyline",
    "courtroom",
@@ -15314,14 +15428,10 @@
    "flooded street",
    "havana, cuba",
    "missile launch",
-   "wildfire firefighters"
+   "wildfire firefighters",
+   "military patrol vehicles"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Pr%C3%A6sident_Joe_Biden_m%C3%B8des_med_Premierminister_Benjamin_Netanyahu.jpg/1280px-Pr%C3%A6sident_Joe_Biden_m%C3%B8des_med_Premierminister_Benjamin_Netanyahu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Benjamin Netanyahu": {
-    "s": 0,
-    "w": "Biden and Netanyahu meeting",
-    "p": "Headline is about Gadi Eisenkot becoming prime minister, but the photo shows Ben"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1920px-Building_of_the_United_States_Supreme_Court.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|dad84870": {
     "s": 7,
     "w": "Supreme Court building",
@@ -17816,6 +17926,11 @@
     "s": 10,
     "w": "firefighters fighting wildfire",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/KH-27_Patrol_Boats_%28Brunei_2024%29.jpg/1920px-KH-27_Patrol_Boats_%28Brunei_2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|c7f7752a": {
+    "s": 8,
+    "w": "military patrol boat on trailer",
+    "p": ""
    }
   }
  },
@@ -17827,10 +17942,10 @@
   "2026-12-23": 28,
   "2026-12-24": 17,
   "2026-12-25": 8,
-  "2026-12-26": 3
+  "2026-12-26": 4
  },
- "last_auto_at": "2026-12-26T10:31:13.963571+00:00",
- "last_post_at": "2026-12-26T10:31:19.453829+00:00",
+ "last_auto_at": "2026-12-26T11:46:26.218562+00:00",
+ "last_post_at": "2026-12-26T11:46:30.854041+00:00",
  "reels_count": {
   "2026-12-18": 3,
   "2026-12-20": 3,
@@ -17838,7 +17953,7 @@
   "2026-12-22": 3,
   "2026-12-23": 3,
   "2026-12-25": 3,
-  "2026-12-26": 1
+  "2026-12-26": 2
  },
  "roundup": {
   "2026-12-18": {
