@@ -7042,8 +7042,6 @@
   }
  },
  "seen_links": [
-  "https://www.washingtonpost.com/national-security/2026/12/10/top-democrat-says-he-will-call-rubio-testify-before-house-committee/",
-  "https://thehill.com/homenews/house/6272471-boebert-ethics-cleared-misconduct/",
   "https://www.upi.com/Top_News/US/2026/12/10/maxine-waters-elected-chair-financial-committee/9981796925644/",
   "https://www.foxnews.com/politics/lauren-boebert-cleared-ethics-committee-over-sexual-misconduct-allegations",
   "https://www.washingtonexaminer.com/news/entertainment/4829682/hollywood-lobby-congress-federal-film-tax-credit/",
@@ -9041,7 +9039,9 @@
   "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
   "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
   "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
-  "https://www.independent.co.uk/news/world/middle-east/lebabon-israel-strikes-hezbollah-beirut-b3108719.html"
+  "https://www.independent.co.uk/news/world/middle-east/lebabon-israel-strikes-hezbollah-beirut-b3108719.html",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
  ],
  "recent_topics": [
   [
@@ -10668,19 +10668,32 @@
     "worst"
    ],
    "d696d1a197"
+  ],
+  [
+   "2026-12-27T05:31:04.996421+00:00",
+   [
+    "activity",
+    "ambassador",
+    "attention",
+    "cuba",
+    "draw",
+    "ever",
+    "isolat",
+    "military",
+    "most",
+    "regim",
+    "shaky"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-27T05:15:41.883678+00:00",
+ "last_draft_at": "2026-12-27T05:30:44.850309+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-27T04:45:59.141200+00:00",
  "run_log": [
-  "12-27 03:06:46 run start",
-  "12-27 03:07:26 listening 11 min",
-  "12-27 03:18:19 listening done",
-  "12-27 03:18:19 run end after 692 s",
   "12-27 03:18:46 run start",
   "12-27 03:19:06 listening 11 min",
   "12-27 03:30:25 listening done",
@@ -10716,7 +10729,11 @@
   "12-27 05:15:41 run start",
   "12-27 05:15:50 listening 11 min",
   "12-27 05:27:09 listening done",
-  "12-27 05:27:09 run end after 687 s"
+  "12-27 05:27:09 run end after 687 s",
+  "12-27 05:30:44 run start",
+  "12-27 05:31:05 listening 11 min",
+  "12-27 05:42:24 listening done",
+  "12-27 05:42:24 run end after 700 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
