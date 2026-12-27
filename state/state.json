@@ -5828,13 +5828,93 @@
     "shares": 0
    },
    "stats_at": "2026-12-27T22:45:34.876131+00:00"
+  },
+  "1f792099a1": {
+   "id": "1f792099a1",
+   "headline": "Boat accident kills at least six people in Ecuador",
+   "summary": "At least six people died when a boat capsized off the coast of Ecuador in the Esmeraldas province. Three people, including a teenager, remain missing following the accident amid heavy rains linked to El Nino.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "The capsizing occurred in the Esmeraldas province",
+    "Three people remain missing including a teenager",
+    "Heavy rains and floods were linked to El Nino"
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Ecuador",
+    "#WorldNews",
+    "#Weather"
+   ],
+   "sources": [
+    "ABC News",
+    "Al Jazeera"
+   ],
+   "link": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/International/wireStory/6-killed-boat-capsizes-off-ecuadors-coast-heavy-139197961"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Esmeraldas Province, Ecuador",
+    "lat": 0.66666667,
+    "lon": -79.25,
+    "country": "Ecuador",
+    "state": ""
+   },
+   "img_post": {
+    "headline": "Boat accident kills at least six people in Ecuador",
+    "people": [],
+    "image_query": "Esmeraldas province coast",
+    "image_queries": [
+     "coastal waters Ecuador",
+     "flooded region Ecuador",
+     "rescue boats water",
+     "rainstorm weather"
+    ],
+    "image_style": "incident",
+    "location": "Esmeraldas Province, Ecuador",
+    "nearby_city": "Quito, Ecuador",
+    "event_query": "Ecuador boat capsizing accident",
+    "topic_photo": "heavy rain",
+    "label": "WORLD",
+    "action_subject": "rescue boat",
+    "news_time": "2026-12-27T19:38:17+00:00"
+   },
+   "created_at": "2026-12-27T23:31:06.338124+00:00",
+   "news_time": "2026-12-27T19:38:17+00:00",
+   "news_latest": "2026-12-27T23:11:19+00:00",
+   "importance": 7,
+   "caption": "Boat accident kills at least six people in Ecuador\n\nAt least six people died when a boat capsized off the coast of Ecuador in the Esmeraldas province. Three people, including a teenager, remain missing following the accident amid heavy rains linked to El Nino.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Ecuador #WorldNews #Weather #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 2022,
+   "tg_file_id": "AgACAgUAAxkDAAIH5msxn7uNc3hFOokd0K8MDwyFH9bqAAIkFWsbwqORVQuDuzmJhu2jAQADAgADdwADPQQ",
+   "queued_at": "2026-12-27T23:31:08.115649+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-27T23:31:08.115671+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122124256299548584",
+   "posted_at": "2026-12-27T23:31:12.217489+00:00",
+   "log_text": "⚠️ <b>Published, but it looks like an earlier post</b>\n\n<b>Boat accident kills at least six people in Ecuador</b>\nEarlier: <i>Landslides and floods kill seventeen people in Ecuador</i>\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122124256299548584\">Open on Facebook</a>\nSame news? Tap 🗑 Delete.",
+   "log_chat": "8136351758",
+   "log_msg_id": 2023,
+   "log_photo": false,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122124256299548584_1765114678542219"
   }
  },
  "seen_links": [
-  "https://www.axios.com/2026/12/10/mike-johnson-house-republicans-revolt-college-sports-fisa",
-  "https://www.nytimes.com/2026/12/10/us/meghan-markle-father-child-sexual-abuse-hearing.html",
-  "https://www.bbc.co.uk/news/articles/c6lymen0034zo?at_medium=RSS&at_campaign=rss",
-  "https://www.theguardian.com/us-news/2026/dec/10/thomas-markle-meghan-plea",
   "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss",
   "https://www.cbsnews.com/video/eisenkot-promises-new-chapter-israel-after-netanyahus-ouster/",
   "https://www.nbcnews.com/nightly-news/video/state-unemployment-sites-hacked-275069509997",
@@ -7830,33 +7910,13 @@
   "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
   "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf",
   "https://www.france24.com/en/video/20261227-inside-the-student-movement-reshaping-serbia",
-  "https://kyivindependent.com/serbia-votes-in-presidential-election-after-opposition-ends-vucics-14-year-political-dominance/"
+  "https://kyivindependent.com/serbia-votes-in-presidential-election-after-opposition-ends-vucics-14-year-political-dominance/",
+  "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
+  "https://abcnews.com/International/wireStory/6-killed-boat-capsizes-off-ecuadors-coast-heavy-139197961",
+  "https://thehill.com/homenews/house/6303207-alexandria-ocasio-cortez-military-intervention-cuba-suffering/",
+  "https://www.foxnews.com/politics/trump-says-us-has-chance-free-cuba-he-warns-iran-treading-very-dangerous-territory"
  ],
  "recent_topics": [
-  [
-   "2026-12-24T23:31:52.278278+00:00",
-   [
-    "answer",
-    "call",
-    "fall",
-    "field",
-    "flat",
-    "goe",
-    "kid",
-    "lady",
-    "liv",
-    "mar-a-lago",
-    "norad",
-    "peta",
-    "push",
-    "retir",
-    "rudolph",
-    "santa",
-    "tracker",
-    "trump"
-   ],
-   "skipped"
-  ],
   [
    "2026-12-25T00:15:59.001406+00:00",
    [
@@ -9104,19 +9164,58 @@
     "win"
    ],
    "1829b34c45"
+  ],
+  [
+   "2026-12-27T23:31:08.115524+00:00",
+   [
+    "accident",
+    "boat",
+    "capsiz",
+    "coast",
+    "ecuador",
+    "heavy",
+    "kill",
+    "lash",
+    "least",
+    "link",
+    "nino",
+    "nino-fuell",
+    "rain",
+    "region",
+    "six",
+    "storm"
+   ],
+   "1f792099a1"
+  ],
+  [
+   "2026-12-27T23:31:12.217470+00:00",
+   [
+    "chanc",
+    "cuba",
+    "dangerou",
+    "fre",
+    "intervention",
+    "iran",
+    "military",
+    "ocasio-cortez",
+    "result",
+    "suffer",
+    "territory",
+    "tread",
+    "trump",
+    "very",
+    "warn"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-27T23:15:41.153182+00:00",
+ "last_draft_at": "2026-12-27T23:30:38.330668+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-27T22:45:34.876131+00:00",
  "run_log": [
-  "12-27 21:12:50 run start",
-  "12-27 21:13:00 listening 11 min",
-  "12-27 21:24:19 listening done",
-  "12-27 21:24:19 run end after 688 s",
   "12-27 21:24:50 run start",
   "12-27 21:24:59 listening 11 min",
   "12-27 21:36:18 listening done",
@@ -9152,7 +9251,11 @@
   "12-27 23:15:40 run start",
   "12-27 23:15:59 listening 11 min",
   "12-27 23:27:19 listening done",
-  "12-27 23:27:19 run end after 699 s"
+  "12-27 23:27:19 run end after 699 s",
+  "12-27 23:30:38 run start",
+  "12-27 23:31:25 listening 11 min",
+  "12-27 23:42:18 listening done",
+  "12-27 23:42:18 run end after 700 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -15681,10 +15784,10 @@
   "2026-12-24": 17,
   "2026-12-25": 8,
   "2026-12-26": 21,
-  "2026-12-27": 12
+  "2026-12-27": 13
  },
- "last_auto_at": "2026-12-27T22:16:12.067408+00:00",
- "last_post_at": "2026-12-27T22:16:16.492206+00:00",
+ "last_auto_at": "2026-12-27T23:31:12.217489+00:00",
+ "last_post_at": "2026-12-27T23:31:16.822940+00:00",
  "reels_count": {
   "2026-12-20": 3,
   "2026-12-21": 3,
