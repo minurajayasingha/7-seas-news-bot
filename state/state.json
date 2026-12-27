@@ -6940,11 +6940,98 @@
     "shares": 0
    },
    "stats_at": "2026-12-26T23:37:42.805219+00:00"
+  },
+  "e591cc2674": {
+   "id": "e591cc2674",
+   "headline": "Justice Department asks for new judge in Washington lawsuit",
+   "summary": "The Justice Department asked that a new judge take over a case involving construction plans from President Donald Trump in Washington, D.C. The administration requested the case be steered away from U.S. District Judge Ana Reyes.",
+   "label": "US POLITICS",
+   "hook": "Should courts reassign judges when legal teams clash?",
+   "key_points": [
+    "The request was filed on Saturday.",
+    "The case involves Washington, D.C. pet projects.",
+    "Judge Ana Reyes previously clashed with Justice Department lawyers."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USPolitics",
+    "#JusticeDepartment",
+    "#WashingtonDC"
+   ],
+   "sources": [
+    "NBC News",
+    "Washington Post"
+   ],
+   "link": "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530",
+   "links": [
+    [
+     "NBC News",
+     "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530"
+    ],
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/politics/2026/12/26/doj-asks-new-judge-legal-dispute-with-dc-over-trumps-projects/"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/San_Francisco_Federal_Building.jpg",
+      "credit": "Eric in SF / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 6,
+      "shows": "federal building"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Justice Department asks for new judge in Washington lawsuit",
+    "people": [
+     "Donald Trump"
+    ],
+    "image_query": "Supreme Court building",
+    "image_queries": [
+     "courthouse exterior",
+     "legal documents",
+     "federal building",
+     "courtroom"
+    ],
+    "image_style": "scene",
+    "location": "Washington, United States",
+    "nearby_city": "Washington, D.C.",
+    "event_query": "courtroom legal dispute",
+    "topic_photo": "judge gavel",
+    "label": "US POLITICS",
+    "action_subject": "courtroom",
+    "news_time": "2026-12-26T21:00:01+00:00"
+   },
+   "created_at": "2026-12-26T23:50:30.281589+00:00",
+   "news_time": "2026-12-26T21:00:01+00:00",
+   "news_latest": "2026-12-26T23:35:44+00:00",
+   "importance": 6,
+   "caption": "Justice Department asks for new judge in Washington lawsuit\n\nThe Justice Department asked that a new judge take over a case involving construction plans from President Donald Trump in Washington, D.C. The administration requested the case be steered away from U.S. District Judge Ana Reyes.\n\n💬 Should courts reassign judges when legal teams clash?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USPolitics #JusticeDepartment #WashingtonDC #7SeasNews",
+   "photo_line": "📷 6/10 federal building",
+   "status": "posted",
+   "tg_message_id": 1980,
+   "tg_file_id": "AgACAgUAAxkDAAIHvGswUsgtHyA8YAfxYGedLFroeoe-AAImF2sbwqOBVVTE6Fw-QFnmAQADAgADdwADPQQ",
+   "queued_at": "2026-12-26T23:50:32.617861+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-26T23:50:32.617879+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122123987295548584",
+   "posted_at": "2026-12-26T23:50:32.977441+00:00",
+   "log_text": "✅ <b>Published</b> · Dec 26 · 6:50 PM New York · 5:20 AM Sri Lanka\n\n<b>Justice Department asks for new judge in Washington lawsuit</b>\n<i>NBC News, Washington Post</i>\n🟢 <b>Latest:</b> 5:05 AM Sri Lanka (14 min ago) · first reported 2:30 AM\n📷 6/10 federal building\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122123987295548584\">Open on Facebook</a>",
+   "log_chat": -1004367532135,
+   "log_msg_id": 1701,
+   "log_photo": true,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122123987295548584_4556921644581633"
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate?traffic_source=rss",
-  "https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html",
   "https://www.upi.com/Top_News/World-News/2026/12/10/halts-visas-eritreans/5581796922798/",
   "https://abcnews.com/International/wireStory/britain-hits-eritrea-sweeping-visa-ban-refused-migrant-138811792",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-jensen-huang-hearing-house-intelligence-b3100639.html",
@@ -8942,7 +9029,9 @@
   "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
   "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/",
   "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
-  "https://www.upi.com/Top_News/US/2026/12/26/trump-signals-cuba-senators-ally/7311798316335/"
+  "https://www.upi.com/Top_News/US/2026/12/26/trump-signals-cuba-senators-ally/7311798316335/",
+  "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530",
+  "https://www.washingtonpost.com/politics/2026/12/26/doj-asks-new-judge-legal-dispute-with-dc-over-trumps-projects/"
  ],
  "recent_topics": [
   [
@@ -10579,19 +10668,30 @@
     "trump"
    ],
    "2f99c0a470"
+  ],
+  [
+   "2026-12-26T23:50:32.617718+00:00",
+   [
+    "ask",
+    "disput",
+    "doj",
+    "judg",
+    "lawsuit",
+    "legal",
+    "pet",
+    "project",
+    "trump"
+   ],
+   "e591cc2674"
   ]
  ],
- "last_draft_at": "2026-12-26T23:38:00.886413+00:00",
+ "last_draft_at": "2026-12-26T23:50:15.951845+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-26T23:37:42.805219+00:00",
  "run_log": [
-  "12-26 21:30:39 run start",
-  "12-26 21:31:09 listening 11 min",
-  "12-26 21:42:28 listening done",
-  "12-26 21:42:28 run end after 708 s",
   "12-26 21:45:38 run start",
   "12-26 21:45:48 listening 11 min",
   "12-26 21:57:07 listening done",
@@ -10627,12 +10727,15 @@
   "12-26 23:37:42 run start",
   "12-26 23:38:01 listening 11 min",
   "12-26 23:49:24 listening done",
-  "12-26 23:49:24 run end after 701 s"
+  "12-26 23:49:24 run end after 701 s",
+  "12-26 23:50:15 run start",
+  "12-26 23:50:47 listening 11 min",
+  "12-27 00:01:41 listening done",
+  "12-27 00:01:41 run end after 686 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Signing_legislation_increasing_standards_for_care_of_animals_at_pet_shops_%2814449287441%29.jpg/1920px-Signing_legislation_increasing_standards_for_care_of_animals_at_pet_shops_%2814449287441%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/French_Election-_voters_exit_a_polling_station_in_the_5th_arrondissement%2C_Paris_%2834420287361%29.jpg/1920px-French_Election-_voters_exit_a_polling_station_in_the_5th_arrondissement%2C_Paris_%2834420287361%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Lincs_%26_Notts_Air_Ambulance_Crew.jpg/1920px-Lincs_%26_Notts_Air_Ambulance_Crew.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Ukrainian_woman_drone_operator_Miroslava.jpg/1920px-Ukrainian_woman_drone_operator_Miroslava.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -10671,7 +10774,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg/1280px-January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Flags_and_demonstrators_Protests_against_Netanyahu_2020_Jerusalem.jpg/1920px-Flags_and_demonstrators_Protests_against_Netanyahu_2020_Jerusalem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Decommissioned_jet_fighter_%2823449021489%29.jpg/1920px-Decommissioned_jet_fighter_%2823449021489%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Donald_Trump_August_19%2C_2015_rotated.jpg/1280px-Donald_Trump_August_19%2C_2015_rotated.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Donald_Trump_August_19%2C_2015_rotated.jpg/1280px-Donald_Trump_August_19%2C_2015_rotated.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://upload.wikimedia.org/wikipedia/commons/1/1e/San_Francisco_Federal_Building.jpg"
   ],
   "pools": {
    "donald trump": {
@@ -14716,7 +14820,6 @@
    }
   },
   "recent_ideas": [
-   "court building",
    "flooded street",
    "havana, cuba",
    "missile launch",
@@ -14727,19 +14830,10 @@
    "police officers at work",
    "computer chips",
    "demonstrators with flags",
-   "fighter jet"
+   "fighter jet",
+   "federal building"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg/1920px-Judge%27s_gavel_against_lgbt_rainbow_flag_%2851909331543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|38f5bc08": {
-    "s": 0,
-    "w": "judge gavel on rainbow flag",
-    "p": "photo is about LGBT rights rather than International Criminal Court or US sancti"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Brugge%2C_het_Provinciaal_Hof_%28oeg29455%29_met_met_het_standbeeld_van_Jan_Breydel_en_Pieter_de_Coninck_en_de_DiamondScope_uit_spiegelglas_foto16_2015-09-27_19.32.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|38f5bc08": {
-    "s": 0,
-    "w": "Bruges town hall",
-    "p": "Wrong building and city; this is the Provincial Court in Bruges, not the ICC in "
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/The_plenary_chamber_of_the_European_Parliament_during_the_European_Elections_%2847929368451%29.jpg/1920px-The_plenary_chamber_of_the_European_Parliament_during_the_European_Elections_%2847929368451%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|38f5bc08": {
     "s": 0,
     "w": "European Parliament chamber interior",
@@ -17229,6 +17323,16 @@
     "s": 10,
     "w": "Donald Trump headshot",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Library_of_the_Supreme_Court_of_the_United_States%2C_Washington%2C_D.C._-_August%2C_2015.jpg/1920px-Library_of_the_Supreme_Court_of_the_United_States%2C_Washington%2C_D.C._-_August%2C_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|a802c0ab": {
+    "s": 5,
+    "w": "library interior with globe",
+    "p": "shows a library instead of a courtroom or court building"
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/1/1e/San_Francisco_Federal_Building.jpg|a802c0ab": {
+    "s": 6,
+    "w": "federal building",
+    "p": ""
    }
   }
  },
@@ -17240,10 +17344,10 @@
   "2026-12-23": 28,
   "2026-12-24": 17,
   "2026-12-25": 8,
-  "2026-12-26": 17
+  "2026-12-26": 18
  },
- "last_auto_at": "2026-12-26T23:13:54.941339+00:00",
- "last_post_at": "2026-12-26T23:14:00.181339+00:00",
+ "last_auto_at": "2026-12-26T23:50:32.977441+00:00",
+ "last_post_at": "2026-12-26T23:50:38.086490+00:00",
  "reels_count": {
   "2026-12-18": 3,
   "2026-12-20": 3,
