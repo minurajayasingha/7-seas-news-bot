@@ -1,97 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "208d657efd": {
-   "id": "208d657efd",
-   "headline": "U intelligence finds Nvidia chips in Iranian drones",
-   "summary": "U.S. intelligence reportedly discovered restricted Nvidia chips inside Iranian drones used to attack American forces in the Middle East. Middlemen networks allegedly smuggled the technology to Tehran through China and Southeast Asia.",
-   "label": "CONFLICT",
-   "hook": "",
-   "key_points": [
-    "Tech moved through China and Southeast Asia",
-    "Sales ban has been in place since 1995"
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#Nvidia",
-    "#MiddleEast",
-    "#USForces"
-   ],
-   "sources": [
-    "Fox News",
-    "The Independent"
-   ],
-   "link": "https://www.foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report",
-   "links": [
-    [
-     "Fox News",
-     "https://www.foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report"
-    ],
-    [
-     "The Independent",
-     "https://www.independent.co.uk/news/world/americas/us-politics/nvidia-chips-iran-drone-attack-us-soldiers-b3107344.html"
-    ]
-   ],
-   "bg": {
-    "type": "map",
-    "photos": [],
-    "location": "Middle East",
-    "lat": 29,
-    "lon": 45,
-    "country": "",
-    "state": "",
-    "span": 38,
-    "pin": false
-   },
-   "img_post": {
-    "headline": "U intelligence finds Nvidia chips in Iranian drones",
-    "people": [],
-    "image_query": "Pentagon building",
-    "image_queries": [
-     "microchip manufacturing",
-     "drone tech",
-     "cargo ship",
-     "server room"
-    ],
-    "image_style": "incident",
-    "location": "Middle East",
-    "nearby_city": "Washington, DC",
-    "event_query": "drone attack Middle East",
-    "topic_photo": "microchip",
-    "label": "CONFLICT",
-    "action_subject": "military drone",
-    "news_time": "2026-12-23T00:19:33+00:00"
-   },
-   "created_at": "2026-12-23T01:02:13.752955+00:00",
-   "news_time": "2026-12-23T00:19:33+00:00",
-   "news_latest": "2026-12-23T00:56:50+00:00",
-   "importance": 8,
-   "caption": "U intelligence finds Nvidia chips in Iranian drones\n\nU.S. intelligence reportedly discovered restricted Nvidia chips inside Iranian drones used to attack American forces in the Middle East. Middlemen networks allegedly smuggled the technology to Tehran through China and Southeast Asia.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Nvidia #MiddleEast #USForces #7SeasNews",
-   "photo_line": "📷 news map (no fitting photo)",
-   "status": "posted",
-   "tg_message_id": 1892,
-   "tg_file_id": "AgACAgUAAxkDAAIHZGsrHZcIBWxSdTirzX0C2UbAPTNGAAK7F2sbkm1ZVYCVLIm6FZlZAQADAgADdwADPQQ",
-   "queued_at": "2026-12-23T01:02:16.084048+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-23T01:02:16.084099+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122122872369548584",
-   "posted_at": "2026-12-23T01:02:16.454307+00:00",
-   "log_text": "✅ <b>Published</b> · Dec 22 · 8:02 PM New York · 6:32 AM Sri Lanka\n\n<b>U intelligence finds Nvidia chips in Iranian drones</b>\n<i>Fox News, The Independent</i>\n🟢 <b>Latest:</b> 6:26 AM Sri Lanka (5 min ago) · first reported 5:49 AM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122122872369548584\">Open on Facebook</a>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 1611,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122122872369548584_1718193146647997",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-26T01:00:47.906321+00:00"
-  },
   "9d703fb848": {
    "id": "9d703fb848",
    "headline": "Oscar-winning director and actor Clint Eastwood dies at 96",
@@ -10803,17 +10712,13 @@
    "aab88379ff"
   ]
  ],
- "last_draft_at": "2026-12-27T00:46:11.009296+00:00",
+ "last_draft_at": "2026-12-27T01:01:04.122214+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-27T00:45:57.735619+00:00",
  "run_log": [
-  "12-26 22:45:40 run start",
-  "12-26 22:46:38 listening 11 min",
-  "12-26 22:57:06 listening done",
-  "12-26 22:57:06 run end after 685 s",
   "12-26 23:00:51 run start",
   "12-26 23:01:40 listening 11 min",
   "12-26 23:12:34 listening done",
@@ -10849,7 +10754,11 @@
   "12-27 00:45:57 run start",
   "12-27 00:46:11 listening 11 min",
   "12-27 00:57:29 listening done",
-  "12-27 00:57:29 run end after 692 s"
+  "12-27 00:57:29 run end after 692 s",
+  "12-27 01:01:03 run start",
+  "12-27 01:01:05 listening 11 min",
+  "12-27 01:13:43 listening done",
+  "12-27 01:13:43 run end after 760 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
