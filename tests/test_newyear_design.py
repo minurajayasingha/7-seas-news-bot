@@ -1,4 +1,4 @@
-"""Golden test for the New Year look (bot/newyear_design.py): the pages used by the Shorts.
+"""Golden test for the New Year look (bot/newyear_design.py): the pages of the Shorts and of the long video.
 
     python tests/test_newyear_design.py             compare with tests/golden/newyear_*.png
     python tests/test_newyear_design.py --make      make the golden images again (only after the owner approved a new look)
@@ -58,12 +58,27 @@ def pages():
     yield "short_facts", ND.shortnews("WORLD NEWS", "Bolivian rescuers free twenty-six miners trapped underground for two days",
                                       "The Guardian, UPI", "Map: Natural Earth", 2, 2, cam, an, "Bolivia", e2, 1.4)(4.5, 6)
     yield "end", ND.endpage(ND.S2)(2)
+    # the long video, 1920x1080
+    yield "long_home", ND.longhome(photo(*court, 1568, 1152, .7), "DEC", "24", "Dutch court bans Meta smart glasses")(3)
+    yield "long_category", ND.catpage("WORLD NEWS", "WORLD")(2)
+    c2, a2, _ = ND.frame("Netherlands", (1080, 548, 1850, 862), ND.SL, 4, 26)
+
+    def e3(f, s):
+        ND.unfold(f, 1190, 86, box, clip, s - 1.1)
+        lab(f, 1100, 690, s - 1.6)
+    yield "long_photo", ND.longnews("WORLD NEWS", "WORLD", "Dutch court bans Meta smart glasses in the Netherlands",
+                                    ["The court ordered an immediate ban on sales.", "Meta plans to appeal."], "ABC News, BBC, The Guardian",
+                                    "Map: Natural Earth", c2, a2, "Netherlands", e3, 0, .5)(4, 12, (1, 1))
+    tour = ND.Tour([("South Africa", (25, -29, 60), "SOUTH AFRICA"), ("United Kingdom", (-3, 54.5, 46), "UNITED KINGDOM")])
+    tour.t = [0, 5]
+    yield "long_quick", ND.quick([("Lightning strike kills six people in South Africa", "ABC News, UPI"),
+                                  ("UK announces funding for mothers and newborn babies in Gaza", "France 24")], tour)(8, 12)
 
 
 def test_pages(make=False):
     for name, frame in pages():
-        assert frame.shape == (1920, 1080, 3), name
-        small = Image.fromarray(frame).resize((540, 960), Image.BOX)
+        assert frame.shape == ((1080, 1920, 3) if name.startswith("long") else (1920, 1080, 3)), name
+        small = Image.fromarray(frame).resize((frame.shape[1] // 2, frame.shape[0] // 2), Image.BOX)
         path = os.path.join(GOLDEN, f"newyear_{name}.png")
         if make:
             small.save(path, optimize=True)

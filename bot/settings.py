@@ -485,6 +485,13 @@ ROUNDUP_GAP_SOUND = "whoosh"        # sound between stories: "whoosh" or "off"
 ROUNDUP_GAP_VOLUME = 0.72           # about as loud as the voice (voice = 0.75)
 ROUNDUP_SHORT_STORIES = 5           # best stories in each new Short (the most important first)
 
+# One long 16:9 video a day with ALL the news (Stage 3), only for news days from ROUNDUP_NEW_FROM on. OFF until you say "go live".
+ROUNDUP_LONG_VIDEO = False          # True = make it every day and upload it to YouTube
+ROUNDUP_LONG_FACEBOOK = False       # True = also post it on the Facebook Page
+ROUNDUP_LONG_TIME_NY = "13:55"      # posting time, New York (always at least 1 hour after the last Short)
+ROUNDUP_LONG_MIN_STORIES = 6        # fewer stories that day -> no long video
+ROUNDUP_LONG_EXTRA_MAX = 15         # real news that was not posted on Facebook, saved for the long video (max a day)
+
 # ---------- One-time test jobs ----------
 # Each id runs ONCE on the next bot run (the bot remembers it). Change the id (e.g. add "b") to run it again.
 #   "phototest:<id>"           = new photos for the last 10 posts, sent to Telegram with the AI's score (nothing published)
@@ -495,10 +502,12 @@ ROUNDUP_SHORT_STORIES = 5           # best stories in each new Short (the most i
 #   "roundup_real:YYYY-MM-DD"  = make that day's roundup for REAL (Facebook + YouTube uploads) at the times in
 #                                ROUNDUP_MANUAL_TIMES below (no TikTok slides: you do TikTok yourself)
 #   "roundup_preview:YYYY-MM-DD" = design dry run of that day → bot chat (covers, frames, Part 1 video), no uploads
+#   "long_preview:YYYY-MM-DD" = the full LONG video of that day (last 3 days) → bot chat only, no uploads
 #   "shorts_preview:YYYY-MM-DD" = the NEW voice Shorts + thumbnails of that day → bot chat only, no uploads
 RUN_ONCE = ["phototest:2026-11-17", "roundup_test:2026-11-16", "yttest:1", "roundup_test:2026-11-16b",
             "roundup_preview:2026-11-16", "roundup_preview:2026-11-16b", "roundup_real:2026-11-16b",
-            "shorts_preview:2026-12-26"]
+            "shorts_preview:2026-12-26",
+            "long_preview:2026-12-26"]
 # ON HOLD: add "roundup_real:2026-11-16" back here (and remove the day from ROUNDUP_HOLD_DAYS) to publish it.
 ROUNDUP_HOLD_DAYS = []   # roundup days that must NOT be made/uploaded for real (safety hold)
 

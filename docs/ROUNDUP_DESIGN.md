@@ -75,3 +75,11 @@ Never use "Follow for Part 2" or "next part".
 
 Same sounds as the single-story Reels (REEL_TYPING_SOUND / REEL_SOUND_VOLUME in settings.py). Music is not built in
 (the owner adds it in the apps).
+
+## Long daily video, 1920x1080 (New Year look, Stage 3)
+The look is only in `bot/newyear_design.py` (`longhome`, `catpage`, `longnews`, `quick`, `endpage`), golden images `tests/golden/newyear_long_*.png`.
+- Order: home page (also the thumbnail, at 3 s, 1280x720) → for each category a category card, then its stories → "FOLLOW FOR MORE".
+- Story: map from the first frame, voice after 0.35 s, headline, then the sentences with 0.28 s between them; a point appears when its sentence starts.
+- Box: photo from 1.1 s, about 6 s → key facts card → second photo (top stories of 19 s or more). No country → the photo fills the picture.
+- Play line: each piece = the real seconds of its category. A name that does not fit in its piece is shortened (QUICK) or left out.
+- YouTube chapters are the same cuts: first 00:00, at least 10 s each (a shorter one is joined with the next), only with 3 or more.

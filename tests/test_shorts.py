@@ -144,6 +144,17 @@ def test_no_country_uses_photo():
     assert kind == "full" and at(4, 6).shape == (1920, 1080, 3)
 
 
+def test_cover_never_a_wrong_person():
+    """The cover may borrow a photo of another big story, but never a person: a face next to someone else's headline misleads."""
+    bright = Image.linear_gradient("L").resize((1200, 800)).convert("RGB")
+    main, other = post(1, "Drone strike kills seven"), post(2, "Senator speaks", photo=True)
+    pair = lambda: S.cover_picture([main, other], [{"place": None}, {}], [(None, None), (bright, {"credit": "x"})])[1]
+    S.AI["stop"] = True
+    assert pair() == {"credit": "x"}
+    other["bg"]["type"] = "people"
+    assert pair() is None
+
+
 def test_say_date():
     say = lambda m, x: V.say_date(datetime.date(2027, m, x))
     assert [say(1, 1), say(12, 24), say(1, 20), say(1, 30), say(1, 31)] == \

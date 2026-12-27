@@ -486,6 +486,56 @@ def new_thumb(day_s):
     return str(ROUNDUP_THUMB).lower() == "new" and str(day_s)[:10] >= ROUNDUP_NEW_FROM
 
 
+def long_on(day_s):
+    """True = this NEWS day gets the long daily video (ROUNDUP_LONG_VIDEO, from ROUNDUP_NEW_FROM on)."""
+    return bool(ROUNDUP_LONG_VIDEO) and str(day_s)[:10] >= ROUNDUP_NEW_FROM
+
+
+def load_long_file():
+    """Results of the long video (written only by bot/longvideo.py)."""
+    try:
+        with open(LONG_FILE, encoding="utf-8") as f:
+            return json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return {}
+
+
+def long_report(day_s):
+    """The long video's lines in the daily report ("" = off)."""
+    if not long_on(day_s):
+        return ""
+    x = load_long_file().get(day_s)
+    if not x:
+        return "\n🎞 <b>Long video</b>: ⏳ not ready yet"
+    if x.get("skipped") or x.get("error"):
+        return "\n🎞 <b>Long video</b>: " + (f"⏭ not made ({html.escape(x['skipped'])})" if x.get("skipped")
+                                            else "❌ not made — " + html.escape(x["error"])[:200])
+    at = datetime.fromisoformat(x["post_at"])
+    rows = [f"\n🎞 <b>Long video</b> · {int(x['seconds']) // 60}:{int(x['seconds']) % 60:02d} min · {x['stories']} stories · "
+            f"{both_times(at)} · {ny_date_text(at)}"]
+    for key, name in (("yt", "YouTube"), ("fb", "Facebook")):
+        r = x.get(key) or {}
+        rows.append(f"    {name} {platform_text(r)}" + (f" · <a href=\"{r['url']}\">link</a>" if r.get("url") else ""))
+    return "\n".join(rows + ([f"    ⚠️ {html.escape(x['note'][:200])}"] if x.get("note") else []))
+
+
+def long_module():
+    """bot/longscript.py working with THIS running bot (not a second copy of main.py)."""
+    sys.modules.setdefault("main", sys.modules[__name__])
+    import longscript
+    return longscript
+
+
+def long_save(state, what, *args):
+    """Save a story for the long video (what = "save_outside" / "save_minor"). Never disturbs the posts."""
+    if not long_on(ny_now().date().isoformat()):
+        return
+    try:
+        getattr(long_module(), what)(state, *args)
+    except Exception as e:
+        log("Long video: story not saved:", e)
+
+
 def tiktok_mode(day_s=None):
     """ROUNDUP_TIKTOK in settings: "photos" / "video" / "manual" / "off" (old True/False still work).
     A news day in the new style: "photos" becomes "video" (the same video as the Shorts, no slides)."""
@@ -2009,6 +2059,8 @@ def pick_stories(state, items):
         text = " ".join(f"{i['title']} {i['summary']}" for i in c["items"])
         is_us, is_war = has_any(text, US_WORDS), has_any(text, WAR_WORDS)
         if FOCUS_ONLY and not (is_us or is_war) and len(sources) < other_min:
+            c["sources"] = sorted(sources)
+            long_save(state, "save_outside", c)
             continue  # not our focus and not huge news
         # Fresh news wins: a new 2-source story beats an old 5-source one.
         c["score"] = (min(len(sources), 5) * 6 + (8 if is_us else 0) + (6 if is_war else 0)
@@ -4267,6 +4319,7 @@ def send_draft(state, d):
 # =============================================================================
 
 ROUNDUP_FILE = os.path.join(ROOT, "state", "roundup.json")
+LONG_FILE = os.path.join(os.path.dirname(ROUNDUP_FILE), "longvideo.json")      # written only by bot/longvideo.py
 ROUNDUP_DISPATCH_FILE = os.environ.get("ROUNDUP_DISPATCH_FILE", "/tmp/7seas_roundup_dispatch.json")
 
 
@@ -4539,6 +4592,8 @@ def roundup_start(state, day_s, test=False):
         rs[day_s] = {"status": "skipped", "why": f"only {len(posts)} posts", "test": bool(test)}
         if test:
             tg_text(f"🧪 No test roundup for {day:%A, %b} {day.day}: only {len(posts)} posts.")
+        elif long_on(day_s):                           # too few posts for Shorts, but the long video has more stories
+            roundup_request_build("onlylong " + day_s, False)
         return                                         # the daily report says it
 
 
@@ -4802,7 +4857,8 @@ def daily_report_text(state, day_s, info, res):
                        f"    YouTube {platform_text(p.get('yt'))}\n    Facebook {platform_text(p.get('fb'))}\n"
                        f"    TikTok {platform_text(p.get('tt', 'sent'))}"
                        + (f"\n    ⚠️ {html.escape(str(p['note'])[:150])}" if p.get("note") else ""))
-    return "\n".join(out)[:4000]
+    out.append(long_report(day_s))
+    return "\n".join(x for x in out if x)[:4000]
 
 
 def daily_report_due(state):
@@ -4812,6 +4868,7 @@ def daily_report_due(state):
         return
     info = state.get("roundup", {}).get(ys)
     waiting = ROUNDUP_ENABLED and (not info or info.get("status") in ("asked", "building"))
+    waiting = waiting or (long_on(ys) and ys not in load_long_file())
     if waiting and ny_now().hour < 12:
         return
     tg_text(daily_report_text(state, ys, info, load_roundup_file().get(ys)))
@@ -4869,6 +4926,9 @@ def run_once_jobs(state):
             elif job.startswith("roundup_preview:"):        # design dry run → bot chat, nothing uploaded
                 roundup_request_build("preview " + job.split(":", 1)[1][:10], False)
                 tg_text("🎨 Making a roundup design preview (covers, frames, Part 1 video) — about 10–15 min.")
+            elif job.startswith("long_preview:"):           # the full long video → bot chat, no uploads
+                roundup_request_build("long " + job.split(":", 1)[1][:10], False)
+                tg_text("🎬 Making a full sample of the long video (about 30–50 min). Nothing is uploaded.")
             elif job.startswith("shorts_preview:"):         # new voice Shorts + thumbnails → bot chat, no uploads
                 roundup_request_build("shorts " + job.split(":", 1)[1][:10], False)
                 tg_text("🎙 Making samples of the new voice Shorts and thumbnails (about 15–25 min). Nothing is uploaded.")
@@ -4929,6 +4989,7 @@ def draft_one(state, c):
     minor = not_important_reason(post, c) or soft_cap_reason(state, post, c)
     if minor:
         log("Skipped, not important enough:", minor, "|", post.get("headline"))
+        long_save(state, "save_minor", post, c)
         state["recent_topics"].append([now_utc().isoformat(), sorted(c["title_kw"]), "skipped"])
         return False
     try:
@@ -5191,6 +5252,11 @@ def main():
             state["last_draft_at"] = now_utc().isoformat()
             draft_new_posts(state)
         save_state(state)
+        if long_on(ny_now().date().isoformat()) and time.time() - started < 300:
+            try:
+                long_module().prepare(state)          # evening: a little work for the long video in every run
+            except Exception as e:
+                log("Long video: not prepared this time:", e)
         listen(state, started + LISTEN_MINUTES * 60)
         state.pop("net_errors", None)          # a good run: start counting internet problems from 0 again
     except BaseException as e:   # also catches stops like KeyboardInterrupt/SystemExit, so memory is saved

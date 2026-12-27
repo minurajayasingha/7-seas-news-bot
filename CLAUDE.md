@@ -105,10 +105,21 @@ Never South Asia news. Real, verified news only: a story needs 2+ different outl
 - File names: main.file_name(day, *bits, ext) → 7seas_<NY day>_<bits>.<ext> for every file (slides, mp4, covers,
   /day images); zips: 7seas_<day>_<Weekday>[_roundup].zip with ONE root folder "<day> <Weekday>[ - Roundup]".
 
-## New Year look (docs/NEW_YEAR_UPDATE.md) — Stage 1 + 2 built, samples approved 27 Dec 2026, OFF until the owner says "go live"
+## New Year look (docs/NEW_YEAR_UPDATE.md) — Stage 1 + 2 built, samples approved 27 Dec 2026; Stage 3 built, sample waits for the owner's OK. OFF until the owner says "go live"
 - Settings: ROUNDUP_STYLE "typing"/"swap", ROUNDUP_THUMB "old"/"new", only news days ≥ ROUNDUP_NEW_FROM (main.new_style /
-  new_thumb). Go live = "swap" + "new" (then delete test_off_by_default); back = "typing" + "old". Stage 3 (long video) and 4 are NOT
-  built: wait for the owner's OK.
+  new_thumb). Go live = "swap" + "new" (then delete test_off_by_default); back = "typing" + "old". Stage 4 (video clips)
+  is NOT built: only after "go live", with the owner's OK.
+- Stage 3, long video (16:9, all the day's news): ROUNDUP_LONG_VIDEO / ROUNDUP_LONG_FACEBOOK (both False), main.long_on(day). Own job
+  `long` in roundup.yml after the Shorts (90 min), writes ONLY state/longvideo.json. Day input "long YYYY-MM-DD" (RUN_ONCE
+  "long_preview:YYYY-MM-DD") = sample to the bot chat, nothing uploaded; "onlylong …" = real, on a day without Shorts.
+  bot/longscript.py = words, no video packages (main bot uses it through long_module()): save_outside()/save_minor() keep unposted news in
+  state["long"][day]["extra"] (2+ outlets, max ROUNDUP_LONG_EXTRA_MAX), prepare() = evening runs (one extra + one top script + second photo per
+  run), arrange() sections, write_top() (articles → script → numbers in code + AI fact check → one rewrite → wrong sentences dropped;
+  not checked = not used, then the published text). bot/longvideo.py = timeline() (voice first) → measure() (ND.CATS = real seconds) →
+  build_pages() (AI still check per story) → render() (pieces in parallel processes, joined; frame count checked) → chapters(), make_texts(),
+  upload(). AI_MAX calls per video. Facebook: uploads.facebook_long_upload() (never tested live yet; refused → 720p copy to the bot chat).
+  YouTube rule checked 27 Dec 2026: the page does not list AI narration as "must disclose", and does not name it → containsSyntheticMedia stays False.
+- Covers: a photo borrowed from another story is never a person; tall portraits stand whole in the box (S.box_photo()).
 - bot/newyear_design.py = THE approved look; never edit or restyle. bot/shorts.py picks stories (best ROUNDUP_SHORT_STORIES by
   importance), pictures, camera, timing: speak() (≤ 60 s: shorter pauses → speed 1.15 → drop the least important) → content() (one
   Gemini call; numbers checked in code against the story, clean_facts) → cover_picture()/make_cover() (= thumbnail at 3 s) →
@@ -118,7 +129,7 @@ Never South Asia news. Real, verified news only: a story needs 2+ different outl
   SHA-256 pinned, actions/cache). Voice fails → same video without voice + "note" in roundup.json + daily report. New Short fails → old style.
 - TikTok on new-style days = video (tiktok_mode(day)), reminder has title + caption to copy, no "add a sound".
 - Samples: RUN_ONCE "shorts_preview:YYYY-MM-DD" or roundup.yml day "shorts YYYY-MM-DD" → bot chat only.
-- Tests: tests/test_newyear_design.py (golden, --make only after an approved change), tests/test_shorts.py (offline);
+- Tests: tests/test_newyear_design.py (golden, --make only after an approved change), tests/test_shorts.py + tests/test_long.py (offline);
   requirements-voice.txt; both also run in roundup.yml, not blocking while the style is off.
 - HEADLINE_CHECK (ON since 27 Dec 2026, owner OK): gemini_checked_headline() compares headline + summary with the reports before posting; wrong → one
   rewrite → still wrong → skipped. map_card(): never uses nearby_city when the headline names the town (Taiz/Sana'a bug).

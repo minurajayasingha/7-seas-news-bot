@@ -14,7 +14,7 @@ import time
 import wave
 
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageFilter
 
 import main as M
 from settings import *                                   # noqa: F401,F403
@@ -22,6 +22,7 @@ os.environ.setdefault("FONT_DIR", M.FONT_DIR)
 os.environ.setdefault("LOGO", M.LOGO_FILE)
 os.environ.setdefault("MAP_DATA", M.MAP_FILE)
 import newyear_design as ND                              # noqa: E402  (THE design: use as it is)
+from newstext import numbers_in, story_text              # noqa: E402
 import voice as V                                        # noqa: E402
 log = M.log
 
@@ -112,7 +113,7 @@ def load(d):
     return None, None
 
 
-def credit_line(p, d):
+def credit_line(p, d, width=952):
     """"File photo: MartinD / Wikimedia (CC BY-SA 4.0)" - fits on one line."""
     c = str((p or {}).get("credit") or "").replace("Wikimedia Commons", "Wikimedia").strip()
     c = re.sub(r"\s*\([^()]*[^\x00-\u024f–—’…][^()]*\)", "", c)          # letters the font does not have
@@ -121,7 +122,7 @@ def credit_line(p, d):
         return ""
     head = "File photo: " if (d.get("bg") or {}).get("file_photo") else "Photo: "
     who, slash, rest = c.partition(" / ")
-    room = 952 - ND.F("Medium", ND.CREDIT).getlength(" · Map: Natural Earth")
+    room = width - ND.F("Medium", ND.CREDIT).getlength(" · Map: Natural Earth")
     while ND.F("Medium", ND.CREDIT).getlength(head + who + slash + rest) > room and len(who) > 8:
         who = who[:-2].rstrip(" .…") + "…"
     return head + who + slash + rest
@@ -142,31 +143,12 @@ Return ONLY JSON:
 "numbers": 0 to 3 important numbers of the story: digits exactly as in the text (max 6 characters) + 1 to 4 words saying what it
 is. Never a date, a year, an age or an address. Use [] when there is no good number."""
 
-NUMBER_WORDS = {w: str(i) for i, w in enumerate(
-    "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen "
-    "eighteen nineteen twenty".split())}
-TENS = {"twenty": 20, "thirty": 30, "forty": 40, "fifty": 50, "sixty": 60, "seventy": 70, "eighty": 80, "ninety": 90}
-
-
-def numbers_in(text):
-    """All numbers of a text as digits: "7,000" -> 7000, "twenty-six" -> 26."""
-    t = str(text).lower()
-    out = {x.replace(",", "").rstrip(".") for x in re.findall(r"\d[\d,]*(?:\.\d+)?", t)}
-    out |= {NUMBER_WORDS[w] for w in re.findall(r"[a-z]+", t) if w in NUMBER_WORDS}
-    for a, b in re.findall(r"\b(" + "|".join(TENS) + r")(?:[- ](one|two|three|four|five|six|seven|eight|nine))?\b", t):
-        out.add(str(TENS[a] + int(NUMBER_WORDS.get(b, 0))))
-    return out
-
-
-def story_text(d):
-    return " ".join([d["headline"], d.get("summary") or ""] + [str(k) for k in d.get("key_points") or []])
-
-
-def clean_facts(raw, d):
-    """(card title, items for factcard) checked in code: numbers must be in the story, everything must fit; or None."""
-    known = numbers_in(story_text(d))
+def clean_facts(raw, d, width=CARD_W, source=""):
+    """(card title, items for factcard) checked in code: numbers must be in the story (or its reports), everything must
+    fit; or None."""
+    known = numbers_in(story_text(d) + " " + source)
     title = re.sub(r"\s+", " ", str(raw.get("card_title") or "")).strip(" .:").upper() or "KEY FACTS"
-    while ND.F("Bold", 28).getlength(title) > CARD_W - 80 and " " in title:
+    while ND.F("Bold", 28).getlength(title) > width - 80 and " " in title:
         title = title.rsplit(" ", 1)[0]
     good = []
     for x in raw.get("numbers") or []:
@@ -176,7 +158,7 @@ def clean_facts(raw, d):
         if v and what and len(v) <= 7 and len(what.split()) <= 5 and numbers_in(v) and numbers_in(v) <= known:
             good.append((v, what))
     for n in range(min(3, len(good)), 0, -1):            # as many as fit side by side
-        w = (CARD_W - 40) / n - 24
+        w = (width - 40) / n - 24
         fl = ND.F("Medium", 30 if n > 1 else 36)
         ok = [g for g in good if ND.F("Bold", 104).getlength(g[0]) <= w
               and all(fl.getlength(q) <= w for q in g[1].split()) and len(ND.wrap(g[1], fl, w)) <= 3]
@@ -245,6 +227,17 @@ def fit(photo, w, h, face=False):
     return M.cover(photo.convert("RGB"), w, h, .12 if face else .4)
 
 
+def box_photo(photo, face):
+    """The picture for the photo box. A tall portrait would lose the head or the chin in the wide box: the whole person stands in
+    the middle, on a dark blurred copy of the same photo."""
+    if not face or photo.width >= photo.height:
+        return fit(photo, 1208, 680, face)
+    back = fit(photo, 1208, 680, True).filter(ImageFilter.GaussianBlur(40)).point(lambda v: int(v * .45))
+    w = round(photo.width * 552 / photo.height)          # the box shows rows 67 to 625 of the picture
+    back.paste(photo.convert("RGB").resize((w, 552), Image.LANCZOS), ((1208 - w) // 2, 70))
+    return back
+
+
 def camera(hot, top, bottom=1050, wide=False):
     """Camera on the whole country, inside the free room between `top` and the title."""
     P = dict(ND.C)[hot]
@@ -282,7 +275,7 @@ def story_page(cat, d, text, photo, rec, i, n, typing, use=("photo", "card"), wi
     full = place is None and photo is not None and "photo" in use
     if show == "photo" and not full:
         frame = ND.box_frame(BOX_W, BOX_H, text["photo_title"], "")
-        clip = ND.pan(fit(photo, 1208, 680, face), BOX_W, BOX_H)
+        clip = ND.pan(box_photo(photo, face), BOX_W, BOX_H)
         draw.append(lambda f, s: ND.unfold(f, *BOX, frame, clip, s - 1.2))
         height = BOX_H + ND.HD
     elif show == "card" or (full and text["facts"] and "card" in use):
@@ -347,7 +340,7 @@ def look(prompt, frame):
     if AI["stop"] or not M.GEMINI_KEY:
         return None
     im = Image.fromarray(frame)
-    im.thumbnail((720, 1280))
+    im.thumbnail((1280, 1280))                            # a Short: 720x1280, the long video: 1280x720
     buf = io.BytesIO()
     im.save(buf, "JPEG", quality=85)
     try:
@@ -419,14 +412,16 @@ def cover_map(d, place):
     return Image.fromarray(fr)
 
 
-def cover_picture(posts, texts, loaded):
-    """(picture 1210x1333, photo record or None): the main story's photo, else another big story's photo, else the map."""
+def cover_picture(posts, texts, loaded, size=(1210, 1333), as_map=None):
+    """(picture, photo record or None): the main story's photo, else another big story's photo, else the map."""
     first = posts[0].get("importance") or 6
     looks = 0
     for d, (photo, rec) in zip(posts, loaded):
         if photo is None or (d.get("importance") or 6) < first - 1:
             continue
-        im = fit(photo, 1210, 1333, (d.get("bg") or {}).get("type") == "people")
+        if d is not posts[0] and (d.get("bg") or {}).get("type") == "people":
+            continue                                     # never a person next to the headline of another story
+        im = fit(photo, *size, (d.get("bg") or {}).get("type") == "people")
         if photo.width < 500 or not clear_enough(im) or looks >= 3:
             continue
         looks += 1
@@ -437,7 +432,7 @@ def cover_picture(posts, texts, loaded):
         return im, rec
     if "place" not in texts[0]:
         texts[0]["place"] = where(posts[0])
-    return cover_map(posts[0], texts[0]["place"]), None
+    return (as_map or cover_map)(posts[0], texts[0]["place"]), None
 
 
 def make_cover(cat, news, day, picture):
@@ -532,24 +527,29 @@ class Film:
             s.err.seek(0)
             raise RuntimeError("ffmpeg failed: " + s.err.read().decode(errors="ignore")[-300:])
         s.err.close()
-        a = np.zeros(int((s.n / FR + .1) * SR))
-        for t, x in s.sounds:
-            o = max(0, int(t * SR))
-            x = x[:max(0, len(a) - o)]
-            a[o:o + len(x)] += x
-        a = a / max(1, abs(a).max() / .95)
-        wav, out = os.path.join(s.dir, "a.wav"), os.path.join(s.dir, "out.mp4")
-        with wave.open(wav, "wb") as w:
-            w.setnchannels(1)
-            w.setsampwidth(2)
-            w.setframerate(SR)
-            w.writeframes((a * 32767).astype("<i2").tobytes())
-        subprocess.run([M.ffmpeg_exe(), "-y", "-loglevel", "error", "-i", os.path.join(s.dir, "v.mp4"), "-i", wav]
-                       + (["-af", "loudnorm=I=-15:TP=-1.5"] if level else [])
-                       + ["-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2", "-shortest",
-                          "-movflags", "+faststart", out], check=True)
-        with open(out, "rb") as f:
-            return f.read(), s.n / FR
+        return add_sound(s.dir, ["-i", os.path.join(s.dir, "v.mp4")], s.sounds, s.n / FR, level), s.n / FR
+
+
+def add_sound(folder, video, sounds, seconds, level):
+    """One sound track from all sounds [(second, samples)] + the finished pictures -> the MP4 (bytes)."""
+    a = np.zeros(int((seconds + .1) * SR))
+    for t, x in sounds:
+        o = max(0, int(t * SR))
+        x = x[:max(0, len(a) - o)]
+        a[o:o + len(x)] += x
+    a = a / max(1, abs(a).max() / .95)
+    wav, out = os.path.join(folder, "a.wav"), os.path.join(folder, "out.mp4")
+    with wave.open(wav, "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(SR)
+        w.writeframes((a * 32767).astype("<i2").tobytes())
+    subprocess.run([M.ffmpeg_exe(), "-y", "-loglevel", "error", *video, "-i", wav]
+                   + (["-af", "loudnorm=I=-15:TP=-1.5"] if level else [])
+                   + ["-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2", "-shortest",
+                      "-movflags", "+faststart", out], check=True)
+    with open(out, "rb") as f:
+        return f.read()
 
 
 def seconds_of(a):

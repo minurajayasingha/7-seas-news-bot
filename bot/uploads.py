@@ -80,6 +80,34 @@ def facebook_upload(video, cover_jpg, texts, post_at):
     return {"id": vid, "state": st, "caption": texts["fb_caption"], "thumb": thumb}
 
 
+def facebook_long_ready():
+    return "" if ROUNDUP_LONG_FACEBOOK else "off"
+
+
+def facebook_long_upload(video, thumb_jpg, texts, post_at):
+    """The long 16:9 video as a normal Page video (not a Reel), scheduled for post_at. Sent in the pieces Facebook asks for.
+    The last step is never repeated, so the video can't be posted twice."""
+    url = f"https://graph-video.facebook.com/{M.GRAPH_VERSION}/{M.FB_PAGE_ID}/videos"
+
+    def ask(what, files=None, **data):
+        j = M.HTTP.post(url, data=dict(data, access_token=M.FB_TOKEN), files=files, timeout=300).json()
+        if "error" in j:
+            raise RuntimeError(f"Facebook video {what}: " + str(j["error"].get("message", j["error"]))[:250])
+        return j
+    j = retry_once("Facebook video start", lambda: ask("start", upload_phase="start", file_size=str(len(video))))
+    sid, vid = j["upload_session_id"], j["video_id"]
+    a, b = int(j["start_offset"]), int(j["end_offset"])
+    while a < b:
+        j = retry_once("Facebook video piece", lambda a=a, b=b: ask(
+            "upload", files={"video_file_chunk": ("v.mp4", video[a:b], "application/octet-stream")},
+            upload_phase="transfer", upload_session_id=sid, start_offset=str(a)))
+        a, b = int(j["start_offset"]), int(j["end_offset"])
+    ask("schedule", upload_phase="finish", upload_session_id=sid, title=texts["fb_title"], description=texts["fb_caption"],
+        published="false", unpublished_content_type="SCHEDULED", scheduled_publish_time=str(int(post_at.timestamp())))
+    return {"id": vid, "state": "scheduled", "url": f"https://www.facebook.com/{M.FB_PAGE_ID}/videos/{vid}",
+            "thumb": M.fb_reel_cover(vid, thumb_jpg)}
+
+
 # =============================================================================
 # YOUTUBE — Short, private + publishAt (= scheduled); thumbnails once processing is done
 # =============================================================================
@@ -98,7 +126,7 @@ def yt_token():
     return j["access_token"]
 
 
-def youtube_upload(video, texts, post_at):
+def youtube_upload(video, texts, post_at, long=False):
     """YouTube Data API v3: resumable upload as private + publishAt (= scheduled).
     The thumbnail comes later (youtube_thumbnails): YouTube ignores it on a Short that is still processing."""
     tok = yt_token()
@@ -123,7 +151,7 @@ def youtube_upload(video, texts, post_at):
     vid = j["id"]
     status = (j.get("status") or {})
     return {"id": vid, "state": "scheduled" if status.get("publishAt") else status.get("privacyStatus", "uploaded"),
-            "url": f"https://youtube.com/shorts/{vid}", "thumb": "not set yet"}
+            "url": f"https://www.youtube.com/watch?v={vid}" if long else f"https://youtube.com/shorts/{vid}", "thumb": "not set yet"}
 
 
 def youtube_set_thumbnail(tok, vid, thumb_jpg):

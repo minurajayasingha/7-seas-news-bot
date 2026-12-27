@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       day:
-        description: "New York day (YYYY-MM-DD) with an approved plan · or \"preview YYYY-MM-DD\" = design dry run · \"shorts YYYY-MM-DD\" = samples of the new voice Shorts (both: Telegram only)"
+        description: "New York day (YYYY-MM-DD) with an approved plan · or \"preview YYYY-MM-DD\" = design dry run · \"shorts YYYY-MM-DD\" = samples of the new voice Shorts · \"long YYYY-MM-DD\" = sample of the long video (these three: Telegram only)"
         required: true
       test:
         description: "Test only: send everything to Telegram, upload nothing"
@@ -22,12 +22,21 @@ concurrency:
 
 jobs:
   build:
+    # "long …" and "onlylong …" are only for the long video (the job below)
+    if: ${{ !startsWith(github.event.inputs.day, 'long ') && !startsWith(github.event.inputs.day, 'onlylong ') }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    outputs:
+      long: ${{ steps.long.outputs.on }}
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
+
+      - name: Is the long video on? (ROUNDUP_LONG_VIDEO in bot/settings.py)
+        id: long
+        run: |
+          if grep -qE '^ROUNDUP_LONG_VIDEO *= *True' bot/settings.py; then echo "on=yes" >> "$GITHUB_OUTPUT"; fi
 
       - uses: actions/setup-python@v5
         with:
@@ -60,7 +69,7 @@ jobs:
 
       - name: Tests of the new Shorts (a failure is only shown here while the new style is off)
         continue-on-error: true
-        run: python tests/test_newyear_design.py && python tests/test_shorts.py
+        run: python tests/test_newyear_design.py && python tests/test_shorts.py && python tests/test_long.py
 
       - name: Make and post the roundup videos
         env:
@@ -96,6 +105,77 @@ jobs:
             for f in /tmp/rsave/*.json; do git add "state/$(basename "$f")"; done
             git diff --cached --quiet && exit 0
             git commit -m "Update roundup results"
+            git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
+
+  # The long daily video: its own job after the Shorts, with its own time limit. If it fails, the Shorts are already done and saved.
+  long:
+    needs: build
+    if: >-
+      ${{ always() && (startsWith(github.event.inputs.day, 'long ') || startsWith(github.event.inputs.day, 'onlylong ')
+      || (startsWith(github.event.inputs.day, '20') && needs.build.outputs.long == 'yes')) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt -r requirements-voice.txt
+
+      - name: Voice files (120 MB, from the cache; bot/voice.py downloads and checks them if missing)
+        continue-on-error: true
+        uses: actions/cache@v4
+        with:
+          path: voice
+          key: kokoro-v1.0-int8
+
+      - name: Install ffmpeg + fribidi
+        run: |
+          if ! command -v ffmpeg >/dev/null || ! ldconfig -p | grep -q libfribidi; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libfribidi0
+          fi
+
+      - name: Tests of the long video
+        run: python tests/test_newyear_design.py && python tests/test_long.py
+
+      - name: Make and post the long video
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          FLICKR_API_KEY: ${{ secrets.FLICKR_API_KEY }}
+        run: python bot/longvideo.py --day "${{ github.event.inputs.day }}" ${{ github.event.inputs.test == 'true' && '--test' || '' }}
+
+      # Only state/longvideo.json is written here (the Shorts job owns state/roundup.json, the normal bot state/state.json).
+      - name: Save the result of the long video
+        if: always()
+        run: |
+          [ -f state/longvideo.json ] || exit 0
+          git config user.name "7seas-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp state/longvideo.json /tmp/longvideo.json
+          for i in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            cp /tmp/longvideo.json state/longvideo.json
+            git add state/longvideo.json
+            git diff --cached --quiet && exit 0
+            git commit -m "Update long video results"
             git push origin HEAD:main && exit 0
             sleep 5
           done
