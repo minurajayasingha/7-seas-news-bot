@@ -9044,29 +9044,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-24T01:31:31.799472+00:00",
-   [
-    "administration",
-    "deport",
-    "guatemalan",
-    "judg",
-    "now",
-    "paus",
-    "plan",
-    "politician",
-    "pull",
-    "refuge",
-    "several",
-    "somali",
-    "stopp",
-    "threat",
-    "trump",
-    "trump-rubio",
-    "visa"
-   ],
-   "e92673b8ce"
-  ],
-  [
    "2026-12-24T02:43:31.524765+00:00",
    [
     "call",
@@ -10712,17 +10689,13 @@
    "aab88379ff"
   ]
  ],
- "last_draft_at": "2026-12-27T01:15:37.171675+00:00",
+ "last_draft_at": "2026-12-27T01:30:54.635128+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-27T00:45:57.735619+00:00",
  "run_log": [
-  "12-26 23:13:04 run start",
-  "12-26 23:14:09 listening 10 min",
-  "12-26 23:24:37 listening done",
-  "12-26 23:24:37 run end after 693 s",
   "12-26 23:25:05 run start",
   "12-26 23:25:24 listening 11 min",
   "12-26 23:36:42 listening done",
@@ -10758,7 +10731,11 @@
   "12-27 01:15:36 run start",
   "12-27 01:15:55 listening 11 min",
   "12-27 01:27:13 listening done",
-  "12-27 01:27:13 run end after 697 s"
+  "12-27 01:27:13 run end after 697 s",
+  "12-27 01:30:54 run start",
+  "12-27 01:31:04 listening 11 min",
+  "12-27 01:42:24 listening done",
+  "12-27 01:42:24 run end after 690 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
