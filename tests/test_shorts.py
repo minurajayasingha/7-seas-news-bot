@@ -50,7 +50,7 @@ def part(name="WORLD NEWS", of=3):
 def test_off_by_default():
     """The settings in the repo keep the live bot as it is, also after ROUNDUP_NEW_FROM (delete this test at go live)."""
     import settings
-    assert settings.ROUNDUP_STYLE == "typing" and settings.ROUNDUP_THUMB == "old" and settings.HEADLINE_CHECK is False
+    assert settings.ROUNDUP_STYLE == "typing" and settings.ROUNDUP_THUMB == "old"
     assert not M.new_style("2027-01-05") and not M.new_thumb("2027-01-05") and M.tiktok_mode("2027-01-05") == "photos"
 
 
@@ -236,6 +236,7 @@ def test_headline_check():
         return {"ok": "HEADLINE: Singapore faces" not in prompt, "problem": "Singapore brings the charges"}
     try:
         M.gemini_json, M.gemini_write = judge, lambda c, fix="": dict(right)
+        M.HEADLINE_CHECK = False
         assert M.gemini_checked_headline(wrong, c) == wrong and not asked            # off: nothing happens
         M.HEADLINE_CHECK = True
         assert M.gemini_checked_headline(right, c) == right and len(asked) == 1

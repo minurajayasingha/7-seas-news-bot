@@ -105,7 +105,7 @@ Never South Asia news. Real, verified news only: a story needs 2+ different outl
 - File names: main.file_name(day, *bits, ext) → 7seas_<NY day>_<bits>.<ext> for every file (slides, mp4, covers,
   /day images); zips: 7seas_<day>_<Weekday>[_roundup].zip with ONE root folder "<day> <Weekday>[ - Roundup]".
 
-## New Year look (docs/NEW_YEAR_UPDATE.md) — Stage 1 + 2 built, OFF until the owner says "go live"
+## New Year look (docs/NEW_YEAR_UPDATE.md) — Stage 1 + 2 built, samples approved 27 Dec 2026, OFF until the owner says "go live"
 - Settings: ROUNDUP_STYLE "typing"/"swap", ROUNDUP_THUMB "old"/"new", only news days ≥ ROUNDUP_NEW_FROM (main.new_style /
   new_thumb). Go live = "swap" + "new" (then delete test_off_by_default); back = "typing" + "old". Stage 3 (long video) and 4 are NOT
   built: wait for the owner's OK.
@@ -120,7 +120,7 @@ Never South Asia news. Real, verified news only: a story needs 2+ different outl
 - Samples: RUN_ONCE "shorts_preview:YYYY-MM-DD" or roundup.yml day "shorts YYYY-MM-DD" → bot chat only.
 - Tests: tests/test_newyear_design.py (golden, --make only after an approved change), tests/test_shorts.py (offline);
   requirements-voice.txt; both also run in roundup.yml, not blocking while the style is off.
-- HEADLINE_CHECK (default False): gemini_checked_headline() compares headline + summary with the reports before posting; wrong → one
+- HEADLINE_CHECK (ON since 27 Dec 2026, owner OK): gemini_checked_headline() compares headline + summary with the reports before posting; wrong → one
   rewrite → still wrong → skipped. map_card(): never uses nearby_city when the headline names the town (Taiz/Sana'a bug).
 
 ## Secrets (GitHub Actions)

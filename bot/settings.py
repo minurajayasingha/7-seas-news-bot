@@ -90,7 +90,7 @@ FOLLOWUP_CHECK = True        # True = before writing a post, the AI checks it is
                              # last FOLLOWUP_HOURS. Same story is only posted again with a big new development
                              # (e.g. "resigns" after "faces scandal"). One small AI call, only when headlines look alike.
 FOLLOWUP_HOURS = 36
-HEADLINE_CHECK = False       # True = before posting, the AI compares the headline with the reports once more (who does what
+HEADLINE_CHECK = True        # True = before posting, the AI compares the headline with the reports once more (who does what
                              # to whom, numbers, places). Wrong → rewritten once; still wrong → story skipped.
 SKIPPED_TOPIC_HOURS = 12     # a story skipped as minor/repeated isn't looked at again for this long
 # Quiet days: if fewer than MIN_STORIES_PER_DAY posts by QUIET_DAY_HOUR_NY (New York), other world news

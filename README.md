@@ -208,6 +208,6 @@ Good to know:
 In `bot/settings.py`:
 - **On:** `ROUNDUP_STYLE = "swap"` and `ROUNDUP_THUMB = "new"`. It starts with the news of `ROUNDUP_NEW_FROM` (1 January 2027).
 - **Back to the old look:** `ROUNDUP_STYLE = "typing"` and `ROUNDUP_THUMB = "old"`.
-- **Headline check for every post:** `HEADLINE_CHECK = True`.
+- **Headline check for every post:** on. To stop it: `HEADLINE_CHECK = False`.
 - **See samples first:** add `"shorts_preview:2026-12-26"` (any day of the last week) to `RUN_ONCE`. They come to the bot chat, nothing is uploaded.
 - The voice says a word wrong? Add it to `VOICE_SAY_AS`, for example `{"Taiz": "Tah-iz"}`.
