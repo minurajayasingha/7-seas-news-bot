@@ -609,15 +609,19 @@ class TooFew(RuntimeError):
 
 
 # ------------------------------------------------------------------ time, results, Telegram
-def post_time(day):
-    """ROUNDUP_LONG_TIME_NY the next day; late -> 30 min from now, and always 1 hour after the last Short."""
+READY_MARGIN = timedelta(minutes=15)                              # upload + Facebook needs at least 10 min for a scheduled video
+
+
+def planned_time(day):
+    """ROUNDUP_LONG_TIME_NY on the morning after the news day (UTC)."""
     h, m = (int(x) for x in ROUNDUP_LONG_TIME_NY.split(":"))
     nxt = day + timedelta(days=1)
-    times = [datetime(nxt.year, nxt.month, nxt.day, h, m, tzinfo=ZoneInfo(SLOT_TIMEZONE)).astimezone(timezone.utc),
-             M.now_utc() + timedelta(minutes=30)]
-    parts = (M.load_roundup_file().get(day.isoformat()) or {}).get("parts") or []
-    times += [datetime.fromisoformat(p["post_at"]) + timedelta(hours=1) for p in parts if p.get("post_at")]
-    return max(times)
+    return datetime(nxt.year, nxt.month, nxt.day, h, m, tzinfo=ZoneInfo(SLOT_TIMEZONE)).astimezone(timezone.utc)
+
+
+def post_time(day):
+    """The planned time. Not ready by then -> as soon as it is ready (15 minutes from now). The Shorts do not move it."""
+    return max(planned_time(day), M.now_utc() + READY_MARGIN)
 
 
 def save_result(day_s, res):
@@ -668,7 +672,7 @@ def send_sample(day, mk, what):
          files={"document": (M.file_name(day, "long", "thumbnail"), mk["thumb"], "image/jpeg")})
     size = len(mk["video"]) / 1e6
     small = send_video(day, mk, f"🎬 {what} · news of {day:%A, %b} {day.day} · {clock(int(mk['seconds']))} min · {mk['stories']} stories · "
-                       f"made in {mk['minutes']:.0f} min" + (f"\n⚠️ {mk['note']}" if mk["note"] else "")
+                       f"made in {mk['minutes']:.0f} min\n🕒 On a real day it goes live at {M.both_times(planned_time(day))}" + (f"\n⚠️ {mk['note']}" if mk["note"] else "")
                        + ("" if size <= TELEGRAM_MB else f"\nℹ️ Telegram takes at most 50 MB, so this copy is 720p. The real file is 1080p ({size:.0f} MB)."))
     esc = html.escape
     M.tg_text(f"📝 <b>Title</b>\n{esc(mk['texts']['yt_title'])}\n\n<b>Description</b>\n{esc(mk['texts']['yt_description'])[:3700]}")

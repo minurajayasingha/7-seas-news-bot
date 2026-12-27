@@ -59,7 +59,7 @@ ROUNDUP_LONG_FACEBOOK = False       # also post the long video on the Facebook P
 ROUNDUP_GAP_SOUND = "whoosh"        # sound between stories: "whoosh" or "off"
 ROUNDUP_GAP_VOLUME = 0.72           # about as loud as the voice (voice = 0.75)
 ROUNDUP_SHORT_STORIES = 5           # best stories in each Short; all other news goes only in the long video
-ROUNDUP_LONG_TIME_NY = "13:55"      # posting time, New York, after the last Short
+ROUNDUP_LONG_TIME_NY = "08:55"      # posting time, New York, the next morning (changed by the owner on 28 December 2026, was 13:55)
 ```
 Going live = `"swap"`, `"new"`, `True`, `True`. The first new videos use the news of **1 January 2027** and are published on
 2 January. Every earlier news day keeps the current format, even if the new settings are already on.
@@ -136,7 +136,8 @@ Going live = `"swap"`, `"new"`, `True`, `True`. The first new videos use the new
 - Title: "<biggest story> | Daily News Summary, Jan 1, 2027" (max 100 characters, no #shorts). Description: chapters,
   headlines, sources, photo credits, "Real News. No Noise.", lowercase hashtags.
 - Own 1280x720 thumbnail (under 2 MB): `longhome(...)(3)`.
-- YouTube: upload with the code already in `bot/uploads.py`, scheduled at `ROUNDUP_LONG_TIME_NY`. If late, move it with the parts.
+- YouTube: upload with the code already in `bot/uploads.py`, scheduled at `ROUNDUP_LONG_TIME_NY` (08:55). Not ready by then → publish it as soon as it
+  is ready. It does not wait for the Shorts (changed by the owner on 28 December 2026).
 - Run it as a **separate job after the Shorts**, with its own time limit (90 min), so a failure never touches the Shorts.
 - Add its status and link to `state/roundup.json`, the daily report and the published channel. Save results safely:
   two jobs must not overwrite each other's file.

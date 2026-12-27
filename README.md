@@ -211,6 +211,6 @@ In `bot/settings.py`:
 - **Headline check for every post:** on. To stop it: `HEADLINE_CHECK = False`.
 - **See samples first:** add `"shorts_preview:2026-12-26"` (any day of the last week) to `RUN_ONCE`. They come to the bot chat, nothing is uploaded.
 - **Long daily video** (all the day's news, 16:9, YouTube with chapters): `ROUNDUP_LONG_VIDEO = True`. Also on the Facebook Page:
-  `ROUNDUP_LONG_FACEBOOK = True`. Time: `ROUNDUP_LONG_TIME_NY` (13:55 New York). To stop it: set both to `False`.
+  `ROUNDUP_LONG_FACEBOOK = True`. Time: `ROUNDUP_LONG_TIME_NY` (08:55 New York, the next morning; not ready by then → as soon as it is ready). To stop it: set both to `False`.
   Sample: `"long_preview:2026-12-26"` (one of the last 3 days) in `RUN_ONCE` → bot chat, nothing is uploaded.
 - The voice says a word wrong? Add it to `VOICE_SAY_AS`, for example `{"Taiz": "Tah-iz"}`.

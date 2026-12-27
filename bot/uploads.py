@@ -102,6 +102,7 @@ def facebook_long_upload(video, thumb_jpg, texts, post_at):
             "upload", files={"video_file_chunk": ("v.mp4", video[a:b], "application/octet-stream")},
             upload_phase="transfer", upload_session_id=sid, start_offset=str(a)))
         a, b = int(j["start_offset"]), int(j["end_offset"])
+    post_at = max(post_at, M.now_utc() + timedelta(minutes=11))      # Facebook refuses less than 10 minutes ahead
     ask("schedule", upload_phase="finish", upload_session_id=sid, title=texts["fb_title"], description=texts["fb_caption"],
         published="false", unpublished_content_type="SCHEDULED", scheduled_publish_time=str(int(post_at.timestamp())))
     return {"id": vid, "state": "scheduled", "url": f"https://www.facebook.com/{M.FB_PAGE_ID}/videos/{vid}",

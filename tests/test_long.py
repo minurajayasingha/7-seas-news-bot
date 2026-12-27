@@ -347,10 +347,9 @@ def test_run_and_report():
             (U, "youtube_thumbnails", lambda w: w[0][0].update(thumb="set")), (U, "facebook_long_upload", refuse)):
         with open(M.ROUNDUP_FILE, "w") as f:
             json.dump({"2027-01-01": {"parts": [{"post_at": "2027-01-02T16:55:00+00:00"}]}}, f)
-        assert X.post_time(DAY).isoformat() == "2027-01-02T18:55:00+00:00"                  # 13:55 New York
-        with open(M.ROUNDUP_FILE, "w") as f:
-            json.dump({"2027-01-01": {"parts": [{"post_at": "2027-01-02T20:00:00+00:00"}]}}, f)
-        assert X.post_time(DAY).isoformat() == "2027-01-02T21:00:00+00:00"                  # moves with a late Short
+        assert X.post_time(DAY).isoformat() == "2027-01-02T13:55:00+00:00"                  # 08:55 New York, also with Shorts at 11:55
+        with Swap((M, "now_utc", lambda: NOW.replace(hour=15))):                             # ready too late: as soon as possible
+            assert X.post_time(DAY).isoformat() == "2027-01-02T15:15:00+00:00"
         T.SENT.clear()
         X.run("2027-01-01")
         res = M.load_long_file()["2027-01-01"]
