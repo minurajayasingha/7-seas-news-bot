@@ -10670,17 +10670,13 @@
    "d696d1a197"
   ]
  ],
- "last_draft_at": "2026-12-27T04:46:16.295385+00:00",
+ "last_draft_at": "2026-12-27T05:01:02.993599+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-27T04:45:59.141200+00:00",
  "run_log": [
-  "12-27 02:42:41 run start",
-  "12-27 02:43:22 listening 11 min",
-  "12-27 02:54:15 listening done",
-  "12-27 02:54:15 run end after 693 s",
   "12-27 02:54:44 run start",
   "12-27 02:55:16 listening 11 min",
   "12-27 03:06:09 listening done",
@@ -10716,7 +10712,11 @@
   "12-27 04:45:58 run start",
   "12-27 04:46:17 listening 11 min",
   "12-27 04:57:37 listening done",
-  "12-27 04:57:37 run end after 698 s"
+  "12-27 04:57:37 run end after 698 s",
+  "12-27 05:00:59 run start",
+  "12-27 05:01:12 listening 11 min",
+  "12-27 05:12:32 listening done",
+  "12-27 05:12:32 run end after 692 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -17343,228 +17343,6 @@
   "2026-12-26": 3
  },
  "roundup": {
-  "2026-12-18": {
-   "status": "built",
-   "plan": {
-    "parts": [
-     {
-      "name": "WAR & CONFLICT",
-      "tag": "#warnews",
-      "stories": [
-       1,
-       31,
-       5,
-       15,
-       21,
-       28,
-       30
-      ],
-      "hook": "US boat strike in Caribbean. Drones hit ships off Romania.",
-      "title": "US military strike in Caribbean and drone attacks off Romania",
-      "question": "What is the impact of the new US military strike in the Caribbean?",
-      "hashtags": [
-       "#conflict",
-       "#security"
-      ],
-      "tags": [
-       "military strike",
-       "caribbean",
-       "drone attack",
-       "romania",
-       "ukraine war",
-       "security"
-      ],
-      "of": 3
-     },
-     {
-      "name": "US NEWS",
-      "tag": "#usnews",
-      "stories": [
-       10,
-       25,
-       9,
-       8,
-       6,
-       16,
-       19,
-       29,
-       23,
-       27,
-       18
-      ],
-      "hook": "Congress passes Epstein bill. Veto is overridden.",
-      "title": "Congress overrides veto to pass Epstein Files Transparency Act",
-      "question": "How will the new Epstein transparency law impact Congress?",
-      "hashtags": [
-       "#congress",
-       "#justice"
-      ],
-      "tags": [
-       "epstein files",
-       "congress",
-       "trump veto",
-       "us politics",
-       "justice department",
-       "white house"
-      ],
-      "of": 3
-     },
-     {
-      "name": "WORLD NEWS",
-      "tag": "#worldnews",
-      "stories": [
-       12,
-       22,
-       11,
-       13,
-       24,
-       14,
-       17,
-       3,
-       2,
-       7,
-       20,
-       26
-      ],
-      "hook": "Peruvian mudslide kills 19. Serbia factory blasts kill 16.",
-      "title": "Peruvian mudslide and Serbian factory explosions claim dozens",
-      "question": "",
-      "hashtags": [
-       "#worldnews",
-       "#disaster"
-      ],
-      "tags": [
-       "peru mudslide",
-       "serbia explosion",
-       "japan military",
-       "migrant boat",
-       "world news",
-       "global disaster"
-      ],
-      "of": 3
-     }
-    ],
-    "dropped": [
-     {
-      "n": 4,
-      "why": "Diplomatic statements regarding Taiwan"
-     }
-    ],
-    "ids": [
-     "c244d842b1",
-     "2c7be2fe7a",
-     "d51bd9f885",
-     "fdfe745e25",
-     "cdfbfce243",
-     "7951b5435c",
-     "fcae913a52",
-     "63c5485ac0",
-     "f11c172bbf",
-     "9a9621c99e",
-     "879cd79854",
-     "9e9bcaf32d",
-     "bdb528d6d7",
-     "2fc376492f",
-     "00fb800999",
-     "63195d61a0",
-     "330e1c0f07",
-     "e043c1dd6c",
-     "39b1569159",
-     "5e68c4bcf6",
-     "b0dc382ed1",
-     "df6d998ff9",
-     "763346bdff",
-     "3335c0ca92",
-     "08e2d753bb",
-     "029ccae4c6",
-     "06eba8bb95",
-     "61649e1334",
-     "5076528d68",
-     "f90dda52f4",
-     "87640fda44"
-    ]
-   },
-   "heads": [
-    "US military strike kills three people on boat in Caribbean",
-    "Australia inquiry concludes security agencies could not prevent Bondi attack",
-    "Luigi Mangione faces sentencing on federal charges in CEO killing",
-    "US disputes China statements regarding Taiwan leader remarks",
-    "Three people killed in Ukrainian strike near Crimea Bridge",
-    "Elizabeth Holmes seeks to vacate fraud conviction and sentence",
-    "Israel arrests eleven people following right wing protests",
-    "Richard Glossip walks free after decades on Oklahoma death row",
-    "Pete Hegseth orders mandatory religious language in military oath ceremonies",
-    "Congress passes Epstein Files Transparency Act II",
-    "Fourteen migrants die after dinghy hits rocks off Lampedusa",
-    "Mudslide in Peruvian Andes kills 19 people",
-    "Japan raises military spending to record 410 billion dollars",
-    "Germany approves sweeping intelligence overhaul to counter various threats",
-    "Israel detains Palestinian woman with cancer and returns teenagers bodies",
-    "Kevin Hassett says Trump will review report on Lisa Cook",
-    "Canada Supreme Court bans arbitrary police traffic stops",
-    "Representative Joe Wilson announces retirement from Congress by 2028",
-    "Trump EPA finalizes rollback of Biden truck emissions rules",
-    "UN warns Equatorial Guinea may deport Eritrean man to home country",
-    "United Nations Security Council adopts resolution for gradual UNIFIL withdrawal",
-    "Serbia raises death toll from factory explosions to 16 people",
-    "Chuck Schumer outlines upcoming Senate legislative priorities",
-    "Japan approves new national security strategy and raises defence spending",
-    "Congress votes to override Donald Trump veto on Epstein files",
-    "Chile court sentences seven defendants to long prison terms",
-    "Democrats outline legislative agenda for new Congress",
-    "US designates Maniac Murder Cult as foreign terrorist organization",
-    "US adds 47 entities to trade blacklist",
-    "Trump plans North Korea meeting and threatens troop withdrawal",
-    "Drones strike three ships off Romania near Ukrainian border"
-   ],
-   "asked_at": "2026-12-19T05:00:59.283503+00:00",
-   "test": false,
-   "msg_id": 1784,
-   "approved_by": "auto",
-   "approved_at": "2026-12-19T08:15:40.561025+00:00",
-   "dispatch_at": "2026-12-19T08:15:40.561031+00:00",
-   "dispatch_tries": 1,
-   "headlines": [
-    "US military strike kills three people on boat in Caribbean",
-    "Drones strike three ships off Romania near Ukrainian border",
-    "Three people killed in Ukrainian strike near Crimea Bridge",
-    "Israel detains Palestinian woman with cancer and returns teenagers bodies",
-    "United Nations Security Council adopts resolution for gradual UNIFIL withdrawal",
-    "US designates Maniac Murder Cult as foreign terrorist organization",
-    "Trump plans North Korea meeting and threatens troop withdrawal",
-    "Congress passes Epstein Files Transparency Act II",
-    "Congress votes to override Donald Trump veto on Epstein files",
-    "Pete Hegseth orders mandatory religious language in military oath ceremonies",
-    "Richard Glossip walks free after decades on Oklahoma death row",
-    "Elizabeth Holmes seeks to vacate fraud conviction and sentence",
-    "Kevin Hassett says Trump will review report on Lisa Cook",
-    "Trump EPA finalizes rollback of Biden truck emissions rules",
-    "US adds 47 entities to trade blacklist",
-    "Chuck Schumer outlines upcoming Senate legislative priorities",
-    "Democrats outline legislative agenda for new Congress",
-    "Representative Joe Wilson announces retirement from Congress by 2028",
-    "Mudslide in Peruvian Andes kills 19 people",
-    "Serbia raises death toll from factory explosions to 16 people",
-    "Fourteen migrants die after dinghy hits rocks off Lampedusa",
-    "Japan raises military spending to record 410 billion dollars",
-    "Japan approves new national security strategy and raises defence spending",
-    "Germany approves sweeping intelligence overhaul to counter various threats",
-    "Canada Supreme Court bans arbitrary police traffic stops",
-    "Luigi Mangione faces sentencing on federal charges in CEO killing",
-    "Australia inquiry concludes security agencies could not prevent Bondi attack",
-    "Israel arrests eleven people following right wing protests",
-    "UN warns Equatorial Guinea may deport Eritrean man to home country",
-    "Chile court sentences seven defendants to long prison terms"
-   ],
-   "done": {
-    "tt1": true,
-    "log1": true,
-    "tt2": true,
-    "log2": true,
-    "tt3": true,
-    "log3": true
-   }
-  },
   "2026-12-19": {
    "status": "built",
    "plan": {
@@ -18600,6 +18378,158 @@
    "status": "skipped",
    "why": "only 8 posts",
    "test": false
+  },
+  "2026-12-26": {
+   "status": "asked",
+   "plan": {
+    "parts": [
+     {
+      "name": "WAR & CONFLICT",
+      "tag": "#warnews",
+      "stories": [
+       16,
+       4,
+       1,
+       8,
+       17,
+       14,
+       21,
+       7,
+       6,
+       12
+      ],
+      "hook": "Russian drone in Poland. Boko Haram kills 56.",
+      "title": "Russian drone enters Poland as tensions rise with Cuba",
+      "question": "What led to the Russian drone violating Polish airspace?",
+      "hashtags": [
+       "#conflict",
+       "#military"
+      ],
+      "tags": [
+       "russian drone poland",
+       "boko haram attack",
+       "cuba tensions",
+       "houthi strike",
+       "israel hezbollah",
+       "ukraine war"
+      ],
+      "of": 3
+     },
+     {
+      "name": "US NEWS",
+      "tag": "#usnews",
+      "stories": [
+       5,
+       13,
+       18
+      ],
+      "hook": "Fox attacks Vance. Trump signs chip bill.",
+      "title": "Fox and WSJ attack Vance while Trump signs chip export bill",
+      "question": "Will the new chip export bill pass easily?",
+      "hashtags": [
+       "#uspolitics",
+       "#congress"
+      ],
+      "tags": [
+       "vance attacks",
+       "trump chip bill",
+       "justice department",
+       "us politics",
+       "wall street journal",
+       "white house"
+      ],
+      "of": 3
+     },
+     {
+      "name": "WORLD NEWS",
+      "tag": "#worldnews",
+      "stories": [
+       3,
+       2,
+       9,
+       11,
+       15,
+       10,
+       19
+      ],
+      "hook": "Ebola toll over 7,000. Brazil fire kills 14.",
+      "title": "Ebola toll passes 7,000 in DR Congo and retirement fire kills 14",
+      "question": "",
+      "hashtags": [
+       "#worldnews",
+       "#ebola"
+      ],
+      "tags": [
+       "ebola congo",
+       "brazil fire",
+       "serbia election",
+       "florida stabbing",
+       "tel aviv protest",
+       "us storms"
+      ],
+      "of": 3
+     }
+    ],
+    "dropped": [
+     {
+      "n": 19,
+      "why": "Duplicate Cuba fuel shipment context"
+     },
+     {
+      "n": 20,
+      "why": "Duplicate Tel Aviv protest story"
+     }
+    ],
+    "ids": [
+     "3c8f55b030",
+     "8a2f18fbdb",
+     "5e46ea0d3b",
+     "09670392f8",
+     "2378a4a121",
+     "11324d7dac",
+     "79b1ea711a",
+     "151b67d0e9",
+     "003735a07e",
+     "2326638253",
+     "74ab7bff1d",
+     "48bf71ab20",
+     "264e820c38",
+     "f30ca5530b",
+     "7945a44772",
+     "2956bb00fe",
+     "2f99c0a470",
+     "e591cc2674",
+     "aab88379ff",
+     "435e785a8a",
+     "d696d1a197"
+    ]
+   },
+   "heads": [
+    "US Navy warship spotted off the coast of Cuba",
+    "Retirement home fire kills at least 14 in Brazil",
+    "Ebola outbreak death toll surpasses 7,000 in DR Congo",
+    "Boko Haram attack kills 56 Chadian soldiers",
+    "Fox News and Wall Street Journal launch attacks on Vance",
+    "Ukrainian soldiers use ground robots to evacuate civilians from frontline",
+    "Iraq deploys security forces in Baghdad after militia threat",
+    "US military threats and economic sanctions raise tensions with Cuba",
+    "Over six million Serbians vote in presidential election",
+    "Storms threaten US East Coast with flooding and travel disruptions",
+    "Florida man kills four people during Christmas stabbing",
+    "Palestinian official says Turkey protected Hamas chief",
+    "Trump announces plans to sign chip export control bill",
+    "Houthi drone strike kills seven civilians in Taiz",
+    "Clashes erupt at Tel Aviv rally against Israel government",
+    "Russian drone violates Polish airspace before crashing",
+    "US lawmakers warn against military action after Trump hints at Cuba attack",
+    "Justice Department asks for new judge in Washington lawsuit",
+    "Dominican Republic seizes Cuba-bound fuel shipment",
+    "Demonstrators clash with Israeli police in Tel Aviv",
+    "Israeli military targets Hezbollah chief of staff near Beirut"
+   ],
+   "asked_at": "2026-12-27T05:01:02.485783+00:00",
+   "test": false,
+   "msg_id": 1984
   }
  },
  "run_once_done": [
