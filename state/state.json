@@ -9045,23 +9045,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-24T07:31:48.018410+00:00",
-   [
-    "begin",
-    "bombardment",
-    "ceasefir",
-    "christma",
-    "deadly",
-    "forc",
-    "heavy",
-    "russia",
-    "strik",
-    "two-day",
-    "ukrain"
-   ],
-   "skipped"
-  ],
-  [
    "2026-12-24T10:18:49.072732+00:00",
    [
     "appear",
@@ -10671,17 +10654,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-27T07:15:47.269871+00:00",
+ "last_draft_at": "2026-12-27T07:31:04.815515+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-27T06:45:38.564360+00:00",
  "run_log": [
-  "12-27 05:00:59 run start",
-  "12-27 05:01:12 listening 11 min",
-  "12-27 05:12:32 listening done",
-  "12-27 05:12:32 run end after 692 s",
   "12-27 05:15:41 run start",
   "12-27 05:15:50 listening 11 min",
   "12-27 05:27:09 listening done",
@@ -10717,7 +10696,11 @@
   "12-27 07:15:46 run start",
   "12-27 07:15:56 listening 11 min",
   "12-27 07:27:15 listening done",
-  "12-27 07:27:15 run end after 688 s"
+  "12-27 07:27:15 run end after 688 s",
+  "12-27 07:31:04 run start",
+  "12-27 07:31:05 listening 11 min",
+  "12-27 07:42:50 listening done",
+  "12-27 07:42:50 run end after 706 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
