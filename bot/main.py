@@ -466,8 +466,24 @@ def file_name(day, *bits, ext="jpg"):
     return "_".join([f"7seas_{day:%Y-%m-%d}"] + [str(b) for b in bits if b]) + "." + ext
 
 
-def tiktok_mode():
-    """ROUNDUP_TIKTOK in settings: "photos" / "video" / "manual" / "off" (old True/False still work)."""
+def new_style(day_s):
+    """True = this NEWS day gets the new voice Shorts (ROUNDUP_STYLE "swap", from ROUNDUP_NEW_FROM on)."""
+    return str(ROUNDUP_STYLE).lower() == "swap" and str(day_s)[:10] >= ROUNDUP_NEW_FROM
+
+
+def new_thumb(day_s):
+    """True = this NEWS day gets the new thumbnail (ROUNDUP_THUMB "new", from ROUNDUP_NEW_FROM on)."""
+    return str(ROUNDUP_THUMB).lower() == "new" and str(day_s)[:10] >= ROUNDUP_NEW_FROM
+
+
+def tiktok_mode(day_s=None):
+    """ROUNDUP_TIKTOK in settings: "photos" / "video" / "manual" / "off" (old True/False still work).
+    A news day in the new style: "photos" becomes "video" (the same video as the Shorts, no slides)."""
+    v = _tiktok_setting()
+    return "video" if v == "photos" and day_s and new_style(day_s) else v
+
+
+def _tiktok_setting():
     v = ROUNDUP_TIKTOK
     if v is True:
         return "photos"
@@ -733,6 +749,8 @@ def handle_manual(state, msg):
         c = {"items": [{"source": art["site"], "title": art["title"],
                         "summary": f"{art['desc']} {art['text']}"[:2800]}]}
         post = gemini_write_neutral(c)
+        if not my_headline:
+            post = gemini_checked_headline(post, c)
         if post.get("skip_reason") and not my_headline:
             tg_text("⚠️ I couldn't write a neutral headline for this link ("
                     f"{html.escape(post['skip_reason'])}). Reply to the draft with your own headline.")
@@ -2124,11 +2142,68 @@ def gemini_write_neutral(c):
     return post
 
 
-def gemini_write(c, fix=""):
-    reports = "\n\n".join(
+HEADLINE_CHECK_PROMPT = """You are the fact checker of a news page. Compare the HEADLINE and SUMMARY with the REPORTS.
+
+REPORTS:
+{reports}
+
+HEADLINE: {headline}
+SUMMARY: {summary}
+
+Check only these points:
+- who does what to whom. Example of a mistake: "Singapore faces criminal charges against Megaspeed" when Singapore
+  BRINGS the charges and Megaspeed faces them.
+- numbers (dead, injured, votes, money, dates) and places
+- a claim by one side must not be written as a proven fact
+Different wording, a shorter version or a missing detail is NOT a mistake.
+Return ONLY JSON: {{"ok": true or false, "problem": "max 25 words: what is wrong and what the reports say, or empty"}}"""
+
+
+def headline_problem(post, c):
+    """HEADLINE_CHECK: what is wrong with the headline compared with the reports, "" = fine (or the AI could not
+    check it: a busy AI never blocks the news)."""
+    try:
+        a = gemini_json(HEADLINE_CHECK_PROMPT.format(reports=reports_text(c), headline=post.get("headline", ""),
+                                                     summary=post.get("summary", "")),
+                        temperature=0.1, check=lambda d: isinstance(d.get("ok"), bool))
+    except Exception as e:
+        log("Headline check failed (story allowed):", e)
+        if "429" in str(e):
+            raise
+        return ""
+    return "" if a["ok"] else str(a.get("problem") or "it does not match the reports")[:250]
+
+
+def gemini_checked_headline(post, c):
+    """The post if its headline matches the reports. Wrong → one rewrite; still wrong → skip."""
+    if not HEADLINE_CHECK or post.get("skip"):
+        return post
+    bad = headline_problem(post, c)
+    if not bad:
+        return post
+    log("Headline check: rewrite needed:", bad, "|", post.get("headline"))
+    new = gemini_write(c, f"\nIMPORTANT: your last headline was \"{post.get('headline')}\". A fact check found this "
+                          f"mistake: {bad} Write it again and make sure who does what to whom, all numbers and all "
+                          "places are exactly as in the reports.\n")
+    if new.get("skip"):
+        return new
+    words = banned_words_in(new) + sensitive_words_in(new)
+    bad = f"words: {', '.join(words)}" if words else headline_problem(new, c)
+    if bad:
+        log("Headline still wrong, skipping story:", bad, "|", new.get("headline"))
+        new.update(skip=True, skip_reason="headline check: " + bad)
+    return new
+
+
+def reports_text(c):
+    return "\n\n".join(
         f"Outlet: {i['source']}\nTitle: {i['title']}\nSummary: {i['summary']}"
         for i in c["items"][:6]
     )
+
+
+def gemini_write(c, fix=""):
+    reports = reports_text(c)
     data = gemini_json(PROMPT.format(reports=reports, fix=fix), temperature=0.3,
                        check=lambda d: d.get("headline") and d.get("summary"))
     return data
@@ -2948,7 +3023,11 @@ def map_card(post):
                 "state": "", "span": span, "pin": False}
     want = story_countries(post)
     parts = [x.strip() for x in loc.split(",") if x.strip()]
-    tries = [loc, str(post.get("nearby_city") or "").strip()]
+    tries = [loc]
+    town = _norm(parts[0]) if len(parts) > 1 else ""
+    if not (town and re.search(rf"(?<![a-z0-9]){re.escape(town)}(?![a-z0-9])", _norm(post.get("headline", "")))):
+        tries.append(str(post.get("nearby_city") or "").strip())           # never when the headline names the town:
+                                                                           # the pin would be on another city
     tries += [", ".join(parts[i:]) for i in range(1, len(parts))]          # "Hammoud, Jordan" → "Jordan"
     if len(want) == 1:
         if len(parts) == 1 and not map_country_named(loc):
@@ -4622,7 +4701,8 @@ def roundup_part_due(state, day_s, info, n, part):
         tg("sendMessage", chat_id=TG_CHAT, parse_mode="HTML",
            text=(f"⏰ <b>Time to post TikTok Part {n}/{part.get('of', 3)}</b> · {html.escape(part.get('name', ''))}\n"
                  f"{both_times(at)} · {ny_date_text(at)}\n\n" + tiktok_how(tt)
-                 + "\n☑️ \"AI-generated content\" label: not needed (no AI images)."),
+                 + ("\n☑️ The voice is made by a computer: turn ON the \"AI-generated content\" label to be safe."
+                    if tt.get("voice") else "\n☑️ \"AI-generated content\" label: not needed (no AI images).")),
            reply_markup={"inline_keyboard": [[{"text": "✅ Posted", "callback_data": f"rdone:{day_s}:{n}"}]]})
     fb = part.get("fb") or {}
     if fb.get("state") == "draft" and fb.get("id") and not done.get(f"fb{n}"):
@@ -4642,6 +4722,15 @@ def roundup_part_due(state, day_s, info, n, part):
 def tiktok_how(tt):
     """What to do in TikTok for one part, from its result ("tt" in state/roundup.json)."""
     st, kind = tt.get("state"), tt.get("kind", "video")
+    if tt.get("caption"):                             # new style: the same video as the Shorts, caption ready to copy
+        copy_ = (f"\n\n<b>Title</b> (tap to copy):\n<code>{html.escape(tt.get('title', ''))}</code>\n\n"
+                 f"<b>Caption</b> (tap to copy):\n<code>{html.escape(tt['caption'])}</code>\n")
+        if st == "inbox":
+            return ("📥 TikTok app → 🔔 Inbox → <b>System notifications</b> → tap the 7 Seas News video → "
+                    "paste the caption → <b>Post</b>." + copy_)
+        return ("📲 Post it by hand: the video is in your 📦 content channel"
+                + (f" (the draft failed: {html.escape(str(tt.get('error', '')))[:120]})" if st == "error" else "")
+                + "." + copy_)
     if st == "inbox" and kind == "photos":
         return ("📥 TikTok app → 🔔 Inbox → <b>System notifications</b> → tap the 7 Seas News draft\n"
                 "Title + caption are already in → add a trending sound → <b>Post</b>.")
@@ -4722,7 +4811,8 @@ def daily_report_text(state, day_s, info, res):
             out.append(f"<b>Part {n}/{p.get('of', 3)} · {html.escape(p.get('name', ''))}</b> · {p.get('stories', '?')} stories · "
                        f"{both_times(at)} · {ny_date_text(at)}\n"
                        f"    YouTube {platform_text(p.get('yt'))}\n    Facebook {platform_text(p.get('fb'))}\n"
-                       f"    TikTok {platform_text(p.get('tt', 'sent'))}")
+                       f"    TikTok {platform_text(p.get('tt', 'sent'))}"
+                       + (f"\n    ⚠️ {html.escape(str(p['note'])[:150])}" if p.get("note") else ""))
     return "\n".join(out)[:4000]
 
 
@@ -4790,6 +4880,9 @@ def run_once_jobs(state):
             elif job.startswith("roundup_preview:"):        # design dry run → bot chat, nothing uploaded
                 roundup_request_build("preview " + job.split(":", 1)[1][:10], False)
                 tg_text("🎨 Making a roundup design preview (covers, frames, Part 1 video) — about 10–15 min.")
+            elif job.startswith("shorts_preview:"):         # new voice Shorts + thumbnails → bot chat, no uploads
+                roundup_request_build("shorts " + job.split(":", 1)[1][:10], False)
+                tg_text("🎙 Making samples of the new voice Shorts and thumbnails (about 15–25 min). Nothing is uploaded.")
             elif job.startswith("roundup_real:"):           # one-off real roundup at ROUNDUP_MANUAL_TIMES
                 day_s = job.split(":", 1)[1][:10]
                 info = state.get("roundup", {}).get(day_s)
@@ -4847,6 +4940,17 @@ def draft_one(state, c):
     minor = not_important_reason(post, c) or soft_cap_reason(state, post, c)
     if minor:
         log("Skipped, not important enough:", minor, "|", post.get("headline"))
+        state["recent_topics"].append([now_utc().isoformat(), sorted(c["title_kw"]), "skipped"])
+        return False
+    try:
+        post = gemini_checked_headline(post, c)
+    except Exception as e:
+        log("Skipping story, headline check/rewrite failed:", e)
+        if "429" in str(e):
+            raise
+        return False
+    if post.get("skip"):
+        log("Skipped after the headline check:", post.get("skip_reason", ""), "|", post.get("headline"))
         state["recent_topics"].append([now_utc().isoformat(), sorted(c["title_kw"]), "skipped"])
         return False
     news_time = min(i["published"] for i in c["items"]).isoformat()

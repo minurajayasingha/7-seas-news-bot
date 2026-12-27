@@ -314,6 +314,18 @@ def backup_zip(day, parts_out):
     return f"7seas_{day:%Y-%m-%d}_{day:%A}_roundup.zip", data, full
 
 
+def send_tiktok_video(ch, p, why=""):
+    """New style, for posting a part on TikTok BY HAND: the video, then title + caption to copy."""
+    M.tg("sendVideo", chat_id=ch, supports_streaming="true", width=1080, height=1920, duration=int(p["seconds"]),
+         caption=f"📲 TikTok Part {p['n']}/{p['part'].get('of', 3)} · {p['name']}" + (f"\n⚠️ {why}" if why else ""),
+         files={"video": (M.file_name(datetime.fromisoformat(p["day"]).date(), f"part{p['n']}", ext="mp4"), p["video"],
+                          "video/mp4")})
+    M.tg("sendMessage", chat_id=ch, parse_mode="HTML", disable_web_page_preview="true", text=(
+        f"🕒 Post at <b>{when(p['at'])}</b> · {M.ny_date_text(p['at'])} (New York date)\n\n"
+        f"<b>Title</b> (tap to copy):\n<code>{esc(p['texts']['tiktok_title'])}</code>\n\n"
+        f"<b>Caption</b> (tap to copy):\n<code>{esc(p['texts']['tiktok_caption'])}</code>"))
+
+
 def descriptions_txt(day, parts_out):
     out = [f"7 SEAS NEWS — ROUNDUP OF {day:%A, %B} {day.day}, {day.year} (New York)", "=" * 60, ""]
     for n, p in enumerate(parts_out, 1):
@@ -378,6 +390,12 @@ def run(day_s, test=False):
         if manual and len(plan["parts"]) == 3:   # plans made before the fixed part names
             part = dict(part, name=ROUNDUP_PART_NAMES[n - 1], tag=ROUNDUP_PART_HASHTAGS[n - 1])
         part = dict(part, hook=M.roundup_safe_hook(part.get("hook") or ""))
+        if M.new_style(day_s):                         # New Year look: voice Shorts (bot/shorts.py)
+            new = new_short(day, n, part, posts)
+            if new:
+                new["day"] = day_s
+                parts_out.append(new)
+                continue
         cover = make_cover(day, n, part)
         slides = [(M.file_name(day, f"part{n}", "01_cover"), jpg(cover), "cover")]
         for k, d in enumerate(posts, 2):
@@ -385,7 +403,16 @@ def run(day_s, test=False):
                            trim(d["headline"], 60)))
         video, seconds = make_part_video(day, n, part, posts, cover)
         parts_out.append({"n": n, "name": part["name"], "part": part, "posts": posts, "cover": cover,
-                          "slides": slides, "video": video, "seconds": seconds})
+                          "slides": slides, "video": video, "seconds": seconds, "day": day_s})
+        if M.new_style(day_s):
+            parts_out[-1]["note"] = "the new style failed, made in the old style"
+        if M.new_thumb(day_s):
+            try:
+                import shorts as S
+                mk = S.make_part(day, part, posts, video=False)
+                parts_out[-1].update(cover_tall=mk["thumb"], credits=mk["credits"])
+            except Exception as e:
+                log("New thumbnail failed, using the old one:", e)
 
     times = post_times(day, test)
     if manual and not test:
@@ -394,17 +421,24 @@ def run(day_s, test=False):
                  for t in manual]
     for p, at in zip(parts_out, times):
         p["texts"] = part_texts(day, p["n"], p["part"], p["posts"], at)
+        if p.get("credits"):
+            import shorts as S
+            p["texts"] = S.add_credits(p["texts"], p["credits"])
         p["at"] = at
 
     # 1) uploads — every platform the same way (bot/uploads.py); nothing is uploaded in a test
     for p in parts_out:
-        p["cover_tall"] = jpg(RD.cover_9x16(p["cover"]), 88)
+        if not p.get("cover_tall"):
+            p["cover_tall"] = jpg(RD.cover_9x16(p["cover"]), 88)
+    U.NEWS_DAY = day_s                                # new-style days: TikTok gets the video, not the slides
     if not test:
         U.tiktok_prepare(day_s, parts_out)            # photos: all slides online in ONE push first
     results = []
     for p in parts_out:
         r = {"name": p["name"], "of": len(parts_out), "post_at": p["at"].isoformat(), "stories": len(p["posts"]),
              "seconds": round(p["seconds"], 1)}
+        if p.get("note"):
+            r["note"] = p["note"]
         for key, platform, ready, upload in U.PLATFORMS:
             why = "test" if test else ready()
             if why:
@@ -415,6 +449,8 @@ def run(day_s, test=False):
             except Exception as e:
                 log(f"{platform} roundup failed:", e)
                 r[key] = {"state": "error", "error": str(e)[:300]}
+        if M.new_style(day_s):                       # the reminder has the caption, ready to copy
+            r["tt"].update(title=p["texts"]["tiktok_title"], caption=p["texts"]["tiktok_caption"], voice=bool(p.get("voice")))
         results.append(r)
 
     # 2) content channel: a part's slides + texts ONLY when you must post it on TikTok by hand
@@ -426,6 +462,10 @@ def run(day_s, test=False):
         why = {"test": "🧪 TEST — nothing was uploaded", "manual": "", "no secrets": "TikTok is not set up (TT_… secrets)"}.get(
             tt["state"], "TikTok draft failed: " + str(tt.get("error", tt["state"]))[:200])
         try:
+            if M.new_style(day_s):
+                send_tiktok_video(ch, p, why)
+                tt["slides"] = "sent"
+                continue
             send_tiktok(ch, p["n"], p["part"], p["texts"], p["slides"], p["at"], why)
             tt["slides"] = "sent"
         except Exception as e:
@@ -434,7 +474,8 @@ def run(day_s, test=False):
     zip_name, zip_data, full = backup_zip(day, parts_out)
     M.tg("sendDocument", chat_id=ch, parse_mode="HTML",
          caption=(f"📦 <b>Roundup · {day:%A, %b} {day.day}</b> · everything in one zip: a folder per part "
-                  "(slides in order, 9:16 cover, CAPTION.txt) + TEXTS-AND-TIMES.txt"
+                  + ("(9:16 cover, CAPTION.txt)" if M.new_style(day_s) else "(slides in order, 9:16 cover, CAPTION.txt)")
+                  + " + TEXTS-AND-TIMES.txt"
                   + ("" if full else "\n⚠️ Too big for Telegram: only covers + texts (no slides)")),
          files={"document": (zip_name, zip_data, "application/zip")})
 
@@ -482,6 +523,54 @@ def run(day_s, test=False):
                         + "\n".join(f"{platform}: {M.platform_text(r[key])}" for key, platform, _, _ in U.PLATFORMS))
         M.tg_text("\n".join(rows))
     save_result(day_s, {"built_at": M.now_utc().isoformat(), "test": test, "parts": results})
+
+
+def new_short(day, n, part, posts):
+    """One part in the New Year look, ready for run(); None = it failed (the old style is made instead)."""
+    try:
+        import shorts as S
+        mk = S.make_part(day, part, posts)
+        # texts only about the stories that are IN the video
+        part = dict(part, title=mk["news"], question="", hook=". ".join(d["headline"].rstrip(".") for d in mk["posts"][:2]) + ".")
+        p = {"n": n, "name": part["name"], "part": part, "posts": mk["posts"], "slides": [], "video": mk["video"],
+             "seconds": mk["seconds"], "credits": mk["credits"], "note": mk["note"], "voice": mk["voice"], "checks": mk["checks"]}
+        if M.new_thumb(str(day)):
+            p["cover_tall"] = mk["thumb"]
+        else:
+            p["cover"] = make_cover(day, n, dict(part, hook=M.roundup_safe_hook(part["hook"])))
+        p["thumb"] = mk["thumb"]
+        return p
+    except Exception as e:
+        traceback.print_exc()
+        log("New Short failed, making the old style:", e)
+        return None
+
+
+def shorts_preview(day_s):
+    """Samples of the New Year look for a day that has a plan → bot chat only. Nothing is uploaded or saved."""
+    import shorts as S
+    state = M.load_state()
+    M.PHOTO_MEM = state.setdefault("photo_memory", {})
+    plan = (state.get("roundup", {}).get(day_s) or {}).get("plan")
+    if not plan:
+        raise RuntimeError(f"no roundup plan for {day_s} in state.json")
+    day = datetime.fromisoformat(day_s).date()
+    M.tg_text(f"🎙 <b>Samples of the new Shorts</b> · news of {day:%A, %b} {day.day}\n🧪 Test only: nothing is uploaded.")
+    for n, part in enumerate(plan["parts"], 1):
+        posts = [state["drafts"][plan["ids"][k - 1]] for k in part["stories"]
+                 if k - 1 < len(plan["ids"]) and plan["ids"][k - 1] in state["drafts"]]
+        t0 = time.time()
+        mk = S.make_part(day, part, posts)
+        head = f"Part {n}/{len(plan['parts'])} · {part['name']}"
+        M.tg("sendDocument", chat_id=M.TG_CHAT, caption=f"🖼 New thumbnail · {head}",
+             files={"document": (M.file_name(day, f"part{n}", "new_cover"), mk["thumb"], "image/jpeg")})
+        j = M.tg("sendVideo", chat_id=M.TG_CHAT, supports_streaming="true", width=1080, height=1920, duration=int(mk["seconds"]),
+                 caption=(f"🎬 New Short · {head} · {len(mk['posts'])} stories · {mk['seconds']:.0f} s · made in "
+                          f"{(time.time() - t0) / 60:.1f} min\n" + (f"⚠️ {mk['note']}\n" if mk["note"] else "")
+                          + "\n".join(mk["checks"]))[:1000],
+                 files={"video": (M.file_name(day, f"part{n}", "new", ext="mp4"), mk["video"], "video/mp4")})
+        if not j.get("ok"):
+            raise RuntimeError("Telegram did not take the sample video: " + str(j.get("description")))
 
 
 def test_video(label):
@@ -631,6 +720,8 @@ def cli():
             return tt_test()
         if a.day == "ttverify":
             return tt_verify()
+        if a.day.startswith("shorts "):                 # samples of the New Year look → bot chat
+            return shorts_preview(a.day.split(" ", 1)[1].strip()[:10])
         if a.day.startswith(("check", "preview")):      # "preview" = yesterday (NY), or "preview 2026-11-16"
             day_s = a.day.split(" ", 1)[1].strip() if " " in a.day else str(M.ny_now().date() - timedelta(days=1))
             return design_preview(day_s[:10])
@@ -638,7 +729,7 @@ def cli():
     except Exception as e:
         traceback.print_exc()
         M.tg_text(f"⚠️ Roundup videos for {a.day} failed: <code>{M.html.escape(str(e))[:500]}</code>")
-        if a.day.startswith(("check", "preview")):
+        if a.day.startswith(("check", "preview", "shorts")):
             sys.exit(1)
         save_result(a.day[:10], {"built_at": M.now_utc().isoformat(), "error": str(e)[:300], "parts": []})
         sys.exit(1)

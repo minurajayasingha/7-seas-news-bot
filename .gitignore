@@ -9,3 +9,10 @@ client_secret*.json
 
 # TikTok app keys for tools/tiktok_token.py: never commit
 tools/.tiktok_*
+
+# Voice files (120 MB, downloaded by bot/voice.py) and sample videos: never commit
+voice/
+*.onnx
+voices-v*.bin
+docs/new-year-samples/*.mp4
+new-year-update.zip

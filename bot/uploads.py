@@ -476,8 +476,11 @@ def tiktok_inbox_photos(prefix, big, small, texts):
             "photos": len(big)}
 
 
+NEWS_DAY = None                   # set by roundup.run(): new-style days send the video to TikTok, not the slides
+
+
 def tiktok_ready():
-    mode = M.tiktok_mode()
+    mode = M.tiktok_mode(NEWS_DAY)
     if mode in ("off", "manual"):
         return mode
     return "" if tt_configured() else "no secrets"
@@ -486,7 +489,7 @@ def tiktok_ready():
 def tiktok_prepare(day_s, parts_out):
     """photos: ALL parts' slides online in ONE push before the uploads (p["tt_photos"] = (prefix, big, small));
     a failure is kept in p["tt_error"] and reported per part by tiktok_upload."""
-    if M.tiktok_mode() != "photos" or tiktok_ready() or not parts_out:
+    if M.tiktok_mode(NEWS_DAY) != "photos" or tiktok_ready() or not parts_out:
         return
     try:
         files, paths = tt_slide_files(day_s, [(p["n"], p["slides"]) for p in parts_out])
@@ -502,7 +505,7 @@ def tiktok_prepare(day_s, parts_out):
 
 
 def tiktok_upload(p):
-    if M.tiktok_mode() == "video":
+    if M.tiktok_mode(NEWS_DAY) == "video":
         return tiktok_inbox_upload(p["video"])
     if p.get("tt_error"):
         raise RuntimeError(p["tt_error"])

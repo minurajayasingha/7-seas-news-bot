@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       day:
-        description: "New York day (YYYY-MM-DD) with an approved plan · or \"preview YYYY-MM-DD\" = design dry run to Telegram"
+        description: "New York day (YYYY-MM-DD) with an approved plan · or \"preview YYYY-MM-DD\" = design dry run · \"shorts YYYY-MM-DD\" = samples of the new voice Shorts (both: Telegram only)"
         required: true
       test:
         description: "Test only: send everything to Telegram, upload nothing"
@@ -23,7 +23,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
@@ -36,6 +36,18 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      # New voice Shorts (off until ROUNDUP_STYLE / ROUNDUP_THUMB are on). A problem here never stops the old videos.
+      - name: Install the voice + map packages
+        continue-on-error: true
+        run: pip install -r requirements-voice.txt
+
+      - name: Voice files (120 MB, from the cache; bot/voice.py downloads and checks them if missing)
+        continue-on-error: true
+        uses: actions/cache@v4
+        with:
+          path: voice
+          key: kokoro-v1.0-int8
+
       - name: Install ffmpeg + fribidi (text kerning, needed for the exact design)
         run: |
           if ! command -v ffmpeg >/dev/null || ! ldconfig -p | grep -q libfribidi; then
@@ -45,6 +57,10 @@ jobs:
       # The roundup must look exactly like the approved design (tests/golden). If not, nothing is made.
       - name: Golden design test
         run: python tests/test_roundup_design.py
+
+      - name: Tests of the new Shorts (a failure is only shown here while the new style is off)
+        continue-on-error: true
+        run: python tests/test_newyear_design.py && python tests/test_shorts.py
 
       - name: Make and post the roundup videos
         env:

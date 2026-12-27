@@ -203,3 +203,11 @@ Good to know:
    **locked as private** ("unverified API project"), fill in YouTube's API audit form for the project
    (search "YouTube API Services Audit and Quota Extension Form"); until then they can be published by hand in Studio.
    Custom thumbnails need a **verified channel** (YouTube Studio → Settings → Channel → Feature eligibility).
+
+## New Year look: voice Shorts + new thumbnail (off until you switch it on)
+In `bot/settings.py`:
+- **On:** `ROUNDUP_STYLE = "swap"` and `ROUNDUP_THUMB = "new"`. It starts with the news of `ROUNDUP_NEW_FROM` (1 January 2027).
+- **Back to the old look:** `ROUNDUP_STYLE = "typing"` and `ROUNDUP_THUMB = "old"`.
+- **Headline check for every post:** `HEADLINE_CHECK = True`.
+- **See samples first:** add `"shorts_preview:2026-12-26"` (any day of the last week) to `RUN_ONCE`. They come to the bot chat, nothing is uploaded.
+- The voice says a word wrong? Add it to `VOICE_SAY_AS`, for example `{"Taiz": "Tah-iz"}`.

@@ -90,6 +90,8 @@ FOLLOWUP_CHECK = True        # True = before writing a post, the AI checks it is
                              # last FOLLOWUP_HOURS. Same story is only posted again with a big new development
                              # (e.g. "resigns" after "faces scandal"). One small AI call, only when headlines look alike.
 FOLLOWUP_HOURS = 36
+HEADLINE_CHECK = False       # True = before posting, the AI compares the headline with the reports once more (who does what
+                             # to whom, numbers, places). Wrong → rewritten once; still wrong → story skipped.
 SKIPPED_TOPIC_HOURS = 12     # a story skipped as minor/repeated isn't looked at again for this long
 # Quiet days: if fewer than MIN_STORIES_PER_DAY posts by QUIET_DAY_HOUR_NY (New York), other world news
 # (outside the US/war focus) needs only QUIET_DAY_MIN_SOURCES outlets instead of OTHER_NEWS_MIN_SOURCES.
@@ -469,6 +471,19 @@ TT_PHOTO_URL_PREFIX = ""             # "" = https://raw.githubusercontent.com/<r
 TIKTOK_SLIDES_AS = "photos"          # slides posted by hand (manual / a failed draft): "photos" = albums you can save
                                      # on your phone; "files" = full quality files
 
+# ---------- New Year look: voice Shorts + new thumbnail (docs/NEW_YEAR_UPDATE.md) ----------
+# Everything is OFF until you say "go live". Going live = ROUNDUP_STYLE "swap" + ROUNDUP_THUMB "new".
+# To go back: ROUNDUP_STYLE = "typing", ROUNDUP_THUMB = "old".
+ROUNDUP_STYLE = "typing"            # "typing" = old look, "swap" = voice + moving map, one story after the other
+ROUNDUP_NEW_FROM = "2027-01-01"     # first New York NEWS day for the new style and thumbnail (older days stay old)
+ROUNDUP_VOICE = "am_michael"        # voice name, or "off"
+ROUNDUP_VOICE_SPEED = 1.05          # 1.0 = normal
+VOICE_SAY_AS = {}                   # words the voice says wrong: {"written": "how to say it"}
+ROUNDUP_THUMB = "old"               # "old" = old cover, "new" = date + category + main news
+ROUNDUP_GAP_SOUND = "whoosh"        # sound between stories: "whoosh" or "off"
+ROUNDUP_GAP_VOLUME = 0.72           # about as loud as the voice (voice = 0.75)
+ROUNDUP_SHORT_STORIES = 5           # best stories in each new Short (the most important first)
+
 # ---------- One-time test jobs ----------
 # Each id runs ONCE on the next bot run (the bot remembers it). Change the id (e.g. add "b") to run it again.
 #   "phototest:<id>"           = new photos for the last 10 posts, sent to Telegram with the AI's score (nothing published)
@@ -479,8 +494,10 @@ TIKTOK_SLIDES_AS = "photos"          # slides posted by hand (manual / a failed 
 #   "roundup_real:YYYY-MM-DD"  = make that day's roundup for REAL (Facebook + YouTube uploads) at the times in
 #                                ROUNDUP_MANUAL_TIMES below (no TikTok slides: you do TikTok yourself)
 #   "roundup_preview:YYYY-MM-DD" = design dry run of that day → bot chat (covers, frames, Part 1 video), no uploads
+#   "shorts_preview:YYYY-MM-DD" = the NEW voice Shorts + thumbnails of that day → bot chat only, no uploads
 RUN_ONCE = ["phototest:2026-11-17", "roundup_test:2026-11-16", "yttest:1", "roundup_test:2026-11-16b",
-            "roundup_preview:2026-11-16", "roundup_preview:2026-11-16b", "roundup_real:2026-11-16b"]
+            "roundup_preview:2026-11-16", "roundup_preview:2026-11-16b", "roundup_real:2026-11-16b",
+            "shorts_preview:2026-12-26"]
 # ON HOLD: add "roundup_real:2026-11-16" back here (and remove the day from ROUNDUP_HOLD_DAYS) to publish it.
 ROUNDUP_HOLD_DAYS = []   # roundup days that must NOT be made/uploaded for real (safety hold)
 

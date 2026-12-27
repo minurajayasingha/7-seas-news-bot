@@ -105,6 +105,24 @@ Never South Asia news. Real, verified news only: a story needs 2+ different outl
 - File names: main.file_name(day, *bits, ext) → 7seas_<NY day>_<bits>.<ext> for every file (slides, mp4, covers,
   /day images); zips: 7seas_<day>_<Weekday>[_roundup].zip with ONE root folder "<day> <Weekday>[ - Roundup]".
 
+## New Year look (docs/NEW_YEAR_UPDATE.md) — Stage 1 + 2 built, OFF until the owner says "go live"
+- Settings: ROUNDUP_STYLE "typing"/"swap", ROUNDUP_THUMB "old"/"new", only news days ≥ ROUNDUP_NEW_FROM (main.new_style /
+  new_thumb). Go live = "swap" + "new" (then delete test_off_by_default); back = "typing" + "old". Stage 3 (long video) and 4 are NOT
+  built: wait for the owner's OK.
+- bot/newyear_design.py = THE approved look; never edit or restyle. bot/shorts.py picks stories (best ROUNDUP_SHORT_STORIES by
+  importance), pictures, camera, timing: speak() (≤ 60 s: shorter pauses → speed 1.15 → drop the least important) → content() (one
+  Gemini call; numbers checked in code against the story, clean_facts) → cover_picture()/make_cover() (= thumbnail at 3 s) →
+  story_page() (photo box, else facts card, else map; no country → photo fills the picture via the ND.gmap wrapper) →
+  checked_page() (AI looks at a still at 4 s; bad → other camera/no box, looked at once more) → Film (ffmpeg).
+- where(): pin only if the town is in the news text, else the whole country. bot/voice.py: Kokoro, files in voice/ (gitignored,
+  SHA-256 pinned, actions/cache). Voice fails → same video without voice + "note" in roundup.json + daily report. New Short fails → old style.
+- TikTok on new-style days = video (tiktok_mode(day)), reminder has title + caption to copy, no "add a sound".
+- Samples: RUN_ONCE "shorts_preview:YYYY-MM-DD" or roundup.yml day "shorts YYYY-MM-DD" → bot chat only.
+- Tests: tests/test_newyear_design.py (golden, --make only after an approved change), tests/test_shorts.py (offline);
+  requirements-voice.txt; both also run in roundup.yml, not blocking while the style is off.
+- HEADLINE_CHECK (default False): gemini_checked_headline() compares headline + summary with the reports before posting; wrong → one
+  rewrite → still wrong → skipped. map_card(): never uses nearby_city when the headline names the town (Taiz/Sana'a bug).
+
 ## Secrets (GitHub Actions)
 TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, GEMINI_API_KEY, FB_PAGE_ID, FB_PAGE_TOKEN (never-expiring Page token),
 optional PIXABAY_API_KEY / PEXELS_API_KEY / FLICKR_API_KEY, YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN (roundup YouTube),

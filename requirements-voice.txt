@@ -1,0 +1,4 @@
+# Only for the new voice Shorts (roundup.yml). The normal bot does not need these.
+kokoro-onnx==0.7.0
+numpy>=2.0.2
+opencv-python-headless>=4.10
