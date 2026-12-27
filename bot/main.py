@@ -258,7 +258,9 @@ def handle_delete(state, d, action):
             except Exception as e:
                 note = f" (the Reel could not be deleted: {html.escape(str(e))[:120]})"
         d["status"] = "deleted"
-        d["log_text"] = d.get("log_text", "").replace("✅ <b>Published</b>", "🗑 <b>Deleted from Facebook</b>", 1)
+        d["log_text"] = d.get("log_text", "").replace("✅ <b>Published</b>", "🗑 <b>Deleted from Facebook</b>", 1).replace(
+            "⚠️ <b>Published, but it looks like an earlier post</b>", "🗑 <b>Deleted from Facebook</b>", 1).replace(
+            "Same news? Tap 🗑 Delete.", "")
         if d.get("log_photo"):
             tg("editMessageCaption", chat_id=chat, message_id=mid, caption=d["log_text"][:1024], parse_mode="HTML",
                reply_markup=log_buttons(d))
@@ -284,6 +286,14 @@ def log_to_channel(state, d, fb_link):
         dup = None
     if dup and dup.get("status") == "posted":    # posted anyway (SKIP_LOOKALIKES = False): 🗑 Delete if not wanted
         text += f"\n\n⚠️ <i>Looks like an earlier post: “{html.escape(dup['headline'][:120])}”. Tap 🗑 Delete if it's the same news.</i>"
+    if not TELEGRAM_POST_MESSAGES:               # posts are not listed one by one: only a note when you should look
+        if not (dup and dup.get("status") == "posted"):
+            return False
+        ch = None
+        text = (f"⚠️ <b>Published, but it looks like an earlier post</b>\n\n<b>{html.escape(d['headline'])}</b>\n"
+                f"Earlier: <i>{html.escape(dup['headline'][:120])}</i>\n"
+                + (f"🔗 <a href=\"{fb_link}\">Open on Facebook</a>\n" if fb_link else "")
+                + "Same news? Tap 🗑 Delete.")
     d["log_text"] = text   # kept so the stats line can be added under it later
     if ch:
         j = tg("sendPhoto", chat_id=ch, photo=d["tg_file_id"], caption=text, parse_mode="HTML",
@@ -597,7 +607,7 @@ def when_text(t):
 
 
 def set_commands_once(state):
-    if state.get("commands_set") == 11:
+    if state.get("commands_set") == 12:
         return
     tg("setMyCommands", commands=[
         {"command": "news", "description": "Look for fresh news right now"},
@@ -610,11 +620,10 @@ def set_commands_once(state):
         {"command": "new", "description": "Make your own post"},
         {"command": "pause", "description": "Stop automatic news"},
         {"command": "resume", "description": "Start automatic news again"},
-        {"command": "channel", "description": "Link the published-posts channel"},
-        {"command": "content", "description": "Link the content channel (the daily roundup zip)"},
+        {"command": "channel", "description": "Link the Notices channel (uploaded videos)"},
         {"command": "help", "description": "How to use the bot"},
     ])
-    state["commands_set"] = 11
+    state["commands_set"] = 12
 
 
 def tg_download(file_id):
@@ -891,16 +900,12 @@ def process_telegram(state, wait=0):
 
         fwd = msg.get("forward_from_chat") or (msg.get("forward_origin") or {}).get("chat")
         if fwd and fwd.get("type") == "channel":
-            kind = "tiktok_channel" if state.pop("linking", None) in ("tiktok", "content") else "log_channel"
+            kind = "log_channel"
             state[kind] = fwd["id"]
-            what = ("The daily roundup zip" if kind == "tiktok_channel" else "Published posts")
             t = tg("sendMessage", chat_id=fwd["id"],
-                   text=f"✅ 7 Seas News bot connected. {what} will appear here.")
+                   text="✅ 7 Seas News bot connected. Video notices will appear here.")
             if t.get("ok"):
-                tg_text(f"✅ Channel <b>{html.escape(fwd.get('title', ''))}</b> linked. "
-                        + ("It is your <b>content channel</b>: the daily roundup zip goes there (and a part's "
-                           "slides + texts when TikTok must be posted by hand)." if kind == "tiktok_channel"
-                           else "Every published post will be logged there."))
+                tg_text(f"✅ Channel <b>{html.escape(fwd.get('title', ''))}</b> linked: video notices go there.")
             else:
                 state.pop(kind, None)
                 tg_text("⚠️ I can't post in that channel yet. Add me to the channel as an "
@@ -959,30 +964,14 @@ def process_telegram(state, wait=0):
                 tg_text("🗓 <b>Queue</b>\n\n" + "\n\n".join(rows) +
                         "\n\nTo cancel one, tap ↩️ Cancel under that post.")
         elif text.startswith("/channel"):
-            state.pop("linking", None)  # next forwarded channel = published-posts channel
-            tg_text("📢 <b>Published-posts channel</b>\n"
-                    "1. Create a Telegram channel (e.g. '7 Seas – Published')\n"
+            tg_text("📢 <b>Notices channel</b>: one message per uploaded video (thumbnail, time, links)\n"
+                    "1. Create a Telegram channel (e.g. '7 Seas – Notices')\n"
                     "2. Channel info → Administrators → Add admin → add this bot\n"
                     "3. Post any message in the channel and <b>forward it to me</b>\n\n"
                     + ("Currently linked ✅" if state.get("log_channel") else "Not linked yet."))
         elif text.startswith("/content") or text.startswith("/tiktok"):
-            if "off" in text.lower():
-                state.pop("tiktok_channel", None)
-                state.pop("linking", None)
-                tg_text("📦 Content channel unlinked. The roundup zip comes to this chat instead.")
-            else:
-                state["linking"] = "content"
-                tg_text("📦 <b>Content channel</b>\n"
-                        "• every day ONE roundup zip: a folder per part (slides in order, 9:16 cover, CAPTION.txt)"
-                        " + TEXTS-AND-TIMES.txt\n"
-                        "• a part's slides + title/caption only when TikTok must be posted by hand"
-                        " (its inbox draft failed)\n\n"
-                        "To link a channel:\n"
-                        "1. Create a Telegram channel (e.g. '7 Seas – Content')\n"
-                        "2. Channel info → Administrators → Add admin → add this bot\n"
-                        "3. Post any message in the channel and <b>forward it to me</b> now\n\n"
-                        + ("Currently linked ✅ (send /content off to unlink)"
-                           if state.get("tiktok_channel") else "Not linked yet."))
+            state.pop("tiktok_channel", None)
+            tg_text("The content channel is not used any more. TikTok drafts go straight to your TikTok inbox.")
         elif text.startswith("/day"):
             if "yesterday" in text.lower():
                 send_day_pack(state, ny_now().date() - timedelta(days=1))
@@ -1051,8 +1040,7 @@ def process_telegram(state, wait=0):
                     "/day – today's posts (New York day) as one zip, here · /day yesterday = the whole of yesterday\n"
                     "/queue – what's queued and when it posts\n"
                     "/pause · /resume – stop/start automatic news\n"
-                    "/channel – link a channel that logs every published post\n"
-                    "/content – link the content channel (the daily roundup zip)\n"
+                    "/channel – link the Notices channel (one message per uploaded video)\n"
                     "/stats – likes, comments and shares of the last 24 hours\n"
                     "/stats week – posts per day vs likes/reach per post (find the best number of posts)\n"
                     "/reels – what Facebook did with the last Reels (live / processing / rejected and why)\n"
@@ -4559,7 +4547,8 @@ def roundup_start(state, day_s, test=False):
                  "asked_at": now_utc().isoformat(), "test": bool(test)}
     if test or ROUNDUP_APPROVAL != "ask":
         rs[day_s]["status"] = "approved"
-        roundup_send_plan(state, day_s)
+        if test:                                       # "auto": no plan message, the daily report tells the result
+            roundup_send_plan(state, day_s)
         roundup_approve(state, day_s, "test" if test else "auto")
     else:
         roundup_send_plan(state, day_s)
@@ -4714,7 +4703,7 @@ def roundup_part_due(state, day_s, info, n, part):
             fb["state"] = "error"
             tg_text(f"⚠️ Facebook roundup Part {n}/{part.get('of', 3)} could not be published: <code>{html.escape(str(e))[:200]}</code>\n"
                     "It is saved as a draft in Meta Business Suite → Content → Drafts (publish it by hand).")
-    if not done.get(f"log{n}"):                       # one line per part in the published-posts channel
+    if not done.get(f"log{n}") and not part.get("notice"):    # only if the notice after the upload was not sent
         done[f"log{n}"] = True
         log_note(state, roundup_part_line(n, part, at))
 
@@ -4728,7 +4717,7 @@ def tiktok_how(tt):
         if st == "inbox":
             return ("📥 TikTok app → 🔔 Inbox → <b>System notifications</b> → tap the 7 Seas News video → "
                     "paste the caption → <b>Post</b>." + copy_)
-        return ("📲 Post it by hand: the video is in your 📦 content channel"
+        return ("📲 Post it by hand: the video is in this chat"
                 + (f" (the draft failed: {html.escape(str(tt.get('error', '')))[:120]})" if st == "error" else "")
                 + "." + copy_)
     if st == "inbox" and kind == "photos":
@@ -4736,8 +4725,8 @@ def tiktok_how(tt):
                 "Title + caption are already in → add a trending sound → <b>Post</b>.")
     if st == "inbox":
         return ("📥 TikTok app → 🔔 Inbox → <b>System notifications</b> → tap the 7 Seas News video\n"
-                "Paste the title + caption (📦 zip → CAPTION.txt) → add a sound → <b>Post</b>.")
-    return ("📲 Post it by hand: the slides + title + caption are in your 📦 content channel"
+                "Paste the title + caption (YouTube Studio → this Short has the same words) → add a sound → <b>Post</b>.")
+    return ("📲 Post it by hand: the slides + title + caption are in this chat"
             + (f" (the draft failed: {html.escape(str(tt.get('error', '')))[:120]})" if st == "error" else "") + ".")
 
 
@@ -4764,8 +4753,8 @@ def roundup_part_line(n, part, at):
 
 PLATFORM_TEXT = {"scheduled": "✅ scheduled", "draft": "🕒 saved, the bot publishes it at the time",
                  "published": "✅ live", "inbox": "📥 draft in your TikTok inbox", "off": "off",
-                 "manual": "📲 by hand (slides in the content channel)", "no secrets": "not set up yet",
-                 "test": "— (test)", "sent": "📲 slides in the content channel"}
+                 "manual": "📲 by hand (in the bot chat)", "no secrets": "not set up yet",
+                 "test": "— (test)", "sent": "📲 in the bot chat"}
 
 
 def platform_text(x):

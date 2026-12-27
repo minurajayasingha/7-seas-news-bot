@@ -155,23 +155,28 @@ def test_whole_job():
     posts = [post(i, f"Plain headline number {i} in Bolivia", imp=9 - i, photo=i == 1) for i in range(1, 5)]
     plan = {"parts": [dict(part("US NEWS", 2), stories=[1, 2]), dict(part("WORLD NEWS", 2), stories=[3, 4])],
             "ids": [d["id"] for d in posts], "dropped": []}
-    state = {"drafts": {d["id"]: d for d in posts}, "roundup": {"2027-01-01": {"plan": plan, "status": "building"}}}
+    state = {"log_channel": "notices", "drafts": {d["id"]: d for d in posts}, "roundup": {"2027-01-01": {"plan": plan, "status": "building"}}}
     saved, up = {}, []
-    olds = (M.load_state, R.save_result, U.PLATFORMS, U.tiktok_prepare, S.make_part, R.post_times, R.ROUNDUP_HOLD_DAYS)
+    olds = (M.load_state, R.save_result, U.PLATFORMS, U.tiktok_prepare, S.make_part, R.post_times, R.ROUNDUP_HOLD_DAYS, U.youtube_thumbnails)
     M.load_state = lambda: copy.deepcopy(state)
     R.save_result = lambda day, res: saved.update({day: res})
-    U.PLATFORMS = [(k, n, lambda: "", lambda p, k=k: up.append((k, p)) or {"state": "inbox" if k == "tt" else "scheduled"})
+    U.PLATFORMS = [(k, n, lambda: "", lambda p, k=k: up.append((k, p)) or {"state": "inbox" if k == "tt" else "scheduled", "id": k + "1"})
                    for k, n in (("fb", "Facebook"), ("yt", "YouTube"), ("tt", "TikTok"))]
-    U.tiktok_prepare = lambda *a: None
+    U.tiktok_prepare = U.youtube_thumbnails = lambda *a: None
     S.make_part = lambda day, p, ps, video=True: {"video": b"mp4", "seconds": 30., "thumb": b"jpg", "posts": ps, "news": ps[0]["headline"],
                                                  "credits": ["Ann 1 / Wikimedia Commons (CC BY 4.0)", "Map: Natural Earth"],
                                                  "note": "made without the voice: test", "voice": False, "checks": []}
     M.ROUNDUP_STYLE, M.ROUNDUP_THUMB = "swap", "new"
+    SENT.clear()
     try:
         R.run("2027-01-01")
         res = saved["2027-01-01"]["parts"]
         assert len(res) == 2 and len(up) == 6 and all(p["cover_tall"] == b"jpg" for _, p in up)
         assert "CC BY 4.0" in up[0][1]["texts"]["yt_description"] and "CC BY 4.0" in up[0][1]["texts"]["fb_caption"]
+        notes = [d for m, d in SENT if m == "sendPhoto"]
+        assert len(notes) == 2 and res[0]["notice"] is True and "Video uploaded" in notes[0]["caption"]
+        assert all(d["chat_id"] == "notices" for d in notes) and "reel/fb1" in notes[0]["caption"]
+        assert not [m for m, _ in SENT if m == "sendDocument"]                 # no zip
         tt = res[0]["tt"]
         assert "Natural Earth" in tt["caption"] and "without the voice" in res[0]["note"]
         how = M.tiktok_how(tt)
@@ -186,8 +191,37 @@ def test_whole_job():
             assert "no approved plan" in str(e)
     finally:
         M.ROUNDUP_STYLE, M.ROUNDUP_THUMB = "typing", "old"
-        M.load_state, R.save_result, U.PLATFORMS, U.tiktok_prepare, S.make_part, R.post_times, R.ROUNDUP_HOLD_DAYS = olds
+        M.load_state, R.save_result, U.PLATFORMS, U.tiktok_prepare, S.make_part, R.post_times, R.ROUNDUP_HOLD_DAYS, U.youtube_thumbnails = olds
         U.NEWS_DAY = None
+
+
+def test_quiet_telegram():
+    """A published post sends no message; a look-alike sends one note with Delete to the bot chat, never to the channel."""
+    find, chat = M.find_duplicate, M.TG_CHAT
+    M.TG_CHAT = "bot"
+    try:
+        SENT.clear()
+        d = dict(post(1, "A plain headline"), fb_post_id="1_2")
+        M.find_duplicate = lambda *a, **k: None
+        M.log_to_channel({"log_channel": "notices", "drafts": {}}, d, "https://fb")
+        assert SENT == [] and "log_text" not in d
+        M.find_duplicate = lambda *a, **k: dict(post(2, "A plain old headline"))
+        M.log_to_channel({"log_channel": "notices", "drafts": {}}, d, "https://fb")
+        assert len(SENT) == 1 and SENT[0][1]["chat_id"] == "bot" and "del:p1" in str(SENT[0][1]["reply_markup"])
+        assert d["log_chat"] == "bot" and "earlier post" in d["log_text"]
+        # the plan: made and approved without a message
+        SENT.clear()
+        olds = M.roundup_day_posts, M.roundup_make_plan, M.roundup_request_build
+        asked = []
+        M.roundup_day_posts = lambda s, day: [post(i, f"H {i}") for i in range(12)]
+        M.roundup_make_plan = lambda s, day: {"parts": [{"stories": [1, 2]}], "ids": []}
+        M.roundup_request_build = lambda *a: asked.append(a)
+        st = {"drafts": {}}
+        M.roundup_start(st, "2026-12-27")
+        M.roundup_day_posts, M.roundup_make_plan, M.roundup_request_build = olds
+        assert SENT == [] and st["roundup"]["2026-12-27"]["status"] == "building" and asked == [("2026-12-27", False)]
+    finally:
+        M.find_duplicate, M.TG_CHAT = find, chat
 
 
 def test_headline_check():

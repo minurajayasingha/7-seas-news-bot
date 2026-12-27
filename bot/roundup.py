@@ -6,7 +6,7 @@ Run by .github/workflows/roundup.yml after you approve the plan in Telegram (or 
 1. reads the approved plan + the day's posts from state/state.json (read only: the normal bot owns that file)
 2. per part: the TikTok slides (1080x1350 cover + each post), the 1080x1920 video and its cover
 3. uploads (bot/uploads.py, not in --test): Facebook Reel + YouTube Short (scheduled), TikTok draft in your inbox
-4. content channel: ONE zip with everything (+ a part's slides/texts only when it must go on TikTok by hand)
+4. bot chat: a part's slides/texts only when it must go on TikTok by hand; Notices channel: one message per video
 5. writes the results to state/roundup.json (the normal bot reads it for the reminders)
 """
 import argparse
@@ -326,6 +326,26 @@ def send_tiktok_video(ch, p, why=""):
         f"<b>Caption</b> (tap to copy):\n<code>{esc(p['texts']['tiktok_caption'])}</code>"))
 
 
+def send_notice(state, p, r):
+    """After the upload: thumbnail + title + time + links to the Notices channel (no channel: bot chat). True = sent."""
+    fb, yt, tt = r.get("fb") or {}, r.get("yt") or {}, r.get("tt") or {}
+    good = ("scheduled", "draft", "published", "private")
+    links = [f'<a href="https://www.facebook.com/reel/{fb["id"]}">Facebook</a>' if fb.get("id") and fb.get("state") in good
+             else "" if fb.get("state") == "off" else "Facebook ❌",
+             f'<a href="{yt["url"]}">YouTube</a>' if yt.get("url") else "" if yt.get("state") in ("off", "no secrets") else "YouTube ❌",
+             "TikTok 📥 draft in your inbox" if tt.get("state") == "inbox" else "TikTok ❌" if tt.get("state") == "error" else ""]
+    if not (fb.get("id") or yt.get("id") or tt.get("state") == "inbox"):
+        return False                                  # nothing uploaded: the bot chat already says why
+    text = (f"🎬 <b>Video uploaded · Part {p['n']}/{p['part'].get('of', 3)} · {esc(p['name'])}</b>\n"
+            f"{esc(p['texts']['yt_title'])}\n\n🕒 Goes live {when(p['at'])} · {M.ny_date_text(p['at'])}\n"
+            f"🔗 {' · '.join(x for x in links if x)} (links open when it is live)")
+    for chat in dict.fromkeys(c for c in (state.get("log_channel"), M.TG_CHAT) if c):
+        if M.tg("sendPhoto", chat_id=chat, caption=text[:1024], parse_mode="HTML",
+                files={"photo": ("cover.jpg", p["cover_tall"], "image/jpeg")}).get("ok"):
+            return True
+    return False
+
+
 def descriptions_txt(day, parts_out):
     out = [f"7 SEAS NEWS — ROUNDUP OF {day:%A, %B} {day.day}, {day.year} (New York)", "=" * 60, ""]
     for n, p in enumerate(parts_out, 1):
@@ -380,7 +400,7 @@ def run(day_s, test=False):
     day = datetime.fromisoformat(day_s).date()
     plan = M.roundup_fit_hooks(copy.deepcopy(info["plan"]), info.get("heads"))
     drafts = state["drafts"]
-    ch = state.get("tiktok_channel") or M.TG_CHAT
+    ch = M.TG_CHAT
     parts_out = []
     for n, part in enumerate(plan["parts"], 1):
         posts = [drafts[plan["ids"][k - 1]] for k in part["stories"]
@@ -453,8 +473,8 @@ def run(day_s, test=False):
             r["tt"].update(title=p["texts"]["tiktok_title"], caption=p["texts"]["tiktok_caption"], voice=bool(p.get("voice")))
         results.append(r)
 
-    # 2) content channel: a part's slides + texts ONLY when you must post it on TikTok by hand
-    #    (no inbox draft, or a test); then always ONE zip with everything
+    # 2) bot chat: a part's slides + texts ONLY when you must post it on TikTok by hand
+    #    (no inbox draft, or a test); the zip only if ROUNDUP_ZIP
     for p, r in zip(parts_out, results):
         tt = r["tt"]
         if tt["state"] in ("inbox", "off"):
@@ -471,18 +491,24 @@ def run(day_s, test=False):
         except Exception as e:
             log("TikTok slides to Telegram failed:", e)
             tt["slides"] = "error: " + str(e)[:100]
-    zip_name, zip_data, full = backup_zip(day, parts_out)
-    M.tg("sendDocument", chat_id=ch, parse_mode="HTML",
-         caption=(f"📦 <b>Roundup · {day:%A, %b} {day.day}</b> · everything in one zip: a folder per part "
-                  + ("(9:16 cover, CAPTION.txt)" if M.new_style(day_s) else "(slides in order, 9:16 cover, CAPTION.txt)")
-                  + " + TEXTS-AND-TIMES.txt"
-                  + ("" if full else "\n⚠️ Too big for Telegram: only covers + texts (no slides)")),
-         files={"document": (zip_name, zip_data, "application/zip")})
+    if ROUNDUP_ZIP:
+        zip_name, zip_data, full = backup_zip(day, parts_out)
+        M.tg("sendDocument", chat_id=ch, parse_mode="HTML",
+             caption=(f"📦 <b>Roundup · {day:%A, %b} {day.day}</b> · everything in one zip: a folder per part "
+                      + ("(9:16 cover, CAPTION.txt)" if M.new_style(day_s) else "(slides in order, 9:16 cover, CAPTION.txt)")
+                      + " + TEXTS-AND-TIMES.txt"
+                      + ("" if full else "\n⚠️ Too big for Telegram: only covers + texts (no slides)")),
+             files={"document": (zip_name, zip_data, "application/zip")})
 
     # 3) YouTube thumbnails last: the Shorts need time to process, and everything above is already safely sent
     yt_waiting = [(r["yt"], p["cover_tall"]) for p, r in zip(parts_out, results) if r["yt"].get("id")]
     if yt_waiting:
         U.youtube_thumbnails(yt_waiting)
+
+    # Notices channel: one message per uploaded video
+    if not test:
+        for p, r in zip(parts_out, results):
+            r["notice"] = send_notice(state, p, r)
 
     # 4) thumbnails the bot could not set → ONE note per part in the bot chat: the cover + where to set it
     if not test:

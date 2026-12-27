@@ -141,8 +141,10 @@ LINK_IN_FIRST_COMMENT = True # True = no URL in the caption ("🔗 Source in the
 SHARE_TO_STORY = "breaking"  # Facebook Story: "breaking" = only BREAKING news, "all" = every post, "off" = never
 FOLLOW_LINE = "Follow 7 Seas News for US & world news every day 🇺🇸🌍"   # in every caption, before the hashtags ("" = none)
 TIKTOK_HASHTAGS = "#news #worldnews #fyp"   # added to the caption sent to your TikTok channel (/tiktok)
-SEND_EACH_POST_TO_CONTENT_CHANNEL = False   # True = also send every post one by one to the content channel (/content).
-                                            # False = the content channel only gets the 3 TikTok roundup parts + backup zip
+TELEGRAM_POST_MESSAGES = False   # False = no Telegram message per published post (only a ⚠️ note in the bot chat when a post
+                                 # looks like an earlier one). True = every post is listed in the Notices channel.
+ROUNDUP_ZIP = False              # True = the daily zip (slides, covers, texts) comes to the bot chat
+SEND_EACH_POST_TO_CONTENT_CHANNEL = False   # old content channel: not used any more
 DAY_PACK_SIZE = "9x16"       # /day (only when you ask; no automatic daily pack): images in the zip,
                              # "9x16" = TikTok size (1080x1920), "4x5" = the post itself (1080x1350)
 
@@ -434,12 +436,12 @@ FEEDS = {
 # ---------- Daily roundup videos (3 parts, made by the bot after midnight New York) ----------
 # After NY midnight the bot sends you the PLAN in Telegram (✅ Approve · ✏️ Change · ⏭ Skip today).
 # Reply to the plan with words to change it ("move the Gaza story to Part 1"). Then it makes the 3 videos,
-# uploads them (scheduled) and sends the TikTok slides + captions to your content channel (/content).
+# uploads them (scheduled) and puts the TikTok drafts in your TikTok inbox.
 # When it is scheduled you get ONE daily report in the bot chat (yesterday's posts, top 3, roundup status), and
-# at each posting time the published-posts channel gets one line with that part's Facebook + YouTube links.
+# after the upload the Notices channel gets one message per video: thumbnail, time and links.
 ROUNDUP_ENABLED = True
 ROUNDUP_START_DAY = "2026-11-17"     # first New York day that gets real roundup videos (older days: none)
-ROUNDUP_APPROVAL = "ask"             # "ask" = send the plan and wait for you; "auto" = never ask
+ROUNDUP_APPROVAL = "auto"            # "ask" = send the plan and wait for you; "auto" = never ask
 ROUNDUP_AUTO_APPROVE_HOURS = 3       # "ask": no answer within this many hours → the bot approves by itself
 ROUNDUP_TIMES_NY = ["07:55", "09:55", "11:55"]   # posting times (New York) of Part 1/2/3, the next morning.
                                      # Sri Lanka time is worked out by itself and follows US summer/winter time:
@@ -461,9 +463,8 @@ ROUNDUP_TIKTOK = "photos"            # each part as a DRAFT in your TikTok app's
                                      # README "TikTok setup"); at the reminder you open it, add a sound and Post:
                                      #   "photos" = the slides (cover + posts) with title + caption filled in
                                      #   "video"  = the roundup video (you paste the caption)
-                                     #   "manual" = no draft: slides + texts come to your content channel to post by hand
+                                     #   "manual" = no draft: slides + texts come to the bot chat to post by hand
                                      #   "off"    = no TikTok at all (no reminders)
-                                     # The content channel always gets ONE zip with everything.
 TT_PHOTO_BRANCH = "tt-photos"        # TikTok pulls the slide photos from this branch of the repo (rewritten each
                                      # night with only the newest slides + the files in tiktok_verify/)
 TT_PHOTO_URL_PREFIX = ""             # "" = https://raw.githubusercontent.com/<repo>/<TT_PHOTO_BRANCH>/ — this exact

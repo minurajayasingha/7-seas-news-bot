@@ -162,6 +162,15 @@ TT_CLIENT_KEY / TT_CLIENT_SECRET (roundup TikTok inbox; TT_REFRESH_TOKEN optiona
   /day (today so far) and /day yesterday send_day_pack() to the bot chat: titles + ONE zip with one folder named
   after the day ("2026-11-10 Tuesday") holding the day's images in order (DAY_PACK_SIZE "9x16" or "4x5"; >45 MB split).
 
+## Telegram since 27 Dec 2026 (owner's wish; REPLACES older notes here about the published/content channel, zip and plan message)
+- Bot chat = work: drafts that need the owner, ⚠️ notes, errors, TikTok reminders, daily report, replies to commands.
+- No message per published post (TELEGRAM_POST_MESSAGES False); only a look-alike gets a ⚠️ note with 🗑 Delete in the bot chat.
+- state["log_channel"] = the "Notices" channel: ONLY video messages. roundup.send_notice(): one per part after the upload
+  (thumbnail, title, time, links; result "notice": true, else roundup_part_line at post_at) + the Reel status of publish_reel.
+  Stage 3's long video must send its thumbnail + link there too.
+- Content channel (tiktok_channel) is not used; /content only unlinks. By-hand TikTok slides/video → bot chat. Zip only if ROUNDUP_ZIP.
+- ROUNDUP_APPROVAL "auto": no plan message, the videos start right after NY midnight ("ask" brings the plan + buttons back).
+
 ## Clean Telegram (docs/AUTOMATION_PLAN.md "Clean-up decisions")
 - Bot chat = only things to act on: roundup plan (approve/skip only swap its buttons for a label via
   roundup_plan_label, no new message), drafts that won't auto-post (no good photo, look-alike, limits), errors, TikTok
