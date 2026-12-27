@@ -6586,9 +6586,6 @@
   }
  },
  "seen_links": [
-  "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
-  "https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion",
-  "https://www.washingtonexaminer.com/news/campaigns/presidential/4830316/gavin-newsom-2028-scrutiny-former-aide-prison-sentence/",
   "https://www.theguardian.com/us-news/2026/dec/10/california-gavin-newsom-dana-williamson-sentenced-fraud",
   "https://thehill.com/homenews/house/6272960-house-gop-rebels-block-ndaa-fisa/",
   "https://www.cbsnews.com/news/protect-college-sports-act-house-trump-ncaa-nil/",
@@ -8585,7 +8582,10 @@
   "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
   "https://abcnews.com/International/wireStory/serbia-votes-presidential-election-wake-deadly-factory-blasts-139192629",
   "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
-  "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+  "https://www.newsweek.com/how-us-military-buildup-near-cuba-compares-to-venezuela-operations-12876605",
+  "https://www.today.com/video/trump-weighs-military-action-in-cuba-lawmakers-push-back-275921989941",
+  "https://www.npr.org/2026/12/27/nx-s1-6091260/politics-chat-final-week-of-gop-controlled-congress-trump-turns-to-cuba"
  ],
  "recent_topics": [
   [
@@ -10032,19 +10032,39 @@
     "tiakola"
    ],
    "6f8d53d132"
+  ],
+  [
+   "2026-12-27T15:01:17.752978+00:00",
+   [
+    "action",
+    "buildup",
+    "chat",
+    "compar",
+    "congress",
+    "cuba",
+    "final",
+    "gop-controll",
+    "launch",
+    "lawmaker",
+    "military",
+    "near",
+    "operation",
+    "politic",
+    "trump",
+    "turn",
+    "urg",
+    "venezuela"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-27T14:46:24.717079+00:00",
+ "last_draft_at": "2026-12-27T15:00:57.223181+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 11,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-27T14:46:07.066856+00:00",
  "run_log": [
-  "12-27 12:30:40 run start",
-  "12-27 12:31:14 listening 11 min",
-  "12-27 12:42:08 listening done",
-  "12-27 12:42:08 run end after 688 s",
   "12-27 12:45:47 run start",
   "12-27 12:46:29 listening 11 min",
   "12-27 12:57:23 listening done",
@@ -10080,7 +10100,11 @@
   "12-27 14:46:06 run start",
   "12-27 14:46:25 listening 11 min",
   "12-27 14:57:45 listening done",
-  "12-27 14:57:45 run end after 699 s"
+  "12-27 14:57:45 run end after 699 s",
+  "12-27 15:00:55 run start",
+  "12-27 15:01:17 listening 11 min",
+  "12-27 15:12:38 listening done",
+  "12-27 15:12:38 run end after 702 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -17915,7 +17939,9 @@
    ],
    "done": {
     "tt1": true,
-    "log1": true
+    "log1": true,
+    "tt2": true,
+    "log2": true
    }
   }
  },
