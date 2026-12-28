@@ -6350,8 +6350,6 @@
   }
  },
  "seen_links": [
-  "https://www.nytimes.com/2026/12/11/us/politics/senate-democrats-300-million-tiktok.html",
-  "https://www.axios.com/2026/12/11/mark-kelly-hegseth-punish-court",
   "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html",
   "https://www.cbsnews.com/news/appeals-court-sen-mark-kelly-pentagon-downgrade-rank-pay/",
   "https://thehill.com/homenews/campaign/fight-for-2028/6274881-rubio-dismisses-presidential-run/",
@@ -8349,26 +8347,11 @@
   "https://www.newsweek.com/state-department-issues-urgent-alert-to-americans-in-cuba-12880914",
   "https://www.euronews.com/2026/12/28/why-the-united-states-attacked-cuba-after-months-of-pressure",
   "https://www.newsweek.com/biggest-winners-losers-american-politics-2026-12830879",
-  "https://www.nbcnews.com/sports/nfl/week-16-nfl-results-miami-dolphins-los-angeles-chargers-draft-rcna616699"
+  "https://www.nbcnews.com/sports/nfl/week-16-nfl-results-miami-dolphins-los-angeles-chargers-draft-rcna616699",
+  "https://kyivindependent.com/slovak-pm-fico-meets-putin-in-moscow-criticizes-eu-plans-to-ban-russian-gas/",
+  "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow"
  ],
  "recent_topics": [
-  [
-   "2026-12-25T15:16:08.974879+00:00",
-   [
-    "blam",
-    "both",
-    "ceasefir",
-    "hold",
-    "kyiv",
-    "moscow",
-    "russia",
-    "sid",
-    "thousand",
-    "trad",
-    "violation"
-   ],
-   "skipped"
-  ],
   [
    "2026-12-25T18:02:30.935130+00:00",
    [
@@ -9765,19 +9748,33 @@
     "urgent"
    ],
    "be0dbfd030"
+  ],
+  [
+   "2026-12-28T15:16:14.270346+00:00",
+   [
+    "ban",
+    "criticis",
+    "criticiz",
+    "fico",
+    "gas",
+    "meet",
+    "moscow",
+    "plan",
+    "putin",
+    "russian",
+    "sanction",
+    "slovak"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-28T15:01:41.820849+00:00",
+ "last_draft_at": "2026-12-28T15:15:54.787625+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-28T15:00:59.217698+00:00",
  "run_log": [
-  "12-28 12:45:37 run start",
-  "12-28 12:45:46 listening 11 min",
-  "12-28 12:57:05 listening done",
-  "12-28 12:57:05 run end after 688 s",
   "12-28 13:00:48 run start",
   "12-28 13:01:31 listening 11 min",
   "12-28 13:12:24 listening done",
@@ -9813,7 +9810,11 @@
   "12-28 15:00:55 run start",
   "12-28 15:01:52 listening 11 min",
   "12-28 15:12:21 listening done",
-  "12-28 15:12:21 run end after 685 s"
+  "12-28 15:12:21 run end after 685 s",
+  "12-28 15:15:54 run start",
+  "12-28 15:16:14 listening 11 min",
+  "12-28 15:27:33 listening done",
+  "12-28 15:27:33 run end after 699 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
