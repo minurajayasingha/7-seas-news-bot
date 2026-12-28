@@ -6542,8 +6542,6 @@
   }
  },
  "seen_links": [
-  "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
-  "https://www.independent.co.uk/news/world/australasia/australia-cyberattacks-criminal-gangs-artificial-intelligence-g20-b3100917.html",
   "https://abcnews.com/International/wireStory/guggenheim-abu-dhabi-opens-doors-after-20-year-138842381",
   "https://www.newsweek.com/despite-iran-war-u-s-gulf-ally-opens-iconic-guggenheim-museum-12815075",
   "https://www.france24.com/en/middle-east/20261211-what-could-eisenkot-new-government-mean-for-palestinian-territories",
@@ -8541,28 +8539,11 @@
   "https://www.independent.co.uk/news/world/europe/donald-trump-cuba-russia-putin-b3109081.html",
   "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond",
   "https://www.washingtonexaminer.com/news/supreme-court/4837720/alito-thomas-supreme-court-democratic-senate/",
-  "https://www.washingtonpost.com/politics/2026/12/28/emboldened-congressional-democrats-are-eager-reshape-supreme-court/"
+  "https://www.washingtonpost.com/politics/2026/12/28/emboldened-congressional-democrats-are-eager-reshape-supreme-court/",
+  "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html",
+  "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba"
  ],
  "recent_topics": [
-  [
-   "2026-12-25T12:17:22.258622+00:00",
-   [
-    "101",
-    "blast",
-    "cruis",
-    "down",
-    "finland",
-    "finnish",
-    "likely",
-    "missil",
-    "mystery",
-    "object",
-    "president",
-    "russian",
-    "sky"
-   ],
-   "1f26ac98d5"
-  ],
   [
    "2026-12-25T15:16:08.974879+00:00",
    [
@@ -9895,19 +9876,33 @@
     "thomass"
    ],
    "c0c9da641c"
+  ],
+  [
+   "2026-12-28T12:16:06.084616+00:00",
+   [
+    "andy",
+    "burnham",
+    "condemn",
+    "cuba",
+    "hemispher",
+    "mps",
+    "play",
+    "power",
+    "strik",
+    "trump",
+    "urg",
+    "western"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-28T12:01:26.167549+00:00",
+ "last_draft_at": "2026-12-28T12:15:42.465382+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-28T12:01:01.300613+00:00",
  "run_log": [
-  "12-28 09:51:05 run start",
-  "12-28 09:52:06 listening 10 min",
-  "12-28 10:02:34 listening done",
-  "12-28 10:02:34 run end after 688 s",
   "12-28 10:03:25 run start",
   "12-28 10:03:27 listening 11 min",
   "12-28 10:15:13 listening done",
@@ -9943,7 +9938,11 @@
   "12-28 12:01:00 run start",
   "12-28 12:02:30 listening 10 min",
   "12-28 12:12:33 listening done",
-  "12-28 12:12:33 run end after 692 s"
+  "12-28 12:12:33 run end after 692 s",
+  "12-28 12:15:41 run start",
+  "12-28 12:16:06 listening 11 min",
+  "12-28 12:27:24 listening done",
+  "12-28 12:27:24 run end after 702 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
