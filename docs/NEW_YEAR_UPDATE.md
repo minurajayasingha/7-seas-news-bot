@@ -3,6 +3,8 @@
 Plan for Claude Code, written 27 December 2026 for `minurajayasingha/7-seas-news-bot`.
 Read `CLAUDE.md` first. The owner likes simple, step-by-step English.
 
+**Status: the owner said "go live" on 28 December 2026. Stages 1–3 are on, from the news of 1 January 2027. Stage 4 is not started.**
+
 ## Rules for this work
 1. Pull first: the bot commits its memory every 15 minutes.
 2. The live bot must keep working exactly as now until the owner says **"go live"**. Everything new is off by default.

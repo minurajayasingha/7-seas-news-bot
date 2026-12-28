@@ -45,7 +45,7 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      # New voice Shorts (off until ROUNDUP_STYLE / ROUNDUP_THUMB are on). A problem here never stops the old videos.
+      # New voice Shorts (ROUNDUP_STYLE / ROUNDUP_THUMB). A problem here never stops the videos: they are made in the old style.
       - name: Install the voice + map packages
         continue-on-error: true
         run: pip install -r requirements-voice.txt
@@ -67,7 +67,7 @@ jobs:
       - name: Golden design test
         run: python tests/test_roundup_design.py
 
-      - name: Tests of the new Shorts (a failure is only shown here while the new style is off)
+      - name: Tests of the new Shorts (a failure is only shown here)
         continue-on-error: true
         run: python tests/test_newyear_design.py && python tests/test_shorts.py && python tests/test_long.py
 

@@ -47,20 +47,23 @@ def part(name="WORLD NEWS", of=3):
     return {"name": name, "tag": "#worldnews", "of": of, "stories": [1, 2], "hook": "A. B.", "title": "t", "hashtags": [], "tags": []}
 
 
-def test_off_by_default():
-    """The settings in the repo keep the live bot as it is, also after ROUNDUP_NEW_FROM (delete this test at go live)."""
-    import settings
-    assert settings.ROUNDUP_STYLE == "typing" and settings.ROUNDUP_THUMB == "old"
-    assert not M.new_style("2027-01-05") and not M.new_thumb("2027-01-05") and M.tiktok_mode("2027-01-05") == "photos"
+def test_way_back():
+    """ROUNDUP_STYLE "typing" + ROUNDUP_THUMB "old" bring the old videos back, also after ROUNDUP_NEW_FROM."""
+    old = M.ROUNDUP_STYLE, M.ROUNDUP_THUMB
+    M.ROUNDUP_STYLE, M.ROUNDUP_THUMB = "typing", "old"
+    try:
+        assert not M.new_style("2027-01-05") and not M.new_thumb("2027-01-05") and M.tiktok_mode("2027-01-05") == "photos"
+    finally:
+        M.ROUNDUP_STYLE, M.ROUNDUP_THUMB = old
 
 
 def test_new_from_day():
-    M.ROUNDUP_STYLE = "swap"
+    old, M.ROUNDUP_STYLE = M.ROUNDUP_STYLE, "swap"
     try:
         assert M.new_style("2027-01-01") and not M.new_style("2026-12-31")
         assert M.tiktok_mode("2027-01-01") == "video" and M.tiktok_mode("2026-12-31") == "photos"
     finally:
-        M.ROUNDUP_STYLE = "typing"
+        M.ROUNDUP_STYLE = old
 
 
 def test_best_and_length():

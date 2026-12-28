@@ -204,13 +204,13 @@ Good to know:
    (search "YouTube API Services Audit and Quota Extension Form"); until then they can be published by hand in Studio.
    Custom thumbnails need a **verified channel** (YouTube Studio → Settings → Channel → Feature eligibility).
 
-## New Year look: voice Shorts + new thumbnail (off until you switch it on)
+## New Year look: voice Shorts + new thumbnail (on, from the news of 1 January 2027)
 In `bot/settings.py`:
-- **On:** `ROUNDUP_STYLE = "swap"` and `ROUNDUP_THUMB = "new"`. It starts with the news of `ROUNDUP_NEW_FROM` (1 January 2027).
+- **On (now):** `ROUNDUP_STYLE = "swap"` and `ROUNDUP_THUMB = "new"`. It starts with the news of `ROUNDUP_NEW_FROM` (1 January 2027).
 - **Back to the old look:** `ROUNDUP_STYLE = "typing"` and `ROUNDUP_THUMB = "old"`.
 - **Headline check for every post:** on. To stop it: `HEADLINE_CHECK = False`.
 - **See samples first:** add `"shorts_preview:2026-12-26"` (any day of the last week) to `RUN_ONCE`. They come to the bot chat, nothing is uploaded.
-- **Long daily video** (all the day's news, 16:9, YouTube with chapters): `ROUNDUP_LONG_VIDEO = True`. Also on the Facebook Page:
+- **Long daily video** (all the day's news, 16:9, YouTube with chapters), on: `ROUNDUP_LONG_VIDEO = True`. Also on the Facebook Page:
   `ROUNDUP_LONG_FACEBOOK = True`. Time: `ROUNDUP_LONG_TIME_NY` (08:55 New York, the next morning; not ready by then → as soon as it is ready). To stop it: set both to `False`.
   Sample: `"long_preview:2026-12-26"` (one of the last 3 days) in `RUN_ONCE` → bot chat, nothing is uploaded.
 - The voice says a word wrong? Add it to `VOICE_SAY_AS`, for example `{"Taiz": "Tah-iz"}`.

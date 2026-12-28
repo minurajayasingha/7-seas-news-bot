@@ -62,16 +62,21 @@ def many(n):
             for i, w in enumerate(NAMES[:n], 1)]
 
 
-def test_off_by_default():
-    """The live bot stays as it is, also after ROUNDUP_NEW_FROM (delete this test at go live)."""
-    import settings
-    assert settings.ROUNDUP_LONG_VIDEO is False and settings.ROUNDUP_LONG_FACEBOOK is False
+def test_switched_off():
+    """ROUNDUP_LONG_VIDEO False = nothing is saved, made or reported, also after ROUNDUP_NEW_FROM."""
     st = {"drafts": {}}
-    assert not M.long_on("2027-01-05") and M.long_report("2027-01-05") == ""
-    M.long_save(st, "save_outside", {"items": []})
-    assert st == {"drafts": {}}
-    with Swap((M, "load_state", T.S.M.load_state)):
+    with Swap((M, "ROUNDUP_LONG_VIDEO", False)):
+        assert not M.long_on("2027-01-05") and M.long_report("2027-01-05") == ""
+        M.long_save(st, "save_outside", {"items": []})
+        assert st == {"drafts": {}}
         X.run("2027-01-05")                              # returns at once: off
+
+
+def test_days_before_the_start():
+    """Switched on, but a news day before ROUNDUP_NEW_FROM: no long video, no line in the daily report."""
+    with Swap((M, "ROUNDUP_LONG_VIDEO", True)):
+        X.run("2026-12-31")
+        assert not M.long_on("2026-12-31") and M.long_report("2026-12-31") == ""
 
 
 def test_switch():

@@ -473,21 +473,21 @@ TIKTOK_SLIDES_AS = "photos"          # slides posted by hand (manual / a failed 
                                      # on your phone; "files" = full quality files
 
 # ---------- New Year look: voice Shorts + new thumbnail (docs/NEW_YEAR_UPDATE.md) ----------
-# Everything is OFF until you say "go live". Going live = ROUNDUP_STYLE "swap" + ROUNDUP_THUMB "new".
-# To go back: ROUNDUP_STYLE = "typing", ROUNDUP_THUMB = "old".
-ROUNDUP_STYLE = "typing"            # "typing" = old look, "swap" = voice + moving map, one story after the other
+# LIVE (you said "go live" on 28 December 2026): starts with the news of ROUNDUP_NEW_FROM, published the next morning.
+# To go back: ROUNDUP_STYLE = "typing", ROUNDUP_THUMB = "old", ROUNDUP_LONG_VIDEO = False, ROUNDUP_LONG_FACEBOOK = False.
+ROUNDUP_STYLE = "swap"              # "typing" = old look, "swap" = voice + moving map, one story after the other
 ROUNDUP_NEW_FROM = "2027-01-01"     # first New York NEWS day for the new style and thumbnail (older days stay old)
 ROUNDUP_VOICE = "am_michael"        # voice name, or "off"
 ROUNDUP_VOICE_SPEED = 1.05          # 1.0 = normal
 VOICE_SAY_AS = {}                   # words the voice says wrong: {"written": "how to say it"}
-ROUNDUP_THUMB = "old"               # "old" = old cover, "new" = date + category + main news
+ROUNDUP_THUMB = "new"               # "old" = old cover, "new" = date + category + main news
 ROUNDUP_GAP_SOUND = "whoosh"        # sound between stories: "whoosh" or "off"
 ROUNDUP_GAP_VOLUME = 0.72           # about as loud as the voice (voice = 0.75)
 ROUNDUP_SHORT_STORIES = 5           # best stories in each new Short (the most important first)
 
-# One long 16:9 video a day with ALL the news (Stage 3), only for news days from ROUNDUP_NEW_FROM on. OFF until you say "go live".
-ROUNDUP_LONG_VIDEO = False          # True = make it every day and upload it to YouTube
-ROUNDUP_LONG_FACEBOOK = False       # True = also post it on the Facebook Page
+# One long 16:9 video a day with ALL the news (Stage 3), only for news days from ROUNDUP_NEW_FROM on.
+ROUNDUP_LONG_VIDEO = True           # True = make it every day and upload it to YouTube
+ROUNDUP_LONG_FACEBOOK = True        # True = also post it on the Facebook Page
 ROUNDUP_LONG_TIME_NY = "08:55"      # posting time, New York, the next morning. Not ready by then -> as soon as it is ready
 ROUNDUP_LONG_VOICE_SPEED = 1.12     # voice of the long video, a little faster than the Shorts (ROUNDUP_VOICE_SPEED)
 ROUNDUP_LONG_STORY_VOLUME = 0.65    # category names + headlines are read at full volume (1.0), the story text at this volume
