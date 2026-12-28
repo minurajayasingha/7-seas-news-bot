@@ -489,6 +489,8 @@ ROUNDUP_SHORT_STORIES = 5           # best stories in each new Short (the most i
 ROUNDUP_LONG_VIDEO = False          # True = make it every day and upload it to YouTube
 ROUNDUP_LONG_FACEBOOK = False       # True = also post it on the Facebook Page
 ROUNDUP_LONG_TIME_NY = "08:55"      # posting time, New York, the next morning. Not ready by then -> as soon as it is ready
+ROUNDUP_LONG_VOICE_SPEED = 1.12     # voice of the long video, a little faster than the Shorts (ROUNDUP_VOICE_SPEED)
+ROUNDUP_LONG_STORY_VOLUME = 0.65    # category names + headlines are read at full volume (1.0), the story text at this volume
 ROUNDUP_LONG_MIN_STORIES = 6        # fewer stories that day -> no long video
 ROUNDUP_LONG_EXTRA_MAX = 15         # real news that was not posted on Facebook, saved for the long video (max a day)
 
@@ -508,7 +510,7 @@ RUN_ONCE = ["phototest:2026-11-17", "roundup_test:2026-11-16", "yttest:1", "roun
             "roundup_preview:2026-11-16", "roundup_preview:2026-11-16b", "roundup_real:2026-11-16b",
             "shorts_preview:2026-12-26",
             "long_preview:2026-12-26", "long_preview:2026-12-26b",
-            "long_preview:2026-12-27", "long_preview:2026-12-27b"]
+            "long_preview:2026-12-27", "long_preview:2026-12-27b", "long_preview:2026-12-27c"]
 # ON HOLD: add "roundup_real:2026-11-16" back here (and remove the day from ROUNDUP_HOLD_DAYS) to publish it.
 ROUNDUP_HOLD_DAYS = []   # roundup days that must NOT be made/uploaded for real (safety hold)
 

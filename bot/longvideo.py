@@ -275,12 +275,12 @@ class Speaker:
     """The voice. The first problem switches it off for the whole video: same video, times from the number of words."""
     def __init__(s): s.on, s.note = V.on(), ""
 
-    def say(s, text):
-        """(samples or None, seconds)"""
+    def say(s, text, volume=1.0):
+        """(samples or None, seconds). Topics (category names, headlines) at full volume, the story text softer."""
         if s.on:
             try:
-                a = V.say(text)
-                return a, seconds_of(a)
+                a = V.say(text, ROUNDUP_LONG_VOICE_SPEED)
+                return a * volume, seconds_of(a)
             except Exception as e:
                 log("Voice failed, the long video gets no voice:", e)
                 s.on, s.note = False, "made without the voice: " + str(e)[:110]
@@ -330,7 +330,7 @@ def timeline(day, plan, scripts, shorts_, speaker):
             shown = shown[:points_that_fit(d["headline"], shown)]
             t, sounds, fs = VOICE_AT, [], []
             for n, s in enumerate([{"say": d["headline"], "show": ""}] + sents):
-                a, sec = say(s["say"])
+                a, sec = say(s["say"], ROUNDUP_LONG_STORY_VOLUME if n else 1.0)      # n = 0: the headline
                 sounds.append((t, a))
                 if s["show"] and len(fs) < len(shown):
                     fs.append(t)

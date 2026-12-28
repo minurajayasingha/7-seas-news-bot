@@ -276,6 +276,19 @@ def test_whole_video():
     assert "Ann 1" in mk["texts"]["yt_description"]
 
 
+def test_topic_louder_than_story():
+    sp = X.Speaker()
+    pages = X.timeline(DAY, L.arrange(many(8)), {}, {}, sp)
+    peak = lambda a: float(abs(a).max())
+    for p in pages:
+        if p["kind"] in ("cat", "quick", "home"):
+            assert all(peak(a) > .7 for _, a in p["sounds"])
+        elif p["kind"] == "news":
+            head, *rest = [peak(a) for _, a in p["sounds"]]
+            assert head > .7 and all(abs(x - head * X.ROUNDUP_LONG_STORY_VOLUME) < .01 for x in rest)
+    assert 1.05 < X.ROUNDUP_LONG_VOICE_SPEED <= 1.2
+
+
 def test_voice_failure():
     """The voice stops in the middle: the whole video has no voice (never half), the times come from the words."""
     n = [0]

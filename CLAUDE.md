@@ -105,7 +105,7 @@ Never South Asia news. Real, verified news only: a story needs 2+ different outl
 - File names: main.file_name(day, *bits, ext) → 7seas_<NY day>_<bits>.<ext> for every file (slides, mp4, covers,
   /day images); zips: 7seas_<day>_<Weekday>[_roundup].zip with ONE root folder "<day> <Weekday>[ - Roundup]".
 
-## New Year look (docs/NEW_YEAR_UPDATE.md) — Stage 1 + 2 built, samples approved 27 Dec 2026; Stage 3 built, sample waits for the owner's OK. OFF until the owner says "go live"
+## New Year look (docs/NEW_YEAR_UPDATE.md) — Stage 1 + 2 built, samples approved 27 Dec 2026; Stage 3 built, approved 28 Dec 2026. OFF until the owner says "go live"
 - Settings: ROUNDUP_STYLE "typing"/"swap", ROUNDUP_THUMB "old"/"new", only news days ≥ ROUNDUP_NEW_FROM (main.new_style /
   new_thumb). Go live = "swap" + "new" (then delete test_off_by_default); back = "typing" + "old". Stage 4 (video clips)
   is NOT built: only after "go live", with the owner's OK.
@@ -117,7 +117,7 @@ Never South Asia news. Real, verified news only: a story needs 2+ different outl
   run), arrange() sections, write_top() (articles → script → numbers in code + AI fact check → one rewrite → wrong sentences dropped;
   not checked = not used, then the published text). bot/longvideo.py = timeline() (voice first) → measure() (ND.CATS = real seconds) →
   build_pages() (AI still check per story) → render() (pieces in parallel processes, joined; frame count checked) → chapters(), make_texts(),
-  upload(). AI_MAX calls per video. Facebook: uploads.facebook_long_upload() (never tested live yet; refused → 720p copy to the bot chat).
+  upload(). AI_MAX calls per video. ROUNDUP_LONG_VOICE_SPEED 1.12, ROUNDUP_LONG_STORY_VOLUME: headlines louder than the story text (owner, 28 Dec 2026). Facebook: uploads.facebook_long_upload() (never tested live yet; refused → 720p copy to the bot chat).
   YouTube rule checked 27 Dec 2026: the page does not list AI narration as "must disclose", and does not name it → containsSyntheticMedia stays False.
 - Covers: a photo borrowed from another story is never a person; tall portraits stand whole in the box (S.box_photo()).
 - bot/newyear_design.py = THE approved look; never edit or restyle. bot/shorts.py picks stories (best ROUNDUP_SHORT_STORIES by
