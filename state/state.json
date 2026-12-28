@@ -6497,11 +6497,91 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122124571251548584_1153762217572519"
+  },
+  "29c38b8a91": {
+   "id": "29c38b8a91",
+   "headline": "Experts question Trump claims regarding Cuban drones",
+   "summary": "Weapons experts and reports question Trump administration claims about Cuban drones posing a threat to the United States mainland. Officials describe the systems as rudimentary short- to medium-range equipment, citing scant evidence following an attack on Havana.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "Cuba faces a U.S. oil blockade",
+    "Images posted by President Trump showed short- to medium-range systems",
+    "Experts describe the drones as rudimentary garage experiments"
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Cuba",
+    "#USNews",
+    "#WorldNews"
+   ],
+   "sources": [
+    "New York Times",
+    "The Independent"
+   ],
+   "link": "https://www.independent.co.uk/news/world/americas/donald-trump-elliott-abrams-cuban-iran-experts-b3109326.html",
+   "links": [
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/americas/donald-trump-elliott-abrams-cuban-iran-experts-b3109326.html"
+    ],
+    [
+     "New York Times",
+     "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Havana, Cuba",
+    "lat": 23.13666667,
+    "lon": -82.35888889,
+    "country": "Cuba",
+    "state": ""
+   },
+   "img_post": {
+    "headline": "Experts question Trump claims regarding Cuban drones",
+    "people": [
+     "Donald Trump"
+    ],
+    "image_query": "Havana skyline",
+    "image_queries": [
+     "Pentagon building",
+     "military drone",
+     "White House",
+     "U.S. Capitol building"
+    ],
+    "image_style": "scene",
+    "location": "Havana, Cuba",
+    "nearby_city": "Havana, Cuba",
+    "event_query": "Havana drone attack",
+    "topic_photo": "military drone",
+    "label": "WORLD",
+    "action_subject": "military drone",
+    "news_time": "2026-12-28T19:55:38+00:00"
+   },
+   "created_at": "2026-12-28T22:31:53.185288+00:00",
+   "news_time": "2026-12-28T19:55:38+00:00",
+   "news_latest": "2026-12-28T22:15:44+00:00",
+   "importance": 7,
+   "caption": "Experts question Trump claims regarding Cuban drones\n\nWeapons experts and reports question Trump administration claims about Cuban drones posing a threat to the United States mainland. Officials describe the systems as rudimentary short- to medium-range equipment, citing scant evidence following an attack on Havana.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Cuba #USNews #WorldNews #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 2076,
+   "tg_file_id": "AgACAgUAAxkDAAIIHGsy41sycK7ZzMcqWuoHM_5DKWfLAAKWFWsbuCKQVYqSdEh6eaEpAQADAgADdwADPQQ",
+   "queued_at": "2026-12-28T22:31:55.523419+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-28T22:31:55.523456+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122124573243548584",
+   "posted_at": "2026-12-28T22:31:55.891300+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122124573243548584_1874799820420760"
   }
  },
  "seen_links": [
-  "https://thehill.com/policy/sports-gaming/6275579-fox-netflix-fifa-world-cup-rights/",
-  "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss",
   "https://thehill.com/homenews/senate/6275588-fetterman-supports-israel-eisenkot/",
   "https://www.aljazeera.com/news/2026/12/11/israels-ambassador-to-the-us-to-resign-amid-change-of-govt-reports?traffic_source=rss",
   "https://www.newsweek.com/sports/uswnt-2027-fifa-world-cup-draw-sweden-ireland-12818138",
@@ -8499,7 +8579,9 @@
   "https://www.newsweek.com/va-benefits-trump-signs-major-richard-star-act-12884197",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-veterans-combat-injuries-compensation-b3109307.html",
   "https://www.washingtonexaminer.com/policy/defense/4846082/us-cuba-strikes-winter-holiday-travel-halted-military-activity-and-delayed-due-to-winds-storm/",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss"
+  "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
+  "https://www.independent.co.uk/news/world/americas/donald-trump-elliott-abrams-cuban-iran-experts-b3109326.html",
+  "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html"
  ],
  "recent_topics": [
   [
@@ -10171,19 +10253,35 @@
     "woe"
    ],
    "1623b9e8a2"
+  ],
+  [
+   "2026-12-28T22:31:55.523281+00:00",
+   [
+    "analysi",
+    "claim",
+    "cuban",
+    "dron",
+    "experiment",
+    "expert",
+    "garag",
+    "menac",
+    "military",
+    "question",
+    "threat",
+    "trump",
+    "undercut",
+    "visual"
+   ],
+   "29c38b8a91"
   ]
  ],
- "last_draft_at": "2026-12-28T22:15:44.051030+00:00",
+ "last_draft_at": "2026-12-28T22:30:50.292116+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-28T22:00:42.396714+00:00",
  "run_log": [
-  "12-28 20:04:10 run start",
-  "12-28 20:04:40 listening 11 min",
-  "12-28 20:15:35 listening done",
-  "12-28 20:15:35 run end after 685 s",
   "12-28 20:19:06 run start",
   "12-28 20:19:26 listening 11 min",
   "12-28 20:30:46 listening done",
@@ -10219,7 +10317,11 @@
   "12-28 22:15:43 run start",
   "12-28 22:16:59 listening 10 min",
   "12-28 22:27:27 listening done",
-  "12-28 22:27:27 run end after 704 s"
+  "12-28 22:27:27 run end after 704 s",
+  "12-28 22:30:46 run start",
+  "12-28 22:32:09 listening 10 min",
+  "12-28 22:42:16 listening done",
+  "12-28 22:42:16 run end after 690 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -14280,16 +14382,6 @@
    "white house exterior"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/The_port_of_Long_Beach_by_Don_Ramey_Logan.jpg/1920px-The_port_of_Long_Beach_by_Don_Ramey_Logan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|51c8d28a": {
-    "s": 0,
-    "w": "Port of Long Beach",
-    "p": "wrong city and place"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/New_York_City_%28New_York%2C_USA%29%2C_Wall_Street_--_2012_--_6614.jpg/1920px-New_York_City_%28New_York%2C_USA%29%2C_Wall_Street_--_2012_--_6614.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|51c8d28a": {
-    "s": 0,
-    "w": "New York Stock Exchange building",
-    "p": "wrong city and wrong topic"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Las_Vegas_%28Nevada%2C_USA%29%2C_The_Venetian_--_2012_--_6339.jpg/1920px-Las_Vegas_%28Nevada%2C_USA%29%2C_The_Venetian_--_2012_--_6339.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|51c8d28a": {
     "s": 7,
     "w": "Las Vegas street scene at night",
@@ -16779,6 +16871,16 @@
     "s": 2,
     "w": "countryside landscape with bridge",
     "p": "shows a landscape instead of the military strike or diplomatic event"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Havana_-_Cuba_-_3371.jpg/1920px-Havana_-_Cuba_-_3371.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|711f9efa|2": {
+    "s": 0,
+    "w": "street sign in Havana",
+    "p": "photo is a text sign"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Skyline_of_Vedado_Neighborhood_in_Havana%2C_Cuba.jpg/1920px-Skyline_of_Vedado_Neighborhood_in_Havana%2C_Cuba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|711f9efa|2": {
+    "s": 4,
+    "w": "Havana skyline at night",
+    "p": "shows a calm city skyline instead of military drones"
    }
   }
  },
@@ -16790,10 +16892,10 @@
   "2026-12-25": 8,
   "2026-12-26": 21,
   "2026-12-27": 19,
-  "2026-12-28": 19
+  "2026-12-28": 20
  },
- "last_auto_at": "2026-12-28T22:16:31.241690+00:00",
- "last_post_at": "2026-12-28T22:16:50.254703+00:00",
+ "last_auto_at": "2026-12-28T22:31:55.891300+00:00",
+ "last_post_at": "2026-12-28T22:32:00.970473+00:00",
  "reels_count": {
   "2026-12-21": 3,
   "2026-12-22": 3,
