@@ -136,7 +136,7 @@ Use ONLY facts written below for THAT story. Never add, guess, combine or calcul
 Return ONLY JSON:
 {{"cover": "story 1 as a short headline, max {chars} characters, same facts, plain neutral words, if only one side claims it say who; no ending period",
  "stories": [{{"n": 1,
-   "photo_title": "1 to 3 plain words that are true for the PHOTO described (e.g. COURTROOM, RESCUE BOAT); empty if there is no photo",
+   "topic": "2 or 3 words that name the STORY like a news programme would (e.g. SERBIA ELECTION, CHIP EXPORT BILL); never describe a photo; no numbers",
    "card_title": "1 to 3 words, title of the facts (e.g. THE RESCUE)",
    "numbers": [["26", "miners rescued"]],
    "fact": "ONE short fact, max 10 words, not already in the headline"}}]}}
@@ -179,10 +179,8 @@ def content(posts):
     """The small texts of all stories of a part (ONE AI call). AI down -> the post's own key points."""
     lines = []
     for n, d in enumerate(posts, 1):
-        ph = (photos_of(d) or [{}])[0]
         lines.append(f"STORY {n}\nHeadline: {d['headline']}\nText: {d.get('summary', '')}\nPoints: "
-                     + " | ".join(str(k) for k in d.get("key_points") or [])
-                     + f"\nPhoto shows: {ph.get('shows') or ('(not described)' if ph else '(no photo)')}")
+                     + " | ".join(str(k) for k in d.get("key_points") or []))
     raw = {}
     try:
         raw = M.gemini_json(CONTENT_PROMPT.format(stories="\n\n".join(lines), chars=75), temperature=.2,
@@ -196,16 +194,30 @@ def content(posts):
     out = []
     for n, d in enumerate(posts, 1):
         x = by_n.get(n, {})
-        ph = (photos_of(d) or [{}])[0]
-        names = (d.get("img_post") or {}).get("people") or []
-        title = str(x.get("photo_title") or ph.get("shows") or "")
-        if (d.get("bg") or {}).get("type") == "people" and len(names) == 1:
-            title = names[0]
-        title = re.sub(r"\s+", " ", title).strip(" .:").upper()
-        while ND.F("SemiBold", 25).getlength(title) > BOX_W - 90 and " " in title:
-            title = title.rsplit(" ", 1)[0]
-        out.append({"photo_title": title, "facts": clean_facts(x, d)})
+        out.append({"photo_title": box_title(x.get("topic"), d, d.get("bg") or {}), "facts": clean_facts(x, d)})
     return cover_news(posts[0], raw.get("cover")), out
+
+
+BRAND = "7 SEAS NEWS"
+
+
+def box_title(topic, d, bg):
+    """The words above the photo: the person's name, else the topic of the story ("SERBIA ELECTION"), else the brand name. Never a
+    description of the photo. A file photo next to news of an attack or a crash gets the brand name: with the topic it would look like
+    a photo of that event."""
+    names = (d.get("img_post") or {}).get("people") or []
+    if bg.get("type") == "people" and len(names) == 1:
+        t = names[0]
+    else:
+        t = re.sub(r"\s+", " ", str(topic or "")).strip(" .:")
+        said = re.findall(r"[a-z]+", M.plain(story_text(d)).lower())
+        words = re.findall(r"[a-z]+", M.plain(t).lower())
+        known = [w for w in words if any(w[:4] == x[:4] for x in said)]          # serbia / serbian
+        if not 1 <= len(words) <= 4 or re.search(r"\d", t) or len(known) * 2 < len(words) or M.banned_words_in({"headline": t}) \
+                or M.sensitive_words_in({"headline": t}) \
+                or (bg.get("file_photo") and M.serious_story({"headline": d["headline"], "label": d.get("label")})):
+            t = BRAND
+    return t.upper() if ND.F("SemiBold", 25).getlength(t.upper()) <= BOX_W - 90 else BRAND
 
 
 def cover_news(d, short=None):
@@ -228,14 +240,28 @@ def fit(photo, w, h, face=False):
 
 
 def box_photo(photo, face):
-    """The picture for the photo box. A tall portrait would lose the head or the chin in the wide box: the whole person stands in
-    the middle, on a dark blurred copy of the same photo."""
+    """The picture for the photo box. A tall portrait would be cut to the eyes in the wide box: head and shoulders stand big in the
+    middle and the sides melt softly into the blurred background of the same photo (no hard edge)."""
     if not face or photo.width >= photo.height:
         return fit(photo, 1208, 680, face)
-    back = fit(photo, 1208, 680, True).filter(ImageFilter.GaussianBlur(40)).point(lambda v: int(v * .45))
-    w = round(photo.width * 552 / photo.height)          # the box shows rows 67 to 625 of the picture
-    back.paste(photo.convert("RGB").resize((w, 552), Image.LANCZOS), ((1208 - w) // 2, 70))
-    return back
+    photo = photo.convert("RGB")
+    h = 650                                              # the box shows about 990 x 558 of this 1208 x 680 picture: 86 % of the photo
+    w = round(photo.width * h / photo.height)
+    big = photo.resize((w, h), Image.LANCZOS)
+    y = 62                                               # first row that is seen: the top of the head is never cut
+    big = np.asarray(big.crop((0, 0, w, 680 - y)), np.float32)
+    strip, back = max(2, round(photo.width * .08)), Image.new("RGB", (1208, 680))      # each side = the photo's own edge, blurred
+    for x0, at_ in ((0, 0), (photo.width - strip, 604)):
+        back.paste(photo.crop((x0, 0, x0 + strip, round(photo.height * .95))).resize((604, 680), Image.LANCZOS), (at_, 0))
+    out = np.asarray(back.filter(ImageFilter.GaussianBlur(26)), np.float32)
+    far = np.clip((abs(np.arange(1208) - 604) - w * .3) / 420, 0, 1)
+    out = out * (1 - .55 * far)[None, :, None]           # a little darker towards the sides
+    t = np.clip(np.minimum(np.arange(w), np.arange(w)[::-1]) / (w * .24), 0, 1)
+    m = (t * t * (3 - 2 * t))[None, :, None]             # soft on both sides
+    x = (1208 - w) // 2
+    out[:y, x:x + w] = out[:y, x:x + w] * (1 - m) + big[:1] * m
+    out[y:y + len(big), x:x + w] = out[y:y + len(big), x:x + w] * (1 - m) + big * m
+    return Image.fromarray(out.clip(0, 255).astype(np.uint8))
 
 
 def camera(hot, top, bottom=1050, wide=False):
@@ -330,7 +356,8 @@ What is in the box: {box}
 Answer only about real, visible mistakes. A dark style, a map that fades to black and small source lines are normal.
 Return ONLY JSON: {{"text_ok": false if a text is cut off, covered or unreadable, else true,
 "country_ok": false if the red country is mostly covered or outside the picture, or clearly the wrong country, else true (true if there is no map),
-"photo_ok": false if the photo or its title clearly does not fit the story, or shows a wrong person, else true (true if there is no photo),
+"photo_ok": false if the photo or its title clearly does not fit the story, or shows a wrong person, or shows people who smile, pose or have fun
+while the story is about death, injury, crime, war or a disaster (portraits of a politician named in the headline are fine), else true (true if there is no photo),
 "problem": "max 12 words, or empty"}}"""
 AI = {"stop": False}
 

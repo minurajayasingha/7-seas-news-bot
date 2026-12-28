@@ -144,6 +144,32 @@ def test_no_country_uses_photo():
     assert kind == "full" and at(4, 6).shape == (1920, 1080, 3)
 
 
+def test_box_title():
+    """Person's name, else the topic, else the brand; never a description of the photo."""
+    d = dict(post(1, "Radomir Saicic wins presidential election in Serbia", points=()), label="ELECTIONS")
+    file, own = {"type": "photo", "file_photo": True}, {"type": "photo"}
+    assert S.box_title("Serbia election", d, own) == "SERBIA ELECTION" == S.box_title("Serbia election", d, file)
+    assert S.box_title("", d, own) == S.box_title("City skyline view", d, own) == S.box_title("14 votes", d, own) == S.BRAND
+    bad = post(2, "Six people hospitalized after shooting at California temple")
+    assert S.box_title("Temple shooting", bad, file) == S.BRAND and S.box_title("Temple shooting", bad, own) == "TEMPLE SHOOTING"
+    d["img_post"]["people"] = ["Donald Trump"]
+    assert S.box_title("Serbia election", d, {"type": "people"}) == "DONALD TRUMP"
+
+
+def test_no_smiles_for_sad_news():
+    """Smiling people get 0 points for a serious story, whatever else the AI says; for other news they are fine."""
+    olds = M.gemini_json, M.photo_preview, M.PHOTO_MEM
+    M.gemini_json = lambda *a, **k: {"score": 8, "shows": "two officers", "smiling_or_posing": True}
+    M.photo_preview, M.PHOTO_MEM = lambda url: b"x", {}
+    try:
+        M.PHOTO_CHECK.update(left=9, stop=False)
+        score = lambda h, kind="file: police": M.photo_fits({"headline": h, "label": "WORLD"}, "u" + h, kind)["s"]
+        assert score("Six people hospitalized after shooting at temple") == 0 and score("Workers open a new bridge") == 8
+        assert score("Drone strike kills seven", "person: Donald Trump") == 8
+    finally:
+        M.gemini_json, M.photo_preview, M.PHOTO_MEM = olds
+
+
 def test_cover_never_a_wrong_person():
     """The cover may borrow a photo of another big story, but never a person: a face next to someone else's headline misleads."""
     bright = Image.linear_gradient("L").resize((1200, 800)).convert("RGB")

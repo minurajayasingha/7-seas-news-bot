@@ -131,7 +131,7 @@ def news_page(p, use=("photo", "card"), wide=False):
         a, b = cuts[i], cuts[i + 1] if i < len(shows) - 1 else 1e9
         if kind == "photo":
             im, rec, bg = x
-            fr = ND.box_frame(S.BOX_W, S.BOX_H, box_title(p, rec, bg, x is p["photos"][0]), "")
+            fr = ND.box_frame(S.BOX_W, S.BOX_H, S.box_title(p["raw"].get("topic"), d, bg), "")
             clip = ND.pan(S.box_photo(im, face(bg)), S.BOX_W, S.BOX_H)
             draw.append((a, b, lambda f, s, fr=fr, clip=clip, a=a: ND.unfold(f, *BOX, fr, clip, s - (a or 1.1))))
             used.append(x)
@@ -190,16 +190,6 @@ def news_page(p, use=("photo", "card"), wide=False):
     p["used"] = [rec for _, rec, _ in used]
     p["shows"] = "full photo" if full else " + ".join(k for k, _ in shows) or "map"
     return lambda s: page(s, T, p["fs"])
-
-
-def box_title(p, rec, bg, main):
-    names = (p["d"].get("img_post") or {}).get("people") or []
-    t = names[0] if bg.get("type") == "people" and len(names) == 1 else \
-        (p["raw"].get("photo_title") if main else "") or rec.get("shows") or ""
-    t = L.clean(t).strip(" .:").upper()
-    while ND.F("SemiBold", 25).getlength(t) > S.BOX_W - 90 and " " in t:
-        t = t.rsplit(" ", 1)[0]
-    return t
 
 
 def checked_page(p):

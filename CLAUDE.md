@@ -120,6 +120,9 @@ Never South Asia news. Real, verified news only: a story needs 2+ different outl
   upload(). AI_MAX calls per video. ROUNDUP_LONG_VOICE_SPEED 1.12, ROUNDUP_LONG_STORY_VOLUME: headlines louder than the story text (owner, 28 Dec 2026). Facebook: uploads.facebook_long_upload() (never tested live yet; refused → 720p copy to the bot chat).
   YouTube rule checked 27 Dec 2026: the page does not list AI narration as "must disclose", and does not name it → containsSyntheticMedia stays False.
 - Covers: a photo borrowed from another story is never a person; tall portraits stand whole in the box (S.box_photo()).
+  Box title (S.box_title(), owner 28 Dec 2026): person's name → topic of the story → "7 SEAS NEWS"; never a description of the photo; a file
+  photo next to news of an attack/crash always gets the brand name. PHOTO MOOD (all posts): photo_fits() gives 0 to smiling/posing people when
+  serious_story() (SERIOUS_WORDS or CONFLICT); shootings look for "police tape / crime scene tape" first.
 - bot/newyear_design.py = THE approved look; never edit or restyle. bot/shorts.py picks stories (best ROUNDUP_SHORT_STORIES by
   importance), pictures, camera, timing: speak() (≤ 60 s: shorter pauses → speed 1.15 → drop the least important) → content() (one
   Gemini call; numbers checked in code against the story, clean_facts) → cover_picture()/make_cover() (= thumbnail at 3 s) →

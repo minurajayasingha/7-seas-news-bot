@@ -2116,7 +2116,7 @@ Return ONLY JSON with these keys:
 "action_subject": 2 to 6 words naming the ACTION or main physical thing of this story that a photo should show, as a
 photo title would (from the story's country when it matters, never a person's name, never a dated event), e.g.
 "Japan Air Self-Defense Force F-15J", "collapsed building rescue", "firefighters fighting fire", "Ukrainian soldiers",
-"warship", "tank", "missile launch", "police officers at work", "protest crowd with flags", "courtroom". Empty string
+"warship", "tank", "missile launch", "police tape crime scene" (for a shooting or a stabbing), "protest crowd with flags", "courtroom". Empty string
 if the story is only about what a person said.
 "topic_photo": 1 to 3 words for a simple, generic stock photo of the main THING, WEATHER or ACTIVITY in this story that could be shown anywhere in the world: no place names, no people's names, and never something that looks like the actual event (no damage, victims, weapons firing, crash scenes), e.g. "heavy rain", "snowstorm", "airport terminal", "ballot box", "oil refinery", "hospital corridor", "judge gavel", "cargo ship". Empty string if nothing fits.
 "people": a list of 0 to 3 real people who are the MAIN subject of the story AND are named in your headline, full names exactly as written in the reports, e.g. ["Donald Trump", "Vladimir Putin"]. People who are only mentioned in the background must NOT be listed. Use [] if the headline names no person (for example a story about a country, party, vote or attack).
@@ -3686,14 +3686,16 @@ Score 0 to 10 how well the photo shows the ACTION or main thing of THIS story:
 - 0 = a car, food, a beach or holiday snap, an old / black-and-white / archive scan, a text sign, a logo, a map,
       a screenshot, a drawing, painting, illustration, 3D render or AI-generated image, or a close-up of a small object
 - 0 = {event_rule}
+- 0 = the MOOD is wrong: people who smile, laugh, pose, celebrate or have fun (portrait, fair, party, visit) when the story is
+      about death, injury, crime, war, an accident or a disaster
 - max 5 = a calm city skyline, street, building or landscape when the story is about an action (strike, attack,
-      jets, troops, fire, earthquake, rescue, flood, shooting, protest…)
+      jets, troops, fire, earthquake, rescue, flood, shooting, protest, election…)
 - 6-7 = generic but fitting (e.g. the US Capitol for a Congress story, an airport terminal for a flights story)
 - 8-10 = clearly shows the story's action or main thing (fighter jets for a jets scramble, rescuers at a collapsed
          building for a quake, firefighters at a fire, soldiers / damage response for a strike);
          10 = the actual event, person or place of the story
 Return ONLY JSON: {{"score": 0-10, "shows": "max 5 words: what the photo shows", "people_visible": number,
-"main_person_ok": true/false, "problem": "short, or empty"}}"""
+"main_person_ok": true/false, "smiling_or_posing": true/false, "problem": "short, or empty"}}"""
 
 
 def checks_out():
@@ -3714,13 +3716,23 @@ def photo_preview(url):
     return out.getvalue()
 
 
+SERIOUS_WORDS = HARM_WORDS + ("shot", "gunman", "gunmen", "gunfire", "stabbing", "stabbed", "kill", "kills", "killing", "murder", "death",
+                              "deaths", "deadly", "dies", "died", "hospitalized", "injured", "injures", "wounded", "attacks", "strike",
+                              "strikes", "war", "outbreak", "hostage", "crush", "missing", "rape", "abuse", "crashes", "fires")
+
+
+def serious_story(post):
+    """News about death, injury, crime, war or a disaster."""
+    return str(post.get("label") or "").upper() == "CONFLICT" or has_any_word(plain(str(post.get("headline") or "")).lower(), SERIOUS_WORDS)
+
+
 def photo_fits(post, url, kind):
     """The AI's verdict on one photo FOR THIS STORY: {"s": score, "w": what it shows, "p": problem}, cached by
     URL + headline (a photo that fits one story can be wrong for another).
     None = could not check (no checks left this post, AI busy, photo didn't download)."""
     cache = PHOTO_MEM.setdefault("checked", {})
     key = f"{url}|{kind}" if kind.startswith("person") else \
-        f"{url}|{hashlib.sha1(str(post.get('headline', '')).encode()).hexdigest()[:8]}"
+        f"{url}|{hashlib.sha1(str(post.get('headline', '')).encode()).hexdigest()[:8]}|2"
     if key in cache:
         return cache[key]
     if PHOTO_CHECK["stop"] or PHOTO_CHECK["left"] <= 0:
@@ -3761,6 +3773,8 @@ def photo_fits(post, url, kind):
         return None
     if name and a.get("main_person_ok") is False:
         score = 0
+    if not name and a.get("smiling_or_posing") is True and serious_story(post):
+        score = 0                                    # smiling people next to news of a shooting: never
     res = {"s": score, "w": str(a.get("shows") or "")[:40], "p": str(a.get("problem") or "")[:80]}
     cache[key] = res
     while len(cache) > 500:                          # keep the last 500

@@ -226,7 +226,7 @@ ACTION_PHOTO_IDEAS = {
     ("explosion", "blast", "exploded", "bomb", "bombing", "airstrike", "airstrikes", "shelling", "strike", "strikes"):
         ["rescue workers", "emergency responders", "firefighters at work", "ambulance crew"],
     ("shooting", "shot", "gunman", "gunmen", "gunfire", "stabbing", "hostage"):
-        ["police officers at work", "police cordon", "ambulance crew", "police car"],
+        ["police tape", "crime scene tape", "police cordon", "police car lights", "ambulance"],
     ("protest", "protests", "protesters", "protestors", "demonstration", "demonstrators"):
         ["protest crowd with flags", "demonstrators with flags", "protest march"],
     ("court", "judge", "judges", "trial", "ruling", "verdict", "supreme court", "lawsuit", "jury"):
@@ -510,7 +510,7 @@ RUN_ONCE = ["phototest:2026-11-17", "roundup_test:2026-11-16", "yttest:1", "roun
             "roundup_preview:2026-11-16", "roundup_preview:2026-11-16b", "roundup_real:2026-11-16b",
             "shorts_preview:2026-12-26",
             "long_preview:2026-12-26", "long_preview:2026-12-26b",
-            "long_preview:2026-12-27", "long_preview:2026-12-27b", "long_preview:2026-12-27c"]
+            "long_preview:2026-12-27", "long_preview:2026-12-27b", "long_preview:2026-12-27d"]
 # ON HOLD: add "roundup_real:2026-11-16" back here (and remove the day from ROUNDUP_HOLD_DAYS) to publish it.
 ROUNDUP_HOLD_DAYS = []   # roundup days that must NOT be made/uploaded for real (safety hold)
 
