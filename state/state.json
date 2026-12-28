@@ -6246,13 +6246,102 @@
     "shares": 0
    },
    "stats_at": "2026-12-28T14:00:54.366981+00:00"
+  },
+  "4a29f4e016": {
+   "id": "4a29f4e016",
+   "headline": "US strikes naval facility in Havana, Trump says",
+   "summary": "President Trump says the United States struck a naval facility in Havana following days of military speculation. Before the attack, Cuba accused the US of presenting the country as a security threat.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Cuba accused the US of dangerously presenting it as a security threat.",
+    "The strike targeted a naval facility in Havana."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Cuba",
+    "#USNews",
+    "#WorldNews"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "BBC",
+    "The Guardian"
+   ],
+   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "links": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/commentisfree/2026/dec/28/donald-trump-cuba-us-president-venezuela-takeover"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/video/newsfeed/2026/12/28/us-strikes-cuba-what-we-know-so-far?traffic_source=rss"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss"
+    ]
+   ],
+   "bg": {
+    "type": "people",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg/1280px-Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Master Sgt. Michel Sauret / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "Donald Trump waving"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "US strikes naval facility in Havana, Trump says",
+    "people": [
+     "Donald Trump"
+    ],
+    "image_query": "Havana coastline",
+    "image_queries": [
+     "Havana harbor",
+     "Havana city view",
+     "White House",
+     "Pentagon building"
+    ],
+    "image_style": "incident",
+    "location": "Havana, Cuba",
+    "nearby_city": "Havana, Cuba",
+    "event_query": "Havana naval facility strike",
+    "topic_photo": "naval base",
+    "label": "CONFLICT",
+    "action_subject": "naval facility",
+    "news_time": "2026-12-28T09:35:35+00:00"
+   },
+   "created_at": "2026-12-28T14:31:28.295947+00:00",
+   "news_time": "2026-12-28T09:35:35+00:00",
+   "news_latest": "2026-12-28T14:23:43+00:00",
+   "importance": 10,
+   "caption": "US strikes naval facility in Havana, Trump says\n\nPresident Trump says the United States struck a naval facility in Havana following days of military speculation. Before the attack, Cuba accused the US of presenting the country as a security threat.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Cuba #USNews #WorldNews #7SeasNews",
+   "photo_line": "📷 10/10 Donald Trump waving",
+   "status": "posted",
+   "tg_message_id": 2058,
+   "tg_file_id": "AgACAgUAAxkDAAIICmsycsLnjvnUzvJDLhbbKT2ts8Q1AAIXFWsbuCKQVemFzVke3kGNAQADAgADdwADPQQ",
+   "queued_at": "2026-12-28T14:31:30.990376+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-28T14:31:30.990401+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122124457203548584",
+   "posted_at": "2026-12-28T14:31:31.319217+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122124457203548584_1197525022830800"
   }
  },
  "seen_links": [
-  "https://www.nytimes.com/2026/12/10/world/middleeast/here-are-some-of-the-challenges-eisenkots-minority-government-will-face.html",
-  "https://thehill.com/homenews/administration/6274099-donald-trump-democrats-house-senate-majority-compromise-120-congress-survey/",
-  "https://www.washingtonpost.com/politics/2026/12/11/americans-want-compromise-2027-especially-trump-poll-finds/",
-  "https://www.washingtonexaminer.com/news/4830960/joe-biden-chance-amtrak-encounter-reporter-shut-down-three-minutes/",
   "https://www.independent.co.uk/news/world/americas/us-politics/joe-biden-reporter-amtrak-train-b3101124.html",
   "https://www.newsweek.com/un-nuclear-watchdog-denies-chief-said-iran-war-a-waste-of-time-12815942",
   "https://www.nytimes.com/2026/12/10/us/politics/rafael-grossi-iran-war-nuclear-weapons.html",
@@ -8248,7 +8337,11 @@
   "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
   "https://www.nbcnews.com/now/video/hundreds-celebrate-in-little-havana-as-hopes-rise-for-a-cuba-regime-change-275949125690",
   "https://www.independent.co.uk/news/world/americas/cuba-fidel-castro-donald-trump-miami-marco-rubio-b3109133.html",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss"
+  "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/commentisfree/2026/dec/28/donald-trump-cuba-us-president-venezuela-takeover",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/28/us-strikes-cuba-what-we-know-so-far?traffic_source=rss",
+  "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss"
  ],
  "recent_topics": [
   [
@@ -9623,19 +9716,39 @@
     "strik"
    ],
    "823df0438c"
+  ],
+  [
+   "2026-12-28T14:31:30.990246+00:00",
+   [
+    "com",
+    "cuba",
+    "far",
+    "frank",
+    "gangster",
+    "gardner",
+    "hasn't",
+    "know",
+    "now",
+    "nowher",
+    "riskier",
+    "shakedown",
+    "simon",
+    "strik",
+    "struck",
+    "think",
+    "tisdall",
+    "trump"
+   ],
+   "4a29f4e016"
   ]
  ],
- "last_draft_at": "2026-12-28T14:15:45.004961+00:00",
+ "last_draft_at": "2026-12-28T14:30:47.927572+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-28T14:00:54.366981+00:00",
  "run_log": [
-  "12-28 12:01:00 run start",
-  "12-28 12:02:30 listening 10 min",
-  "12-28 12:12:33 listening done",
-  "12-28 12:12:33 run end after 692 s",
   "12-28 12:15:41 run start",
   "12-28 12:16:06 listening 11 min",
   "12-28 12:27:24 listening done",
@@ -9671,12 +9784,15 @@
   "12-28 14:15:44 run start",
   "12-28 14:16:04 listening 11 min",
   "12-28 14:27:27 listening done",
-  "12-28 14:27:27 run end after 703 s"
+  "12-28 14:27:27 run end after 703 s",
+  "12-28 14:30:47 run start",
+  "12-28 14:31:45 listening 11 min",
+  "12-28 14:42:13 listening done",
+  "12-28 14:42:13 run end after 686 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://upload.wikimedia.org/wikipedia/commons/3/35/Tafawa_Balewa_Square%2C_Lagos%2C_Nigeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Havana_street_view.jpg/1920px-Havana_street_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Rep._Robert_Garcia_-_118th_Congress.jpg/1280px-Rep._Robert_Garcia_-_118th_Congress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Starstreak_launcher_on_Dartmoor.jpg/1920px-Starstreak_launcher_on_Dartmoor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -9715,7 +9831,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Donald_Trump_New_Hampshire_Town_Hall.jpg/1280px-Donald_Trump_New_Hampshire_Town_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/5/50/Vladimir_Putin_%282026_02_23%29_%283x4_cropped%3B_Rule_of_thirds%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Robert_Fico_%2854359410894%29.jpg/1280px-Robert_Fico_%2854359410894%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://upload.wikimedia.org/wikipedia/commons/e/e6/E._Barrett_Prettyman_United_States_Courthouse_-_Federal_Court_in_Washington_D.C._%2854269426413%29.jpg"
+   "https://upload.wikimedia.org/wikipedia/commons/e/e6/E._Barrett_Prettyman_United_States_Courthouse_-_Federal_Court_in_Washington_D.C._%2854269426413%29.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg/1280px-Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -16249,10 +16366,10 @@
   "2026-12-25": 8,
   "2026-12-26": 21,
   "2026-12-27": 19,
-  "2026-12-28": 6
+  "2026-12-28": 7
  },
- "last_auto_at": "2026-12-28T13:31:49.441153+00:00",
- "last_post_at": "2026-12-28T13:31:53.687784+00:00",
+ "last_auto_at": "2026-12-28T14:31:31.319217+00:00",
+ "last_post_at": "2026-12-28T14:31:36.695794+00:00",
  "reels_count": {
   "2026-12-21": 3,
   "2026-12-22": 3,
