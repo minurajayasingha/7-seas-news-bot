@@ -6445,12 +6445,94 @@
     "shares": 0
    },
    "stats_at": "2026-12-28T13:00:49.594863+00:00"
+  },
+  "823df0438c": {
+   "id": "823df0438c",
+   "headline": "Hundreds gather in Miami following United States airstrikes in Cuba",
+   "summary": "Hundreds of people gathered in Miami's Little Havana following news of United States airstrikes in Cuba. Crowds celebrated outside Café Versailles, with participants expressing hope for a regime change.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Crowds gathered outside Café Versailles in Little Havana.",
+    "People celebrated following news of the military airstrikes.",
+    "Individuals expressed hope for a change in leadership."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Miami",
+    "#Cuba",
+    "#USNews"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "NBC News",
+    "The Independent"
+   ],
+   "link": "https://www.nbcnews.com/now/video/hundreds-celebrate-in-little-havana-as-hopes-rise-for-a-cuba-regime-change-275949125690",
+   "links": [
+    [
+     "NBC News",
+     "https://www.nbcnews.com/now/video/hundreds-celebrate-in-little-havana-as-hopes-rise-for-a-cuba-regime-change-275949125690"
+    ],
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/americas/cuba-fidel-castro-donald-trump-miami-marco-rubio-b3109133.html"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Miami, United States",
+    "lat": 25.77416667,
+    "lon": -80.19361111,
+    "country": "United States of America",
+    "state": ""
+   },
+   "img_post": {
+    "headline": "Hundreds gather in Miami following United States airstrikes in Cuba",
+    "people": [],
+    "image_query": "Little Havana Miami",
+    "image_queries": [
+     "Cafe Versailles Miami",
+     "Little Havana street",
+     "Miami skyline",
+     "Cuban flag"
+    ],
+    "image_style": "incident",
+    "location": "Miami, United States",
+    "nearby_city": "Miami, Florida",
+    "event_query": "Miami Cuba airstrike protest",
+    "topic_photo": "crowd",
+    "label": "CONFLICT",
+    "action_subject": "protest crowd with flags",
+    "news_time": "2026-12-28T08:35:44+00:00"
+   },
+   "created_at": "2026-12-28T13:31:47.010570+00:00",
+   "news_time": "2026-12-28T08:35:44+00:00",
+   "news_latest": "2026-12-28T13:23:35+00:00",
+   "importance": 9,
+   "caption": "Hundreds gather in Miami following United States airstrikes in Cuba\n\nHundreds of people gathered in Miami's Little Havana following news of United States airstrikes in Cuba. Crowds celebrated outside Café Versailles, with participants expressing hope for a regime change.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Miami #Cuba #USNews #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 2057,
+   "tg_file_id": "AgACAgUAAxkDAAIICWsyZMSE9HLEgLIpkCTrUXbA3PM-AALiFGsbuCKQVSyALfqjNKXqAQADAgADdwADPQQ",
+   "queued_at": "2026-12-28T13:31:49.098122+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-28T13:31:49.098143+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122124441597548584",
+   "posted_at": "2026-12-28T13:31:49.441153+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122124441597548584_1691064349378845"
   }
  },
  "seen_links": [
-  "https://abcnews.com/International/wireStory/guggenheim-abu-dhabi-opens-doors-after-20-year-138842381",
-  "https://www.newsweek.com/despite-iran-war-u-s-gulf-ally-opens-iconic-guggenheim-museum-12815075",
-  "https://www.france24.com/en/middle-east/20261211-what-could-eisenkot-new-government-mean-for-palestinian-territories",
   "https://www.nytimes.com/2026/12/10/world/middleeast/here-are-some-of-the-challenges-eisenkots-minority-government-will-face.html",
   "https://thehill.com/homenews/administration/6274099-donald-trump-democrats-house-senate-majority-compromise-120-congress-survey/",
   "https://www.washingtonpost.com/politics/2026/12/11/americans-want-compromise-2027-especially-trump-poll-finds/",
@@ -8447,7 +8529,10 @@
   "https://www.washingtonexaminer.com/news/supreme-court/4837720/alito-thomas-supreme-court-democratic-senate/",
   "https://www.washingtonpost.com/politics/2026/12/28/emboldened-congressional-democrats-are-eager-reshape-supreme-court/",
   "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html",
-  "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba"
+  "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+  "https://www.nbcnews.com/now/video/hundreds-celebrate-in-little-havana-as-hopes-rise-for-a-cuba-regime-change-275949125690",
+  "https://www.independent.co.uk/news/world/americas/cuba-fidel-castro-donald-trump-miami-marco-rubio-b3109133.html",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss"
  ],
  "recent_topics": [
   [
@@ -9800,19 +9885,37 @@
     "western"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-28T13:31:49.098000+00:00",
+   [
+    "abov",
+    "celebrat",
+    "chang",
+    "cuba",
+    "explosion",
+    "havana",
+    "heard",
+    "hop",
+    "hundr",
+    "littl",
+    "miami",
+    "neighborhood",
+    "regim",
+    "ris",
+    "smok",
+    "strik"
+   ],
+   "823df0438c"
   ]
  ],
- "last_draft_at": "2026-12-28T13:15:43.783492+00:00",
+ "last_draft_at": "2026-12-28T13:30:43.848530+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-28T13:00:49.594863+00:00",
  "run_log": [
-  "12-28 11:00:50 run start",
-  "12-28 11:01:42 listening 11 min",
-  "12-28 11:12:35 listening done",
-  "12-28 11:12:35 run end after 704 s",
   "12-28 11:15:43 run start",
   "12-28 11:16:17 listening 11 min",
   "12-28 11:27:11 listening done",
@@ -9848,7 +9951,11 @@
   "12-28 13:15:43 run start",
   "12-28 13:15:53 listening 11 min",
   "12-28 13:27:12 listening done",
-  "12-28 13:27:12 run end after 688 s"
+  "12-28 13:27:12 run end after 688 s",
+  "12-28 13:30:43 run start",
+  "12-28 13:32:04 listening 10 min",
+  "12-28 13:42:33 listening done",
+  "12-28 13:42:33 run end after 710 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -13916,41 +14023,6 @@
    "e. barrett prettyman united states courthouse"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/View_from_Courthouse_Steps%2C_Sylva%2C_NC_%2845914674174%29.jpg/1920px-View_from_Courthouse_Steps%2C_Sylva%2C_NC_%2845914674174%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|702b021f": {
-    "s": 0,
-    "w": "residential neighborhood and hills",
-    "p": "shows a landscape instead of a courthouse"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1920px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|702b021f": {
-    "s": 10,
-    "w": "Supreme Court building",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/MBDA_Polyphem_missile_Mus%C3%A9e_de_l%27Epop%C3%A9e_de_l%27Industrie_et_de_l%27A%C3%A9ronautique%2C_pic2.JPG/1920px-MBDA_Polyphem_missile_Mus%C3%A9e_de_l%27Epop%C3%A9e_de_l%27Industrie_et_de_l%27A%C3%A9ronautique%2C_pic2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|28b455c2": {
-    "s": 8,
-    "w": "Polyphem missile on display",
-    "p": ""
-   },
-   "https://upload.wikimedia.org/wikipedia/commons/9/93/Missile_MBDA_Brimstone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|28b455c2": {
-    "s": 10,
-    "w": "Brimstone missiles on display",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Volodymyr_Zelenskyy_honored_memory_of_the_fallen_defenders_of_Ukraine._%2850304140282%29.jpg/1280px-Volodymyr_Zelenskyy_honored_memory_of_the_fallen_defenders_of_Ukraine._%2850304140282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Volodymyr Zelenskyy": {
-    "s": 0,
-    "w": "Volodymyr Zelenskyy walking outside",
-    "p": "Wrong location, shows Kyiv instead of Paris"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Islamic_Republic_of_Iran_Army_Day%2C_2023%2C_Urmia_%28029%29.jpg/1920px-Islamic_Republic_of_Iran_Army_Day%2C_2023%2C_Urmia_%28029%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|ce17ba45": {
-    "s": 0,
-    "w": "military parade truck",
-    "p": "photo shows military truck instead of military aircraft"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/20181208_Blue_Impulse_Kawasaki_T-4_landing_Naha_Air_Show_2018-65.jpg/1920px-20181208_Blue_Impulse_Kawasaki_T-4_landing_Naha_Air_Show_2018-65.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|ce17ba45": {
-    "s": 8,
-    "w": "military aircraft",
-    "p": ""
-   },
    "https://upload.wikimedia.org/wikipedia/commons/1/1a/Ohio_House_of_Representatives_Chamber_2018a.jpg|be9a1e62": {
     "s": 6,
     "w": "state legislative chamber",
@@ -16415,6 +16487,41 @@
     "s": 10,
     "w": "E. Barrett Prettyman United States Court",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Protest_at_the_Wisconsin_State_Capitol_on_May_13%2C_2011_10966_%286801121666%29.jpg/1920px-Protest_at_the_Wisconsin_State_Capitol_on_May_13%2C_2011_10966_%286801121666%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|f2df1815|2": {
+    "s": 0,
+    "w": "protest crowd in Wisconsin",
+    "p": "wrong country or city"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Miami_skyline_from_the_ocean.jpg/1920px-Miami_skyline_from_the_ocean.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|f2df1815|2": {
+    "s": 3,
+    "w": "Miami skyline at night",
+    "p": "shows a calm skyline instead of the protest crowd"
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/b/b1/Riverwalk_Metromover_station_Downtown_Miami.jpg|f2df1815|2": {
+    "s": 4,
+    "w": "Miami downtown skyline and Metromover",
+    "p": "Shows a calm city view instead of a protest crowd"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Sabor_Caribeno_Cafeteria_Downtown_Miami_-_Meats.jpg/1920px-Sabor_Caribeno_Cafeteria_Downtown_Miami_-_Meats.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|f2df1815|2": {
+    "s": 0,
+    "w": "buffet food trays",
+    "p": "photo shows food in buffet trays instead of a protest crowd"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/MIAMI_CITY_CENTER_-_panoramio.jpg/1920px-MIAMI_CITY_CENTER_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|f2df1815|2": {
+    "s": 0,
+    "w": "Miami street scene",
+    "p": "shows a calm city street, not a protest crowd with flags"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Lou_Square_Vape_Vending_Machine%2C_The_Pines_Miami-Dade_July_2023.jpg/1920px-Lou_Square_Vape_Vending_Machine%2C_The_Pines_Miami-Dade_July_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|f2df1815|2": {
+    "s": 0,
+    "w": "a vending machine",
+    "p": "photo shows a vending machine instead of a protest crowd"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Eternity_Coffee_Roasters%2C_Downtown_Miami_Florida%2C_28_January_2023_-_Counter_pastries.jpg/1920px-Eternity_Coffee_Roasters%2C_Downtown_Miami_Florida%2C_28_January_2023_-_Counter_pastries.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|f2df1815|2": {
+    "s": 0,
+    "w": "coffee shop interior",
+    "p": "photo is a coffee shop, unrelated to headline about a protest in Miami"
    }
   }
  },
@@ -16426,10 +16533,10 @@
   "2026-12-25": 8,
   "2026-12-26": 21,
   "2026-12-27": 19,
-  "2026-12-28": 5
+  "2026-12-28": 6
  },
- "last_auto_at": "2026-12-28T12:02:15.511663+00:00",
- "last_post_at": "2026-12-28T12:02:20.531837+00:00",
+ "last_auto_at": "2026-12-28T13:31:49.441153+00:00",
+ "last_post_at": "2026-12-28T13:31:53.687784+00:00",
  "reels_count": {
   "2026-12-21": 3,
   "2026-12-22": 3,
