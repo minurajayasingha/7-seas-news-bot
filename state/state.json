@@ -6547,8 +6547,6 @@
   }
  },
  "seen_links": [
-  "https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed",
-  "https://www.cbsnews.com/news/passport-hack-harry-world-leaders-nigeria/",
   "https://www.aljazeera.com/video/newsfeed/2026/12/11/free-palestine-gaming-award-winner-calls-for-xbox-boycott?traffic_source=rss",
   "https://www.newsweek.com/entertainment/video-games/game-awards-winner-uses-victory-speech-to-call-for-xbox-boycott-over-israel-12815552",
   "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
@@ -8546,7 +8544,9 @@
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-strikes-us-cuba-port-havana-b3109037.html",
   "https://www.newsweek.com/cuba-strikes-what-china-russia-said-would-happen-us-12879151",
   "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions?traffic_source=rss",
-  "https://www.independent.co.uk/news/world/americas/donald-trump-cuba-strikes-us-b3109034.html"
+  "https://www.independent.co.uk/news/world/americas/donald-trump-cuba-strikes-us-b3109034.html",
+  "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss"
  ],
  "recent_topics": [
   [
@@ -9922,17 +9922,13 @@
    "2f1dec5093"
   ]
  ],
- "last_draft_at": "2026-12-28T11:15:43.909589+00:00",
+ "last_draft_at": "2026-12-28T11:30:46.659958+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-28T11:00:50.873865+00:00",
  "run_log": [
-  "12-28 08:50:48 run start",
-  "12-28 08:51:37 listening 11 min",
-  "12-28 09:02:32 listening done",
-  "12-28 09:02:32 run end after 703 s",
   "12-28 09:03:36 run start",
   "12-28 09:04:52 listening 10 min",
   "12-28 09:15:22 listening done",
@@ -9968,7 +9964,11 @@
   "12-28 11:15:43 run start",
   "12-28 11:16:17 listening 11 min",
   "12-28 11:27:11 listening done",
-  "12-28 11:27:11 run end after 687 s"
+  "12-28 11:27:11 run end after 687 s",
+  "12-28 11:30:46 run start",
+  "12-28 11:32:39 listening 10 min",
+  "12-28 11:42:17 listening done",
+  "12-28 11:42:17 run end after 691 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
