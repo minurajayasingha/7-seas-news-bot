@@ -6529,10 +6529,6 @@
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/sports/2026/12/11/uk-watchdog-opens-probe-into-bdo-audits-of-manchester-city?traffic_source=rss",
-  "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/",
-  "https://www.nbcnews.com/world/russia/trump-putin-holiday-ceasefires-ukraine-prisoner-exchange-rcna614095",
-  "https://www.france24.com/en/sport/20261211-2027-women-s-world-cup-frace-to-face-iceland-jamaica-and-cameroon-in-group-stage",
   "https://www.nbcnews.com/sports/soccer/us-face-sweden-ireland-philippines-womens-world-cup-rcna613998",
   "https://thehill.com/policy/technology/6275409-anthropic-cofounder-gifts-trump-accounts/",
   "https://www.nytimes.com/2026/12/11/us/politics/trump-inaugural-fund-library.html",
@@ -8528,7 +8524,11 @@
   "https://www.nytimes.com/2026/12/28/world/americas/miami-cuba-strikes-reactions.html",
   "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html",
   "https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-attack-news-conference.html",
-  "https://www.newsweek.com/trump-and-hegseth-impeachment-odds-as-cuba-attacks-spur-calls-from-critics-12882079"
+  "https://www.newsweek.com/trump-and-hegseth-impeachment-odds-as-cuba-attacks-spur-calls-from-critics-12882079",
+  "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+  "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917",
+  "https://abcnews.com/International/wireStory/history-us-cuba-tensions-revolution-trumps-energy-blockade-139205216",
+  "https://www.france24.com/en/video/20261228-us-cuba-a-history-of-tensions-between-two-neighbours"
  ],
  "recent_topics": [
   [
@@ -10068,19 +10068,47 @@
     "trump"
    ],
    "26f347dc77"
+  ],
+  [
+   "2026-12-28T18:45:56.302409+00:00",
+   [
+    "criticis",
+    "cuba",
+    "democrat",
+    "diplomatic",
+    "escalation",
+    "lawmaker",
+    "lead",
+    "major",
+    "other",
+    "ruptur",
+    "schumer",
+    "strik"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-28T18:46:05.430189+00:00",
+   [
+    "blockad",
+    "energy",
+    "history",
+    "neighbour",
+    "revolution",
+    "tension",
+    "trump",
+    "us-cuba"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-28T18:30:48.115933+00:00",
+ "last_draft_at": "2026-12-28T18:45:45.997562+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-28T18:01:13.375614+00:00",
  "run_log": [
-  "12-28 16:15:41 run start",
-  "12-28 16:15:51 listening 11 min",
-  "12-28 16:27:11 listening done",
-  "12-28 16:27:11 run end after 690 s",
   "12-28 16:30:56 run start",
   "12-28 16:30:58 listening 11 min",
   "12-28 16:42:43 listening done",
@@ -10116,7 +10144,11 @@
   "12-28 18:30:47 run start",
   "12-28 18:32:05 listening 10 min",
   "12-28 18:42:34 listening done",
-  "12-28 18:42:34 run end after 707 s"
+  "12-28 18:42:34 run end after 707 s",
+  "12-28 18:45:45 run start",
+  "12-28 18:46:05 listening 11 min",
+  "12-28 18:57:24 listening done",
+  "12-28 18:57:24 run end after 699 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
