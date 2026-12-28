@@ -9494,17 +9494,13 @@
    "b3dfce48c3"
   ]
  ],
- "last_draft_at": "2026-12-28T04:45:58.624006+00:00",
+ "last_draft_at": "2026-12-28T05:01:04.949877+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-28T04:45:40.562634+00:00",
  "run_log": [
-  "12-28 02:30:38 run start",
-  "12-28 02:30:48 listening 11 min",
-  "12-28 02:42:06 listening done",
-  "12-28 02:42:06 run end after 687 s",
   "12-28 02:45:39 run start",
   "12-28 02:46:08 listening 11 min",
   "12-28 02:57:28 listening done",
@@ -9540,7 +9536,11 @@
   "12-28 04:45:40 run start",
   "12-28 04:46:32 listening 11 min",
   "12-28 04:57:25 listening done",
-  "12-28 04:57:25 run end after 704 s"
+  "12-28 04:57:25 run end after 704 s",
+  "12-28 05:01:01 run start",
+  "12-28 05:01:36 listening 11 min",
+  "12-28 05:12:31 listening done",
+  "12-28 05:12:31 run end after 689 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -16160,165 +16160,6 @@
   "2026-12-27": 3
  },
  "roundup": {
-  "2026-12-19": {
-   "status": "built",
-   "plan": {
-    "parts": [
-     {
-      "name": "WAR & CONFLICT",
-      "tag": "#warnews",
-      "stories": [
-       8,
-       10,
-       6,
-       9,
-       7,
-       12,
-       16
-      ],
-      "hook": "US sends Israel arms. Spies blamed for blasts.",
-      "title": "US Weapons for Israel and Cyberattacks Hit Australia",
-      "question": "How will the new weapons affect the Middle East?",
-      "hashtags": [
-       "#israel",
-       "#cybersecurity"
-      ],
-      "tags": [
-       "israel weapons",
-       "serbia explosions",
-       "gaza floods",
-       "ukraine war",
-       "australia cyberattacks",
-       "russia spies"
-      ],
-      "of": 3
-     },
-     {
-      "name": "US NEWS",
-      "tag": "#usnews",
-      "stories": [
-       4,
-       11,
-       14
-      ],
-      "hook": "Rubio deports Somalis. Scott probes Nvidia records.",
-      "title": "US Authorizes Somali Deportations and Requests Nvidia Records",
-      "question": "What led to the decision on Somali refugees?",
-      "hashtags": [
-       "#uspolitics",
-       "#supremecourt"
-      ],
-      "tags": [
-       "marco rubio",
-       "somali refugees",
-       "tim scott",
-       "nvidia records",
-       "supreme court",
-       "dobbs leak"
-      ],
-      "of": 3
-     },
-     {
-      "name": "WORLD NEWS",
-      "tag": "#worldnews",
-      "stories": [
-       1,
-       2,
-       5,
-       15,
-       3,
-       13
-      ],
-      "hook": "France faces budget tests. Ecuador floods leave dead.",
-      "title": "French Budget Passes Amid Protests and Severe Floods in Ecuador",
-      "question": "Can the French government maintain order during protests?",
-      "hashtags": [
-       "#france",
-       "#ecuador"
-      ],
-      "tags": [
-       "france budget",
-       "french protests",
-       "ecuador floods",
-       "israel protests",
-       "david lisnard",
-       "netanyahu"
-      ],
-      "of": 3
-     }
-    ],
-    "dropped": [],
-    "ids": [
-     "2a8ed7eb9c",
-     "6622714290",
-     "5de8ed1904",
-     "a898a76324",
-     "a42428ef5c",
-     "6d0070b6c4",
-     "3ddc4b4159",
-     "4d4879ce77",
-     "0998784221",
-     "9dbd10fd67",
-     "db89352452",
-     "15278f35b3",
-     "4f93bbe082",
-     "68cc107b94",
-     "f8c79b9a71",
-     "b7d67774d7"
-    ]
-   },
-   "heads": [
-    "Cannes mayor David Lisnard surges in French presidential race",
-    "Prime Minister Sébastien Lecornu passes budget as France faces protests",
-    "Severe floods leave 11 dead in western Ecuador",
-    "US Secretary of State Marco Rubio authorizes deportation of Somali refugees",
-    "France deploys 70,000 police ahead of cost of living protests",
-    "Displaced families face flooding and disease risks in Gaza",
-    "Russian military recruits face misleading jobs in Southeast Asia",
-    "Trump administration moves to send nearly 7 billion dollars in weapons to Israel",
-    "Ukraine charges suspect in car bomb killing military commander",
-    "US intelligence blames Russian spies for Serbian defense plant explosions",
-    "Tim Scott requests Nvidia records from four Trump departments",
-    "Ukrainians celebrate Christmas amid winter conditions in Kyiv",
-    "Former Prime Minister Netanyahu urges Tel Aviv protesters to fight new government",
-    "Supreme Court hires outside counsel to limit Justice Department Dobbs leak probe",
-    "Thousands of protesters demonstrate in Israel following Prime Minister Gadi Eisenkot taking office",
-    "Australia department and businesses hit by cyberattacks"
-   ],
-   "asked_at": "2026-12-20T05:00:47.272261+00:00",
-   "test": false,
-   "msg_id": 1805,
-   "approved_by": "auto",
-   "approved_at": "2026-12-20T08:01:17.465281+00:00",
-   "dispatch_at": "2026-12-20T08:01:17.465287+00:00",
-   "dispatch_tries": 1,
-   "headlines": [
-    "Trump administration moves to send nearly 7 billion dollars in weapons to Israel",
-    "US intelligence blames Russian spies for Serbian defense plant explosions",
-    "Displaced families face flooding and disease risks in Gaza",
-    "Ukraine charges suspect in car bomb killing military commander",
-    "Russian military recruits face misleading jobs in Southeast Asia",
-    "Ukrainians celebrate Christmas amid winter conditions in Kyiv",
-    "Australia department and businesses hit by cyberattacks",
-    "US Secretary of State Marco Rubio authorizes deportation of Somali refugees",
-    "Tim Scott requests Nvidia records from four Trump departments",
-    "Supreme Court hires outside counsel to limit Justice Department Dobbs leak probe",
-    "Cannes mayor David Lisnard surges in French presidential race",
-    "Prime Minister Sébastien Lecornu passes budget as France faces protests",
-    "France deploys 70,000 police ahead of cost of living protests",
-    "Thousands of protesters demonstrate in Israel following Prime Minister Gadi Eisenkot taking office",
-    "Severe floods leave 11 dead in western Ecuador",
-    "Former Prime Minister Netanyahu urges Tel Aviv protesters to fight new government"
-   ],
-   "done": {
-    "tt1": true,
-    "log1": true,
-    "tt2": true,
-    "log2": true,
-    "tt3": true,
-    "log3": true
-   }
-  },
   "2026-12-20": {
    "status": "built",
    "plan": {
@@ -17381,6 +17222,168 @@
     "tt3": true,
     "log3": true
    }
+  },
+  "2026-12-27": {
+   "status": "building",
+   "plan": {
+    "parts": [
+     {
+      "name": "WAR & CONFLICT",
+      "tag": "#warnews",
+      "stories": [
+       1,
+       14,
+       2,
+       10,
+       15,
+       7
+      ],
+      "hook": "Strikes kill twelve in Ukraine. Tel Aviv protest turns violent.",
+      "title": "Russian strikes kill twelve in Ukraine and protests turn violent in Is",
+      "question": "Can diplomatic talks ease rising tensions with Iran?",
+      "hashtags": [
+       "#ukraine",
+       "#middleeast"
+      ],
+      "tags": [
+       "ukraine war",
+       "russia conflict",
+       "israel protests",
+       "iran talks",
+       "sudan conflict",
+       "military news"
+      ],
+      "of": 3
+     },
+     {
+      "name": "US NEWS",
+      "tag": "#usnews",
+      "stories": [
+       17,
+       6,
+       9,
+       8
+      ],
+      "hook": "Trump attacks Federal Reserve. Jeffries opposes Cuba intervention.",
+      "title": "Trump calls Federal Reserve dangerous enemy and bans Somalia transfers",
+      "question": "Will chip legislation impact US relations with Taiwan?",
+      "hashtags": [
+       "#useconomy",
+       "#uspolitics"
+      ],
+      "tags": [
+       "donald trump",
+       "federal reserve",
+       "hakeem jeffries",
+       "us politics",
+       "chip legislation",
+       "somalia transfers"
+      ],
+      "of": 3
+     },
+     {
+      "name": "WORLD NEWS",
+      "tag": "#worldnews",
+      "stories": [
+       12,
+       3,
+       4,
+       5,
+       18,
+       13,
+       16,
+       19,
+       11
+      ],
+      "hook": "Saicic wins Serbian vote. Nine killed in stadium crush.",
+      "title": "Radomir Saicic wins Serbian vote and nine killed in Cameroon stadium c",
+      "question": "",
+      "hashtags": [
+       "#worldnews",
+       "#serbia"
+      ],
+      "tags": [
+       "serbia election",
+       "cameroon crush",
+       "bolivia heat",
+       "ebola congo",
+       "nvidia smuggling",
+       "world news"
+      ],
+      "of": 3
+     }
+    ],
+    "dropped": [],
+    "ids": [
+     "59d3225f27",
+     "09781ebd3e",
+     "6f8d53d132",
+     "817bd69c77",
+     "b3570d5d3b",
+     "c1012be3bb",
+     "4a766d44e9",
+     "caea53361d",
+     "3562151cb1",
+     "985cafffd1",
+     "8116169645",
+     "1829b34c45",
+     "1f792099a1",
+     "7f392bd15a",
+     "8dc1f6909c",
+     "52797a36db",
+     "ba2a2124df",
+     "5a7ef71bae",
+     "b3dfce48c3"
+    ]
+   },
+   "heads": [
+    "Zelenskyy warns of potential Russian attack ahead of New Year",
+    "Israeli protest against new government turns violent in Tel Aviv",
+    "Nine killed in stadium crush before Cameroon concert",
+    "El Nino-linked heat leaves 13 dead in Bolivia",
+    "Ebola cases surpass 14000 in Democratic Republic of Congo",
+    "Hakeem Jeffries opposes military intervention in Cuba",
+    "Air Force study finds lack of preparation for Iran war",
+    "White House warns chip legislation affects Taiwan relations",
+    "Trump announces plans to ban money transfers to Somalia",
+    "Sudan says paramilitaries launched cross-border attack from Ethiopia",
+    "CARICOM offers mediation between Cuba and the US",
+    "Radomir Saicic wins presidential election in Serbia",
+    "Boat accident kills at least six people in Ecuador",
+    "Russian strikes kill twelve people across Ukraine",
+    "Vance and Bessent send letter to Iran seeking direct talks",
+    "Japan executes two death row inmates including care home killer",
+    "Trump calls US Federal Reserve dangerous enemy",
+    "Singapore charges Megaspeed over Nvidia chip smuggling scandal",
+    "Six people hospitalized after shooting at California Sikh temple"
+   ],
+   "asked_at": "2026-12-28T05:01:04.444372+00:00",
+   "test": false,
+   "approved_by": "auto",
+   "approved_at": "2026-12-28T05:01:04.444390+00:00",
+   "dispatch_at": "2026-12-28T05:01:04.444393+00:00",
+   "dispatch_tries": 1,
+   "headlines": [
+    "Zelenskyy warns of potential Russian attack ahead of New Year",
+    "Russian strikes kill twelve people across Ukraine",
+    "Israeli protest against new government turns violent in Tel Aviv",
+    "Sudan says paramilitaries launched cross-border attack from Ethiopia",
+    "Vance and Bessent send letter to Iran seeking direct talks",
+    "Air Force study finds lack of preparation for Iran war",
+    "Trump calls US Federal Reserve dangerous enemy",
+    "Hakeem Jeffries opposes military intervention in Cuba",
+    "Trump announces plans to ban money transfers to Somalia",
+    "White House warns chip legislation affects Taiwan relations",
+    "Radomir Saicic wins presidential election in Serbia",
+    "Nine killed in stadium crush before Cameroon concert",
+    "El Nino-linked heat leaves 13 dead in Bolivia",
+    "Ebola cases surpass 14000 in Democratic Republic of Congo",
+    "Singapore charges Megaspeed over Nvidia chip smuggling scandal",
+    "Boat accident kills at least six people in Ecuador",
+    "Japan executes two death row inmates including care home killer",
+    "Six people hospitalized after shooting at California Sikh temple",
+    "CARICOM offers mediation between Cuba and the US"
+   ]
   }
  },
  "run_once_done": [
@@ -17394,7 +17397,8 @@
   "roundup_real:2026-11-16b",
   "shorts_preview:2026-12-26",
   "long_preview:2026-12-26",
-  "long_preview:2026-12-26b"
+  "long_preview:2026-12-26b",
+  "long_preview:2026-12-27"
  ],
  "report_done": "2026-12-26"
 }
