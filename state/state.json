@@ -5918,12 +5918,98 @@
     "shares": 0
    },
    "stats_at": "2026-12-27T23:45:40.833922+00:00"
+  },
+  "7f392bd15a": {
+   "id": "7f392bd15a",
+   "headline": "Russian strikes kill twelve people across Ukraine",
+   "summary": "Russian attacks across Ukraine killed at least twelve people, according to officials. Meanwhile, neighboring Moldova and Poland reported drones crashing on their territory.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Drones crashed in Moldova and Poland",
+    "Ukraine reported a ballistic missile strike",
+    "Attacks followed a brief Christmas ceasefire"
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Ukraine",
+    "#Russia",
+    "#WorldNews"
+   ],
+   "sources": [
+    "France 24",
+    "New York Times",
+    "Washington Examiner"
+   ],
+   "link": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
+   "links": [
+    [
+     "France 24",
+     "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions"
+    ],
+    [
+     "Washington Examiner",
+     "https://www.washingtonexaminer.com/news/world/4845132/russia-strikes-deaths-ukraine-drones-europe/"
+    ],
+    [
+     "New York Times",
+     "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Sistema_antia%C3%A9reo_M163_VADS_%28Vulcan_Air_Defense_System%29.jpg/1920px-Sistema_antia%C3%A9reo_M163_VADS_%28Vulcan_Air_Defense_System%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Rjcastillo / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 8,
+      "shows": "air defense system"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "Russian strikes kill twelve people across Ukraine",
+    "people": [],
+    "image_query": "Kyiv city",
+    "image_queries": [
+     "Ukrainian flag",
+     "missile launcher",
+     "damaged building",
+     "military checkpoint"
+    ],
+    "image_style": "incident",
+    "location": "Kyiv, Ukraine",
+    "nearby_city": "Kyiv, Ukraine",
+    "event_query": "Kyiv drone attack",
+    "topic_photo": "missile launch",
+    "label": "CONFLICT",
+    "action_subject": "missile launch",
+    "news_time": "2026-12-27T18:07:13+00:00"
+   },
+   "created_at": "2026-12-28T00:01:31.201356+00:00",
+   "news_time": "2026-12-27T18:07:13+00:00",
+   "news_latest": "2026-12-27T21:11:34+00:00",
+   "importance": 9,
+   "caption": "Russian strikes kill twelve people across Ukraine\n\nRussian attacks across Ukraine killed at least twelve people, according to officials. Meanwhile, neighboring Moldova and Poland reported drones crashing on their territory.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Ukraine #Russia #WorldNews #7SeasNews",
+   "photo_line": "📷 8/10 air defense system · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 2024,
+   "tg_file_id": "AgACAgUAAxkDAAIH6Gsxpt0NobOoctTrSA-5rDAtl6vyAAI0FWsbwqORVZWbYVU3ipf4AQADAgADdwADPQQ",
+   "queued_at": "2026-12-28T00:01:33.365197+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-28T00:01:33.365234+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122124260151548584",
+   "posted_at": "2026-12-28T00:01:33.678990+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122124260151548584_1536527348428120"
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss",
-  "https://www.cbsnews.com/video/eisenkot-promises-new-chapter-israel-after-netanyahus-ouster/",
-  "https://www.nbcnews.com/nightly-news/video/state-unemployment-sites-hacked-275069509997",
   "https://www.independent.co.uk/us/money/state-unemployment-systems-ai-attacks-paychecks-b3100730.html",
   "https://www.washingtonexaminer.com/news/house/4830843/haley-stevens-el-sayed-book-deal/",
   "https://www.foxnews.com/politics/rep-haley-stevens-declares-long-live-capital-markets-calls-el-sayed-book-deal-slap-face",
@@ -7920,7 +8006,10 @@
   "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
   "https://abcnews.com/International/wireStory/6-killed-boat-capsizes-off-ecuadors-coast-heavy-139197961",
   "https://thehill.com/homenews/house/6303207-alexandria-ocasio-cortez-military-intervention-cuba-suffering/",
-  "https://www.foxnews.com/politics/trump-says-us-has-chance-free-cuba-he-warns-iran-treading-very-dangerous-territory"
+  "https://www.foxnews.com/politics/trump-says-us-has-chance-free-cuba-he-warns-iran-treading-very-dangerous-territory",
+  "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
+  "https://www.washingtonexaminer.com/news/world/4845132/russia-strikes-deaths-ukraine-drones-europe/",
+  "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html"
  ],
  "recent_topics": [
   [
@@ -9213,19 +9302,41 @@
     "warn"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-28T00:01:33.365042+00:00",
+   [
+    "12",
+    "airspac",
+    "ballistic",
+    "border",
+    "call",
+    "country",
+    "dron",
+    "european",
+    "homegrown",
+    "incursion",
+    "kill",
+    "least",
+    "mileston",
+    "missil",
+    "neighbour",
+    "russian",
+    "spill",
+    "strik",
+    "ukrain",
+    "using"
+   ],
+   "7f392bd15a"
   ]
  ],
- "last_draft_at": "2026-12-27T23:46:03.092241+00:00",
+ "last_draft_at": "2026-12-28T00:00:50.641905+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-27T23:45:40.833922+00:00",
  "run_log": [
-  "12-27 21:36:48 run start",
-  "12-27 21:37:21 listening 11 min",
-  "12-27 21:48:14 listening done",
-  "12-27 21:48:14 run end after 686 s",
   "12-27 21:48:52 run start",
   "12-27 21:49:47 listening 11 min",
   "12-27 22:00:18 listening done",
@@ -9261,12 +9372,15 @@
   "12-27 23:45:40 run start",
   "12-27 23:46:12 listening 11 min",
   "12-27 23:57:06 listening done",
-  "12-27 23:57:06 run end after 686 s"
+  "12-27 23:57:06 run end after 686 s",
+  "12-28 00:00:50 run start",
+  "12-28 00:01:46 listening 11 min",
+  "12-28 00:12:40 listening done",
+  "12-28 00:12:40 run end after 709 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2019-09-04_13_12_20_View_north_along_U.S._Route_29_%28K_Street_Northwest%29_from_the_overpass_for_Washington_Circle_in_Washington%2C_D.C..jpg/1920px-2019-09-04_13_12_20_View_north_along_U.S._Route_29_%28K_Street_Northwest%29_from_the_overpass_for_Washington_Circle_in_Washington%2C_D.C..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/6/67/Virginia_House_of_Delegates_chamber_2017.jpg",
    "https://upload.wikimedia.org/wikipedia/commons/9/96/Dutch_courtroom_during_COVID-19_pandemic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Havana_Skyline_%2849020779491%29.jpg/1920px-Havana_Skyline_%2849020779491%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -9305,7 +9419,8 @@
    "https://upload.wikimedia.org/wikipedia/commons/e/e1/White_House_Washington.JPG",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Donald_Trump_RNC_July_2016.jpg/1280px-Donald_Trump_RNC_July_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/c/c5/Belgrade_Cityscape_-_CC_%286645342979%29.jpg",
-   "https://upload.wikimedia.org/wikipedia/commons/3/37/Radomir_Sai%C4%8Di%C4%87_at_a_Student_List_event_in_October_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "https://upload.wikimedia.org/wikipedia/commons/3/37/Radomir_Sai%C4%8Di%C4%87_at_a_Student_List_event_in_October_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Sistema_antia%C3%A9reo_M163_VADS_%28Vulcan_Air_Defense_System%29.jpg/1920px-Sistema_antia%C3%A9reo_M163_VADS_%28Vulcan_Air_Defense_System%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -13266,7 +13381,6 @@
    }
   },
   "recent_ideas": [
-   "police officers at work",
    "computer chips",
    "demonstrators with flags",
    "fighter jet",
@@ -13277,24 +13391,10 @@
    "fighter jet takeoff",
    "air force one",
    "white house",
-   "belgrade cityscape"
+   "belgrade cityscape",
+   "air defense system"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Satellite_image_showing_exhaust_trail_of_missile_launch_from_Hodo_peninsula_of_Democratic_People%27s_Republic_of_Korea_%28DPRK%29_captured_by_Planet_Labs.jpg/1920px-Satellite_image_showing_exhaust_trail_of_missile_launch_from_Hodo_peninsula_of_Democratic_People%27s_Republic_of_Korea_%28DPRK%29_captured_by_Planet_Labs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|8ada41d2": {
-    "s": 10,
-    "w": "satellite image of missile launch",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Clay_County_Courthouse_courtroom_in_2007.jpg/1920px-The_Clay_County_Courthouse_courtroom_in_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|78da28ea": {
-    "s": 10,
-    "w": "empty courtroom",
-    "p": ""
-   },
-   "https://live.staticflickr.com/4566/38715631702_b325cf387b_b.jpg|bf22a651": {
-    "s": 6,
-    "w": "United States Capitol at night",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Example_voting_booth.jpg/1920px-Example_voting_booth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|9363b1d7": {
     "s": 10,
     "w": "voting booth",
@@ -15779,6 +15879,21 @@
     "s": 7,
     "w": "Belgrade cityscape",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Stugna_100mm_guided_missile_01.jpg/1920px-Stugna_100mm_guided_missile_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|ff4e0461": {
+    "s": 0,
+    "w": "missile on display",
+    "p": "close-up of a small object / exhibition item"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Bolstering_Air_Defense_and_Ukraine%27s_Progress_Toward_NATO_Volodymyr_Zelenskyy_and_Jens_Stoltenberg_Met_with_Students_of_the_National_Defense_University._%2853689503498%29.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|ff4e0461": {
+    "s": 0,
+    "w": "Ukrainian soldier with medal",
+    "p": "Photo shows a Ukrainian soldier wearing a medal instead of an air defense system"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Sistema_antia%C3%A9reo_M163_VADS_%28Vulcan_Air_Defense_System%29.jpg/1920px-Sistema_antia%C3%A9reo_M163_VADS_%28Vulcan_Air_Defense_System%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|ff4e0461": {
+    "s": 8,
+    "w": "air defense system",
+    "p": ""
    }
   }
  },
@@ -15790,10 +15905,10 @@
   "2026-12-24": 17,
   "2026-12-25": 8,
   "2026-12-26": 21,
-  "2026-12-27": 13
+  "2026-12-27": 14
  },
- "last_auto_at": "2026-12-27T23:31:12.217489+00:00",
- "last_post_at": "2026-12-27T23:31:16.822940+00:00",
+ "last_auto_at": "2026-12-28T00:01:33.678990+00:00",
+ "last_post_at": "2026-12-28T00:01:38.187976+00:00",
  "reels_count": {
   "2026-12-20": 3,
   "2026-12-21": 3,
