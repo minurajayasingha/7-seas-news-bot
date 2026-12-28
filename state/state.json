@@ -6361,11 +6361,101 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122124364437548584_1886418412561266"
+  },
+  "2dc9455533": {
+   "id": "2dc9455533",
+   "headline": "Russian President Vladimir Putin hosts Slovak Prime Minister Robert Fico",
+   "summary": "Russian President Vladimir Putin has hosted Slovak Prime Minister Robert Fico in the Kremlin. This marks a rare visit to Moscow by a European Union leader as the conflict in Ukraine approaches its five-year mark.",
+   "label": "DIPLOMACY",
+   "hook": "Should European Union leaders visit Moscow during the conflict in Ukraine?",
+   "key_points": [
+    "Meeting took place in the Kremlin.",
+    "Robert Fico is the Slovak Prime Minister.",
+    "Visit is considered a rare trip by an EU leader."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#WorldNews",
+    "#Diplomacy",
+    "#Russia"
+   ],
+   "sources": [
+    "ABC News",
+    "The Independent"
+   ],
+   "link": "https://abcnews.com/International/wireStory/putin-hosts-slovakian-prime-minister-fico-rare-visit-139205887",
+   "links": [
+    [
+     "ABC News",
+     "https://abcnews.com/International/wireStory/putin-hosts-slovakian-prime-minister-fico-rare-visit-139205887"
+    ],
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/europe/vladimir-putin-russia-robert-fico-ukraine-moscow-b3109048.html"
+    ]
+   ],
+   "bg": {
+    "type": "people",
+    "photos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Vladimir_Putin_%282026_02_23%29_%283x4_cropped%3B_Rule_of_thirds%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Kremlin.ru / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": null
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Robert_Fico_%2854359410894%29.jpg/1280px-Robert_Fico_%2854359410894%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "Robert Fico speaking"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Russian President Vladimir Putin hosts Slovak Prime Minister Robert Fico",
+    "people": [
+     "Vladimir Putin",
+     "Robert Fico"
+    ],
+    "image_query": "Moscow Kremlin",
+    "image_queries": [
+     "Moscow Kremlin",
+     "Kremlin interior",
+     "Moscow city",
+     "Russian flag"
+    ],
+    "image_style": "scene",
+    "location": "Moscow, Russia",
+    "nearby_city": "Moscow, Russia",
+    "event_query": "Putin meets Fico in Moscow",
+    "topic_photo": "diplomatic meeting",
+    "label": "DIPLOMACY",
+    "action_subject": "",
+    "news_time": "2026-12-28T10:07:44+00:00"
+   },
+   "created_at": "2026-12-28T10:33:21.010858+00:00",
+   "news_time": "2026-12-28T10:07:44+00:00",
+   "news_latest": "2026-12-28T10:18:29+00:00",
+   "importance": 7,
+   "caption": "Russian President Vladimir Putin hosts Slovak Prime Minister Robert Fico\n\nRussian President Vladimir Putin has hosted Slovak Prime Minister Robert Fico in the Kremlin. This marks a rare visit to Moscow by a European Union leader as the conflict in Ukraine approaches its five-year mark.\n\n💬 Should European Union leaders visit Moscow during the conflict in Ukraine?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#WorldNews #Diplomacy #Russia #7SeasNews",
+   "photo_line": "📷 10/10 Robert Fico speaking",
+   "status": "posted",
+   "tg_message_id": 2053,
+   "tg_file_id": "AgACAgUAAxkDAAIIBWsyOvOqiujZhGk6CLBxyvKb-sX0AAJ_FGsbuCKQVVBYXzvHNudXAQADAgADdwADPQQ",
+   "queued_at": "2026-12-28T10:33:23.600801+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-28T10:33:23.600831+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122124377829548584",
+   "posted_at": "2026-12-28T10:33:23.975367+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122124377829548584_1197336969364035"
   }
  },
  "seen_links": [
-  "https://www.foxnews.com/politics/dc-leaders-urge-incoming-dem-governors-pull-national-guard-troops-white-house-touts-20000-arrests",
-  "https://www.newsweek.com/will-eisenkot-implement-trumps-peace-plan-for-gaza-12815415",
   "https://www.independent.co.uk/news/world/europe/ireland-judge-israel-new-government-b3101033.html",
   "https://www.aljazeera.com/news/2026/12/11/china-shows-armed-humanoid-robots-are-these-the-soldiers-of-tomorrow?traffic_source=rss",
   "https://www.independent.co.uk/news/world/americas/us-politics/china-zhuhai-airshow-us-military-b3100947.html",
@@ -8363,7 +8453,9 @@
   "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
   "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
   "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
-  "https://www.newsweek.com/jetski-hits-swimmers-at-australian-beach-killing-two-12879149"
+  "https://www.newsweek.com/jetski-hits-swimmers-at-australian-beach-killing-two-12879149",
+  "https://abcnews.com/International/wireStory/putin-hosts-slovakian-prime-minister-fico-rare-visit-139205887",
+  "https://www.independent.co.uk/news/world/europe/vladimir-putin-russia-robert-fico-ukraine-moscow-b3109048.html"
  ],
  "recent_topics": [
   [
@@ -9688,19 +9780,31 @@
     "trump"
    ],
    "574d1101d3"
+  ],
+  [
+   "2026-12-28T10:33:23.600669+00:00",
+   [
+    "fico",
+    "host",
+    "leader",
+    "minister",
+    "moscow",
+    "prim",
+    "putin",
+    "rar",
+    "slovakian",
+    "visit"
+   ],
+   "2dc9455533"
   ]
  ],
- "last_draft_at": "2026-12-28T10:15:42.753887+00:00",
+ "last_draft_at": "2026-12-28T10:30:46.626928+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-28T09:51:06.157086+00:00",
  "run_log": [
-  "12-28 08:01:17 run start",
-  "12-28 08:01:19 listening 11 min",
-  "12-28 08:13:04 listening done",
-  "12-28 08:13:04 run end after 706 s",
   "12-28 08:13:47 run start",
   "12-28 08:14:07 listening 11 min",
   "12-28 08:25:26 listening done",
@@ -9736,13 +9840,15 @@
   "12-28 10:15:42 run start",
   "12-28 10:17:54 listening 9 min",
   "12-28 10:27:07 listening done",
-  "12-28 10:27:07 run end after 685 s"
+  "12-28 10:27:07 run end after 685 s",
+  "12-28 10:30:46 run start",
+  "12-28 10:33:42 listening 9 min",
+  "12-28 10:42:31 listening done",
+  "12-28 10:42:31 run end after 704 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1920px-US_Supreme_Court.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Flooded_walnut_orchard_in_Butte_County%2C_California-L1001234.jpg/1920px-Flooded_walnut_orchard_in_Butte_County%2C_California-L1001234.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Skyline_Caracas.jpg/1920px-Skyline_Caracas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/3/35/Tafawa_Balewa_Square%2C_Lagos%2C_Nigeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Havana_street_view.jpg/1920px-Havana_street_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -9780,7 +9886,9 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/National_Gallery_Singapore_1.jpg/1920px-National_Gallery_Singapore_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/1/1f/Two_Pomona_Police_Department_officers_at_the_L.A._County_Fair_%28May_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Fire_truck_at_Ma%C3%AFdo_reunion.jpg/1920px-Fire_truck_at_Ma%C3%AFdo_reunion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Donald_Trump_New_Hampshire_Town_Hall.jpg/1280px-Donald_Trump_New_Hampshire_Town_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Donald_Trump_New_Hampshire_Town_Hall.jpg/1280px-Donald_Trump_New_Hampshire_Town_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://upload.wikimedia.org/wikipedia/commons/5/50/Vladimir_Putin_%282026_02_23%29_%283x4_cropped%3B_Rule_of_thirds%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Robert_Fico_%2854359410894%29.jpg/1280px-Robert_Fico_%2854359410894%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -10340,147 +10448,6 @@
      {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Ambassador_Brian_McFeeters_courtesy_call_to_Leader_of_the_Opposition_Datuk_Sri_Anwar_Ibrahim_%2851564506008%29.jpg/1280px-Ambassador_Brian_McFeeters_courtesy_call_to_Leader_of_the_Opposition_Datuk_Sri_Anwar_Ibrahim_%2851564506008%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "United States Embassy Kuala Lumpur from Kuala Lumpur, Malays / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": false
-     }
-    ],
-    "v": 2
-   },
-   "dan crenshaw": {
-    "t": "2026-12-13T22:46:04.552563+00:00",
-    "photos": [
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Rep._Dan_Crenshaw%2C_official_portrait%2C_118th_Congress.jpg/1280px-Rep._Dan_Crenshaw%2C_official_portrait%2C_118th_Congress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "House Creative Services / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS"
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Dan_Crenshaw%2C_official_portrait%2C_116th_Congress_2.jpg/1280px-Dan_Crenshaw%2C_official_portrait%2C_116th_Congress_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "United States House of Representatives Office of Photography / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Dan_Crenshaw_on_Texas_Business_Radio_%28cropped%29.jpg/1280px-Dan_Crenshaw_on_Texas_Business_Radio_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "RREA Media (parent company of Texas Business Radio) / Wikimedia Commons (CC BY-SA 3.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Dan_Crenshaw_%2849289069398%29_%28cropped%29.jpg/1280px-Dan_Crenshaw_%2849289069398%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Dan_Crenshaw%2C_official_portrait%2C_116th_Congress_2_%281%29.jpg/1280px-Dan_Crenshaw%2C_official_portrait%2C_116th_Congress_2_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "United States House of Representatives Office of Photography / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Dan_Crenshaw%2C_official_portrait%2C_116th_Congress_2_%28cropped%29.jpg/1280px-Dan_Crenshaw%2C_official_portrait%2C_116th_Congress_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "United States House of Representatives Office of Photography / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Dan_Crenshaw_by_Gage_Skidmore_2.jpg/1280px-Dan_Crenshaw_by_Gage_Skidmore_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Gage Skidmore / Wikimedia Commons (CC BY-SA 3.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Dan_Crenshaw%2C_official_portrait%2C_116th_Congress_2_%281%29_%28cropped%29.jpg/1280px-Dan_Crenshaw%2C_official_portrait%2C_116th_Congress_2_%281%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "United States House of Representatives Office of Photography / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Dan_Crenshaw.jpg/1280px-Dan_Crenshaw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "U.S. Department of Agriculture Lance Cheung/Multimedia Photo / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Dan_Crenshaw_%2849289069748%29.jpg/1280px-Dan_Crenshaw_%2849289069748%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Dan_Crenshaw_%2848514328912%29.jpg/1280px-Dan_Crenshaw_%2848514328912%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Gage Skidmore from Peoria, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Dan_Crenshaw_%2849289762487%29.jpg/1280px-Dan_Crenshaw_%2849289762487%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": true
-     }
-    ],
-    "v": 2
-   },
-   "paul martin": {
-    "t": "2026-12-14T01:01:54.856089+00:00",
-    "photos": [
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Paul_Martin_in_2006_%283x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "credit": "Kate Gottli on Flickr / Wikimedia Commons (CC BY-SA 2.0)",
-      "short": "WIKIMEDIA COMMONS"
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Paul_Martin_Building%2C_Windsor%2C_Ontario%2C_2026-05-09_07.jpg/1280px-Paul_Martin_Building%2C_Windsor%2C_Ontario%2C_2026-05-09_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Chris Woodrich / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Paul_Martin_Building%2C_Windsor%2C_Ontario%2C_2026-05-09_06.jpg/1280px-Paul_Martin_Building%2C_Windsor%2C_Ontario%2C_2026-05-09_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Chris Woodrich / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Stolperstein_Paul_Martin_Kreuzlinger_Strasse_8_Konstanz.jpg/1280px-Stolperstein_Paul_Martin_Kreuzlinger_Strasse_8_Konstanz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Waithamai / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Flog_It%21_Paul_Martin_at_Birmingham_recording.jpg/1280px-Flog_It%21_Paul_Martin_at_Birmingham_recording.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Mike Cox Flickr 2014, who has granted Commons Licence CC BY- / Wikimedia Commons (CC BY-SA 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Coat_of_Arms_of_Canada_on_the_Paul_Martin_Building%2C_Windsor%2C_Ontario%2C_2025-08-01.jpg/1280px-Coat_of_Arms_of_Canada_on_the_Paul_Martin_Building%2C_Windsor%2C_Ontario%2C_2025-08-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Chris Woodrich / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/%27Flog_It%21%27_Paul_Martin%2C_BBC_TV_presenter.jpg/1280px-%27Flog_It%21%27_Paul_Martin%2C_BBC_TV_presenter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Mike Cox from Coventry, UK / Wikimedia Commons (CC BY-SA 2.0)",
       "short": "WIKIMEDIA COMMONS",
       "portrait": false,
       "only": false
@@ -13815,6 +13782,119 @@
      }
     ],
     "v": 2
+   },
+   "vladimir putin": {
+    "t": "2026-12-28T10:31:01.924538+00:00",
+    "photos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Vladimir_Putin_%282026_02_23%29_%283x4_cropped%3B_Rule_of_thirds%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Kremlin.ru / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Vladimir_Putin_on_gala_match_%282014-05-10%29.jpg/1280px-Vladimir_Putin_on_gala_match_%282014-05-10%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Пресс-служба Президента России / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Cristina_Fern%C3%A1ndez%2C_Vladimir_Putin_y_Jos%C3%A9_Mujica_en_Argentina.jpg/1280px-Cristina_Fern%C3%A1ndez%2C_Vladimir_Putin_y_Jos%C3%A9_Mujica_en_Argentina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Casa Rosada Presidencia de la nación Argentina. / Wikimedia Commons (CC BY 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": false
+     }
+    ],
+    "v": 2
+   },
+   "robert fico": {
+    "t": "2026-12-28T10:32:48.409887+00:00",
+    "photos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Robert_Fico_in_2026.02.11_%28P-068857-00-12%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Europäische Kommission - Audiovisueller Dienst, CE - Service / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Robert_Fico_%2854359433078%29_%28cropped%29.jpg/1280px-Robert_Fico_%2854359433078%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/EU2017EE_Robert_Fico.jpg/1280px-EU2017EE_Robert_Fico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "EU2017EE Estonian Presidency / Wikimedia Commons (CC BY 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Robert_Fico_by_Gage_Skidmore.jpg/1280px-Robert_Fico_by_Gage_Skidmore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Gage Skidmore / Wikimedia Commons (CC BY-SA 3.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Robert_Fico_837x1161.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "European Commission (Etienne Ansotte) / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Robert_Fico_854x1174.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "European Commission (Lukasz Kobus) / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Robert_Fico_%2854358332117%29.jpg/1280px-Robert_Fico_%2854358332117%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Robert_Fico_%2854359410894%29.jpg/1280px-Robert_Fico_%2854359410894%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Robert_Fico_%2854359207151%29.jpg/1280px-Robert_Fico_%2854359207151%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Robert_Fico_%2854359207046%29.jpg/1280px-Robert_Fico_%2854359207046%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Robert_Fico_%2854359207446%29.jpg/1280px-Robert_Fico_%2854359207446%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Robert_Fico_%2854358333917%29.jpg/1280px-Robert_Fico_%2854358333917%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": true
+     }
+    ],
+    "v": 2
    }
   },
   "recent_ideas": [
@@ -13832,26 +13912,6 @@
    "fire truck"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Vultures_with_dead_wild_hog_in_Florida%2C_US_02.jpg/1920px-Vultures_with_dead_wild_hog_in_Florida%2C_US_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|ef9bfdf2": {
-    "s": 0,
-    "w": "vultures eating carcass in grass",
-    "p": "photo shows animals instead of politics or news"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Eternity_Coffee_Roasters%2C_Downtown_Miami_Florida%2C_28_January_2023_-_Shelf_with_bagged_beans.jpg/1920px-Eternity_Coffee_Roasters%2C_Downtown_Miami_Florida%2C_28_January_2023_-_Shelf_with_bagged_beans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|ef9bfdf2": {
-    "s": 0,
-    "w": "shelves of coffee beans",
-    "p": "completely unrelated to story"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/A_courtroom_at_the_Cherokee_County_Courthouse_in_North_Carolina%2C_United_States_01.jpg/1920px-A_courtroom_at_the_Cherokee_County_Courthouse_in_North_Carolina%2C_United_States_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|702b021f": {
-    "s": 6,
-    "w": "courtroom interior",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Doors_Open_Milwaukee_2023_37_%28Federal_Building--courtroom_of_Hon._Lynn_Adelman%29.jpg/1920px-Doors_Open_Milwaukee_2023_37_%28Federal_Building--courtroom_of_Hon._Lynn_Adelman%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|702b021f": {
-    "s": 6,
-    "w": "interior of a courtroom",
-    "p": "generic file photo of a courtroom"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Chicago_September_2016-14.jpg/1920px-Chicago_September_2016-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|702b021f": {
     "s": 0,
     "w": "Skyscrapers and street",
@@ -16331,6 +16391,26 @@
     "s": 10,
     "w": "Donald Trump at podium",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Vladimir_Putin_on_gala_match_%282014-05-10%29.jpg/1280px-Vladimir_Putin_on_gala_match_%282014-05-10%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Vladimir Putin": {
+    "s": 0,
+    "w": "Vladimir Putin playing hockey",
+    "p": "shows Putin playing hockey instead of meeting Robert Fico"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Robert_Fico_%2854359410894%29.jpg/1280px-Robert_Fico_%2854359410894%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Robert Fico": {
+    "s": 10,
+    "w": "Robert Fico speaking",
+    "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Fortifications_in_the_Kharkiv_region%2C_where_Volodymyr_Zelenskyy_reviewed_the_progress_of_building_defensive_structures_and_fortifications_near_the_border_with_the_aggressor_state%2C_Russia_on_9_April_2024_-_2.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|e423d91c|2": {
+    "s": 0,
+    "w": "Volodymyr Zelenskyy with soldiers",
+    "p": "wrong person and wrong event"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/COVID-19_vaccination_room_in_GUM_department_store_%28Moscow%2C_Russia%29_on_2021_March_15_%280038%29.jpg/1920px-COVID-19_vaccination_room_in_GUM_department_store_%28Moscow%2C_Russia%29_on_2021_March_15_%280038%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|e423d91c|2": {
+    "s": 0,
+    "w": "building interior with signs",
+    "p": "does not show Putin or Fico"
    }
   }
  },
@@ -16342,10 +16422,10 @@
   "2026-12-25": 8,
   "2026-12-26": 21,
   "2026-12-27": 19,
-  "2026-12-28": 2
+  "2026-12-28": 3
  },
- "last_auto_at": "2026-12-28T09:51:53.026651+00:00",
- "last_post_at": "2026-12-28T09:51:57.414464+00:00",
+ "last_auto_at": "2026-12-28T10:33:23.975367+00:00",
+ "last_post_at": "2026-12-28T10:33:30.019747+00:00",
  "reels_count": {
   "2026-12-21": 3,
   "2026-12-22": 3,
