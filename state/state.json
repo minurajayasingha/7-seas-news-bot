@@ -6600,8 +6600,6 @@
   }
  },
  "seen_links": [
-  "https://www.newsweek.com/sports/uswnt-2027-fifa-world-cup-draw-sweden-ireland-12818138",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-sv-brazil-2027-womens-world-cup-draw?traffic_source=rss",
   "https://www.aljazeera.com/sports/2026/12/11/usa-draw-rivals-sweden-at-fifa-womens-world-cup-2027?traffic_source=rss",
   "https://www.nytimes.com/2026/12/11/us/politics/mississippi-redistricting-map-state-legislature-republicans.html",
   "https://www.washingtonexaminer.com/news/campaigns/state/4831403/mississippi-republicans-pass-new-district-map/",
@@ -8599,7 +8597,9 @@
   "https://www.independent.co.uk/news/world/americas/donald-trump-elliott-abrams-cuban-iran-experts-b3109326.html",
   "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
   "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html",
-  "https://www.nbcnews.com/meet-the-press/video/u-s-strikes-on-cuba-provide-perfect-opportunity-for-cubans-to-rise-up-says-house-republican-275984965589"
+  "https://www.nbcnews.com/meet-the-press/video/u-s-strikes-on-cuba-provide-perfect-opportunity-for-cubans-to-rise-up-says-house-republican-275984965589",
+  "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
+  "https://abcnews.com/International/wireStory/attack-gunmen-kills-18-people-northwestern-nigeria-lawmaker-139219484"
  ],
  "recent_topics": [
   [
@@ -10271,19 +10271,36 @@
     "strik"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-28T23:31:16.623819+00:00",
+   [
+    "18",
+    "21",
+    "ahead",
+    "attack",
+    "election",
+    "gunmen",
+    "kill",
+    "lawmaker",
+    "least",
+    "nigeria",
+    "northwest",
+    "northwestern",
+    "peopl",
+    "rally",
+    "resident"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-28T23:15:37.958092+00:00",
+ "last_draft_at": "2026-12-28T23:30:41.725760+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-28T23:00:49.863284+00:00",
  "run_log": [
-  "12-28 21:00:58 run start",
-  "12-28 21:01:33 listening 11 min",
-  "12-28 21:12:26 listening done",
-  "12-28 21:12:26 run end after 687 s",
   "12-28 21:15:41 run start",
   "12-28 21:16:46 listening 10 min",
   "12-28 21:27:15 listening done",
@@ -10319,7 +10336,11 @@
   "12-28 23:15:37 run start",
   "12-28 23:15:47 listening 11 min",
   "12-28 23:27:05 listening done",
-  "12-28 23:27:05 run end after 687 s"
+  "12-28 23:27:05 run end after 687 s",
+  "12-28 23:30:41 run start",
+  "12-28 23:31:16 listening 11 min",
+  "12-28 23:42:09 listening done",
+  "12-28 23:42:09 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
