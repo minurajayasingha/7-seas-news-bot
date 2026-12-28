@@ -508,7 +508,7 @@ RUN_ONCE = ["phototest:2026-11-17", "roundup_test:2026-11-16", "yttest:1", "roun
             "roundup_preview:2026-11-16", "roundup_preview:2026-11-16b", "roundup_real:2026-11-16b",
             "shorts_preview:2026-12-26",
             "long_preview:2026-12-26", "long_preview:2026-12-26b",
-            "long_preview:2026-12-27"]
+            "long_preview:2026-12-27", "long_preview:2026-12-27b"]
 # ON HOLD: add "roundup_real:2026-11-16" back here (and remove the day from ROUNDUP_HOLD_DAYS) to publish it.
 ROUNDUP_HOLD_DAYS = []   # roundup days that must NOT be made/uploaded for real (safety hold)
 

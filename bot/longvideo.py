@@ -656,6 +656,13 @@ def send_video(day, mk, caption):
                                             "thumbnail": ("t.jpg", tiny(mk["thumb"]), "image/jpeg")})
     if not j.get("ok"):
         raise RuntimeError("Telegram did not take the video: " + str(j.get("description")))
+    msg = j.get("result") or {}
+    got = msg.get("video") or msg.get("document") or {}
+    M.tg("sendMessage", chat_id=M.TG_CHAT, reply_to_message_id=msg.get("message_id"),
+         text=f"👆 Tap here to jump to the long video of {day:%b} {day.day} ({clock(int(mk['seconds']))} min, {len(small) / 1e6:.0f} MB).")
+    # a receipt that can be read on GitHub (no chat id, nothing private)
+    print(f"::notice title=Long video delivered::{day} · message {msg.get('message_id')} · {'video' if msg.get('video') else 'file'} · "
+          f"{got.get('duration')} s · {got.get('file_size')} bytes · {mk['stories']} stories · note: {mk['note'] or 'none'}", flush=True)
     return len(small) < len(mk["video"])
 
 

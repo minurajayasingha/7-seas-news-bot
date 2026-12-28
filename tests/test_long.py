@@ -355,7 +355,7 @@ def test_run_and_report():
         res = M.load_long_file()["2027-01-01"]
         assert res["yt"]["state"] == "scheduled" and res["fb"]["state"] == "error" and res["notice"] is True
         by = [(m, d["chat_id"]) for m, d in T.SENT]
-        assert ("sendPhoto", "notices") in by and ("sendVideo", "bot") in by and len(by) == 2
+        assert ("sendPhoto", "notices") in by and ("sendVideo", "bot") in by and ("sendMessage", "bot") in by and len(by) == 3
         text = M.daily_report_text({"drafts": {}}, "2027-01-01", {"status": "skipped", "why": "x"}, None)
         assert "Long video" in text and "watch?v=y" in text and "Facebook says no" in text
         X.run("2027-01-01")
