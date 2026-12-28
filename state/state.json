@@ -6343,11 +6343,102 @@
    "fb_story_id": "1123001937430535",
    "fb_reel_id": "1794730028863115",
    "reel_status": "live"
+  },
+  "cca9d4f73e": {
+   "id": "cca9d4f73e",
+   "headline": "Democratic senators press Howard Lutnick on TikTok funds",
+   "summary": "Democratic senators say Commerce Secretary Howard Lutnick must explain how money from a TikTok legal settlement was shifted to President Trump's construction projects. According to lawmakers, the funds were routed without congressional approval.",
+   "label": "US POLITICS",
+   "hook": "Should funds from legal settlements be routed to construction projects without congressional approval?",
+   "key_points": [
+    "Social media giant TikTok provided settlement details",
+    "Money was shifted to Washington makeover projects"
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USPolitics",
+    "#TikTok",
+    "#Congress"
+   ],
+   "sources": [
+    "New York Times",
+    "Washington Post"
+   ],
+   "link": "https://www.washingtonpost.com/politics/2026/12/28/democrats-press-answers-how-tiktok-money-was-shifted/",
+   "links": [
+    [
+     "Washington Post",
+     "https://www.washingtonpost.com/politics/2026/12/28/democrats-press-answers-how-tiktok-money-was-shifted/"
+    ],
+    [
+     "New York Times",
+     "https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Hart_Senate_Office_Building_Hearing_Room.jpg/1920px-Hart_Senate_Office_Building_Hearing_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Architect of the Capitol / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 7,
+      "shows": "US Senate hearing room"
+     }
+    ],
+    "file_photo": true,
+    "inset": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Howard_Lutnick_2025.jpg/1280px-Howard_Lutnick_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Daniel Torok / Wikimedia Commons (Public domain)",
+     "short": "WIKIMEDIA COMMONS",
+     "score": 10,
+     "shows": "Howard Lutnick portrait"
+    }
+   },
+   "img_post": {
+    "headline": "Democratic senators press Howard Lutnick on TikTok funds",
+    "people": [
+     "Howard Lutnick",
+     "Donald Trump"
+    ],
+    "image_query": "US Capitol building",
+    "image_queries": [
+     "Senate chamber",
+     "Capitol Hill",
+     "Commerce Department building",
+     "US Capitol dome"
+    ],
+    "image_style": "person",
+    "location": "Washington, D.C., US",
+    "nearby_city": "Washington, D.C.",
+    "event_query": "Senate hearing Capitol Hill",
+    "topic_photo": "judge gavel",
+    "label": "US POLITICS",
+    "action_subject": "US Senate hearing room",
+    "news_time": "2026-12-28T17:00:05+00:00"
+   },
+   "created_at": "2026-12-28T17:46:49.898621+00:00",
+   "news_time": "2026-12-28T17:00:05+00:00",
+   "news_latest": "2026-12-28T17:30:00+00:00",
+   "importance": 6,
+   "caption": "Democratic senators press Howard Lutnick on TikTok funds\n\nDemocratic senators say Commerce Secretary Howard Lutnick must explain how money from a TikTok legal settlement was shifted to President Trump's construction projects. According to lawmakers, the funds were routed without congressional approval.\n\n💬 Should funds from legal settlements be routed to construction projects without congressional approval?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USPolitics #TikTok #Congress #7SeasNews",
+   "photo_line": "📷 7/10 US Senate hearing room · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 2067,
+   "tg_file_id": "AgACAgUAAxkDAAIIE2syoIv0AhfggH2W9LKs55DtspH2AAJvFWsbuCKQVRVVZ5Mx85piAQADAgADdwADPQQ",
+   "queued_at": "2026-12-28T17:46:52.178150+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-28T17:46:52.178176+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122124518265548584",
+   "posted_at": "2026-12-28T17:46:52.477046+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122124518265548584_1616663877163182"
   }
  },
  "seen_links": [
-  "https://www.washingtonexaminer.com/news/campaigns/congressional/4831162/letitia-james-rules-out-senate-new-york/",
-  "https://thehill.com/homenews/administration/6275181-new-year-orthodox-christmas-truce/",
   "https://www.washingtonexaminer.com/news/world/4831348/trump-announce-new-year-ceasefire-russia-ukraine-war/",
   "https://www.aljazeera.com/video/the-bottom-line/2026/12/11/russias-lavrov-west-has-been-absolutely-hypocritical-on-ukraine?traffic_source=rss",
   "https://thehill.com/homenews/house/6275285-gop-scrambles-pass-ndaa-spying-bill/",
@@ -8345,7 +8436,9 @@
   "https://kyivindependent.com/putin-tells-finnish-president-russian-missile-entered-its-airspace-by-mistake/",
   "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
   "https://www.nytimes.com/2026/12/28/world/americas/cubas-foreign-minister-diplomatic-relations.html",
-  "https://www.aljazeera.com/opinions/2026/12/28/cuba-is-forced-to-fight-on-two-fronts?traffic_source=rss"
+  "https://www.aljazeera.com/opinions/2026/12/28/cuba-is-forced-to-fight-on-two-fronts?traffic_source=rss",
+  "https://www.washingtonpost.com/politics/2026/12/28/democrats-press-answers-how-tiktok-money-was-shifted/",
+  "https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html"
  ],
  "recent_topics": [
   [
@@ -9860,19 +9953,33 @@
     "remain"
    ],
    "22477fe0eb"
+  ],
+  [
+   "2026-12-28T17:46:52.178035+00:00",
+   [
+    "democrat",
+    "department",
+    "fund",
+    "lutnick",
+    "money",
+    "mov",
+    "press",
+    "project",
+    "shift",
+    "tiktok",
+    "trump",
+    "used"
+   ],
+   "cca9d4f73e"
   ]
  ],
- "last_draft_at": "2026-12-28T17:30:55.023111+00:00",
+ "last_draft_at": "2026-12-28T17:45:46.428376+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-28T17:00:55.030348+00:00",
  "run_log": [
-  "12-28 15:15:54 run start",
-  "12-28 15:16:14 listening 11 min",
-  "12-28 15:27:33 listening done",
-  "12-28 15:27:33 run end after 699 s",
   "12-28 15:30:52 run start",
   "12-28 15:32:03 listening 10 min",
   "12-28 15:42:32 listening done",
@@ -9908,13 +10015,15 @@
   "12-28 17:30:54 run start",
   "12-28 17:35:55 listening 6 min",
   "12-28 17:42:37 listening done",
-  "12-28 17:42:37 run end after 703 s"
+  "12-28 17:42:37 run end after 703 s",
+  "12-28 17:45:46 run start",
+  "12-28 17:47:09 listening 10 min",
+  "12-28 17:57:12 listening done",
+  "12-28 17:57:12 run end after 686 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Starstreak_launcher_on_Dartmoor.jpg/1920px-Starstreak_launcher_on_Dartmoor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Parque_Nacional_das_Emas_Mario_Barroso_1.jpg/1920px-Parque_Nacional_das_Emas_Mario_Barroso_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/KH-27_Patrol_Boats_%28Brunei_2024%29.jpg/1920px-KH-27_Patrol_Boats_%28Brunei_2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1920px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/National_Museum_of_Serbia_at_the_Republic_Square%2C_Belgrade_2022.jpg/1920px-National_Museum_of_Serbia_at_the_Republic_Square%2C_Belgrade_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -9952,7 +10061,9 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg/1280px-Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://live.staticflickr.com/5208/5278767922_87bb5c55b1_b.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Havana_street_view.jpg/1920px-Havana_street_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://upload.wikimedia.org/wikipedia/commons/5/50/Vladimir_Putin_%282026_02_23%29_%283x4_cropped%3B_Rule_of_thirds%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "https://upload.wikimedia.org/wikipedia/commons/5/50/Vladimir_Putin_%282026_02_23%29_%283x4_cropped%3B_Rule_of_thirds%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Hart_Senate_Office_Building_Hearing_Room.jpg/1920px-Hart_Senate_Office_Building_Hearing_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Howard_Lutnick_2025.jpg/1280px-Howard_Lutnick_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -10284,7 +10395,7 @@
     "v": 2
    },
    "howard lutnick": {
-    "t": "2026-12-20T20:15:44.641529+00:00",
+    "t": "2026-12-28T17:46:46.875141+00:00",
     "photos": [
      {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Howard_Lutnick_2025.jpg/1280px-Howard_Lutnick_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -10294,13 +10405,6 @@
      {
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Howard_Lutnick_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "credit": "The White House / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Howard_Lutnick_2025_%28cropped1%29.jpg/1280px-Howard_Lutnick_2025_%28cropped1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Daniel Torok / Wikimedia Commons (Public domain)",
       "short": "WIKIMEDIA COMMONS",
       "portrait": true,
       "only": true
@@ -10320,6 +10424,13 @@
       "only": true
      },
      {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Howard_Lutnick_2025_%28cropped1%29.jpg/1280px-Howard_Lutnick_2025_%28cropped1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Daniel Torok / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Howard_Lutnick_interviewed_in_Nothing_Left_Unsaid_Podcast_%282024%29_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "credit": "Tim Green - Nothing Left Unsaid / Wikimedia Commons (CC BY 3.0)",
       "short": "WIKIMEDIA COMMONS",
@@ -10329,13 +10440,6 @@
      {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/JD_Vance_administers_the_oath_of_Howard_Lutnick_as_Commerce_Secretary_%282025%29.jpg/1280px-JD_Vance_administers_the_oath_of_Howard_Lutnick_as_Commerce_Secretary_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "The White House / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Visit_of_Howard_Lutnick%2C_US_Secretary_of_Commerce%2C_to_the_EC_%28P-068421-00-07%29.jpg/1280px-Visit_of_Howard_Lutnick%2C_US_Secretary_of_Commerce%2C_to_the_EC_%28P-068421-00-07%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Europäische Kommission - Audiovisueller Dienst, Christophe L / Wikimedia Commons (CC BY 4.0)",
       "short": "WIKIMEDIA COMMONS",
       "portrait": false,
       "only": false
@@ -13962,7 +14066,6 @@
    }
   },
   "recent_ideas": [
-   "cargo ship",
    "damaged building",
    "demonstrators with flags",
    "fighter jet takeoff",
@@ -13973,19 +14076,10 @@
    "court building",
    "police officers at work",
    "fire truck",
-   "e. barrett prettyman united states courthouse"
+   "e. barrett prettyman united states courthouse",
+   "us senate hearing room"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Dock_Cranes_and_Setting_Sun.jpg/1920px-Dock_Cranes_and_Setting_Sun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|2c6c1bca": {
-    "s": 6,
-    "w": "container port cranes at sunset",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Red_Hook_Container_Terminal_New_York_September_2016_002.jpg/1920px-Red_Hook_Container_Terminal_New_York_September_2016_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|2c6c1bca": {
-    "s": 0,
-    "w": "container port cranes",
-    "p": "Unrelated topic: cranes at a container port for a tech company settlement story."
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Manhattan_Bridge_from_Washington_Street%2C_Dumbo%2C_Brooklyn%2C_New_York.jpg/1920px-Manhattan_Bridge_from_Washington_Street%2C_Dumbo%2C_Brooklyn%2C_New_York.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|2c6c1bca": {
     "s": 0,
     "w": "Manhattan Bridge framed by buildings",
@@ -16475,6 +16569,16 @@
     "s": 0,
     "w": "museum display with guns and horns",
     "p": "photo shows a gun museum instead of the story's event or location"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Hart_Senate_Office_Building_Hearing_Room.jpg/1920px-Hart_Senate_Office_Building_Hearing_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|3d492ce0|2": {
+    "s": 7,
+    "w": "US Senate hearing room",
+    "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/JD_Vance_administers_the_oath_of_Howard_Lutnick_as_Commerce_Secretary_%282025%29.jpg/1280px-JD_Vance_administers_the_oath_of_Howard_Lutnick_as_Commerce_Secretary_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Howard Lutnick": {
+    "s": 0,
+    "w": "Howard Lutnick being sworn in",
+    "p": "Photo shows a swearing-in ceremony, not a Senate hearing room or questioning."
    }
   }
  },
@@ -16486,10 +16590,10 @@
   "2026-12-25": 8,
   "2026-12-26": 21,
   "2026-12-27": 19,
-  "2026-12-28": 11
+  "2026-12-28": 12
  },
- "last_auto_at": "2026-12-28T17:35:03.707203+00:00",
- "last_post_at": "2026-12-28T17:35:08.814380+00:00",
+ "last_auto_at": "2026-12-28T17:46:52.477046+00:00",
+ "last_post_at": "2026-12-28T17:46:58.178412+00:00",
  "reels_count": {
   "2026-12-21": 3,
   "2026-12-22": 3,
