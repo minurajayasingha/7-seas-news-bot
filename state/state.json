@@ -6582,8 +6582,6 @@
   }
  },
  "seen_links": [
-  "https://thehill.com/homenews/senate/6275588-fetterman-supports-israel-eisenkot/",
-  "https://www.aljazeera.com/news/2026/12/11/israels-ambassador-to-the-us-to-resign-amid-change-of-govt-reports?traffic_source=rss",
   "https://www.newsweek.com/sports/uswnt-2027-fifa-world-cup-draw-sweden-ireland-12818138",
   "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-sv-brazil-2027-womens-world-cup-draw?traffic_source=rss",
   "https://www.aljazeera.com/sports/2026/12/11/usa-draw-rivals-sweden-at-fifa-womens-world-cup-2027?traffic_source=rss",
@@ -8581,7 +8579,9 @@
   "https://www.washingtonexaminer.com/policy/defense/4846082/us-cuba-strikes-winter-holiday-travel-halted-military-activity-and-delayed-due-to-winds-storm/",
   "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
   "https://www.independent.co.uk/news/world/americas/donald-trump-elliott-abrams-cuban-iran-experts-b3109326.html",
-  "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html"
+  "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
+  "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html",
+  "https://www.nbcnews.com/meet-the-press/video/u-s-strikes-on-cuba-provide-perfect-opportunity-for-cubans-to-rise-up-says-house-republican-275984965589"
  ],
  "recent_topics": [
   [
@@ -10273,19 +10273,34 @@
     "visual"
    ],
    "29c38b8a91"
+  ],
+  [
+   "2026-12-28T22:45:53.197181+00:00",
+   [
+    "candidat",
+    "cuba",
+    "cuban",
+    "divid",
+    "hous",
+    "opportunity",
+    "perfect",
+    "potential",
+    "presidential",
+    "provid",
+    "republican",
+    "ris",
+    "strik"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-28T22:30:50.292116+00:00",
+ "last_draft_at": "2026-12-28T22:45:43.460261+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-28T22:00:42.396714+00:00",
  "run_log": [
-  "12-28 20:19:06 run start",
-  "12-28 20:19:26 listening 11 min",
-  "12-28 20:30:46 listening done",
-  "12-28 20:30:46 run end after 699 s",
   "12-28 20:31:24 run start",
   "12-28 20:31:33 listening 11 min",
   "12-28 20:42:53 listening done",
@@ -10321,7 +10336,11 @@
   "12-28 22:30:46 run start",
   "12-28 22:32:09 listening 10 min",
   "12-28 22:42:16 listening done",
-  "12-28 22:42:16 run end after 690 s"
+  "12-28 22:42:16 run end after 690 s",
+  "12-28 22:45:43 run start",
+  "12-28 22:45:53 listening 11 min",
+  "12-28 22:57:11 listening done",
+  "12-28 22:57:11 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
