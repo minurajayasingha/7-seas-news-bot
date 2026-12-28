@@ -9494,17 +9494,13 @@
    "b3dfce48c3"
   ]
  ],
- "last_draft_at": "2026-12-28T06:15:44.397768+00:00",
+ "last_draft_at": "2026-12-28T06:31:13.540888+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-28T05:45:35.978465+00:00",
  "run_log": [
-  "12-28 04:00:47 run start",
-  "12-28 04:03:43 listening 9 min",
-  "12-28 04:12:31 listening done",
-  "12-28 04:12:31 run end after 703 s",
   "12-28 04:15:50 run start",
   "12-28 04:16:38 listening 11 min",
   "12-28 04:27:31 listening done",
@@ -9540,7 +9536,11 @@
   "12-28 06:15:44 run start",
   "12-28 06:15:54 listening 11 min",
   "12-28 06:27:13 listening done",
-  "12-28 06:27:13 run end after 689 s"
+  "12-28 06:27:13 run end after 689 s",
+  "12-28 06:31:12 run start",
+  "12-28 06:31:14 listening 11 min",
+  "12-28 06:42:57 listening done",
+  "12-28 06:42:57 run end after 704 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -17398,7 +17398,8 @@
   "shorts_preview:2026-12-26",
   "long_preview:2026-12-26",
   "long_preview:2026-12-26b",
-  "long_preview:2026-12-27"
+  "long_preview:2026-12-27",
+  "long_preview:2026-12-27b"
  ],
  "report_done": "2026-12-27"
 }
