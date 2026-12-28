@@ -6441,11 +6441,91 @@
     "shares": 0
    },
    "stats_at": "2026-12-28T20:04:10.583842+00:00"
+  },
+  "7fac7cee6f": {
+   "id": "7fac7cee6f",
+   "headline": "Russia frees beach soccer player Letícia Villar Pais to Brazil",
+   "summary": "Brazilian beach soccer player Letícia Villar Pais returned home after spending nearly 17 months in Russian custody. Moscow secured a Russian intelligence agent who had operated undercover in Brazil in exchange, according to a Brazilian official.",
+   "label": "DIPLOMACY",
+   "hook": "Should prisoner exchanges involving intelligence agents be made public?",
+   "key_points": [
+    "Letícia Villar Pais returned to Brazil.",
+    "She was in Russian custody for nearly 17 months.",
+    "Moscow secured an undercover Russian intelligence agent."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#WorldNews",
+    "#Diplomacy",
+    "#Brazil"
+   ],
+   "sources": [
+    "New York Times",
+    "UPI"
+   ],
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html",
+   "links": [
+    [
+     "New York Times",
+     "https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html"
+    ],
+    [
+     "UPI",
+     "https://www.upi.com/Top_News/World-News/2026/12/28/latam-brazil-russia-prisoner-exchange/2581798468342/"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Moscow, Russia",
+    "lat": 55.75583333,
+    "lon": 37.61777778,
+    "country": "Russia",
+    "state": ""
+   },
+   "img_post": {
+    "headline": "Russia frees beach soccer player Letícia Villar Pais to Brazil",
+    "people": [
+     "Letícia Villar Pais"
+    ],
+    "image_query": "Moscow skyline",
+    "image_queries": [
+     "beach soccer pitch",
+     "Brasilia government building",
+     "soccer ball on sand",
+     "airport terminal"
+    ],
+    "image_style": "person",
+    "location": "Moscow, Russia",
+    "nearby_city": "Moscow, Russia",
+    "event_query": "",
+    "topic_photo": "soccer ball",
+    "label": "DIPLOMACY",
+    "action_subject": "beach soccer",
+    "news_time": "2026-12-28T14:50:46+00:00"
+   },
+   "created_at": "2026-12-28T20:46:51.298052+00:00",
+   "news_time": "2026-12-28T14:50:46+00:00",
+   "news_latest": "2026-12-28T20:37:07+00:00",
+   "importance": 6,
+   "caption": "Russia frees beach soccer player Letícia Villar Pais to Brazil\n\nBrazilian beach soccer player Letícia Villar Pais returned home after spending nearly 17 months in Russian custody. Moscow secured a Russian intelligence agent who had operated undercover in Brazil in exchange, according to a Brazilian official.\n\n💬 Should prisoner exchanges involving intelligence agents be made public?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#WorldNews #Diplomacy #Brazil #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 2071,
+   "tg_file_id": "AgACAgUAAxkDAAIIF2syyr3bWKiiqmJLxJ-LYbffkio3AAKNFWsbuCKQVaw-HcqWc-JHAQADAgADdwADPQQ",
+   "queued_at": "2026-12-28T20:46:53.497697+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-28T20:46:53.497737+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122124557463548584",
+   "posted_at": "2026-12-28T20:46:53.814362+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122124557463548584_1809587296783451"
   }
  },
  "seen_links": [
-  "https://www.newsweek.com/thc-ban-goes-into-effect-these-cannabis-products-are-still-available-12817474",
-  "https://www.theguardian.com/society/2026/dec/11/federal-ban-hemp-derived-products",
   "https://www.upi.com/Top_News/US/2026/12/11/federal-thc-hemp-ban-takes-effect/1231797004843/",
   "https://www.foxnews.com/politics/zohran-mamdani-celebrates-benjamin-netanyahu-loss-israeli-election",
   "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html",
@@ -8443,7 +8523,9 @@
   "https://www.washingtonexaminer.com/in_focus/4845775/free-cuba-worst-nightmare-democratic-socialists-of-america/",
   "https://www.foxnews.com/politics/dsa-3-word-response-cuba-strike-sparks-online-blowback-conservatives-serve-important-reminder",
   "https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/",
-  "https://thehill.com/homenews/house/6304752-republican-warns-democrats-defense-funding-cuba/"
+  "https://thehill.com/homenews/house/6304752-republican-warns-democrats-defense-funding-cuba/",
+  "https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html",
+  "https://www.upi.com/Top_News/World-News/2026/12/28/latam-brazil-russia-prisoner-exchange/2581798468342/"
  ],
  "recent_topics": [
   [
@@ -10059,19 +10141,34 @@
     "warn"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-28T20:46:53.497535+00:00",
+   [
+    "alleg",
+    "beach",
+    "brazil",
+    "brazilian",
+    "extradit",
+    "fre",
+    "player",
+    "return",
+    "russia",
+    "russian",
+    "soccer",
+    "spy",
+    "star"
+   ],
+   "7fac7cee6f"
   ]
  ],
- "last_draft_at": "2026-12-28T20:31:24.526090+00:00",
+ "last_draft_at": "2026-12-28T20:45:40.216438+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-28T20:04:10.583842+00:00",
  "run_log": [
-  "12-28 18:30:47 run start",
-  "12-28 18:32:05 listening 10 min",
-  "12-28 18:42:34 listening done",
-  "12-28 18:42:34 run end after 707 s",
   "12-28 18:45:45 run start",
   "12-28 18:46:05 listening 11 min",
   "12-28 18:57:24 listening done",
@@ -10107,7 +10204,11 @@
   "12-28 20:31:24 run start",
   "12-28 20:31:33 listening 11 min",
   "12-28 20:42:53 listening done",
-  "12-28 20:42:53 run end after 689 s"
+  "12-28 20:42:53 run end after 689 s",
+  "12-28 20:45:39 run start",
+  "12-28 20:47:06 listening 10 min",
+  "12-28 20:57:09 listening done",
+  "12-28 20:57:09 run end after 689 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -14168,16 +14269,6 @@
    "courtroom"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Police_officers_at_work_on_Grande_All%C3%A9e%2C_Quebec_City.jpg/1920px-Police_officers_at_work_on_Grande_All%C3%A9e%2C_Quebec_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|9c696555": {
-    "s": 0,
-    "w": "police officers on street",
-    "p": "wrong country or city"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/MVA_Response_Welland_FD_Niagara_EMS_03.JPG/1920px-MVA_Response_Welland_FD_Niagara_EMS_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|9c696555": {
-    "s": 0,
-    "w": "emergency responders and ambulance crew",
-    "p": "photo is unrelated to the Toronto shootings or Iran spy story"
-   },
    "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvYTAwNS1zY290dHctNzE1LmpwZw.jpg|9c696555": {
     "s": 5,
     "w": "Toronto skyline and waterfront",
@@ -16667,6 +16758,16 @@
     "s": 2,
     "w": "Thai temple building",
     "p": "shows a temple building instead of a courtroom or court proceedings"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Leskova_Street_%28Moscow%2C_Russia%29_on_2021_March_20_%280064%29.jpg/1920px-Leskova_Street_%28Moscow%2C_Russia%29_on_2021_March_20_%280064%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|cf7d1bec|2": {
+    "s": 0,
+    "w": "Moscow street with billboard",
+    "p": "photo shows a Moscow street instead of beach soccer or Letícia Villar Pais"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Moscow_-_Kamaz_on_Red_Square_%28cropped%29.jpg/1920px-Moscow_-_Kamaz_on_Red_Square_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|cf7d1bec|2": {
+    "s": 0,
+    "w": "street cleaning truck in Moscow",
+    "p": "shows a cleaning truck, not beach soccer"
    }
   }
  },
@@ -16678,10 +16779,10 @@
   "2026-12-25": 8,
   "2026-12-26": 21,
   "2026-12-27": 19,
-  "2026-12-28": 15
+  "2026-12-28": 16
  },
- "last_auto_at": "2026-12-28T19:03:41.071262+00:00",
- "last_post_at": "2026-12-28T19:03:46.123922+00:00",
+ "last_auto_at": "2026-12-28T20:46:53.814362+00:00",
+ "last_post_at": "2026-12-28T20:46:58.348921+00:00",
  "reels_count": {
   "2026-12-21": 3,
   "2026-12-22": 3,
