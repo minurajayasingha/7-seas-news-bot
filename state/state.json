@@ -6438,8 +6438,6 @@
   }
  },
  "seen_links": [
-  "https://thehill.com/homenews/house/6275569-gop-farm-bill-house/",
-  "https://www.newsweek.com/full-list-of-republicans-who-voted-against-farm-bill-amid-snap-revolt-12817707",
   "https://www.newsweek.com/thc-ban-goes-into-effect-these-cannabis-products-are-still-available-12817474",
   "https://www.theguardian.com/society/2026/dec/11/federal-ban-hemp-derived-products",
   "https://www.upi.com/Top_News/US/2026/12/11/federal-thc-hemp-ban-takes-effect/1231797004843/",
@@ -8437,7 +8435,9 @@
   "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
   "https://abcnews.com/International/wireStory/thailands-supreme-court-suspends-25-senators-alleged-vote-139214072",
   "https://www.washingtonexaminer.com/in_focus/4845775/free-cuba-worst-nightmare-democratic-socialists-of-america/",
-  "https://www.foxnews.com/politics/dsa-3-word-response-cuba-strike-sparks-online-blowback-conservatives-serve-important-reminder"
+  "https://www.foxnews.com/politics/dsa-3-word-response-cuba-strike-sparks-online-blowback-conservatives-serve-important-reminder",
+  "https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/",
+  "https://thehill.com/homenews/house/6304752-republican-warns-democrats-defense-funding-cuba/"
  ],
  "recent_topics": [
   [
@@ -10029,19 +10029,39 @@
     "worst"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-28T19:37:36.973544+00:00",
+   [
+    "attack",
+    "call",
+    "critic",
+    "cuba",
+    "defund",
+    "democratic",
+    "forcefully",
+    "further",
+    "hegseth",
+    "impeachment",
+    "military",
+    "odd",
+    "push",
+    "republican",
+    "respond",
+    "spur",
+    "trump",
+    "warn"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-28T19:25:13.277060+00:00",
+ "last_draft_at": "2026-12-28T19:37:16.836594+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-28T19:00:46.090384+00:00",
  "run_log": [
-  "12-28 17:15:42 run start",
-  "12-28 17:16:01 listening 11 min",
-  "12-28 17:27:19 listening done",
-  "12-28 17:27:19 run end after 697 s",
   "12-28 17:30:54 run start",
   "12-28 17:35:55 listening 6 min",
   "12-28 17:42:37 listening done",
@@ -10077,7 +10097,11 @@
   "12-28 19:25:12 run start",
   "12-28 19:25:46 listening 11 min",
   "12-28 19:36:40 listening done",
-  "12-28 19:36:40 run end after 688 s"
+  "12-28 19:36:40 run end after 688 s",
+  "12-28 19:37:16 run start",
+  "12-28 19:37:36 listening 11 min",
+  "12-28 19:48:56 listening done",
+  "12-28 19:48:56 run end after 700 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
