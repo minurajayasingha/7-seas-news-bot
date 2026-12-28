@@ -6600,8 +6600,6 @@
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/sports/2026/12/11/usa-draw-rivals-sweden-at-fifa-womens-world-cup-2027?traffic_source=rss",
-  "https://www.nytimes.com/2026/12/11/us/politics/mississippi-redistricting-map-state-legislature-republicans.html",
   "https://www.washingtonexaminer.com/news/campaigns/state/4831403/mississippi-republicans-pass-new-district-map/",
   "https://www.nytimes.com/2026/12/11/us/politics/trump-administration-california-highway-funds.html",
   "https://www.washingtonexaminer.com/news/justice/4831171/fourth-circuit-trump-order-funds-hospital-transgender/",
@@ -8599,7 +8597,9 @@
   "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html",
   "https://www.nbcnews.com/meet-the-press/video/u-s-strikes-on-cuba-provide-perfect-opportunity-for-cubans-to-rise-up-says-house-republican-275984965589",
   "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
-  "https://abcnews.com/International/wireStory/attack-gunmen-kills-18-people-northwestern-nigeria-lawmaker-139219484"
+  "https://abcnews.com/International/wireStory/attack-gunmen-kills-18-people-northwestern-nigeria-lawmaker-139219484",
+  "https://www.nbcnews.com/video/suspicious-bets-from-61-polymarket-accounts-were-placed-right-before-the-cuba-strikes-275991109646",
+  "https://thehill.com/policy/technology/6304939-cuba-attack-polymarket-bets-us-strikes-havana/"
  ],
  "recent_topics": [
   [
@@ -10292,19 +10292,33 @@
     "resident"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-28T23:46:00.465741+00:00",
+   [
+    "61",
+    "account",
+    "analysi",
+    "bet",
+    "cuba",
+    "dozen",
+    "plac",
+    "polymarket",
+    "right",
+    "strik",
+    "suspiciou",
+    "win"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-28T23:30:41.725760+00:00",
+ "last_draft_at": "2026-12-28T23:45:41.477319+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-28T23:00:49.863284+00:00",
  "run_log": [
-  "12-28 21:15:41 run start",
-  "12-28 21:16:46 listening 10 min",
-  "12-28 21:27:15 listening done",
-  "12-28 21:27:15 run end after 693 s",
   "12-28 21:30:47 run start",
   "12-28 21:30:57 listening 11 min",
   "12-28 21:42:15 listening done",
@@ -10340,7 +10354,11 @@
   "12-28 23:30:41 run start",
   "12-28 23:31:16 listening 11 min",
   "12-28 23:42:09 listening done",
-  "12-28 23:42:09 run end after 688 s"
+  "12-28 23:42:09 run end after 688 s",
+  "12-28 23:45:41 run start",
+  "12-28 23:46:00 listening 11 min",
+  "12-28 23:57:18 listening done",
+  "12-28 23:57:18 run end after 697 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
