@@ -15,66 +15,6 @@
   "deleted": true,
   "parts": []
  },
- "2026-12-17": {
-  "built_at": "2026-12-18T08:30:37.331896+00:00",
-  "test": false,
-  "parts": [
-   {
-    "name": "US NEWS",
-    "of": 2,
-    "post_at": "2026-12-18T12:55:00+00:00",
-    "stories": 14,
-    "seconds": 66.6,
-    "fb": {
-     "id": "1691770485819472",
-     "state": "scheduled",
-     "caption": "US House extends spy program. Tech giants sign AI accord.\n\nUS NEWS · Thursday's top stories · Part 1/2\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#usnews #7seasnews #news",
-     "thumb": "set"
-    },
-    "yt": {
-     "id": "Ey_ItIgLesk",
-     "state": "scheduled",
-     "url": "https://youtube.com/shorts/Ey_ItIgLesk",
-     "thumb": "set"
-    },
-    "tt": {
-     "state": "inbox",
-     "kind": "photos",
-     "publish_id": "p_inbox_url~v2.7720557752355112980",
-     "tt_status": "SEND_TO_USER_INBOX",
-     "size": "1080x1350",
-     "photos": 15
-    }
-   },
-   {
-    "name": "WORLD NEWS",
-    "of": 2,
-    "post_at": "2026-12-18T14:55:00+00:00",
-    "stories": 14,
-    "seconds": 66.9,
-    "fb": {
-     "id": "1459135839262932",
-     "state": "scheduled",
-     "caption": "Global coral bleaching near. Maduro seeks charge dismissal.\n\nWORLD NEWS · Thursday's top stories · Part 2/2\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#worldnews #7seasnews #news",
-     "thumb": "set"
-    },
-    "yt": {
-     "id": "R9KlfgVRjd8",
-     "state": "scheduled",
-     "url": "https://youtube.com/shorts/R9KlfgVRjd8",
-     "thumb": "set"
-    },
-    "tt": {
-     "state": "inbox",
-     "kind": "photos",
-     "publish_id": "p_inbox_url~v2.7720557770323462165",
-     "tt_status": "SEND_TO_USER_INBOX",
-     "size": "1080x1350",
-     "photos": 15
-    }
-   }
-  ]
- },
  "2026-12-18": {
   "built_at": "2026-12-19T08:30:55.188437+00:00",
   "test": false,
@@ -714,6 +654,96 @@
      "size": "1080x1350",
      "photos": 8
     }
+   }
+  ]
+ },
+ "2026-12-27": {
+  "built_at": "2026-12-28T05:16:31.568656+00:00",
+  "test": false,
+  "parts": [
+   {
+    "name": "WAR & CONFLICT",
+    "of": 3,
+    "post_at": "2026-12-28T12:55:00+00:00",
+    "stories": 6,
+    "seconds": 30.4,
+    "fb": {
+     "id": "1156471693846822",
+     "state": "scheduled",
+     "caption": "Strikes kill twelve in Ukraine. Tel Aviv protest turns violent.\n\nWAR & CONFLICT · Sunday's top stories · Part 1/3\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#warnews #ukraine #7seasnews #news",
+     "thumb": "set"
+    },
+    "yt": {
+     "id": "2Db2sHmDdIc",
+     "state": "scheduled",
+     "url": "https://youtube.com/shorts/2Db2sHmDdIc",
+     "thumb": "set"
+    },
+    "tt": {
+     "state": "inbox",
+     "kind": "photos",
+     "publish_id": "p_inbox_url~v2.7724218897037101062",
+     "tt_status": "SEND_TO_USER_INBOX",
+     "size": "1080x1350",
+     "photos": 7
+    },
+    "notice": true
+   },
+   {
+    "name": "US NEWS",
+    "of": 3,
+    "post_at": "2026-12-28T14:55:00+00:00",
+    "stories": 4,
+    "seconds": 21.2,
+    "fb": {
+     "id": "1176378528694312",
+     "state": "scheduled",
+     "caption": "Trump attacks Federal Reserve. Jeffries opposes Cuba intervention.\n\nUS NEWS · Sunday's top stories · Part 2/3\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#usnews #useconomy #7seasnews #news",
+     "thumb": "set"
+    },
+    "yt": {
+     "id": "wjjfC8v_u8o",
+     "state": "scheduled",
+     "url": "https://youtube.com/shorts/wjjfC8v_u8o",
+     "thumb": "set"
+    },
+    "tt": {
+     "state": "inbox",
+     "kind": "photos",
+     "publish_id": "p_inbox_url~v2.7724218897037215750",
+     "tt_status": "SEND_TO_USER_INBOX",
+     "size": "1080x1350",
+     "photos": 5
+    },
+    "notice": true
+   },
+   {
+    "name": "WORLD NEWS",
+    "of": 3,
+    "post_at": "2026-12-28T16:55:00+00:00",
+    "stories": 9,
+    "seconds": 42.6,
+    "fb": {
+     "id": "3073955132967387",
+     "state": "scheduled",
+     "caption": "Saicic wins Serbian vote. Nine killed in stadium crush.\n\nWORLD NEWS · Sunday's top stories · Part 3/3\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#worldnews #7seasnews #news",
+     "thumb": "set"
+    },
+    "yt": {
+     "id": "sbdzHdfzDJI",
+     "state": "scheduled",
+     "url": "https://youtube.com/shorts/sbdzHdfzDJI",
+     "thumb": "set"
+    },
+    "tt": {
+     "state": "inbox",
+     "kind": "photos",
+     "publish_id": "p_inbox_url~v2.7724219105024198674",
+     "tt_status": "SEND_TO_USER_INBOX",
+     "size": "1080x1350",
+     "photos": 10
+    },
+    "notice": true
    }
   ]
  }
