@@ -7102,8 +7102,6 @@
   }
  },
  "seen_links": [
-  "https://www.france24.com/en/israelis-hold-rival-rallies-for-and-against-eisenkot",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss",
   "https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast",
   "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
   "https://www.france24.com/en/france/20261213-french-right-wing-presidential-hopeful-lisnard-holds-key-campaign-rally",
@@ -9101,27 +9099,11 @@
   "https://www.cbsnews.com/news/netanyahu-israel-prime-minister-residence-eisenkot/",
   "https://www.independent.co.uk/news/world/middle-east/netanyahu-state-residence-israel-eisenkot-b3109489.html",
   "https://www.france24.com/en/video/20261229-cuba-s-d%C3%ADaz-canel-from-low-profile-leader-to-the-centre-of-a-us-crisis",
-  "https://thehill.com/policy/international/6305852-castro-daughter-havana-strikes/"
+  "https://thehill.com/policy/international/6305852-castro-daughter-havana-strikes/",
+  "https://www.foxnews.com/politics/un-chief-condemns-us-strikes-against-cuba-waltz-responds-sharp-defense",
+  "https://www.nbcnews.com/video/u-n-ambassador-mike-waltz-addresses-cuba-strike-in-remarks-to-united-nations-276038725991"
  ],
  "recent_topics": [
-  [
-   "2026-12-26T17:45:48.584724+00:00",
-   [
-    "action",
-    "both",
-    "cuba",
-    "increasingly",
-    "lawmaker",
-    "military",
-    "operation",
-    "oppos",
-    "party",
-    "tak",
-    "trump",
-    "warn"
-   ],
-   "skipped"
-  ],
   [
    "2026-12-26T18:36:36.309723+00:00",
    [
@@ -11247,19 +11229,35 @@
     "tell"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-29T17:46:02.531937+00:00",
+   [
+    "address",
+    "ambassador",
+    "chief",
+    "condemn",
+    "cuba",
+    "defens",
+    "mik",
+    "nation",
+    "remark",
+    "respond",
+    "sharp",
+    "strik",
+    "unit",
+    "waltz"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-29T17:30:52.494738+00:00",
+ "last_draft_at": "2026-12-29T17:45:43.477001+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-29T17:00:55.814451+00:00",
  "run_log": [
-  "12-29 15:15:48 run start",
-  "12-29 15:15:58 listening 11 min",
-  "12-29 15:27:18 listening done",
-  "12-29 15:27:18 run end after 690 s",
   "12-29 15:30:45 run start",
   "12-29 15:31:06 listening 11 min",
   "12-29 15:42:24 listening done",
@@ -11295,7 +11293,11 @@
   "12-29 17:30:52 run start",
   "12-29 17:32:40 listening 10 min",
   "12-29 17:42:19 listening done",
-  "12-29 17:42:19 run end after 687 s"
+  "12-29 17:42:19 run end after 687 s",
+  "12-29 17:45:43 run start",
+  "12-29 17:46:02 listening 11 min",
+  "12-29 17:57:21 listening done",
+  "12-29 17:57:21 run end after 698 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
