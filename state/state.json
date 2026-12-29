@@ -7473,8 +7473,6 @@
   }
  },
  "seen_links": [
-  "https://www.foxnews.com/politics/trumps-g20-guest-list-leaves-last-years-host-cold-ahead-trade-deadline",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/13/lapid-says-gaza-suffering-contributes-nothing-to-israels-security?traffic_source=rss",
   "https://www.france24.com/en/middle-east/20261213-new-israel-fm-vows-to-address-palestinian-suffering-and-restore-diplomatic-relations",
   "https://www.independent.co.uk/news/world/europe/russia-putin-trump-ukraine-european-attack-b3101786.html",
   "https://kyivindependent.com/russias-most-powerful-missile-sarmat-enters-active-service-putin-claims/",
@@ -9472,7 +9470,9 @@
   "https://www.washingtonexaminer.com/news/senate/4847039/john-fetterman-placed-senate-foreign-relations-committee/",
   "https://thehill.com/homenews/senate/6306498-schiff-joins-senate-intel-committee/",
   "https://thehill.com/homenews/media/6306614-pete-hegseth-father-criticizes-fox-news-reporter/",
-  "https://www.independent.co.uk/news/world/americas/us-politics/pete-hegseth-dad-brian-cuba-strikes-b3109743.html"
+  "https://www.independent.co.uk/news/world/americas/us-politics/pete-hegseth-dad-brian-cuba-strikes-b3109743.html",
+  "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-finland-missile-b3109375.html",
+  "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html"
  ],
  "recent_topics": [
   [
@@ -11719,19 +11719,31 @@
     "yell"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-29T21:17:33.480248+00:00",
+   [
+    "apologiz",
+    "cross",
+    "europ",
+    "finland",
+    "know",
+    "missil",
+    "putin",
+    "threaten",
+    "ukraine-russia",
+    "war"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-29T21:01:34.390496+00:00",
+ "last_draft_at": "2026-12-29T21:15:41.319146+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-29T21:00:53.099712+00:00",
  "run_log": [
-  "12-29 18:45:58 run start",
-  "12-29 18:46:19 listening 11 min",
-  "12-29 18:57:39 listening done",
-  "12-29 18:57:39 run end after 700 s",
   "12-29 19:01:21 run start",
   "12-29 19:01:43 listening 11 min",
   "12-29 19:13:03 listening done",
@@ -11767,7 +11779,11 @@
   "12-29 21:00:52 run start",
   "12-29 21:01:50 listening 11 min",
   "12-29 21:12:21 listening done",
-  "12-29 21:12:21 run end after 688 s"
+  "12-29 21:12:21 run end after 688 s",
+  "12-29 21:15:40 run start",
+  "12-29 21:17:33 listening 10 min",
+  "12-29 21:27:11 listening done",
+  "12-29 21:27:11 run end after 690 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
