@@ -7101,11 +7101,6 @@
   }
  },
  "seen_links": [
-  "https://www.theguardian.com/world/2026/dec/13/g20-summit-miami-florida-trump",
-  "https://www.washingtonpost.com/politics/2026/12/13/trumps-florida-diplomacy-happens-over-dinner/",
-  "https://www.theguardian.com/us-news/2026/dec/13/justice-for-jacky-jie-cai-liang-asian-hate",
-  "https://www.newsweek.com/jacky-liang-gofundme-donations-paused-rallies-nationwide-12820267",
-  "https://kyivindependent.com/before-someone-dies-poland-presses-nato-to-intercept-russian-missiles-drones-over-ukraine/",
   "https://www.newsweek.com/fp-9-curious-case-of-ukraines-missing-kremlincracker-missile-12817519",
   "https://www.foxnews.com/politics/trump-xi-jinping-meet-nvidia-scandal-exposes-tensions",
   "https://www.newsweek.com/trump-and-xi-set-for-record-breaking-us-china-meeting-in-miami-12819307",
@@ -9100,7 +9095,12 @@
   "https://www.upi.com/Top_News/World-News/2026/12/29/ukraine-russia-prisoner-swap-POW/9991798570384/",
   "https://kyivindependent.com/ukraine-war-latest-putin-has-no-intention-of-ending-war-in-next-2-years-ukraines-drone-forces-commander-says/",
   "https://kyivindependent.com/ukraine-russia-to-exchange-1-400-pows-on-last-december-days-trump-says/",
-  "https://kyivindependent.com/putin-has-no-intention-of-ending-war-in-next-two-years-ukraines-drone-forces-commander-says/"
+  "https://kyivindependent.com/putin-has-no-intention-of-ending-war-in-next-two-years-ukraines-drone-forces-commander-says/",
+  "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html",
+  "https://thehill.com/policy/international/6306346-cuba-russia-miguel-diaz-canel-vladimir-putin/",
+  "https://www.nbcnews.com/now/video/leaders-of-major-ai-companies-to-testify-before-congress-276043845624",
+  "https://www.washingtonexaminer.com/policy/technology/4846646/ai-amodei-altman-musk-testimony-congress-february/",
+  "https://www.upi.com/Top_News/US/2026/12/29/5-ai-leaders-testify-congress/6651798567095/"
  ],
  "recent_topics": [
   [
@@ -11257,19 +11257,41 @@
     "war"
    ],
    "ef425c37ce"
+  ],
+  [
+   "2026-12-29T19:33:10.427847+00:00",
+   [
+    "altman",
+    "amodei",
+    "artificial",
+    "ceo",
+    "committe",
+    "company",
+    "congress",
+    "congressional",
+    "democrat",
+    "feb",
+    "february",
+    "head",
+    "hear",
+    "intelligenc",
+    "leader",
+    "major",
+    "musk",
+    "tech",
+    "testify",
+    "zuckerberg"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-29T19:16:15.047776+00:00",
+ "last_draft_at": "2026-12-29T19:31:02.798019+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-29T19:01:21.502407+00:00",
  "run_log": [
-  "12-29 17:15:46 run start",
-  "12-29 17:16:06 listening 11 min",
-  "12-29 17:27:26 listening done",
-  "12-29 17:27:26 run end after 699 s",
   "12-29 17:30:52 run start",
   "12-29 17:32:40 listening 10 min",
   "12-29 17:42:19 listening done",
@@ -11305,7 +11327,11 @@
   "12-29 19:16:14 run start",
   "12-29 19:17:13 listening 11 min",
   "12-29 19:27:42 listening done",
-  "12-29 19:27:42 run end after 688 s"
+  "12-29 19:27:42 run end after 688 s",
+  "12-29 19:31:02 run start",
+  "12-29 19:33:10 listening 9 min",
+  "12-29 19:42:49 listening done",
+  "12-29 19:42:49 run end after 707 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
