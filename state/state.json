@@ -6501,9 +6501,6 @@
   }
  },
  "seen_links": [
-  "https://thehill.com/homenews/house/6275562-rep-meuser-tells-reporter-drop-dead/",
-  "https://thehill.com/business/6276118-waller-deleted-trump-email/",
-  "https://www.nytimes.com/2026/12/11/business/justice-department-lisa-cook-hearing.html",
   "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
   "https://www.independent.co.uk/news/world/americas/maryland-declares-state-of-emergency-cyberattacks-17-states-b3101417.html",
   "https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack",
@@ -8500,7 +8497,10 @@
   "https://www.theguardian.com/world/video/2026/dec/29/cuban-president-says-country-wont-be-intimidated-into-talks-with-us-video",
   "https://thehill.com/policy/international/6305077-cuban-president-us-attacks-attempted-genocide/",
   "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
-  "https://www.washingtonexaminer.com/news/white-house/4846218/donroe-doctrine-democrat-outrage-trump-cuba-strike/"
+  "https://www.washingtonexaminer.com/news/white-house/4846218/donroe-doctrine-democrat-outrage-trump-cuba-strike/",
+  "https://thehill.com/homenews/senate/6305235-chris-coons-marco-rubio-publicly-testify/",
+  "https://www.washingtonexaminer.com/policy/defense/4846308/rubio-notify-congress-cuba-strikes-late-night-calls/",
+  "https://www.cbsnews.com/news/u-s-cuba-relations/"
  ],
  "recent_topics": [
   [
@@ -10276,19 +10276,41 @@
     "used"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-29T03:48:28.902939+00:00",
+   [
+    "call",
+    "committe",
+    "coon",
+    "cuba",
+    "driven",
+    "fear",
+    "foreign",
+    "history",
+    "influenc",
+    "inform",
+    "late-night",
+    "lawmaker",
+    "publicly",
+    "relation",
+    "rubio",
+    "senat",
+    "strik",
+    "testify",
+    "tri",
+    "waltz"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-29T03:35:56.831074+00:00",
+ "last_draft_at": "2026-12-29T03:47:54.388147+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-29T02:59:11.021849+00:00",
  "run_log": [
-  "12-29 01:31:06 run start",
-  "12-29 01:31:08 listening 11 min",
-  "12-29 01:42:53 listening done",
-  "12-29 01:42:53 run end after 706 s",
   "12-29 01:45:45 run start",
   "12-29 01:46:05 listening 11 min",
   "12-29 01:57:23 listening done",
@@ -10324,7 +10346,11 @@
   "12-29 03:35:56 run start",
   "12-29 03:36:06 listening 11 min",
   "12-29 03:47:24 listening done",
-  "12-29 03:47:24 run end after 687 s"
+  "12-29 03:47:24 run end after 687 s",
+  "12-29 03:47:54 run start",
+  "12-29 03:48:28 listening 11 min",
+  "12-29 03:59:22 listening done",
+  "12-29 03:59:22 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
