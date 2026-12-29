@@ -6600,8 +6600,6 @@
   }
  },
  "seen_links": [
-  "https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments/",
-  "https://thehill.com/regulation/court-battles/6275866-supreme-court-trump-administration-us-attorneys/",
   "https://www.nbcnews.com/politics/supreme-court/supreme-court-hear-trump-appeal-us-attorney-appointments-rcna610290",
   "https://www.newsweek.com/republican-congressman-tells-reporter-drop-dead-after-iran-war-question-12818404",
   "https://thehill.com/homenews/house/6275562-rep-meuser-tells-reporter-drop-dead/",
@@ -8599,7 +8597,9 @@
   "https://www.washingtonpost.com/investigations/2026/12/28/photos-videos-show-extent-damage-us-strikes-cuba/",
   "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html",
   "https://www.axios.com/2026/12/28/cuba-democrats-trump-war-powers-congress-jeffries",
-  "https://www.washingtonpost.com/politics/2026/12/28/trump-tells-cuba-hes-not-finished-havana-warns-against-war/"
+  "https://www.washingtonpost.com/politics/2026/12/28/trump-tells-cuba-hes-not-finished-havana-warns-against-war/",
+  "https://www.theguardian.com/world/video/2026/dec/29/cuban-president-says-country-wont-be-intimidated-into-talks-with-us-video",
+  "https://thehill.com/policy/international/6305077-cuban-president-us-attacks-attempted-genocide/"
  ],
  "recent_topics": [
   [
@@ -10347,17 +10347,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-29T00:01:24.226956+00:00",
+ "last_draft_at": "2026-12-29T00:15:43.045921+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-29T00:00:51.326985+00:00",
  "run_log": [
-  "12-28 21:45:42 run start",
-  "12-28 21:46:02 listening 11 min",
-  "12-28 21:57:22 listening done",
-  "12-28 21:57:22 run end after 699 s",
   "12-28 22:00:42 run start",
   "12-28 22:01:10 listening 11 min",
   "12-28 22:12:27 listening done",
@@ -10393,7 +10389,11 @@
   "12-29 00:00:50 run start",
   "12-29 00:01:38 listening 11 min",
   "12-29 00:12:33 listening done",
-  "12-29 00:12:33 run end after 702 s"
+  "12-29 00:12:33 run end after 702 s",
+  "12-29 00:15:42 run start",
+  "12-29 00:17:30 listening 10 min",
+  "12-29 00:27:09 listening done",
+  "12-29 00:27:09 run end after 686 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
