@@ -6835,11 +6835,93 @@
     "shares": 0
    },
    "stats_at": "2026-12-29T13:00:51.479436+00:00"
+  },
+  "27787a8352": {
+   "id": "27787a8352",
+   "headline": "Wyoming governor declares state of emergency following cyberattacks",
+   "summary": "Wyoming has declared a state of emergency and deployed the National Guard following weeks of suspicious cyber activity. Recent incidents impacted the state's payroll system and forced several websites offline.",
+   "label": "US POLITICS",
+   "hook": "",
+   "key_points": [
+    "Wyoming is the third state to declare a cyber emergency this month",
+    "Incidents delayed payments to state vendors and contractors",
+    "Several online services and websites were taken offline"
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#Wyoming",
+    "#CyberSecurity",
+    "#USNews"
+   ],
+   "sources": [
+    "Newsweek",
+    "The Hill"
+   ],
+   "link": "https://thehill.com/homenews/state-watch/6305336-wyoming-cyberattacks-state-of-emergency/",
+   "links": [
+    [
+     "The Hill",
+     "https://thehill.com/homenews/state-watch/6305336-wyoming-cyberattacks-state-of-emergency/"
+    ],
+    [
+     "Newsweek",
+     "https://www.newsweek.com/wyoming-cyber-emergency-12886321"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Wyoming",
+    "lat": 43.0,
+    "lon": -107.535,
+    "country": "United States of America",
+    "state": "Wyoming",
+    "_loaded": 0
+   },
+   "img_post": {
+    "headline": "Wyoming governor declares state of emergency following cyberattacks",
+    "people": [],
+    "image_query": "Wyoming state capitol building",
+    "image_queries": [
+     "Wyoming state capitol",
+     "server room",
+     "National Guard vehicles",
+     "cyber security center"
+    ],
+    "image_style": "incident",
+    "location": "Wyoming, US",
+    "nearby_city": "Cheyenne, Wyoming",
+    "event_query": "Wyoming cyber emergency declaration",
+    "topic_photo": "computer servers",
+    "label": "US POLITICS",
+    "action_subject": "National Guard",
+    "news_time": "2026-12-29T13:23:57+00:00"
+   },
+   "created_at": "2026-12-29T13:47:00.379199+00:00",
+   "news_time": "2026-12-29T13:23:57+00:00",
+   "news_latest": "2026-12-29T13:29:58+00:00",
+   "importance": 6,
+   "caption": "🚨 BREAKING: Wyoming governor declares state of emergency following cyberattacks\n\nWyoming has declared a state of emergency and deployed the National Guard following weeks of suspicious cyber activity. Recent incidents impacted the state's payroll system and forced several websites offline.\n\nWhat we know so far:\n• Wyoming is the third state to declare a cyber emergency this month\n• Incidents delayed payments to state vendors and contractors\n• Several online services and websites were taken offline\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Wyoming #CyberSecurity #USNews #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 2087,
+   "tg_file_id": "AgACAgUAAxkDAAIIJ2szudtT2C3pntt_1TGCjo2inq7XAAJdFGsbuCKYVRAGi9wuH5HIAQADAgADdwADPQQ",
+   "queued_at": "2026-12-29T13:47:07.782988+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-29T13:47:07.783006+00:00",
+   "post_label": "🤖 Auto-posting + Reel",
+   "fb_post_id": "1413030521900096_122124824847548584",
+   "posted_at": "2026-12-29T13:47:08.693745+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122124824847548584_1116958054702714",
+   "fb_story_id": "1786566032444221",
+   "fb_reel_id": "1914861243300983",
+   "reel_status": "live"
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/news/2026/12/12/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us?traffic_source=rss",
-  "https://kyivindependent.com/as-soon-as-they-have-peace-ill-go-trump-responds-to-zelensky-invitation-to-visit-ukraine/",
   "https://www.independent.co.uk/news/world/europe/trump-putin-zelensky-ukraine-war-peace-negotiations-b3101676.html",
   "https://www.newsweek.com/zelensky-rebuts-rubios-ungrateful-claim-warns-trump-on-putin-before-g20-12819442",
   "https://www.upi.com/Top_News/US/2026/12/12/milwaukee-mosque-shooter-livestream/6011797102431/",
@@ -8837,7 +8919,9 @@
   "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
   "https://www.france24.com/en/americas/20261229-eyewitness-account-images-cuba-us-strikes",
   "https://www.newsweek.com/poll-day-cuba-drones-threat-us-trump-12887753",
-  "https://www.today.com/video/how-urgent-was-the-threat-of-cuban-drones-to-the-united-states-276018245504"
+  "https://www.today.com/video/how-urgent-was-the-threat-of-cuban-drones-to-the-united-states-276018245504",
+  "https://thehill.com/homenews/state-watch/6305336-wyoming-cyberattacks-state-of-emergency/",
+  "https://www.newsweek.com/wyoming-cyber-emergency-12886321"
  ],
  "recent_topics": [
   [
@@ -10854,19 +10938,31 @@
     "urgent"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-29T13:47:07.782882+00:00",
+   [
+    "agency",
+    "becom",
+    "cyber",
+    "cyberattack",
+    "declar",
+    "emergency",
+    "governor",
+    "month",
+    "stat",
+    "wyom"
+   ],
+   "27787a8352"
   ]
  ],
- "last_draft_at": "2026-12-29T13:30:55.431379+00:00",
+ "last_draft_at": "2026-12-29T13:46:12.736850+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-29T13:00:51.479436+00:00",
  "run_log": [
-  "12-29 11:19:26 run start",
-  "12-29 11:19:36 listening 11 min",
-  "12-29 11:30:56 listening done",
-  "12-29 11:30:56 run end after 689 s",
   "12-29 11:31:36 run start",
   "12-29 11:34:14 listening 9 min",
   "12-29 11:43:03 listening done",
@@ -10902,7 +10998,11 @@
   "12-29 13:30:55 run start",
   "12-29 13:31:13 listening 11 min",
   "12-29 13:42:32 listening done",
-  "12-29 13:42:32 run end after 696 s"
+  "12-29 13:42:32 run end after 696 s",
+  "12-29 13:46:12 run start",
+  "12-29 13:47:52 listening 10 min",
+  "12-29 13:57:57 listening done",
+  "12-29 13:57:57 run end after 704 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -14963,21 +15063,6 @@
    "ulaanbaatar skyline"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Nicol%C3%A1s_Maduro_on_12_November_2024.png/1280px-Nicol%C3%A1s_Maduro_on_12_November_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Nicolas Maduro": {
-    "s": 10,
-    "w": "Nicolas Maduro speaking",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Schweinfurt_Stadt_Bahnhof_Gaza_Graffiti-20260816-RM-164006.jpg/1920px-Schweinfurt_Stadt_Bahnhof_Gaza_Graffiti-20260816-RM-164006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|12380838": {
-    "s": 0,
-    "w": "graffiti and red paint on steps",
-    "p": "shows graffiti and paint rather than the humanitarian crisis or presidential dip"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/US_Department_of_Justice_building_with_road.jpg/1920px-US_Department_of_Justice_building_with_road.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|090229e2": {
-    "s": 10,
-    "w": "US Department of Justice building",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Al-Hurreya_Square-Taiz.JPG/1920px-Al-Hurreya_Square-Taiz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|8b16922e": {
     "s": 10,
     "w": "protest crowd in Taiz",
@@ -17462,6 +17547,21 @@
     "s": 3,
     "w": "Havana skyline at night",
     "p": "calm skyline for airstrike story"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/United_States_National_Guard_activities%2C_2023_-_7.jpg/1920px-United_States_National_Guard_activities%2C_2023_-_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|0993e59b|2": {
+    "s": 0,
+    "w": "soldiers in a training exercise",
+    "p": "Unrelated event showing a military training exercise instead of the cyberattack "
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/8th_Street_wb_approaching_US_11%2C_Wyoming%2C_PA%2C_Sept._2023.jpg/1920px-8th_Street_wb_approaching_US_11%2C_Wyoming%2C_PA%2C_Sept._2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|0993e59b|2": {
+    "s": 0,
+    "w": "street in Wyoming",
+    "p": "street instead of cyberattacks or national guard"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Federal_Building_in_Downtown_Cheyenne_-_Wyoming_%2851980955324%29.jpg/1920px-Federal_Building_in_Downtown_Cheyenne_-_Wyoming_%2851980955324%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|0993e59b|2": {
+    "s": 0,
+    "w": "courthouse text sign",
+    "p": "photo is a text sign"
    }
   }
  },
@@ -17473,10 +17573,10 @@
   "2026-12-26": 21,
   "2026-12-27": 19,
   "2026-12-28": 20,
-  "2026-12-29": 8
+  "2026-12-29": 9
  },
- "last_auto_at": "2026-12-29T12:16:45.287295+00:00",
- "last_post_at": "2026-12-29T12:16:50.141953+00:00",
+ "last_auto_at": "2026-12-29T13:47:08.693745+00:00",
+ "last_post_at": "2026-12-29T13:47:13.879532+00:00",
  "reels_count": {
   "2026-12-22": 3,
   "2026-12-23": 3,
@@ -17484,7 +17584,7 @@
   "2026-12-26": 3,
   "2026-12-27": 3,
   "2026-12-28": 3,
-  "2026-12-29": 2
+  "2026-12-29": 3
  },
  "roundup": {
   "2026-12-21": {
