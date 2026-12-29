@@ -6925,17 +6925,171 @@
     "shares": 0
    },
    "stats_at": "2026-12-29T16:00:44.676386+00:00"
+  },
+  "0a843aef8b": {
+   "id": "0a843aef8b",
+   "headline": "House panel announces artificial intelligence hearing with tech chief executives",
+   "summary": "Leading technology executives are scheduled to testify before the House Energy and Commerce Committee in February. Lawmakers plan to examine potential risks surrounding rapidly developing artificial intelligence systems during the hearing.",
+   "label": "US POLITICS",
+   "hook": "Should Congress establish strict rules for artificial intelligence developers?",
+   "key_points": [
+    "Hearing scheduled for February 9",
+    "Executives include Sam Altman and Mark Zuckerberg",
+    "Panel announced the upcoming testimony on Tuesday"
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Congress",
+    "#ArtificialIntelligence",
+    "#TechNews"
+   ],
+   "sources": [
+    "Axios",
+    "The Hill"
+   ],
+   "link": "https://thehill.com/policy/technology/6305857-ai-ceos-to-testify-congress/",
+   "links": [
+    [
+     "The Hill",
+     "https://thehill.com/policy/technology/6305857-ai-ceos-to-testify-congress/"
+    ],
+    [
+     "Axios",
+     "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://live.staticflickr.com/3640/3547624867_2601ab85a7_b.jpg",
+      "credit": "Bernt Rostad / Flickr (CC BY 2.0)",
+      "short": "FLICKR",
+      "score": 6,
+      "shows": "US Capitol building"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "House panel announces artificial intelligence hearing with tech chief executives",
+    "people": [],
+    "image_query": "US Capitol building",
+    "image_queries": [
+     "Senate chamber",
+     "Capitol Hill",
+     "voting booth",
+     "computer servers"
+    ],
+    "image_style": "scene",
+    "location": "Washington, US",
+    "nearby_city": "Washington, D.C.",
+    "event_query": "House committee hearing",
+    "topic_photo": "computer servers",
+    "label": "US POLITICS",
+    "action_subject": "",
+    "news_time": "2026-12-29T15:57:08+00:00"
+   },
+   "created_at": "2026-12-29T16:16:31.789134+00:00",
+   "news_time": "2026-12-29T15:57:08+00:00",
+   "news_latest": "2026-12-29T16:05:53+00:00",
+   "importance": 6,
+   "caption": "House panel announces artificial intelligence hearing with tech chief executives\n\nLeading technology executives are scheduled to testify before the House Energy and Commerce Committee in February. Lawmakers plan to examine potential risks surrounding rapidly developing artificial intelligence systems during the hearing.\n\n💬 Should Congress establish strict rules for artificial intelligence developers?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Congress #ArtificialIntelligence #TechNews #7SeasNews",
+   "photo_line": "📷 6/10 US Capitol building",
+   "status": "posted",
+   "tg_message_id": 2089,
+   "tg_file_id": "AgACAgUAAxkDAAIIKWsz3OELJMRU_sEXr-K-giEwqjc-AAKHFGsbuCKYVebWGMdbnX-IAQADAgADdwADPQQ",
+   "queued_at": "2026-12-29T16:16:33.734665+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-29T16:16:33.734703+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122124883497548584",
+   "posted_at": "2026-12-29T16:18:53.666208+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122124883497548584_1721520372687564"
+  },
+  "b5722af070": {
+   "id": "b5722af070",
+   "headline": "Ivory Coast deploys 750 troops to Haiti",
+   "summary": "Ivory Coast is deploying 750 troops to Haiti to support a U.N.-authorized force. According to state-run media, the personnel will help police fight armed gangs and protect civilians.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Troops will support a U.N.-authorized force",
+    "Personnel will help police protect civilians"
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#IvoryCoast",
+    "#Haiti",
+    "#WorldNews"
+   ],
+   "sources": [
+    "ABC News",
+    "UPI"
+   ],
+   "link": "https://www.upi.com/Top_News/World-News/2026/12/29/latam-haiti-ivory-coast-troops/1671798559056/",
+   "links": [
+    [
+     "UPI",
+     "https://www.upi.com/Top_News/World-News/2026/12/29/latam-haiti-ivory-coast-troops/1671798559056/"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/International/wireStory/ivory-coast-starts-sending-750-troops-fight-gangs-139233313"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Port-au-Prince, Haiti",
+    "lat": 18.53638889,
+    "lon": -72.34638889,
+    "country": "Haiti",
+    "state": ""
+   },
+   "img_post": {
+    "headline": "Ivory Coast deploys 750 troops to Haiti",
+    "people": [],
+    "image_query": "Port-au-Prince street",
+    "image_queries": [
+     "United Nations headquarters",
+     "police officers patrolling",
+     "military deployment",
+     "city street scene"
+    ],
+    "image_style": "scene",
+    "location": "Port-au-Prince, Haiti",
+    "nearby_city": "Port-au-Prince, Haiti",
+    "event_query": "Haiti gang conflict",
+    "topic_photo": "police patrol",
+    "label": "CONFLICT",
+    "action_subject": "military troops",
+    "news_time": "2026-12-29T14:18:25+00:00"
+   },
+   "created_at": "2026-12-29T16:17:13.210874+00:00",
+   "news_time": "2026-12-29T14:18:25+00:00",
+   "news_latest": "2026-12-29T16:06:39+00:00",
+   "importance": 7,
+   "caption": "Ivory Coast deploys 750 troops to Haiti\n\nIvory Coast is deploying 750 troops to Haiti to support a U.N.-authorized force. According to state-run media, the personnel will help police fight armed gangs and protect civilians.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#IvoryCoast #Haiti #WorldNews #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 2090,
+   "tg_file_id": "AgACAgUAAxkDAAIIKmsz3Qpu7hgHaAemBrTa4zGiritUAAKIFGsbuCKYVZjDblHswQhEAQADAgADdwADPQQ",
+   "queued_at": "2026-12-29T16:17:15.032252+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-29T16:17:15.032278+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122124883719548584",
+   "posted_at": "2026-12-29T16:18:53.666208+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122124883719548584_1870585813821978"
   }
  },
  "seen_links": [
-  "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
-  "https://thehill.com/homenews/administration/6276864-trump-xi-g20-bilateral-meeting-dinner/",
-  "https://www.washingtonpost.com/politics/2026/12/12/trump-set-arrive-florida-visit-that-will-extend-into-new-year/",
-  "https://www.washingtonexaminer.com/news/white-house/4831220/trump-g20-trade-deal-china/",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss",
-  "https://www.washingtonexaminer.com/news/white-house/4832590/trump-security-guard-milwaukee-mosque-shooting/",
-  "https://www.nbcnews.com/politics/jd-vance/vance-pitches-populism-economic-patriotism-business-leaders-g20-summit-rcna614252",
-  "https://thehill.com/homenews/administration/6277003-vance-declares-end-globalism/",
   "https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss",
   "https://www.nbcnews.com/nightly-news/video/volunteer-security-guard-hailed-as-hero-after-deadly-mosque-attack-275176517708",
   "https://www.upi.com/Top_News/US/2026/12/12/nyc-jewelers-import-fraud/4901797128411/",
@@ -8927,7 +9081,15 @@
   "https://www.independent.co.uk/news/world/americas/us-politics/why-trump-attacked-cuba-drones-monroe-doctrine-b3109636.html",
   "https://thehill.com/homenews/senate/6305398-mark-kelly-donald-trump-rationale-cuba-strikes-criticism/",
   "https://thehill.com/policy/defense/6305781-law-experts-condemn-us-cuba-strikes/",
-  "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/britain-france-australia-cuba-condemn"
+  "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/britain-france-australia-cuba-condemn",
+  "https://thehill.com/policy/technology/6305857-ai-ceos-to-testify-congress/",
+  "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
+  "https://www.independent.co.uk/news/world/europe/germany-leverkusen-building-collapse-police-b3109674.html",
+  "https://www.france24.com/en/turkey-building-collapses-onto-highway",
+  "https://www.upi.com/Top_News/World-News/2026/12/29/latam-haiti-ivory-coast-troops/1671798559056/",
+  "https://abcnews.com/International/wireStory/ivory-coast-starts-sending-750-troops-fight-gangs-139233313",
+  "https://www.washingtonexaminer.com/news/justice/4846560/victor-manuel-rocha-cuban-spy-loses-us-citizenship/",
+  "https://www.newsweek.com/cuban-spy-loses-us-citizenship-nearly-50-years-after-naturalization-12886993"
  ],
  "recent_topics": [
   [
@@ -10983,19 +11145,66 @@
     "unlawful"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-29T16:16:33.734518+00:00",
+   [
+    "altman",
+    "amodei",
+    "appear",
+    "congress",
+    "feb",
+    "hear",
+    "hous",
+    "musk",
+    "panel",
+    "testify",
+    "zuckerberg"
+   ],
+   "0a843aef8b"
+  ],
+  [
+   "2026-12-29T16:16:35.009539+00:00",
+   [
+    "blast",
+    "build",
+    "collaps",
+    "deadly",
+    "deliberat",
+    "german",
+    "highway",
+    "onto",
+    "polic",
+    "suspect",
+    "turkey"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-29T16:17:15.032117+00:00",
+   [
+    "750",
+    "arm",
+    "coast",
+    "deploy",
+    "fight",
+    "gang",
+    "haiti",
+    "ivory",
+    "send",
+    "start",
+    "troop"
+   ],
+   "b5722af070"
   ]
  ],
- "last_draft_at": "2026-12-29T16:01:31.260465+00:00",
+ "last_draft_at": "2026-12-29T16:15:48.939478+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-29T16:00:44.676386+00:00",
  "run_log": [
-  "12-29 13:46:12 run start",
-  "12-29 13:47:52 listening 10 min",
-  "12-29 13:57:57 listening done",
-  "12-29 13:57:57 run end after 704 s",
   "12-29 14:01:07 run start",
   "12-29 14:02:18 listening 10 min",
   "12-29 14:12:46 listening done",
@@ -11031,12 +11240,15 @@
   "12-29 16:00:44 run start",
   "12-29 16:01:41 listening 11 min",
   "12-29 16:12:10 listening done",
-  "12-29 16:12:10 run end after 686 s"
+  "12-29 16:12:10 run end after 686 s",
+  "12-29 16:15:48 run start",
+  "12-29 16:19:22 listening 8 min",
+  "12-29 16:27:20 listening done",
+  "12-29 16:27:20 run end after 691 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Decommissioned_jet_fighter_%2823449021489%29.jpg/1920px-Decommissioned_jet_fighter_%2823449021489%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Donald_Trump_August_19%2C_2015_rotated.jpg/1280px-Donald_Trump_August_19%2C_2015_rotated.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/1/1e/San_Francisco_Federal_Building.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Sans_Souci_11_2018_4333.jpg/1920px-Sans_Souci_11_2018_4333.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -11075,7 +11287,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/City_of_London_skyline_from_London_City_Hall_-_Oct_2008.jpg/1920px-City_of_London_skyline_from_London_City_Hall_-_Oct_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Police_Tape_at_Minnesota_Governor%27s_Mansion_-_Philando_Castile_%2828147264095%29.jpg/1920px-Police_Tape_at_Minnesota_Governor%27s_Mansion_-_Philando_Castile_%2828147264095%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/2010-07-11_Skyline_Leverkusen_Bayerwerk.jpg/1920px-2010-07-11_Skyline_Leverkusen_Bayerwerk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://upload.wikimedia.org/wikipedia/commons/f/f0/New_Ulaanbaatar_skyline_%287341288738%29.jpg"
+   "https://upload.wikimedia.org/wikipedia/commons/f/f0/New_Ulaanbaatar_skyline_%287341288738%29.jpg",
+   "https://live.staticflickr.com/3640/3547624867_2601ab85a7_b.jpg"
   ],
   "pools": {
    "donald trump": {
@@ -15078,7 +15291,6 @@
    }
   },
   "recent_ideas": [
-   "white house",
    "belgrade cityscape",
    "air defense system",
    "court building",
@@ -15089,14 +15301,10 @@
    "courtroom",
    "white house exterior",
    "police tape",
-   "ulaanbaatar skyline"
+   "ulaanbaatar skyline",
+   "capitol hill"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Al-Hurreya_Square-Taiz.JPG/1920px-Al-Hurreya_Square-Taiz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|8b16922e": {
-    "s": 10,
-    "w": "protest crowd in Taiz",
-    "p": ""
-   },
    "https://upload.wikimedia.org/wikipedia/commons/1/1f/Two_Pomona_Police_Department_officers_at_the_L.A._County_Fair_%28May_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|b34fc326": {
     "s": 5,
     "w": "smiling police officers posing indoors",
@@ -17591,6 +17799,11 @@
     "s": 0,
     "w": "courthouse text sign",
     "p": "photo is a text sign"
+   },
+   "https://live.staticflickr.com/3640/3547624867_2601ab85a7_b.jpg|8d779235|2": {
+    "s": 6,
+    "w": "US Capitol building",
+    "p": ""
    }
   }
  },
@@ -17602,10 +17815,10 @@
   "2026-12-26": 21,
   "2026-12-27": 19,
   "2026-12-28": 20,
-  "2026-12-29": 9
+  "2026-12-29": 11
  },
- "last_auto_at": "2026-12-29T13:47:08.693745+00:00",
- "last_post_at": "2026-12-29T13:47:13.879532+00:00",
+ "last_auto_at": "2026-12-29T16:18:53.666208+00:00",
+ "last_post_at": "2026-12-29T16:19:14.295978+00:00",
  "reels_count": {
   "2026-12-22": 3,
   "2026-12-23": 3,
