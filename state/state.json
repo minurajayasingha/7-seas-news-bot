@@ -6402,8 +6402,6 @@
   }
  },
  "seen_links": [
-  "https://www.bbc.co.uk/news/videos/cmy86enw85g2o?at_medium=RSS&at_campaign=rss",
-  "https://www.foxnews.com/world/trump-offers-iran-300m-medical-lifeline-wartime-shortages-looming-shutdown-report",
   "https://www.axios.com/2026/12/11/iran-rejects-us-humanitarian-aid",
   "https://www.cbsnews.com/news/supreme-court-halts-venezuelan-tps-deportation-protections/",
   "https://www.upi.com/Top_News/US/2026/12/11/latam-us-supreme-court-venezuelan-deportation-protections/1281797030555/",
@@ -8401,7 +8399,9 @@
   "https://www.newsweek.com/fidel-castros-daughter-has-very-mixed-feelings-on-us-strikes-in-cuba-12886166",
   "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html",
   "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-  "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss"
+  "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+  "https://www.independent.co.uk/news/world/americas/trump-us-attack-cuba-statement-full-truth-social-b3109392.html",
+  "https://www.newsweek.com/trumps-body-language-at-cuba-strike-presser-raises-questions-expert-12886177"
  ],
  "recent_topics": [
   [
@@ -10185,17 +10185,34 @@
     "warn"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-29T06:34:43.797795+00:00",
+   [
+    "body",
+    "cuba",
+    "expert",
+    "full",
+    "languag",
+    "load",
+    "lock",
+    "presser",
+    "question",
+    "rais",
+    "statement",
+    "strik",
+    "trump"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-29T06:01:18.143945+00:00",
+ "last_draft_at": "2026-12-29T06:34:24.416436+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-29T06:00:52.030791+00:00",
  "run_log": [
-  "12-29 03:47:54 run start",
-  "12-29 03:48:28 listening 11 min",
   "12-29 03:59:22 listening done",
   "12-29 03:59:22 run end after 688 s",
   "12-29 04:00:54 run start",
@@ -10233,7 +10250,9 @@
   "12-29 06:00:51 run start",
   "12-29 06:01:28 listening 11 min",
   "12-29 06:12:21 listening done",
-  "12-29 06:12:21 run end after 690 s"
+  "12-29 06:12:21 run end after 690 s",
+  "12-29 06:34:23 run start",
+  "12-29 06:34:43 listening 11 min"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
