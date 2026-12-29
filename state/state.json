@@ -6832,8 +6832,6 @@
   }
  },
  "seen_links": [
-  "https://abcnews.com/International/wireStory/nationwide-protests-place-after-takes-power-german-state-138870606",
-  "https://www.newsweek.com/dan-quayle-donald-trump-jd-vance-republican-midterm-losses-12819674",
   "https://www.theguardian.com/world/2026/dec/12/uk-seeks-trump-backing-for-major-debt-deal-for-poorer-countries",
   "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits",
   "https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains",
@@ -8831,7 +8829,9 @@
   "https://www.independent.co.uk/news/uk/politics/cuba-miliband-burnham-trump-uk-b3109499.html",
   "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss",
   "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority",
-  "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza"
+  "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
+  "https://www.independent.co.uk/news/world/australasia/melbourne-beach-jetski-swimmers-dead-b3109473.html",
+  "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb"
  ],
  "recent_topics": [
   [
@@ -10811,17 +10811,13 @@
    "d2249ab077"
   ]
  ],
- "last_draft_at": "2026-12-29T12:16:17.711743+00:00",
+ "last_draft_at": "2026-12-29T12:30:45.202288+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-29T12:00:51.842575+00:00",
  "run_log": [
-  "12-29 10:09:50 listening done",
-  "12-29 10:09:50 run end after 698 s",
-  "12-29 10:10:22 run start",
-  "12-29 10:11:59 listening 10 min",
   "12-29 10:22:02 listening done",
   "12-29 10:22:02 run end after 700 s",
   "12-29 10:22:40 run start",
@@ -10857,7 +10853,11 @@
   "12-29 12:16:12 run start",
   "12-29 12:16:58 listening 11 min",
   "12-29 12:27:53 listening done",
-  "12-29 12:27:53 run end after 701 s"
+  "12-29 12:27:53 run end after 701 s",
+  "12-29 12:30:44 run start",
+  "12-29 12:31:15 listening 11 min",
+  "12-29 12:42:34 listening done",
+  "12-29 12:42:34 run end after 709 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
