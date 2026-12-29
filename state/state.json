@@ -6838,8 +6838,6 @@
   }
  },
  "seen_links": [
-  "https://www.washingtonpost.com/world/2026/12/12/ron-prosor-tapped-new-israeli-ambassador-us-by-gadi-eisenkot/",
-  "https://www.aljazeera.com/news/2026/12/12/who-is-ron-prosor-eisenkots-pick-for-israeli-ambassador-to-the-us?traffic_source=rss",
   "https://www.aljazeera.com/news/2026/12/12/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us?traffic_source=rss",
   "https://kyivindependent.com/as-soon-as-they-have-peace-ill-go-trump-responds-to-zelensky-invitation-to-visit-ukraine/",
   "https://www.independent.co.uk/news/world/europe/trump-putin-zelensky-ukraine-war-peace-negotiations-b3101676.html",
@@ -8837,7 +8835,9 @@
   "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
   "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/europes-far-right-parties-not-quite-unified-on-us-strike-in-cuba",
   "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
-  "https://www.france24.com/en/americas/20261229-eyewitness-account-images-cuba-us-strikes"
+  "https://www.france24.com/en/americas/20261229-eyewitness-account-images-cuba-us-strikes",
+  "https://www.newsweek.com/poll-day-cuba-drones-threat-us-trump-12887753",
+  "https://www.today.com/video/how-urgent-was-the-threat-of-cuban-drones-to-the-united-states-276018245504"
  ],
  "recent_topics": [
   [
@@ -10841,19 +10841,28 @@
     "trump"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-29T13:15:51.826404+00:00",
+   [
+    "cuban",
+    "dron",
+    "poll",
+    "stat",
+    "threat",
+    "unit",
+    "urgent"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-29T13:01:19.237141+00:00",
+ "last_draft_at": "2026-12-29T13:15:42.594588+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-29T13:00:51.479436+00:00",
  "run_log": [
-  "12-29 10:46:11 listening done",
-  "12-29 10:46:11 run end after 697 s",
-  "12-29 11:01:27 run start",
-  "12-29 11:02:18 listening 11 min",
   "12-29 11:07:07 run start",
   "12-29 11:07:07 listening 11 min",
   "12-29 11:18:51 listening done",
@@ -10889,7 +10898,11 @@
   "12-29 13:00:48 run start",
   "12-29 13:01:53 listening 10 min",
   "12-29 13:12:21 listening done",
-  "12-29 13:12:21 run end after 692 s"
+  "12-29 13:12:21 run end after 692 s",
+  "12-29 13:15:39 run start",
+  "12-29 13:15:51 listening 11 min",
+  "12-29 13:27:16 listening done",
+  "12-29 13:27:16 run end after 696 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
