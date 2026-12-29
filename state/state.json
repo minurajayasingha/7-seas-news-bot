@@ -7284,11 +7284,90 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122124922527548584_1171750865741543"
+  },
+  "bf6ba279bb": {
+   "id": "bf6ba279bb",
+   "headline": "Gunmen attack church in Mozambique and kidnap fifty men",
+   "summary": "Gunmen attacked a Catholic church in Mozambique and kidnapped fifty men. According to an aid group, at least 34 of the men were found beheaded, while 16 remain unaccounted for.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Attack occurred on Dec. 20",
+    "Charity reports 16 men remain unaccounted for"
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Mozambique",
+    "#WorldNews",
+    "#ChurchAttack"
+   ],
+   "sources": [
+    "CBS News",
+    "UPI"
+   ],
+   "link": "https://www.upi.com/Top_News/World-News/2026/12/29/mozambique-34-men-beheaded-church/5941798573394/",
+   "links": [
+    [
+     "UPI",
+     "https://www.upi.com/Top_News/World-News/2026/12/29/mozambique-34-men-beheaded-church/5941798573394/"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/men-beheaded-kidnapped-catholic-church-mozambique/"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Mozambique",
+    "lat": -18.25,
+    "lon": 35.0,
+    "country": "Mozambique",
+    "state": "",
+    "pin": false,
+    "fit": true
+   },
+   "img_post": {
+    "headline": "Gunmen attack church in Mozambique and kidnap fifty men",
+    "people": [],
+    "image_query": "Mozambique landscape",
+    "image_queries": [
+     "Catholic church building",
+     "Mozambique city street",
+     "African village church",
+     "police tape crime scene"
+    ],
+    "image_style": "incident",
+    "location": "Mozambique",
+    "nearby_city": "Maputo, Mozambique",
+    "event_query": "Mozambique church attack",
+    "topic_photo": "church building",
+    "label": "CONFLICT",
+    "action_subject": "police tape crime scene",
+    "news_time": "2026-12-29T16:34:08+00:00"
+   },
+   "created_at": "2026-12-29T20:16:37.033147+00:00",
+   "news_time": "2026-12-29T16:34:08+00:00",
+   "news_latest": "2026-12-29T20:05:06+00:00",
+   "importance": 8,
+   "caption": "Gunmen attack church in Mozambique and kidnap fifty men\n\nGunmen attacked a Catholic church in Mozambique and kidnapped fifty men. According to an aid group, at least 34 of the men were found beheaded, while 16 remain unaccounted for.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Mozambique #WorldNews #ChurchAttack #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 2097,
+   "tg_file_id": "AgACAgUAAxkDAAIIMWs0FSa3V3KpU1uee7BhRrikVqFLAAKJEWsb8pipVTX1_a6bVGZnAQADAgADdwADPQQ",
+   "queued_at": "2026-12-29T20:16:39.208683+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-29T20:16:39.208722+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122124924447548584",
+   "posted_at": "2026-12-29T20:16:39.548890+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122124924447548584_1911418919986255"
   }
  },
  "seen_links": [
-  "https://abcnews.com/International/wireStory/pope-leo-xiv-announces-new-cardinals-adding-7-138883566",
-  "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
   "https://thehill.com/opinion/national-security/6275813-funding-strategic-national-stockpile/",
   "https://www.axios.com/2026/12/13/progressives-ai-arms-race-china-warren",
   "https://www.aljazeera.com/news/2026/12/13/how-x-amplified-milwaukee-mosque-shooters-video-manifesto?traffic_source=rss",
@@ -9286,7 +9365,9 @@
   "https://www.independent.co.uk/news/world/americas/flights-airlines-canceled-cuba-us-military-strikes-b3109769.html",
   "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
   "https://thehill.com/homenews/administration/6306406-former-diplomat-cuban-spy-loses-citizenship/",
-  "https://www.nytimes.com/2026/12/29/us/politics/victor-manuel-rocha-cuban-spy-citizenship-revoked.html"
+  "https://www.nytimes.com/2026/12/29/us/politics/victor-manuel-rocha-cuban-spy-citizenship-revoked.html",
+  "https://www.upi.com/Top_News/World-News/2026/12/29/mozambique-34-men-beheaded-church/5941798573394/",
+  "https://www.cbsnews.com/news/men-beheaded-kidnapped-catholic-church-mozambique/"
  ],
  "recent_topics": [
   [
@@ -11486,19 +11567,32 @@
     "spy"
    ],
    "cff232c8a7"
+  ],
+  [
+   "2026-12-29T20:16:39.208524+00:00",
+   [
+    "34",
+    "abduction",
+    "aid",
+    "attack",
+    "behead",
+    "church",
+    "found",
+    "group",
+    "least",
+    "men",
+    "mozambiqu"
+   ],
+   "bf6ba279bb"
   ]
  ],
- "last_draft_at": "2026-12-29T20:01:17.567912+00:00",
+ "last_draft_at": "2026-12-29T20:15:43.042457+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-29T20:00:48.109084+00:00",
  "run_log": [
-  "12-29 17:57:55 run start",
-  "12-29 17:58:30 listening 11 min",
-  "12-29 18:09:26 listening done",
-  "12-29 18:09:26 run end after 691 s",
   "12-29 18:09:55 run start",
   "12-29 18:11:17 listening 10 min",
   "12-29 18:21:20 listening done",
@@ -11534,7 +11628,11 @@
   "12-29 20:00:47 run start",
   "12-29 20:02:06 listening 10 min",
   "12-29 20:12:35 listening done",
-  "12-29 20:12:35 run end after 707 s"
+  "12-29 20:12:35 run end after 707 s",
+  "12-29 20:15:42 run start",
+  "12-29 20:16:54 listening 10 min",
+  "12-29 20:27:23 listening done",
+  "12-29 20:27:23 run end after 700 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -15518,16 +15616,6 @@
    "missile launch"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Volodymyr_Zelenskyy_at_the_Special_European_Council_-_2023_-_P060202-813956.jpg/1280px-Volodymyr_Zelenskyy_at_the_Special_European_Council_-_2023_-_P060202-813956.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Volodymyr Zelenskyy": {
-    "s": 10,
-    "w": "Volodymyr Zelenskyy and Ursula von der L",
-    "p": ""
-   },
-   "https://upload.wikimedia.org/wikipedia/commons/4/42/London_Parliament_2007-1.jpg|91f76a9c": {
-    "s": 10,
-    "w": "UK Parliament in London",
-    "p": ""
-   },
    "https://upload.wikimedia.org/wikipedia/commons/2/2a/Tower_of_david_jerusalem.jpg|69337b8f": {
     "s": 3,
     "w": "Tower of David in Jerusalem",
@@ -18017,6 +18105,16 @@
     "s": 10,
     "w": "portrait of Victor Manuel Rocha",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/20210701_Police_cordon_in_CWB.jpg/1920px-20210701_Police_cordon_in_CWB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|de23872b|2": {
+    "s": 0,
+    "w": "busy city street",
+    "p": "wrong country, street scene instead of police cordon/crime scene"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Police_cars.jpg/1920px-Police_cars.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|de23872b|2": {
+    "s": 6,
+    "w": "police lights on a street",
+    "p": ""
    }
   }
  },
@@ -18028,10 +18126,10 @@
   "2026-12-26": 21,
   "2026-12-27": 19,
   "2026-12-28": 20,
-  "2026-12-29": 14
+  "2026-12-29": 15
  },
- "last_auto_at": "2026-12-29T20:01:53.515161+00:00",
- "last_post_at": "2026-12-29T20:01:57.899328+00:00",
+ "last_auto_at": "2026-12-29T20:16:39.548890+00:00",
+ "last_post_at": "2026-12-29T20:16:44.566219+00:00",
  "reels_count": {
   "2026-12-22": 3,
   "2026-12-23": 3,
