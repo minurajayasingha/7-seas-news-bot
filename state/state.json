@@ -6845,10 +6845,6 @@
   }
  },
  "seen_links": [
-  "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
-  "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-  "https://www.nbcnews.com/news/us-news/federal-prosecutors-life-sentence-luigi-mangione-unitedhealthcare-rcna614190",
-  "https://www.newsweek.com/luigi-mangione-life-jail-new-york-shooting-prosecutors-12819117",
   "https://kyivindependent.com/belgian-prime-minister-resigns-adding-to-risk-of-eu-budget-paralysis-ukraine-support-in-2027/",
   "https://www.france24.com/en/europe/20261212-belgium-government-collapses-pm-resigns-after-budget-talks-fail",
   "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king?traffic_source=rss",
@@ -8844,32 +8840,13 @@
   "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss",
   "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
   "https://abcnews.com/International/wireStory/habemus-canem-vatican-confirms-chow-chow-puppy-part-139229695",
-  "https://www.france24.com/en/europe/20261229-pope-leo-xiv-gets-chow-chow-puppy-named-max-breaking-vatican-tradition"
+  "https://www.france24.com/en/europe/20261229-pope-leo-xiv-gets-chow-chow-puppy-named-max-breaking-vatican-tradition",
+  "https://thehill.com/homenews/analysis/6304977-trump-cuba-air-raid/",
+  "https://www.euronews.com/2026/12/29/us-bombing-of-havana-seen-as-anaconda-plan-to-force-cuba-into-deal-analyst-says",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/29/cristiano-ronaldo-urges-world-leaders-to-stop-the-wars?traffic_source=rss",
+  "https://www.france24.com/en/tv-shows/sports/20261229-kylian-mbapp%C3%A9-receives-globe-soccer-award-from-idol-cristiano-ronaldo"
  ],
  "recent_topics": [
-  [
-   "2026-12-26T11:46:25.902224+00:00",
-   [
-    "50",
-    "56",
-    "army",
-    "attack",
-    "boko",
-    "border",
-    "chad",
-    "chadian",
-    "dozen",
-    "haram",
-    "jihadist",
-    "kill",
-    "near",
-    "niger",
-    "soldier",
-    "surg",
-    "violenc"
-   ],
-   "09670392f8"
-  ],
   [
    "2026-12-26T12:17:59.044355+00:00",
    [
@@ -10831,19 +10808,32 @@
     "xiv"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-29T11:46:43.601328+00:00",
+   [
+    "anaconda",
+    "analyst",
+    "bomb",
+    "cuba",
+    "deal",
+    "florida",
+    "forc",
+    "havana",
+    "man",
+    "plan",
+    "seen"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-29T11:31:36.798725+00:00",
+ "last_draft_at": "2026-12-29T11:45:48.565271+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-29T11:01:27.812928+00:00",
  "run_log": [
-  "12-29 09:27:47 listening done",
-  "12-29 09:27:47 run end after 703 s",
-  "12-29 09:30:47 run start",
-  "12-29 09:32:16 listening 10 min",
   "12-29 09:42:20 listening done",
   "12-29 09:42:20 run end after 692 s",
   "12-29 09:45:41 run start",
@@ -10879,7 +10869,11 @@
   "12-29 11:31:36 run start",
   "12-29 11:34:14 listening 9 min",
   "12-29 11:43:03 listening done",
-  "12-29 11:43:03 run end after 687 s"
+  "12-29 11:43:03 run end after 687 s",
+  "12-29 11:45:48 run start",
+  "12-29 11:46:48 listening 10 min",
+  "12-29 11:57:16 listening done",
+  "12-29 11:57:16 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
