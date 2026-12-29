@@ -6662,14 +6662,94 @@
     "shares": 0
    },
    "stats_at": "2026-12-29T09:58:12.355420+00:00"
+  },
+  "bb75c22fcf": {
+   "id": "bb75c22fcf",
+   "headline": "Russia and Ukraine set to swap 700 prisoners",
+   "summary": "Russia and Ukraine will exchange 700 prisoners of war each this week, according to a Moscow lawmaker and a Ukrainian official. The upcoming exchange follows previous prisoner swaps brokered by the United States earlier in December.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "A Moscow lawmaker announced the exchange on Monday.",
+    "Previous US-brokered exchanges took place earlier in December.",
+    "Kyiv is bracing for a major missile strike."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Russia",
+    "#Ukraine",
+    "#PrisonerSwap"
+   ],
+   "sources": [
+    "ABC News",
+    "France 24",
+    "New York Times"
+   ],
+   "link": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html",
+   "links": [
+    [
+     "New York Times",
+     "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/International/wireStory/russia-ukraine-set-swap-700-pows-kyiv-braces-139229104"
+    ],
+    [
+     "France 24",
+     "https://www.france24.com/en/europe/20261229-russia-and-ukraine-set-to-swap-hundreds-more-pows-moscow-lawmaker-says"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Moscow, Russia",
+    "lat": 55.75583333,
+    "lon": 37.61777778,
+    "country": "Russia",
+    "state": ""
+   },
+   "img_post": {
+    "headline": "Russia and Ukraine set to swap 700 prisoners",
+    "people": [],
+    "image_query": "Moscow Kremlin",
+    "image_queries": [
+     "Ukrainian flag",
+     "Russian flag",
+     "military checkpoint",
+     "border crossing"
+    ],
+    "image_style": "scene",
+    "location": "Moscow, Russia",
+    "nearby_city": "Moscow, Russia",
+    "event_query": "prisoner exchange Russia Ukraine",
+    "topic_photo": "prisoner exchange",
+    "label": "CONFLICT",
+    "action_subject": "prisoners of war",
+    "news_time": "2026-12-29T04:30:06+00:00"
+   },
+   "created_at": "2026-12-29T10:11:42.723499+00:00",
+   "news_time": "2026-12-29T04:30:06+00:00",
+   "news_latest": "2026-12-29T10:01:45+00:00",
+   "importance": 7,
+   "caption": "Russia and Ukraine set to swap 700 prisoners\n\nRussia and Ukraine will exchange 700 prisoners of war each this week, according to a Moscow lawmaker and a Ukrainian official. The upcoming exchange follows previous prisoner swaps brokered by the United States earlier in December.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Russia #Ukraine #PrisonerSwap #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 2083,
+   "tg_file_id": "AgACAgUAAxkDAAIII2szh2D6sqak7IDLFsfpICt466-SAAIhFGsbuCKYVUO3KJCQrdA-AQADAgADdwADPQQ",
+   "queued_at": "2026-12-29T10:11:44.940002+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-29T10:11:44.940027+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122124754401548584",
+   "posted_at": "2026-12-29T10:11:45.272193+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122124754401548584_1489744936136304"
   }
  },
  "seen_links": [
-  "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile",
-  "https://www.france24.com/en/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nearly-a-decade-in-exile",
-  "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-world-4025-rdf",
-  "https://thehill.com/homenews/campaign/6275927-louisiana-house-runoff-election/",
-  "https://www.nbcnews.com/politics/2026-election/two-runoffs-deep-red-louisiana-districts-cap-2026-elections-rcna613911",
   "https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan?traffic_source=rss",
   "https://abcnews.com/International/wireStory/tearful-fans-pray-japanese-zoo-after-punch-orphaned-138867322",
   "https://www.france24.com/en/asia-pacific/20261212-rest-in-peace-punch-japan-bids-tearful-adieu-to-beloved-baby-monkey",
@@ -8664,7 +8744,12 @@
   "https://abcnews.com/International/wireStory/mongolia-enthrones-11-year-boy-new-spiritual-leader-139228708",
   "https://www.newsweek.com/death-of-afl-player-jarman-impey-to-be-investigated-australia-12886728",
   "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
-  "https://www.independent.co.uk/news/world/australasia/jarman-impey-afl-murray-river-accident-body-recovered-b3109378.html"
+  "https://www.independent.co.uk/news/world/australasia/jarman-impey-afl-murray-river-accident-body-recovered-b3109378.html",
+  "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
+  "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next",
+  "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html",
+  "https://abcnews.com/International/wireStory/russia-ukraine-set-swap-700-pows-kyiv-braces-139229104",
+  "https://www.france24.com/en/europe/20261229-russia-and-ukraine-set-to-swap-hundreds-more-pows-moscow-lawmaker-says"
  ],
  "recent_topics": [
   [
@@ -10577,19 +10662,56 @@
     "year-old"
    ],
    "2fdedc70e8"
+  ],
+  [
+   "2026-12-29T10:10:44.658850+00:00",
+   [
+    "attack",
+    "blackout",
+    "brief",
+    "com",
+    "crisi",
+    "cuba",
+    "economic",
+    "happen",
+    "next",
+    "tuesday"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-29T10:11:44.939868+00:00",
+   [
+    "700",
+    "brac",
+    "crimea",
+    "hundr",
+    "impossibl",
+    "isolat",
+    "kyiv",
+    "lawmaker",
+    "major",
+    "mak",
+    "missil",
+    "moscow",
+    "pow",
+    "russia",
+    "russian-held",
+    "set",
+    "strik",
+    "swap",
+    "ukrain"
+   ],
+   "bb75c22fcf"
   ]
  ],
- "last_draft_at": "2026-12-29T09:58:36.308877+00:00",
+ "last_draft_at": "2026-12-29T10:10:25.574275+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-29T09:58:12.355420+00:00",
  "run_log": [
-  "12-29 07:46:00 run start",
-  "12-29 07:46:01 listening 11 min",
-  "12-29 07:57:46 listening done",
-  "12-29 07:57:46 run end after 706 s",
   "12-29 08:00:53 run start",
   "12-29 08:02:01 listening 10 min",
   "12-29 08:12:31 listening done",
@@ -10625,7 +10747,11 @@
   "12-29 09:58:11 run start",
   "12-29 10:00:10 listening 10 min",
   "12-29 10:09:50 listening done",
-  "12-29 10:09:50 run end after 698 s"
+  "12-29 10:09:50 run end after 698 s",
+  "12-29 10:10:22 run start",
+  "12-29 10:11:59 listening 10 min",
+  "12-29 10:22:02 listening done",
+  "12-29 10:22:02 run end after 700 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -14686,36 +14812,6 @@
    "ulaanbaatar skyline"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/The_White_House%2C_Washington%2C_D.C._USA2.jpg/1920px-The_White_House%2C_Washington%2C_D.C._USA2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|48eba5bd": {
-    "s": 10,
-    "w": "the White House",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Tennessee_House_of_Representatives_chamber_-_back_view.jpg/1920px-Tennessee_House_of_Representatives_chamber_-_back_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|f0a6dd4f": {
-    "s": 8,
-    "w": "state house chamber",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Aerial_views_of_The_Great_Barrier_Reef%2C_Queensland_%28Ank_Kumar%29_02.jpg/1920px-Aerial_views_of_The_Great_Barrier_Reef%2C_Queensland_%28Ank_Kumar%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|257a4c20": {
-    "s": 9,
-    "w": "Great Barrier Reef aerial view",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/US_Navy_041102-N-5134H-001_Master_Chief_Aviation_Electronics_Mate_Edward_Betz_departs_a_voters_polling_place_at_Oak_Harbor_School_District_Administration_Building_201.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|985ac667": {
-    "s": 7,
-    "w": "voter entering polling place",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Logan_Heights_ballot_box.jpg/1920px-Logan_Heights_ballot_box.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|985ac667": {
-    "s": 0,
-    "w": "street and ballot box sign",
-    "p": "close-up of ballot drop box sign on street, not voting in congress"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Voting_booth_at_the_Madison_Parish_Courthouse.jpg/1920px-Voting_booth_at_the_Madison_Parish_Courthouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|985ac667": {
-    "s": 6,
-    "w": "voting booth",
-    "p": "Generic voting booth"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Kyiv_skyline_%2815688086793%29.jpg/1920px-Kyiv_skyline_%2815688086793%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|cb10730b": {
     "s": 0,
     "w": "Kyiv skyline in fog",
@@ -17185,6 +17281,36 @@
     "s": 5,
     "w": "Ulaanbaatar skyline",
     "p": "shows city skyline instead of spiritual leader ceremony"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Russian_Flag_over_Street_-_Tiraspol_-_Transnistria_-_01_%2836008036693%29.jpg/1920px-Russian_Flag_over_Street_-_Tiraspol_-_Transnistria_-_01_%2836008036693%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|053bd34f|2": {
+    "s": 4,
+    "w": "Russian flag",
+    "p": "shows a flag instead of prisoners or the swap event"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Moscow._Kremlin_P5162617_2600.jpg/1920px-Moscow._Kremlin_P5162617_2600.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|053bd34f|2": {
+    "s": 3,
+    "w": "Moscow Kremlin and river boat",
+    "p": "shows a calm city landmark, not prisoner swap action"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Baptist_church_Golgotha_in_Moscow%2C_Russia_on_2021_March_20_%280068%29.jpg/1920px-Baptist_church_Golgotha_in_Moscow%2C_Russia_on_2021_March_20_%280068%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|053bd34f|2": {
+    "s": 0,
+    "w": "building in Russia",
+    "p": "does not show prisoners of war or a prisoner swap"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Moscow_skyline.jpg/1920px-Moscow_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|053bd34f|2": {
+    "s": 3,
+    "w": "Moscow skyline view",
+    "p": "city skyline instead of prisoners"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Leskova_Street_%28Moscow%2C_Russia%29_on_2021_March_20_%280064%29.jpg/1920px-Leskova_Street_%28Moscow%2C_Russia%29_on_2021_March_20_%280064%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|053bd34f|2": {
+    "s": 2,
+    "w": "Moscow street and buildings",
+    "p": "does not show prisoners or swap"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Moscow_Tverskaya_Zastava_Square_2023-06-11_4579.jpg/1920px-Moscow_Tverskaya_Zastava_Square_2023-06-11_4579.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|053bd34f|2": {
+    "s": 0,
+    "w": "Moscow square and street",
+    "p": "shows a city square instead of prisoners"
    }
   }
  },
@@ -17196,10 +17322,10 @@
   "2026-12-26": 21,
   "2026-12-27": 19,
   "2026-12-28": 20,
-  "2026-12-29": 5
+  "2026-12-29": 6
  },
- "last_auto_at": "2026-12-29T09:32:00.551554+00:00",
- "last_post_at": "2026-12-29T09:32:06.437023+00:00",
+ "last_auto_at": "2026-12-29T10:11:45.272193+00:00",
+ "last_post_at": "2026-12-29T10:11:49.980923+00:00",
  "reels_count": {
   "2026-12-22": 3,
   "2026-12-23": 3,
