@@ -6750,8 +6750,6 @@
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan?traffic_source=rss",
-  "https://abcnews.com/International/wireStory/tearful-fans-pray-japanese-zoo-after-punch-orphaned-138867322",
   "https://www.france24.com/en/asia-pacific/20261212-rest-in-peace-punch-japan-bids-tearful-adieu-to-beloved-baby-monkey",
   "https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain?traffic_source=rss",
   "https://www.washingtonexaminer.com/news/world/4831431/state-governments-seek-ban-afd-germany/",
@@ -8749,27 +8747,11 @@
   "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next",
   "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html",
   "https://abcnews.com/International/wireStory/russia-ukraine-set-swap-700-pows-kyiv-braces-139229104",
-  "https://www.france24.com/en/europe/20261229-russia-and-ukraine-set-to-swap-hundreds-more-pows-moscow-lawmaker-says"
+  "https://www.france24.com/en/europe/20261229-russia-and-ukraine-set-to-swap-hundreds-more-pows-moscow-lawmaker-says",
+  "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+  "https://www.theguardian.com/world/video/2026/dec/29/cctv-captures-moment-of-us-strike-on-cuban-shipyard-video"
  ],
  "recent_topics": [
-  [
-   "2026-12-26T10:31:13.667760+00:00",
-   [
-    "7000",
-    "congo",
-    "data",
-    "death",
-    "ebola",
-    "government",
-    "outbreak",
-    "peopl",
-    "record",
-    "show",
-    "surpass",
-    "toll"
-   ],
-   "5e46ea0d3b"
-  ],
   [
    "2026-12-26T11:16:27.067488+00:00",
    [
@@ -10705,17 +10687,13 @@
    "bb75c22fcf"
   ]
  ],
- "last_draft_at": "2026-12-29T10:10:25.574275+00:00",
+ "last_draft_at": "2026-12-29T10:22:40.848259+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-29T09:58:12.355420+00:00",
  "run_log": [
-  "12-29 08:00:53 run start",
-  "12-29 08:02:01 listening 10 min",
-  "12-29 08:12:31 listening done",
-  "12-29 08:12:31 run end after 698 s",
   "12-29 08:16:02 run start",
   "12-29 08:16:03 listening 11 min",
   "12-29 08:27:46 listening done",
@@ -10751,7 +10729,11 @@
   "12-29 10:10:22 run start",
   "12-29 10:11:59 listening 10 min",
   "12-29 10:22:02 listening done",
-  "12-29 10:22:02 run end after 700 s"
+  "12-29 10:22:02 run end after 700 s",
+  "12-29 10:22:40 run start",
+  "12-29 10:24:29 listening 10 min",
+  "12-29 10:34:07 listening done",
+  "12-29 10:34:07 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
