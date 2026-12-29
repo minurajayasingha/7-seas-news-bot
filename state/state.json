@@ -6399,11 +6399,92 @@
     "shares": 0
    },
    "stats_at": "2026-12-29T07:01:07.787130+00:00"
+  },
+  "7cf3dcac75": {
+   "id": "7cf3dcac75",
+   "headline": "Four people die in plane crash in southeastern Nigeria",
+   "summary": "A twin-engine aircraft crashed while approaching an airport in Imo State, Nigeria. Nigerian aviation officials reported that four people died in the incident.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "The crash occurred in southeastern Nigeria.",
+    "The plane was approaching an airport when it went down."
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#Nigeria",
+    "#PlaneCrash",
+    "#WorldNews"
+   ],
+   "sources": [
+    "ABC News",
+    "UPI"
+   ],
+   "link": "https://www.upi.com/Top_News/World-News/2026/12/29/nigeria-plane-crash-kills-four/5411798525977/",
+   "links": [
+    [
+     "UPI",
+     "https://www.upi.com/Top_News/World-News/2026/12/29/nigeria-plane-crash-kills-four/5411798525977/"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/International/wireStory/plane-crashes-nigeria-killing-4-139227146"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Imo State, Nigeria",
+    "lat": 5.48333333,
+    "lon": 7.03333333,
+    "country": "Nigeria",
+    "state": "",
+    "_loaded": 0
+   },
+   "img_post": {
+    "headline": "Four people die in plane crash in southeastern Nigeria",
+    "people": [],
+    "image_query": "Nigerian airport runway",
+    "image_queries": [
+     "airport control tower",
+     "aviation authority building",
+     "airplane on tarmac",
+     "airport terminal exterior"
+    ],
+    "image_style": "incident",
+    "location": "Imo State, Nigeria",
+    "nearby_city": "Owerri, Nigeria",
+    "event_query": "Nigeria plane crash",
+    "topic_photo": "airport runway",
+    "label": "WORLD",
+    "action_subject": "airplane wreckage",
+    "news_time": "2026-12-29T04:56:03+00:00"
+   },
+   "created_at": "2026-12-29T07:16:20.153228+00:00",
+   "news_time": "2026-12-29T04:56:03+00:00",
+   "news_latest": "2026-12-29T07:14:58+00:00",
+   "importance": 7,
+   "caption": "🚨 BREAKING: Four people die in plane crash in southeastern Nigeria\n\nA twin-engine aircraft crashed while approaching an airport in Imo State, Nigeria. Nigerian aviation officials reported that four people died in the incident.\n\nWhat we know so far:\n• The crash occurred in southeastern Nigeria.\n• The plane was approaching an airport when it went down.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Nigeria #PlaneCrash #WorldNews #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 2078,
+   "tg_file_id": "AgACAgUAAxkDAAIIHmszXkXVldpD-y1-GW6Su9AJ744gAAJyE2sbuCKYVbYhukypCaT7AQADAgADdwADPQQ",
+   "queued_at": "2026-12-29T07:16:22.180843+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-29T07:16:22.180873+00:00",
+   "post_label": "🤖 Auto-posting + Reel",
+   "fb_post_id": "1413030521900096_122124717297548584",
+   "posted_at": "2026-12-29T07:16:22.490061+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122124717297548584_29583225228003230",
+   "fb_story_id": "4751803601716349",
+   "fb_reel_id": "2150871602967782",
+   "reel_status": "live"
   }
  },
  "seen_links": [
-  "https://www.axios.com/2026/12/11/iran-rejects-us-humanitarian-aid",
-  "https://www.cbsnews.com/news/supreme-court-halts-venezuelan-tps-deportation-protections/",
   "https://www.upi.com/Top_News/US/2026/12/11/latam-us-supreme-court-venezuelan-deportation-protections/1281797030555/",
   "https://www.independent.co.uk/news/world/europe/serbia-explosion-belgrade-today-latest-baric-blast-b3101531.html",
   "https://kyivindependent.com/massive-blasts-rock-serbias-belgrade-in-possible-factory-explosion/",
@@ -8401,7 +8482,9 @@
   "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
   "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
   "https://www.independent.co.uk/news/world/americas/trump-us-attack-cuba-statement-full-truth-social-b3109392.html",
-  "https://www.newsweek.com/trumps-body-language-at-cuba-strike-presser-raises-questions-expert-12886177"
+  "https://www.newsweek.com/trumps-body-language-at-cuba-strike-presser-raises-questions-expert-12886177",
+  "https://www.upi.com/Top_News/World-News/2026/12/29/nigeria-plane-crash-kills-four/5411798525977/",
+  "https://abcnews.com/International/wireStory/plane-crashes-nigeria-killing-4-139227146"
  ],
  "recent_topics": [
   [
@@ -10204,19 +10287,28 @@
     "trump"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-29T07:16:22.180727+00:00",
+   [
+    "crash",
+    "four",
+    "kill",
+    "nigeria",
+    "plan",
+    "southeastern",
+    "twin-engin"
+   ],
+   "7cf3dcac75"
   ]
  ],
- "last_draft_at": "2026-12-29T07:01:30.090992+00:00",
+ "last_draft_at": "2026-12-29T07:15:47.031822+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-29T07:01:07.787130+00:00",
  "run_log": [
-  "12-29 04:42:05 listening done",
-  "12-29 04:42:05 run end after 687 s",
-  "12-29 04:46:20 run start",
-  "12-29 04:46:22 listening 11 min",
   "12-29 04:58:07 listening done",
   "12-29 04:58:07 run end after 706 s",
   "12-29 05:00:43 run start",
@@ -10252,7 +10344,11 @@
   "12-29 07:01:07 run start",
   "12-29 07:01:39 listening 11 min",
   "12-29 07:12:32 listening done",
-  "12-29 07:12:32 run end after 685 s"
+  "12-29 07:12:32 run end after 685 s",
+  "12-29 07:15:46 run start",
+  "12-29 07:17:12 listening 10 min",
+  "12-29 07:27:14 listening done",
+  "12-29 07:27:14 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -14313,11 +14409,6 @@
    "white house exterior"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Las_Vegas_%28Nevada%2C_USA%29%2C_The_Venetian_--_2012_--_6339.jpg/1920px-Las_Vegas_%28Nevada%2C_USA%29%2C_The_Venetian_--_2012_--_6339.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|51c8d28a": {
-    "s": 7,
-    "w": "Las Vegas street scene at night",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Mitch_McConnell_2016_official_photo_%281%29_%28cropped%29.jpg/1280px-Mitch_McConnell_2016_official_photo_%281%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Mitch McConnell": {
     "s": 10,
     "w": "Mitch McConnell official portrait",
@@ -16812,29 +16903,34 @@
     "s": 4,
     "w": "Havana skyline at night",
     "p": "shows a calm city skyline instead of military drones"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Wreckage_of_crashed_airplane%2C_by_Fedele_Azari_%28Getty_10444H%29.jpg/1920px-Wreckage_of_crashed_airplane%2C_by_Fedele_Azari_%28Getty_10444H%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|eae78f5d|2": {
+    "s": 0,
+    "w": "historical airplane wreckage archive pho",
+    "p": "old / black-and-white / archive scan"
    }
   }
  },
  "comment_perm_told": true,
  "auto_count": {
-  "2026-12-22": 25,
   "2026-12-23": 28,
   "2026-12-24": 17,
   "2026-12-25": 8,
   "2026-12-26": 21,
   "2026-12-27": 19,
-  "2026-12-28": 20
+  "2026-12-28": 20,
+  "2026-12-29": 1
  },
- "last_auto_at": "2026-12-28T22:31:55.891300+00:00",
- "last_post_at": "2026-12-28T22:32:00.970473+00:00",
+ "last_auto_at": "2026-12-29T07:16:22.490061+00:00",
+ "last_post_at": "2026-12-29T07:16:27.943638+00:00",
  "reels_count": {
-  "2026-12-21": 3,
   "2026-12-22": 3,
   "2026-12-23": 3,
   "2026-12-25": 3,
   "2026-12-26": 3,
   "2026-12-27": 3,
-  "2026-12-28": 3
+  "2026-12-28": 3,
+  "2026-12-29": 1
  },
  "roundup": {
   "2026-12-21": {
