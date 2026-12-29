@@ -6756,8 +6756,6 @@
   }
  },
  "seen_links": [
-  "https://www.france24.com/en/asia-pacific/20261212-rest-in-peace-punch-japan-bids-tearful-adieu-to-beloved-baby-monkey",
-  "https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain?traffic_source=rss",
   "https://www.washingtonexaminer.com/news/world/4831431/state-governments-seek-ban-afd-germany/",
   "https://abcnews.com/International/wireStory/death-toll-strike-houthi-run-prison-climbs-41-138868235",
   "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
@@ -8755,7 +8753,9 @@
   "https://abcnews.com/International/wireStory/russia-ukraine-set-swap-700-pows-kyiv-braces-139229104",
   "https://www.france24.com/en/europe/20261229-russia-and-ukraine-set-to-swap-hundreds-more-pows-moscow-lawmaker-says",
   "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
-  "https://www.theguardian.com/world/video/2026/dec/29/cctv-captures-moment-of-us-strike-on-cuban-shipyard-video"
+  "https://www.theguardian.com/world/video/2026/dec/29/cctv-captures-moment-of-us-strike-on-cuban-shipyard-video",
+  "https://www.newsweek.com/cuba-military-defenses-venezuela-iran-us-strikes-12885403",
+  "https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes"
  ],
  "recent_topics": [
   [
@@ -10669,19 +10669,34 @@
     "ukrain"
    ],
    "bb75c22fcf"
+  ],
+  [
+   "2026-12-29T11:19:36.115911+00:00",
+   [
+    "across",
+    "australia",
+    "compar",
+    "cuba",
+    "defens",
+    "denounc",
+    "held",
+    "iran",
+    "military",
+    "pro-cuba",
+    "rally",
+    "strik",
+    "venezuela"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-29T11:02:00.479838+00:00",
+ "last_draft_at": "2026-12-29T11:19:26.976101+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-29T11:01:27.812928+00:00",
  "run_log": [
-  "12-29 08:57:04 listening done",
-  "12-29 08:57:04 run end after 685 s",
-  "12-29 09:00:49 run start",
-  "12-29 09:01:47 listening 11 min",
   "12-29 09:12:17 listening done",
   "12-29 09:12:17 run end after 687 s",
   "12-29 09:16:04 run start",
@@ -10717,7 +10732,11 @@
   "12-29 11:07:07 run start",
   "12-29 11:07:07 listening 11 min",
   "12-29 11:18:51 listening done",
-  "12-29 11:18:51 run end after 703 s"
+  "12-29 11:18:51 run end after 703 s",
+  "12-29 11:19:26 run start",
+  "12-29 11:19:36 listening 11 min",
+  "12-29 11:30:56 listening done",
+  "12-29 11:30:56 run end after 689 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
