@@ -7102,8 +7102,6 @@
   }
  },
  "seen_links": [
-  "https://kyivindependent.com/putin-to-join-g20-summit-virtually-as-ukraine-remains-excluded/",
-  "https://thehill.com/homenews/administration/6277092-putin-to-join-g20-summit-virtually/",
   "https://www.france24.com/en/israelis-hold-rival-rallies-for-and-against-eisenkot",
   "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss",
   "https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast",
@@ -9101,7 +9099,9 @@
   "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915",
   "https://www.cbsnews.com/news/ai-ceos-to-testify-before-congress-in-february/",
   "https://www.cbsnews.com/news/netanyahu-israel-prime-minister-residence-eisenkot/",
-  "https://www.independent.co.uk/news/world/middle-east/netanyahu-state-residence-israel-eisenkot-b3109489.html"
+  "https://www.independent.co.uk/news/world/middle-east/netanyahu-state-residence-israel-eisenkot-b3109489.html",
+  "https://www.france24.com/en/video/20261229-cuba-s-d%C3%ADaz-canel-from-low-profile-leader-to-the-centre-of-a-us-crisis",
+  "https://thehill.com/policy/international/6305852-castro-daughter-havana-strikes/"
  ],
  "recent_topics": [
   [
@@ -11224,19 +11224,38 @@
     "taxpayer-fund"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-29T17:32:40.948369+00:00",
+   [
+    "attack",
+    "blackout",
+    "castro",
+    "centr",
+    "com",
+    "crisi",
+    "cuba",
+    "daughter",
+    "diaz-canel",
+    "economic",
+    "exil",
+    "fidel",
+    "leader",
+    "lost",
+    "low-profil",
+    "realiz",
+    "tell"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-29T17:15:47.349857+00:00",
+ "last_draft_at": "2026-12-29T17:30:52.494738+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-29T17:00:55.814451+00:00",
  "run_log": [
-  "12-29 15:00:50 run start",
-  "12-29 15:01:36 listening 11 min",
-  "12-29 15:12:29 listening done",
-  "12-29 15:12:29 run end after 699 s",
   "12-29 15:15:48 run start",
   "12-29 15:15:58 listening 11 min",
   "12-29 15:27:18 listening done",
@@ -11272,7 +11291,11 @@
   "12-29 17:15:46 run start",
   "12-29 17:16:06 listening 11 min",
   "12-29 17:27:26 listening done",
-  "12-29 17:27:26 run end after 699 s"
+  "12-29 17:27:26 run end after 699 s",
+  "12-29 17:30:52 run start",
+  "12-29 17:32:40 listening 10 min",
+  "12-29 17:42:19 listening done",
+  "12-29 17:42:19 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
