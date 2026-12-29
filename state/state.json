@@ -6402,10 +6402,6 @@
   }
  },
  "seen_links": [
-  "https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack",
-  "https://abcnews.com/Politics/wireStory/democrats-seek-hearings-after-agents-dea-fentanyl-shipments-138862181",
-  "https://www.independent.co.uk/news/world/americas/dea-justice-department-new-mexico-democrats-miami-b3101481.html",
-  "https://thehill.com/policy/international/6276084-trump-saudi-nuclear-deal-stalled-israel/",
   "https://www.bbc.co.uk/news/videos/cmy86enw85g2o?at_medium=RSS&at_campaign=rss",
   "https://www.foxnews.com/world/trump-offers-iran-300m-medical-lifeline-wartime-shortages-looming-shutdown-report",
   "https://www.axios.com/2026/12/11/iran-rejects-us-humanitarian-aid",
@@ -8401,7 +8397,11 @@
   "https://www.washingtonexaminer.com/policy/defense/4846308/rubio-notify-congress-cuba-strikes-late-night-calls/",
   "https://www.cbsnews.com/news/u-s-cuba-relations/",
   "https://www.newsweek.com/cuba-attack-china-taiwan-russia-ukraine-trump-12885350",
-  "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss"
+  "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
+  "https://www.newsweek.com/fidel-castros-daughter-has-very-mixed-feelings-on-us-strikes-in-cuba-12886166",
+  "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html",
+  "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+  "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss"
  ],
  "recent_topics": [
   [
@@ -10208,19 +10208,56 @@
     "ukrain"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-29T05:31:04.733627+00:00",
+   [
+    "castro",
+    "commercial",
+    "cuba",
+    "data",
+    "daughter",
+    "feel",
+    "fidel",
+    "fly",
+    "havana",
+    "mix",
+    "near",
+    "plan",
+    "show",
+    "strik",
+    "tim",
+    "very"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-29T05:31:05.467111+00:00",
+   [
+    "alarm",
+    "border",
+    "conflict",
+    "cross-border",
+    "ethiopia",
+    "fear",
+    "fight",
+    "fle",
+    "ris",
+    "sudan",
+    "tension",
+    "thousand",
+    "warn"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-29T05:15:39.909527+00:00",
+ "last_draft_at": "2026-12-29T05:30:50.776218+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-29T05:01:02.310326+00:00",
  "run_log": [
-  "12-29 03:11:23 run start",
-  "12-29 03:11:43 listening 11 min",
-  "12-29 03:23:02 listening done",
-  "12-29 03:23:02 run end after 698 s",
   "12-29 03:23:46 run start",
   "12-29 03:24:06 listening 11 min",
   "12-29 03:35:24 listening done",
@@ -10256,7 +10293,11 @@
   "12-29 05:15:39 run start",
   "12-29 05:16:13 listening 11 min",
   "12-29 05:27:06 listening done",
-  "12-29 05:27:06 run end after 687 s"
+  "12-29 05:27:06 run end after 687 s",
+  "12-29 05:30:49 run start",
+  "12-29 05:31:05 listening 11 min",
+  "12-29 05:42:24 listening done",
+  "12-29 05:42:24 run end after 694 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -17957,7 +17998,7 @@
    }
   },
   "2026-12-28": {
-   "status": "building",
+   "status": "built",
    "plan": {
     "parts": [
      {
@@ -18109,5 +18150,5 @@
   "long_preview:2026-12-27b",
   "long_preview:2026-12-27d"
  ],
- "report_done": "2026-12-27"
+ "report_done": "2026-12-28"
 }
