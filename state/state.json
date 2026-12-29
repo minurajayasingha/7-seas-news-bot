@@ -7090,8 +7090,6 @@
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss",
-  "https://www.nbcnews.com/nightly-news/video/volunteer-security-guard-hailed-as-hero-after-deadly-mosque-attack-275176517708",
   "https://www.upi.com/Top_News/US/2026/12/12/nyc-jewelers-import-fraud/4901797128411/",
   "https://www.washingtonexaminer.com/news/crime/4832614/nyc-subway-victim-family-raises-over-12-million/",
   "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss",
@@ -9089,7 +9087,9 @@
   "https://www.upi.com/Top_News/World-News/2026/12/29/latam-haiti-ivory-coast-troops/1671798559056/",
   "https://abcnews.com/International/wireStory/ivory-coast-starts-sending-750-troops-fight-gangs-139233313",
   "https://www.washingtonexaminer.com/news/justice/4846560/victor-manuel-rocha-cuban-spy-loses-us-citizenship/",
-  "https://www.newsweek.com/cuban-spy-loses-us-citizenship-nearly-50-years-after-naturalization-12886993"
+  "https://www.newsweek.com/cuban-spy-loses-us-citizenship-nearly-50-years-after-naturalization-12886993",
+  "https://www.upi.com/Top_News/World-News/2026/12/29/latam-cuba-crackdown-rights-arrests/7511798560411/",
+  "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba"
  ],
  "recent_topics": [
   [
@@ -11196,19 +11196,38 @@
     "troop"
    ],
    "b5722af070"
+  ],
+  [
+   "2026-12-29T16:31:28.827570+00:00",
+   [
+    "advocat",
+    "attack",
+    "circulat",
+    "crackdown",
+    "cuba",
+    "denounc",
+    "further",
+    "hour",
+    "misinformation",
+    "nobody",
+    "onlin",
+    "quickly",
+    "right",
+    "surrender",
+    "thing",
+    "threaten",
+    "trump"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-29T16:15:48.939478+00:00",
+ "last_draft_at": "2026-12-29T16:31:26.590528+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-29T16:00:44.676386+00:00",
  "run_log": [
-  "12-29 14:01:07 run start",
-  "12-29 14:02:18 listening 10 min",
-  "12-29 14:12:46 listening done",
-  "12-29 14:12:46 run end after 699 s",
   "12-29 14:15:37 run start",
   "12-29 14:15:56 listening 11 min",
   "12-29 14:27:15 listening done",
@@ -11244,7 +11263,11 @@
   "12-29 16:15:48 run start",
   "12-29 16:19:22 listening 8 min",
   "12-29 16:27:20 listening done",
-  "12-29 16:27:20 run end after 691 s"
+  "12-29 16:27:20 run end after 691 s",
+  "12-29 16:31:25 run start",
+  "12-29 16:31:28 listening 11 min",
+  "12-29 16:43:14 listening done",
+  "12-29 16:43:14 run end after 708 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
