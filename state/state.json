@@ -6753,15 +6753,98 @@
     "shares": 0
    },
    "stats_at": "2026-12-29T11:01:27.812928+00:00"
+  },
+  "604172a0e0": {
+   "id": "604172a0e0",
+   "headline": "UN Security Council holds emergency meeting on US airstrikes in Havana",
+   "summary": "The United Nations Security Council schedules an emergency meeting following US airstrikes targeting Havana. The action draws widespread condemnation and divides opinion on Capitol Hill, while Cuba cuts ties with Washington.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Cuba cut ties with Washington after the attack.",
+    "Miguel Díaz-Canel stated that nobody surrenders in Cuba.",
+    "Donald Trump stated willingness to talk with Cuba's leaders."
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#UNSecurityCouncil",
+    "#Cuba",
+    "#WorldNews"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "NPR",
+    "The Guardian"
+   ],
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+   "links": [
+    [
+     "NPR",
+     "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Havana, Cuba",
+    "lat": 23.13666667,
+    "lon": -82.35888889,
+    "country": "Cuba",
+    "state": "",
+    "_loaded": 0
+   },
+   "img_post": {
+    "headline": "UN Security Council holds emergency meeting on US airstrikes in Havana",
+    "people": [],
+    "image_query": "United Nations Security Council",
+    "image_queries": [
+     "United Nations building",
+     "Havana street scene",
+     "Capitol Hill",
+     "US State Department"
+    ],
+    "image_style": "incident",
+    "location": "Havana, Cuba",
+    "nearby_city": "Havana, Cuba",
+    "event_query": "Havana airstrikes United Nations",
+    "topic_photo": "government building",
+    "label": "CONFLICT",
+    "action_subject": "missile strike damage",
+    "news_time": "2026-12-29T10:41:31+00:00"
+   },
+   "created_at": "2026-12-29T11:33:15.788066+00:00",
+   "news_time": "2026-12-29T10:41:31+00:00",
+   "news_latest": "2026-12-29T11:20:54+00:00",
+   "importance": 10,
+   "caption": "🚨 BREAKING: UN Security Council holds emergency meeting on US airstrikes in Havana\n\nThe United Nations Security Council schedules an emergency meeting following US airstrikes targeting Havana. The action draws widespread condemnation and divides opinion on Capitol Hill, while Cuba cuts ties with Washington.\n\nWhat we know so far:\n• Cuba cut ties with Washington after the attack.\n• Miguel Díaz-Canel stated that nobody surrenders in Cuba.\n• Donald Trump stated willingness to talk with Cuba's leaders.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#UNSecurityCouncil #Cuba #WorldNews #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 2084,
+   "tg_file_id": "AgACAgUAAxkDAAIIJGszmn6fhJZkfdvZBtV2a3XZFXptAAI7FGsbuCKYVcdLxHm2UGwfAQADAgADdwADPQQ",
+   "queued_at": "2026-12-29T11:33:19.116218+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-29T11:33:19.116244+00:00",
+   "post_label": "🤖 Auto-posting + Reel",
+   "fb_post_id": "1413030521900096_122124770919548584",
+   "posted_at": "2026-12-29T11:33:20.741984+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122124770919548584_1504775021117000",
+   "fb_story_id": "1831591867904739",
+   "fb_reel_id": "1128800366862807",
+   "reel_status": "live"
   }
  },
  "seen_links": [
-  "https://www.washingtonexaminer.com/news/world/4831431/state-governments-seek-ban-afd-germany/",
-  "https://abcnews.com/International/wireStory/death-toll-strike-houthi-run-prison-climbs-41-138868235",
-  "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
-  "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-  "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss",
-  "https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza?traffic_source=rss",
   "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
   "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
   "https://www.nbcnews.com/news/us-news/federal-prosecutors-life-sentence-luigi-mangione-unitedhealthcare-rcna614190",
@@ -8755,7 +8838,13 @@
   "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
   "https://www.theguardian.com/world/video/2026/dec/29/cctv-captures-moment-of-us-strike-on-cuban-shipyard-video",
   "https://www.newsweek.com/cuba-military-defenses-venezuela-iran-us-strikes-12885403",
-  "https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes"
+  "https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes",
+  "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+  "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks",
+  "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+  "https://abcnews.com/International/wireStory/habemus-canem-vatican-confirms-chow-chow-puppy-part-139229695",
+  "https://www.france24.com/en/europe/20261229-pope-leo-xiv-gets-chow-chow-puppy-named-max-breaking-vatican-tradition"
  ],
  "recent_topics": [
   [
@@ -10688,19 +10777,69 @@
     "venezuela"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-29T11:33:19.116099+00:00",
+   [
+    "attack",
+    "blackout",
+    "brief",
+    "com",
+    "council",
+    "crisi",
+    "cuba",
+    "economic",
+    "emergency",
+    "fight",
+    "further",
+    "happen",
+    "hold",
+    "meet",
+    "next",
+    "nobody",
+    "option",
+    "ris",
+    "security",
+    "submit",
+    "surrender",
+    "thing",
+    "threaten",
+    "trump",
+    "tuesday"
+   ],
+   "604172a0e0"
+  ],
+  [
+   "2026-12-29T11:33:20.741970+00:00",
+   [
+    "break",
+    "canem",
+    "chow",
+    "confirm",
+    "get",
+    "habemu",
+    "household",
+    "leo",
+    "max",
+    "nam",
+    "part",
+    "pop",
+    "puppy",
+    "tradition",
+    "vatican",
+    "welcom",
+    "xiv"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-29T11:19:26.976101+00:00",
+ "last_draft_at": "2026-12-29T11:31:36.798725+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-29T11:01:27.812928+00:00",
  "run_log": [
-  "12-29 09:12:17 listening done",
-  "12-29 09:12:17 run end after 687 s",
-  "12-29 09:16:04 run start",
-  "12-29 09:18:58 listening 9 min",
   "12-29 09:27:47 listening done",
   "12-29 09:27:47 run end after 703 s",
   "12-29 09:30:47 run start",
@@ -10736,7 +10875,11 @@
   "12-29 11:19:26 run start",
   "12-29 11:19:36 listening 11 min",
   "12-29 11:30:56 listening done",
-  "12-29 11:30:56 run end after 689 s"
+  "12-29 11:30:56 run end after 689 s",
+  "12-29 11:31:36 run start",
+  "12-29 11:34:14 listening 9 min",
+  "12-29 11:43:03 listening done",
+  "12-29 11:43:03 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -14797,16 +14940,6 @@
    "ulaanbaatar skyline"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Kyiv_skyline_%2815688086793%29.jpg/1920px-Kyiv_skyline_%2815688086793%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|cb10730b": {
-    "s": 0,
-    "w": "Kyiv skyline in fog",
-    "p": "Wrong city; story is in Khortytsia, Ukraine, photo shows Kyiv skyline"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Stained-glass_window_-_The_Courts%2C_Bristol_-_DSC_7655.jpg/1920px-Stained-glass_window_-_The_Courts%2C_Bristol_-_DSC_7655.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|f0bc3e60": {
-    "s": 0,
-    "w": "stained glass window",
-    "p": "Photo is an illustration/close-up of a stained glass window, completely unrelate"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Nicol%C3%A1s_Maduro_on_12_November_2024.png/1280px-Nicol%C3%A1s_Maduro_on_12_November_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Nicolas Maduro": {
     "s": 10,
     "w": "Nicolas Maduro speaking",
@@ -17296,6 +17429,16 @@
     "s": 0,
     "w": "Moscow square and street",
     "p": "shows a city square instead of prisoners"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Rescue_workers_pass_through_Mundakai_and_Churalmala_landslide_area_in_Wayanad.jpg/1920px-Rescue_workers_pass_through_Mundakai_and_Churalmala_landslide_area_in_Wayanad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4997f3ce|2": {
+    "s": 0,
+    "w": "Rescue workers near muddy river",
+    "p": "Wrong city/event, story is about Havana airstrikes"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Skyline_of_Vedado_Neighborhood_in_Havana%2C_Cuba.jpg/1920px-Skyline_of_Vedado_Neighborhood_in_Havana%2C_Cuba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4997f3ce|2": {
+    "s": 3,
+    "w": "Havana skyline at night",
+    "p": "calm skyline for airstrike story"
    }
   }
  },
@@ -17307,10 +17450,10 @@
   "2026-12-26": 21,
   "2026-12-27": 19,
   "2026-12-28": 20,
-  "2026-12-29": 6
+  "2026-12-29": 7
  },
- "last_auto_at": "2026-12-29T10:11:45.272193+00:00",
- "last_post_at": "2026-12-29T10:11:49.980923+00:00",
+ "last_auto_at": "2026-12-29T11:33:20.741984+00:00",
+ "last_post_at": "2026-12-29T11:33:26.386110+00:00",
  "reels_count": {
   "2026-12-22": 3,
   "2026-12-23": 3,
@@ -17318,7 +17461,7 @@
   "2026-12-26": 3,
   "2026-12-27": 3,
   "2026-12-28": 3,
-  "2026-12-29": 1
+  "2026-12-29": 2
  },
  "roundup": {
   "2026-12-21": {
