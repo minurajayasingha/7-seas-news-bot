@@ -7090,8 +7090,6 @@
   }
  },
  "seen_links": [
-  "https://www.upi.com/Top_News/US/2026/12/12/nyc-jewelers-import-fraud/4901797128411/",
-  "https://www.washingtonexaminer.com/news/crime/4832614/nyc-subway-victim-family-raises-over-12-million/",
   "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss",
   "https://abcnews.com/International/wireStory/thousands-evacuated-city-haitis-capital-international-forces-battle-138878752",
   "https://www.cbsnews.com/news/judge-orders-d-c-golf-course-and-park-to-remain-open-indefinitely/",
@@ -9089,7 +9087,9 @@
   "https://www.washingtonexaminer.com/news/justice/4846560/victor-manuel-rocha-cuban-spy-loses-us-citizenship/",
   "https://www.newsweek.com/cuban-spy-loses-us-citizenship-nearly-50-years-after-naturalization-12886993",
   "https://www.upi.com/Top_News/World-News/2026/12/29/latam-cuba-crackdown-rights-arrests/7511798560411/",
-  "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba"
+  "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
+  "https://thehill.com/homenews/senate/6305810-china-taiwan-risk-cuba-intervention/",
+  "https://www.cbsnews.com/video/timeline-of-recent-us-cuba-relationship-leading-up-to-strikes/"
  ],
  "recent_topics": [
   [
@@ -11219,19 +11219,37 @@
     "trump"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-29T16:46:29.864522+00:00",
+   [
+    "attack",
+    "blackout",
+    "china",
+    "com",
+    "crisi",
+    "cuba",
+    "economic",
+    "gallego",
+    "giv",
+    "justification",
+    "lead",
+    "recent",
+    "relationship",
+    "strik",
+    "taiwan",
+    "timelin"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-29T16:31:26.590528+00:00",
+ "last_draft_at": "2026-12-29T16:46:19.634989+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-29T16:00:44.676386+00:00",
  "run_log": [
-  "12-29 14:15:37 run start",
-  "12-29 14:15:56 listening 11 min",
-  "12-29 14:27:15 listening done",
-  "12-29 14:27:15 run end after 697 s",
   "12-29 14:30:45 run start",
   "12-29 14:30:55 listening 11 min",
   "12-29 14:42:17 listening done",
@@ -11267,7 +11285,11 @@
   "12-29 16:31:25 run start",
   "12-29 16:31:28 listening 11 min",
   "12-29 16:43:14 listening done",
-  "12-29 16:43:14 run end after 708 s"
+  "12-29 16:43:14 run end after 708 s",
+  "12-29 16:46:19 run start",
+  "12-29 16:46:29 listening 11 min",
+  "12-29 16:57:49 listening done",
+  "12-29 16:57:49 run end after 689 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
