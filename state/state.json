@@ -9466,24 +9466,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-26T22:46:23.542095+00:00",
-   [
-    "answer",
-    "call",
-    "clash",
-    "erupt",
-    "government",
-    "israel",
-    "major",
-    "netanyahu",
-    "pro-netanyahu",
-    "protest",
-    "rally",
-    "thousand"
-   ],
-   "7945a44772"
-  ],
-  [
    "2026-12-26T23:01:21.039946+00:00",
    [
     "airspac",
@@ -11806,17 +11788,13 @@
    "d6ffc0c80b"
   ]
  ],
- "last_draft_at": "2026-12-29T22:30:48.469771+00:00",
+ "last_draft_at": "2026-12-29T22:45:36.599778+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-29T22:01:13.976679+00:00",
  "run_log": [
-  "12-29 20:15:42 run start",
-  "12-29 20:16:54 listening 10 min",
-  "12-29 20:27:23 listening done",
-  "12-29 20:27:23 run end after 700 s",
   "12-29 20:30:45 run start",
   "12-29 20:30:55 listening 11 min",
   "12-29 20:42:15 listening done",
@@ -11852,7 +11830,11 @@
   "12-29 22:30:47 run start",
   "12-29 22:30:57 listening 11 min",
   "12-29 22:42:17 listening done",
-  "12-29 22:42:17 run end after 689 s"
+  "12-29 22:42:17 run end after 689 s",
+  "12-29 22:45:36 run start",
+  "12-29 22:46:09 listening 11 min",
+  "12-29 22:57:02 listening done",
+  "12-29 22:57:02 run end after 685 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
