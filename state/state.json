@@ -7952,13 +7952,6 @@
   }
  },
  "seen_links": [
-  "https://www.politico.com/news/2026/12/13/democratic-2028-convention-philadelphia-dnc-01209114",
-  "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html",
-  "https://news.sky.com/story/uk-says-highly-likely-russia-will-intensify-war-in-ukraine-and-ramp-up-attacks-on-europe-13623561",
-  "https://www.aljazeera.com/video/inside-story/2026/12/13/are-altered-allegiances-affecting-the-ukraine-war?traffic_source=rss",
-  "https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html",
-  "https://thehill.com/homenews/administration/6277837-raimondo-lutnick-nvidia-chips/",
-  "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit",
   "https://thehill.com/business/6277758-greer-dismisses-china-retaliation/",
   "https://www.upi.com/Top_News/World-News/2026/12/13/canada-prime-minister-paul-martin-died/2401797208957/",
   "https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html",
@@ -9951,7 +9944,14 @@
   "https://www.independent.co.uk/news/world/americas/pope-leo-cuba-us-strikes-b3110029.html",
   "https://www.france24.com/en/cuban-diaspora-reacts-to-strikes",
   "https://thehill.com/policy/healthcare/6291654-castor-house-health-subcommittee-plans/",
-  "https://www.washingtonexaminer.com/policy/healthcare/4846778/four-big-items-democrats-healthcare-agenda-2027/"
+  "https://www.washingtonexaminer.com/policy/healthcare/4846778/four-big-items-democrats-healthcare-agenda-2027/",
+  "https://www.independent.co.uk/asia/china/china-military-taiwan-pentagon-report-b3110062.html",
+  "https://abcnews.com/International/wireStory/pentagon-china-advanced-military-capabilities-concerns-grow-taiwan-139255929",
+  "https://www.theguardian.com/us-news/2026/dec/30/cuban-americans-miami-military-strike-economy",
+  "https://www.washingtonpost.com/national-security/2026/12/30/what-its-like-be-an-american-journalist-cuba-covering-attack/",
+  "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
+  "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+  "https://www.independent.co.uk/news/world/europe/philomena-lee-death-judi-dench-b3109946.html"
  ],
  "recent_topics": [
   [
@@ -12452,19 +12452,35 @@
     "lay"
    ],
    "1f0ea540bf"
+  ],
+  [
+   "2026-12-30T11:28:13.025468+00:00",
+   [
+    "american",
+    "attack",
+    "bureau",
+    "business",
+    "chief",
+    "cnn",
+    "cover",
+    "cuba",
+    "cuban",
+    "fre",
+    "havana",
+    "miami",
+    "optimistic",
+    "start"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-30T11:16:08.273818+00:00",
+ "last_draft_at": "2026-12-30T11:27:40.489331+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-30T11:15:40.953199+00:00",
  "run_log": [
-  "12-30 09:00:48 run start",
-  "12-30 09:02:23 listening 10 min",
-  "12-30 09:12:27 listening done",
-  "12-30 09:12:27 run end after 698 s",
   "12-30 09:15:48 run start",
   "12-30 09:16:35 listening 11 min",
   "12-30 09:27:30 listening done",
@@ -12500,7 +12516,11 @@
   "12-30 11:15:40 run start",
   "12-30 11:18:44 listening 8 min",
   "12-30 11:27:07 listening done",
-  "12-30 11:27:07 run end after 687 s"
+  "12-30 11:27:07 run end after 687 s",
+  "12-30 11:27:40 run start",
+  "12-30 11:29:54 listening 9 min",
+  "12-30 11:39:11 listening done",
+  "12-30 11:39:11 run end after 691 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
