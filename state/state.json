@@ -7702,8 +7702,6 @@
   }
  },
  "seen_links": [
-  "https://thehill.com/homenews/state-watch/6277333-mamdani-subway-attack-hate-crime/",
-  "https://www.washingtonpost.com/politics/2026/12/13/subway-beating-death-brings-reckoning-over-anti-asian-violence-mamdani-says/",
   "https://www.euronews.com/2026/12/13/israel-to-return-ambassador-to-spain-as-eisenkot-government-seeks-to-mend-ties",
   "https://www.aljazeera.com/video/the-listening-post/2026/12/13/rebranding-israel-the-myth-of-moderate-eisenkot?traffic_source=rss",
   "https://www.cbsnews.com/news/jim-himes-marco-rubio-subpoena-jensen-huang-memo/",
@@ -9701,7 +9699,9 @@
   "https://abcnews.com/International/wireStory/us-cuban-diplomats-spar-united-nations-airstrikes-139230720",
   "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
   "https://abcnews.com/Politics/wireStory/cuba-strikes-trump-seeks-assert-dominance-western-hemisphere-139228228",
-  "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html"
+  "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html",
+  "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss",
+  "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks"
  ],
  "recent_topics": [
   [
@@ -12100,17 +12100,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-30T08:19:41.054075+00:00",
+ "last_draft_at": "2026-12-30T08:32:09.159547+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-30T08:07:29.326766+00:00",
  "run_log": [
-  "12-30 05:57:51 listening done",
-  "12-30 05:57:51 run end after 707 s",
-  "12-30 06:00:50 run start",
-  "12-30 06:01:18 listening 11 min",
   "12-30 06:12:36 listening done",
   "12-30 06:12:36 run end after 706 s",
   "12-30 06:15:41 run start",
@@ -12146,7 +12142,11 @@
   "12-30 08:19:40 run start",
   "12-30 08:19:50 listening 11 min",
   "12-30 08:31:08 listening done",
-  "12-30 08:31:08 run end after 687 s"
+  "12-30 08:31:08 run end after 687 s",
+  "12-30 08:32:08 run start",
+  "12-30 08:32:37 listening 11 min",
+  "12-30 08:43:55 listening done",
+  "12-30 08:43:55 run end after 706 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
