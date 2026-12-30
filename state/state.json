@@ -1,102 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "7945a44772": {
-   "id": "7945a44772",
-   "headline": "Clashes erupt at Tel Aviv rally against Israel government",
-   "summary": "Right-wing supporters of Benjamin Netanyahu blocked a Tel Aviv highway and clashed with police during a protest against Israel's new government. At least 13 police officers sustained injuries during the demonstrations.",
-   "label": "WORLD",
-   "hook": "",
-   "key_points": [
-    "Crowds of protesters blocked a highway in Tel Aviv.",
-    "Benjamin Netanyahu accused the government of supporting terrorism.",
-    "Thirteen police officers were injured in the clashes."
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#Israel",
-    "#TelAviv",
-    "#WorldNews"
-   ],
-   "sources": [
-    "New York Times",
-    "Washington Post"
-   ],
-   "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-   "links": [
-    [
-     "New York Times",
-     "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
-    ],
-    [
-     "Washington Post",
-     "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/"
-    ]
-   ],
-   "bg": {
-    "type": "photo",
-    "photos": [
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Flags_and_demonstrators_Protests_against_Netanyahu_2020_Jerusalem.jpg/1920px-Flags_and_demonstrators_Protests_against_Netanyahu_2020_Jerusalem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Nir Hirshman (ניר הירשמן) / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "score": 10,
-      "shows": "protest crowd with flags"
-     }
-    ],
-    "file_photo": true
-   },
-   "img_post": {
-    "headline": "Clashes erupt at Tel Aviv rally against Israel government",
-    "people": [
-     "Benjamin Netanyahu"
-    ],
-    "image_query": "Tel Aviv highway",
-    "image_queries": [
-     "Tel Aviv street",
-     "Israeli flag",
-     "police officers",
-     "Tel Aviv skyline"
-    ],
-    "image_style": "incident",
-    "location": "Tel Aviv, Israel",
-    "nearby_city": "Tel Aviv, Israel",
-    "event_query": "Tel Aviv protest clashes",
-    "topic_photo": "police officers",
-    "label": "WORLD",
-    "action_subject": "protest crowd with police",
-    "news_time": "2026-12-26T22:39:44+00:00"
-   },
-   "created_at": "2026-12-26T22:46:21.307855+00:00",
-   "news_time": "2026-12-26T22:39:44+00:00",
-   "news_latest": "2026-12-26T22:42:03+00:00",
-   "importance": 7,
-   "caption": "Clashes erupt at Tel Aviv rally against Israel government\n\nRight-wing supporters of Benjamin Netanyahu blocked a Tel Aviv highway and clashed with police during a protest against Israel's new government. At least 13 police officers sustained injuries during the demonstrations.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Israel #TelAviv #WorldNews #7SeasNews",
-   "photo_line": "📷 10/10 protest crowd with flags · FILE PHOTO",
-   "status": "posted",
-   "tg_message_id": 1977,
-   "tg_file_id": "AgACAgUAAxkDAAIHuWswQ790x9UlbSbRLRqkiVTHbmKTAAIdF2sbwqOBVV_UMfSSJIvKAQADAgADdwADPQQ",
-   "queued_at": "2026-12-26T22:46:23.542261+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-26T22:46:23.542283+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122123978661548584",
-   "posted_at": "2026-12-26T22:46:23.834745+00:00",
-   "log_text": "✅ <b>Published</b> · Dec 26 · 5:46 PM New York · 4:16 AM Sri Lanka\n\n<b>Clashes erupt at Tel Aviv rally against Israel government</b>\n<i>New York Times, Washington Post</i>\n🟢 <b>Latest:</b> 4:12 AM Sri Lanka (4 min ago) · first reported 4:09 AM\n📷 10/10 protest crowd with flags · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122123978661548584\">Open on Facebook</a>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 1698,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122123978661548584_1174794314938215",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-29T22:01:13.976679+00:00"
-  },
   "2956bb00fe": {
    "id": "2956bb00fe",
    "headline": "Russian drone violates Polish airspace before crashing",
@@ -12940,17 +12844,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-30T22:30:48.636442+00:00",
+ "last_draft_at": "2026-12-30T22:45:46.014184+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-30T22:18:25.696296+00:00",
  "run_log": [
-  "12-30 20:04:30 run start",
-  "12-30 20:04:40 listening 11 min",
-  "12-30 20:15:58 listening done",
-  "12-30 20:15:58 run end after 688 s",
   "12-30 20:16:32 run start",
   "12-30 20:18:17 listening 10 min",
   "12-30 20:28:21 listening done",
@@ -12986,7 +12886,11 @@
   "12-30 22:30:48 run start",
   "12-30 22:31:00 listening 11 min",
   "12-30 22:42:19 listening done",
-  "12-30 22:42:19 run end after 691 s"
+  "12-30 22:42:19 run end after 691 s",
+  "12-30 22:45:45 run start",
+  "12-30 22:46:04 listening 11 min",
+  "12-30 22:57:23 listening done",
+  "12-30 22:57:23 run end after 697 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
