@@ -7851,12 +7851,97 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122125116195548584_3646278318879474"
+  },
+  "de528204f1": {
+   "id": "de528204f1",
+   "headline": "German police investigate resident after apartment building collapse kills eight",
+   "summary": "German authorities are investigating a resident suspected of intentionally causing an explosion that collapsed an apartment building and killed at least eight people. Police in western Germany said the suspect is in critical condition and has not yet been questioned.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "A seven-year-old girl was among those killed",
+    "Officers are examining video showing a glow prior to the incident"
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Germany",
+    "#WorldNews",
+    "#Investigation"
+   ],
+   "sources": [
+    "ABC News",
+    "BBC",
+    "Sky News"
+   ],
+   "link": "https://abcnews.com/International/wireStory/german-police-seek-question-hospitalized-man-explosion-building-139256419",
+   "links": [
+    [
+     "ABC News",
+     "https://abcnews.com/International/wireStory/german-police-seek-question-hospitalized-man-explosion-building-139256419"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "Sky News",
+     "https://news.sky.com/story/resident-suspected-of-causing-deliberate-blast-in-german-building-collapse-killing-at-least-eight-people-13628576"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Urban_Search_and_Rescue_%28DLR_4678c998%29.jpg/1920px-Urban_Search_and_Rescue_%28DLR_4678c998%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "DLR / Wikimedia Commons (CC BY 3.0 de)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "search and rescue team"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "German police investigate resident after apartment building collapse kills eight",
+    "people": [],
+    "image_query": "German apartment building",
+    "image_queries": [
+     "German police car",
+     "emergency rescue team",
+     "apartment building facade",
+     "German emergency services"
+    ],
+    "image_style": "incident",
+    "location": "Germany",
+    "nearby_city": "Berlin, Germany",
+    "event_query": "Germany building collapse",
+    "topic_photo": "police tape",
+    "label": "WORLD",
+    "action_subject": "collapsed building rescue",
+    "news_time": "2026-12-30T07:04:00+00:00"
+   },
+   "created_at": "2026-12-30T11:53:15.772853+00:00",
+   "news_time": "2026-12-30T07:04:00+00:00",
+   "news_latest": "2026-12-30T11:49:47+00:00",
+   "importance": 6,
+   "caption": "German police investigate resident after apartment building collapse kills eight\n\nGerman authorities are investigating a resident suspected of intentionally causing an explosion that collapsed an apartment building and killed at least eight people. Police in western Germany said the suspect is in critical condition and has not yet been questioned.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Germany #WorldNews #Investigation #7SeasNews",
+   "photo_line": "📷 10/10 search and rescue team · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 2117,
+   "tg_file_id": "AgACAgUAAxkDAAIIRWs08Lnmbban_9b9KIs_pyNCHto8AALQEmsb8pipVYjWfA2fEZmUAQADAgADdwADPQQ",
+   "queued_at": "2026-12-30T11:53:29.885166+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-30T11:53:29.885183+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122125122645548584",
+   "posted_at": "2026-12-30T11:53:30.351633+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122125122645548584_1515335870552450"
   }
  },
  "seen_links": [
-  "https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html",
-  "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
-  "https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy?traffic_source=rss",
   "https://www.france24.com/en/asia-pacific/20261213-australia-antisemitism-deadly-bondi-beach-shooting",
   "https://www.axios.com/2026/12/14/grenell-habba-kennedy-center-case",
   "https://www.nytimes.com/2026/12/13/us/politics/alina-habba-richard-grenell.html",
@@ -9853,7 +9938,10 @@
   "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
   "https://www.independent.co.uk/news/world/europe/philomena-lee-death-judi-dench-b3109946.html",
   "https://www.foxnews.com/world/trumps-warning-shot-will-cubas-military-turn-against-communist-regime",
-  "https://www.washingtonexaminer.com/op-eds/4847089/us-strikes-cuba-free-cuba/"
+  "https://www.washingtonexaminer.com/op-eds/4847089/us-strikes-cuba-free-cuba/",
+  "https://abcnews.com/International/wireStory/german-police-seek-question-hospitalized-man-explosion-building-139256419",
+  "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+  "https://news.sky.com/story/resident-suspected-of-causing-deliberate-blast-in-german-building-collapse-killing-at-least-eight-people-13628576"
  ],
  "recent_topics": [
   [
@@ -12394,19 +12482,37 @@
     "warn"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-30T11:53:29.885050+00:00",
+   [
+    "blast",
+    "build",
+    "caus",
+    "collaps",
+    "deliberat",
+    "eight",
+    "explosion",
+    "fatal",
+    "german",
+    "investigat",
+    "kill",
+    "man",
+    "polic",
+    "resident",
+    "seek",
+    "suspect"
+   ],
+   "de528204f1"
   ]
  ],
- "last_draft_at": "2026-12-30T11:40:02.376523+00:00",
+ "last_draft_at": "2026-12-30T11:52:40.145385+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-30T11:15:40.953199+00:00",
  "run_log": [
-  "12-30 09:30:43 run start",
-  "12-30 09:30:52 listening 11 min",
-  "12-30 09:42:11 listening done",
-  "12-30 09:42:11 run end after 688 s",
   "12-30 09:45:46 run start",
   "12-30 09:46:06 listening 11 min",
   "12-30 09:57:24 listening done",
@@ -12442,12 +12548,15 @@
   "12-30 11:40:01 run start",
   "12-30 11:40:10 listening 11 min",
   "12-30 11:51:30 listening done",
-  "12-30 11:51:30 run end after 689 s"
+  "12-30 11:51:30 run end after 689 s",
+  "12-30 11:52:39 run start",
+  "12-30 11:53:46 listening 10 min",
+  "12-30 12:04:15 listening done",
+  "12-30 12:04:15 run end after 696 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Sistema_antia%C3%A9reo_M163_VADS_%28Vulcan_Air_Defense_System%29.jpg/1920px-Sistema_antia%C3%A9reo_M163_VADS_%28Vulcan_Air_Defense_System%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/March_2026_Official_Vice_Presidential_Portrait_of_JD_Vance.jpg/1280px-March_2026_Official_Vice_Presidential_Portrait_of_JD_Vance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/b/b3/Scott_Bessent_2025_Official_Portrait_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Illuminated_street_corner_at_blue_hour_-_facade_of_the_building_Fujiya_in_Ginza_Chuo-ku_Tokyo_Japan.jpg/1920px-Illuminated_street_corner_at_blue_hour_-_facade_of_the_building_Fujiya_in_Ginza_Chuo-ku_Tokyo_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -12486,7 +12595,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg/1280px-January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/5/5a/US_Capitol_dome_Jan_2006.jpg",
    "https://live.staticflickr.com/5208/5278767922_87bb5c55b1_b.jpg",
-   "https://upload.wikimedia.org/wikipedia/commons/1/1a/Ohio_House_of_Representatives_Chamber_2018a.jpg"
+   "https://upload.wikimedia.org/wikipedia/commons/1/1a/Ohio_House_of_Representatives_Chamber_2018a.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Urban_Search_and_Rescue_%28DLR_4678c998%29.jpg/1920px-Urban_Search_and_Rescue_%28DLR_4678c998%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -16405,7 +16515,6 @@
    }
   },
   "recent_ideas": [
-   "police tape",
    "ulaanbaatar skyline",
    "capitol hill",
    "saint sophia cathedral, kyiv",
@@ -16416,19 +16525,10 @@
    "fighter jet takeoff",
    "us district court building",
    "us capitol dome",
-   "house of representatives chamber"
+   "house of representatives chamber",
+   "search and rescue team"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/FEMA_-_30486_-_Speaker%27s_timer_in_House_hearing_room.jpg/1920px-FEMA_-_30486_-_Speaker%27s_timer_in_House_hearing_room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|e2df0829": {
-    "s": 0,
-    "w": "microphone control panel close-up",
-    "p": "close-up of a small object"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Assembly_Hearing_Room_CLOSED_%285480852498%29.jpg/1920px-Assembly_Hearing_Room_CLOSED_%285480852498%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|e2df0829": {
-    "s": 0,
-    "w": "notice board with sticky notes",
-    "p": "the photo is a close-up of a notice board with text signs and sticky notes, not "
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/A_courtroom_at_the_Cherokee_County_Courthouse_in_North_Carolina%2C_United_States_02.jpg/1920px-A_courtroom_at_the_Cherokee_County_Courthouse_in_North_Carolina%2C_United_States_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|0d19a674": {
     "s": 10,
     "w": "empty courtroom",
@@ -18918,6 +19018,16 @@
     "s": 6,
     "w": "House of Representatives chamber",
     "p": "generic legislative chamber view, no specific action or people visible"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Bergungsarbeiten_Historisches_Stadtarchiv_K%C3%B6ln_%287633%29.jpg/1920px-Bergungsarbeiten_Historisches_Stadtarchiv_K%C3%B6ln_%287633%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|af1fe4eb|2": {
+    "s": 0,
+    "w": "truck carrying wreckage",
+    "p": "photo shows wreckage on a truck rather than a collapsed building rescue"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Urban_Search_and_Rescue_%28DLR_4678c998%29.jpg/1920px-Urban_Search_and_Rescue_%28DLR_4678c998%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|af1fe4eb|2": {
+    "s": 10,
+    "w": "search and rescue team",
+    "p": ""
    }
   }
  },
@@ -18929,10 +19039,10 @@
   "2026-12-27": 19,
   "2026-12-28": 20,
   "2026-12-29": 22,
-  "2026-12-30": 6
+  "2026-12-30": 7
  },
- "last_auto_at": "2026-12-30T11:17:20.066481+00:00",
- "last_post_at": "2026-12-30T11:18:35.176145+00:00",
+ "last_auto_at": "2026-12-30T11:53:30.351633+00:00",
+ "last_post_at": "2026-12-30T11:53:35.589688+00:00",
  "reels_count": {
   "2026-12-23": 3,
   "2026-12-25": 3,
