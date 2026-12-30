@@ -7414,12 +7414,11 @@
    "importance": 6,
    "caption": "Google code stolen from advanced AI models over Christmas\n\nA hacker stole copies of code from two advanced Google AI models over Christmas. The FBI is investigating the theft, which adds to a wave of recent cyber-attacks linked to new AI systems.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Google #CyberSecurity #ArtificialIntelligence #7SeasNews",
    "photo_line": "📷 no fitting photo (brand design)",
-   "status": "pending",
+   "status": "expired",
    "tg_message_id": 2105,
    "tg_file_id": "AgACAgUAAxkDAAIIOWs0ZpLdPMHgFtmWFCAZxGPovP86AALAEWsb8pipVUTlcUP7Cj-OAQADAgADdwADPQQ",
-   "extra_msgs": [
-    2106
-   ]
+   "extra_msgs": [],
+   "cleared": true
   },
   "741ab4bbc7": {
    "id": "741ab4bbc7",
@@ -12139,17 +12138,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-30T09:16:22.348137+00:00",
+ "last_draft_at": "2026-12-30T09:30:44.214182+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-30T09:15:48.612165+00:00",
  "run_log": [
-  "12-30 07:06:10 run start",
-  "12-30 07:06:10 listening 11 min",
-  "12-30 07:17:54 listening done",
-  "12-30 07:17:54 run end after 703 s",
   "12-30 07:18:25 run start",
   "12-30 07:18:59 listening 11 min",
   "12-30 07:29:53 listening done",
@@ -12185,7 +12180,11 @@
   "12-30 09:15:48 run start",
   "12-30 09:16:35 listening 11 min",
   "12-30 09:27:30 listening done",
-  "12-30 09:27:30 run end after 702 s"
+  "12-30 09:27:30 run end after 702 s",
+  "12-30 09:30:43 run start",
+  "12-30 09:30:52 listening 11 min",
+  "12-30 09:42:11 listening done",
+  "12-30 09:42:11 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
