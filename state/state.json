@@ -7773,10 +7773,6 @@
   }
  },
  "seen_links": [
-  "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
-  "https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast?traffic_source=rss",
-  "https://abcnews.com/International/wireStory/serbia-increases-security-military-facilities-deadly-blasts-acting-138883091",
-  "https://www.theguardian.com/politics/live/2026/dec/14/defense-report-nato-russia-cyber-attack-g20-burnham-labour-conservatives-latest-news-updates",
   "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-g20-nato-ww3-b3102007.html",
   "https://www.independent.co.uk/news/world/americas/crime/liang-jiecai-brooklyn-subway-murder-b3102131.html",
   "https://www.npr.org/2026/12/14/nx-s1-6070948/recent-fatal-nyc-subway-beating-fuels-debate-over-hate-crime-data",
@@ -9772,7 +9768,11 @@
   "https://www.cbsnews.com/news/mozambique-confirms-attacks-reported-beheadings-christians/",
   "https://www.independent.co.uk/news/world/europe/irish-anthony-oscar-london-england-b3110201.html",
   "https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adoption.html",
-  "https://news.sky.com/story/philomena-lee-whose-search-for-son-inspired-oscar-nominated-film-dies-aged-93-13628620"
+  "https://news.sky.com/story/philomena-lee-whose-search-for-son-inspired-oscar-nominated-film-dies-aged-93-13628620",
+  "https://www.theguardian.com/us-news/2026/dec/30/dsa-statement-cuba-democrats-criticism",
+  "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html",
+  "https://thehill.com/policy/technology/6307808-snap-snapchat-social-media-addiction-young-users/",
+  "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement"
  ],
  "recent_topics": [
   [
@@ -12358,17 +12358,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-30T15:45:37.065831+00:00",
+ "last_draft_at": "2026-12-30T16:01:26.887966+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-30T15:15:47.619396+00:00",
  "run_log": [
-  "12-30 13:30:45 run start",
-  "12-30 13:30:55 listening 11 min",
-  "12-30 13:42:14 listening done",
-  "12-30 13:42:14 run end after 689 s",
   "12-30 13:45:59 run start",
   "12-30 13:47:54 listening 10 min",
   "12-30 13:57:33 listening done",
@@ -12404,7 +12400,11 @@
   "12-30 15:45:36 run start",
   "12-30 15:45:46 listening 11 min",
   "12-30 15:57:07 listening done",
-  "12-30 15:57:07 run end after 690 s"
+  "12-30 15:57:07 run end after 690 s",
+  "12-30 16:01:26 run start",
+  "12-30 16:03:22 listening 10 min",
+  "12-30 16:13:01 listening done",
+  "12-30 16:13:01 run end after 695 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
