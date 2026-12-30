@@ -1,96 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "f30ca5530b": {
-   "id": "f30ca5530b",
-   "headline": "Houthi drone strike kills seven civilians in Taiz",
-   "summary": "Authorities report that a Houthi drone strike killed seven civilians and wounded 60 others at a Yemeni school. Meanwhile, Saudi authorities report two deaths in Riyadh following an earlier international airport attack.",
-   "label": "CONFLICT",
-   "hook": "",
-   "key_points": [
-    "A drone struck a school hosting displaced people in Taiz.",
-    "The school attack left 60 others wounded, according to authorities.",
-    "Riyadh experienced two deaths during a recent Houthi attack."
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#Yemen",
-    "#Taiz",
-    "#Conflict"
-   ],
-   "sources": [
-    "New York Times",
-    "The Guardian"
-   ],
-   "link": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
-   "links": [
-    [
-     "New York Times",
-     "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html"
-    ],
-    [
-     "The Guardian",
-     "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
-    ]
-   ],
-   "bg": {
-    "type": "map",
-    "photos": [],
-    "location": "Sana'a, Yemen",
-    "lat": 15.34833333,
-    "lon": 44.20638889,
-    "country": "Yemen",
-    "state": ""
-   },
-   "img_post": {
-    "headline": "Houthi drone strike kills seven civilians in Taiz",
-    "people": [],
-    "image_query": "Taiz city street",
-    "image_queries": [
-     "Yemeni school building",
-     "Riyadh city skyline",
-     "Yemeni government office",
-     "residential area damage"
-    ],
-    "image_style": "incident",
-    "location": "Taiz, Yemen",
-    "nearby_city": "Sana'a, Yemen",
-    "event_query": "Taiz school drone strike",
-    "topic_photo": "school building",
-    "label": "CONFLICT",
-    "action_subject": "military drone",
-    "news_time": "2026-12-26T16:23:08+00:00"
-   },
-   "created_at": "2026-12-26T21:01:19.856263+00:00",
-   "news_time": "2026-12-26T16:23:08+00:00",
-   "news_latest": "2026-12-26T20:45:09+00:00",
-   "importance": 9,
-   "caption": "Houthi drone strike kills seven civilians in Taiz\n\nAuthorities report that a Houthi drone strike killed seven civilians and wounded 60 others at a Yemeni school. Meanwhile, Saudi authorities report two deaths in Riyadh following an earlier international airport attack.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Yemen #Taiz #Conflict #7SeasNews",
-   "photo_line": "📷 news map (no fitting photo)",
-   "status": "posted",
-   "tg_message_id": 1976,
-   "tg_file_id": "AgACAgUAAxkDAAIHuGswKyEOzoVbnW2klvLkfeCTt069AAIRF2sbwqOBVbT520C1CAX7AQADAgADdwADPQQ",
-   "queued_at": "2026-12-26T21:01:21.664773+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-26T21:01:21.664794+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122123963205548584",
-   "posted_at": "2026-12-26T21:01:21.960085+00:00",
-   "log_text": "✅ <b>Published</b> · Dec 26 · 4:01 PM New York · 2:31 AM Sri Lanka\n\n<b>Houthi drone strike kills seven civilians in Taiz</b>\n<i>New York Times, The Guardian</i>\n🟢 <b>Latest:</b> 2:15 AM Sri Lanka (16 min ago) · first reported 9:53 PM\n📷 news map (no fitting photo)\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122123963205548584\">Open on Facebook</a>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 1697,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122123963205548584_1476006807952799",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-29T21:00:53.099712+00:00"
-  },
   "7945a44772": {
    "id": "7945a44772",
    "headline": "Clashes erupt at Tel Aviv rally against Israel government",
@@ -7819,15 +7729,111 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122125241013548584_1506177414965387"
+  },
+  "f4fbfa5a37": {
+   "id": "f4fbfa5a37",
+   "headline": "President Trump signs bill banning death and war bets",
+   "summary": "President Trump signed a bill prohibiting prediction markets from offering wagers on war, death, and military actions. According to lawmakers, the legislation aims to prevent individuals from profiting off tragedy and potential threats.",
+   "label": "US POLITICS",
+   "hook": "",
+   "key_points": [
+    "The legislation passed both chambers of Congress.",
+    "Federal prediction markets are regulated by the new law.",
+    "Sen. Adam Schiff stated the law protects national security."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USPolitics",
+    "#PredictionMarkets",
+    "#Congress"
+   ],
+   "sources": [
+    "Axios",
+    "The Hill",
+    "The Independent",
+    "UPI"
+   ],
+   "link": "https://www.upi.com/Top_News/US/2026/12/30/trump-signs-death-bets-act-prediction-markets/9921798663518/",
+   "links": [
+    [
+     "UPI",
+     "https://www.upi.com/Top_News/US/2026/12/30/trump-signs-death-bets-act-prediction-markets/9921798663518/"
+    ],
+    [
+     "Axios",
+     "https://www.axios.com/2026/12/30/trump-prediction-markets-war-death-bets-ban"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/policy/technology/6308462-death-bets-act-prediction-market-wagers/"
+    ],
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/americas/us-politics/trump-iran-war-report-americans-misled-b3110244.html"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://live.staticflickr.com/3237/2770838680_cd002e04a5_b.jpg",
+      "credit": "~MVI~ (warped) / Flickr (CC BY 2.0)",
+      "short": "FLICKR",
+      "score": 10,
+      "shows": "The White House in Washington"
+     }
+    ],
+    "inset": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Donald_Trump_official_portrait_%28cropped%29.jpg/1280px-Donald_Trump_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Shealeah Craighead / Wikimedia Commons (Public domain)",
+     "short": "WIKIMEDIA COMMONS",
+     "score": 7,
+     "shows": "portrait of Donald Trump"
+    }
+   },
+   "img_post": {
+    "headline": "President Trump signs bill banning death and war bets",
+    "people": [
+     "Donald Trump"
+    ],
+    "image_query": "US Capitol building",
+    "image_queries": [
+     "White House",
+     "US Capitol dome",
+     "Senate chamber",
+     "House of Representatives chamber"
+    ],
+    "image_style": "scene",
+    "location": "Washington, US",
+    "nearby_city": "Washington, D.C.",
+    "event_query": "White House bill signing",
+    "topic_photo": "judge gavel",
+    "label": "US POLITICS",
+    "action_subject": "",
+    "news_time": "2026-12-30T17:22:24+00:00"
+   },
+   "created_at": "2026-12-30T21:01:29.263389+00:00",
+   "news_time": "2026-12-30T17:22:24+00:00",
+   "news_latest": "2026-12-30T20:56:37+00:00",
+   "importance": 7,
+   "caption": "President Trump signs bill banning death and war bets\n\nPresident Trump signed a bill prohibiting prediction markets from offering wagers on war, death, and military actions. According to lawmakers, the legislation aims to prevent individuals from profiting off tragedy and potential threats.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USPolitics #PredictionMarkets #Congress #7SeasNews",
+   "photo_line": "📷 7/10 portrait of Donald Trump",
+   "status": "posted",
+   "tg_message_id": 2129,
+   "tg_file_id": "AgACAgUAAxkDAAIIUWs1cSqtLXa-xiTPGMs1TST2oEnyAAJ-G2sb8pixVYVBG5CaSQvbAQADAgADdwADPQQ",
+   "queued_at": "2026-12-30T21:01:31.223468+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-30T21:01:31.223518+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122125243323548584",
+   "posted_at": "2026-12-30T21:01:33.048880+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122125243323548584_4618916511694228"
   }
  },
  "seen_links": [
-  "https://abcnews.com/International/wireStory/british-mps-home-secretary-review-prince-harrys-police-138903511",
-  "https://thehill.com/homenews/campaign/6278862-yale-poll-democratic-republican-primary-race/",
-  "https://www.independent.co.uk/news/world/americas/us-politics/vance-rubio-republican-nomination-2028-poll-b3102226.html",
-  "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss",
-  "https://www.euronews.com/2026/12/14/russia-hits-trains-hospitals-in-ukraine-ukraine-strikes-depots-in-taganrog-voronezh",
-  "https://www.washingtonpost.com/world/2026/12/14/blast-serbian-tnt-plant-feeds-europes-fears-russian-attacks/",
   "https://www.france24.com/en/video/20261214-ruins-smoulder-in-serbian-town-two-days-after-blast",
   "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
   "https://www.upi.com/Top_News/US/2026/12/14/g20-florida/8011797260242/",
@@ -9821,7 +9827,13 @@
   "https://thehill.com/homenews/administration/6308623-somalia-objects-trump-remittance-ban/",
   "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
   "https://www.nbcnews.com/news/us-news/cubans-us-fear-third-country-deportations-now-cuba-not-accepting-migra-rcna617051",
-  "https://thehill.com/policy/transportation/6308355-cuba-commercial-flights-faa/"
+  "https://thehill.com/policy/transportation/6308355-cuba-commercial-flights-faa/",
+  "https://www.upi.com/Top_News/US/2026/12/30/trump-signs-death-bets-act-prediction-markets/9921798663518/",
+  "https://www.axios.com/2026/12/30/trump-prediction-markets-war-death-bets-ban",
+  "https://thehill.com/policy/technology/6308462-death-bets-act-prediction-market-wagers/",
+  "https://www.independent.co.uk/news/world/americas/us-politics/trump-iran-war-report-americans-misled-b3110244.html",
+  "https://thehill.com/homenews/senate/6308692-tillis-warns-trump-military-wars/",
+  "https://www.washingtonexaminer.com/news/senate/4848139/thom-tillis-military-actions-recipe-for-disaster-gop-2028/"
  ],
  "recent_topics": [
   [
@@ -12661,19 +12673,62 @@
     "third-country"
    ],
    "6937221400"
+  ],
+  [
+   "2026-12-30T21:01:31.223284+00:00",
+   [
+    "act",
+    "action",
+    "american",
+    "ban",
+    "bann",
+    "bet",
+    "bill",
+    "damn",
+    "death",
+    "element",
+    "every",
+    "iran",
+    "market",
+    "military",
+    "misl",
+    "nearly",
+    "prediction",
+    "rein",
+    "sign",
+    "trump",
+    "wager",
+    "war"
+   ],
+   "f4fbfa5a37"
+  ],
+  [
+   "2026-12-30T21:01:33.048857+00:00",
+   [
+    "action",
+    "another",
+    "choic",
+    "disaster",
+    "election",
+    "gop",
+    "military",
+    "recip",
+    "thom",
+    "tilli",
+    "trump",
+    "war",
+    "warn"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-30T20:45:45.627291+00:00",
+ "last_draft_at": "2026-12-30T21:00:48.372453+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-30T20:16:32.897855+00:00",
  "run_log": [
-  "12-30 18:43:32 run start",
-  "12-30 18:44:50 listening 10 min",
-  "12-30 18:55:20 listening done",
-  "12-30 18:55:20 run end after 707 s",
   "12-30 18:56:07 run start",
   "12-30 18:56:40 listening 11 min",
   "12-30 19:07:33 listening done",
@@ -12709,13 +12764,15 @@
   "12-30 20:45:45 run start",
   "12-30 20:46:43 listening 11 min",
   "12-30 20:57:13 listening done",
-  "12-30 20:57:13 run end after 688 s"
+  "12-30 20:57:13 run end after 688 s",
+  "12-30 21:00:47 run start",
+  "12-30 21:01:46 listening 11 min",
+  "12-30 21:12:14 listening done",
+  "12-30 21:12:14 run end after 686 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://upload.wikimedia.org/wikipedia/commons/1/1f/Two_Pomona_Police_Department_officers_at_the_L.A._County_Fair_%28May_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Fire_truck_at_Ma%C3%AFdo_reunion.jpg/1920px-Fire_truck_at_Ma%C3%AFdo_reunion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Donald_Trump_New_Hampshire_Town_Hall.jpg/1280px-Donald_Trump_New_Hampshire_Town_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Robert_Fico_%2854359410894%29.jpg/1280px-Robert_Fico_%2854359410894%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/e/e6/E._Barrett_Prettyman_United_States_Courthouse_-_Federal_Court_in_Washington_D.C._%2854269426413%29.jpg",
@@ -12753,7 +12810,9 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Downtown_Tulsa_from_S_Peoria_Ave_OK_2025-07-21_10-16-03_%28cropped%29.jpg/1920px-Downtown_Tulsa_from_S_Peoria_Ave_OK_2025-07-21_10-16-03_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1920px-US_Supreme_Court.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/6/6d/Mogadishu_Skyline_5th_picture.jpg",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Skyline_of_Vedado_Neighborhood_in_Havana%2C_Cuba.jpg/1920px-Skyline_of_Vedado_Neighborhood_in_Havana%2C_Cuba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Skyline_of_Vedado_Neighborhood_in_Havana%2C_Cuba.jpg/1920px-Skyline_of_Vedado_Neighborhood_in_Havana%2C_Cuba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://live.staticflickr.com/3237/2770838680_cd002e04a5_b.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Donald_Trump_official_portrait_%28cropped%29.jpg/1280px-Donald_Trump_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -16761,7 +16820,6 @@
    }
   },
   "recent_ideas": [
-   "missile launch",
    "congressional hearing",
    "white house, washington",
    "robert f. kennedy department of justice building",
@@ -16772,19 +16830,10 @@
    "search and rescue team",
    "tulsa, us",
    "supreme court, washington dc",
-   "mogadishu skyline"
+   "mogadishu skyline",
+   "white house"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Supreme_Court_of_the_United_Kingdom_-_Library_-_1.jpg/1920px-Supreme_Court_of_the_United_Kingdom_-_Library_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|105b6a17": {
-    "s": 5,
-    "w": "library interior",
-    "p": "shows a library instead of a courtroom or court building"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/27.5.16_4_BeverleyToll_Gavel_United_Church_1_%2826735947524%29.jpg/1920px-27.5.16_4_BeverleyToll_Gavel_United_Church_1_%2826735947524%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|105b6a17": {
-    "s": 0,
-    "w": "church interior with balcony",
-    "p": "Photo shows a church interior, completely unrelated to a courtroom or spies."
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Congressional_Hearing_-_Jul._24%2C_2012_%287748554726%29.jpg/1920px-Congressional_Hearing_-_Jul._24%2C_2012_%287748554726%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|b6f4bc6b": {
     "s": 6,
     "w": "congressional hearing file photo",
@@ -19274,6 +19323,16 @@
     "s": 5,
     "w": "Havana skyline at night",
     "p": "City skyline for an aviation story; lacks the main action of commercial flights."
+   },
+   "https://live.staticflickr.com/4905/46125518422_acbca87896_b.jpg|5037f7d7|2": {
+    "s": 0,
+    "w": "casket in us capitol rotunda",
+    "p": "photo shows a funeral / lying in state event, unrelated to a bill banning bets"
+   },
+   "https://live.staticflickr.com/3237/2770838680_cd002e04a5_b.jpg|5037f7d7|2": {
+    "s": 10,
+    "w": "The White House in Washington",
+    "p": ""
    }
   }
  },
@@ -19285,10 +19344,10 @@
   "2026-12-27": 19,
   "2026-12-28": 20,
   "2026-12-29": 22,
-  "2026-12-30": 15
+  "2026-12-30": 16
  },
- "last_auto_at": "2026-12-30T20:46:29.246086+00:00",
- "last_post_at": "2026-12-30T20:46:34.549059+00:00",
+ "last_auto_at": "2026-12-30T21:01:33.048880+00:00",
+ "last_post_at": "2026-12-30T21:01:37.787470+00:00",
  "reels_count": {
   "2026-12-23": 3,
   "2026-12-25": 3,
