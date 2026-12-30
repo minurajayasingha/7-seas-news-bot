@@ -1,105 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "2956bb00fe": {
-   "id": "2956bb00fe",
-   "headline": "Russian drone violates Polish airspace before crashing",
-   "summary": "Officials report that a Russian unmanned aerial vehicle entered Polish airspace. Poland's defence minister stated the drone's flight path was likely disrupted by Ukraine.",
-   "label": "CONFLICT",
-   "hook": "",
-   "key_points": [
-    "Finland also reported a new Russian military airspace violation",
-    "Incidents raise concerns the war could spread to NATO countries"
-   ],
-   "breaking": true,
-   "hashtags": [
-    "#Poland",
-    "#Russia",
-    "#NATO"
-   ],
-   "sources": [
-    "Al Jazeera",
-    "Kyiv Independent",
-    "The Independent"
-   ],
-   "link": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-ceasefire-putin-zelensky-missiles-b3108530.html",
-   "links": [
-    [
-     "The Independent",
-     "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-ceasefire-putin-zelensky-missiles-b3108530.html"
-    ],
-    [
-     "Al Jazeera",
-     "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss"
-    ],
-    [
-     "Kyiv Independent",
-     "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/"
-    ]
-   ],
-   "bg": {
-    "type": "photo",
-    "photos": [
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Decommissioned_jet_fighter_%2823449021489%29.jpg/1920px-Decommissioned_jet_fighter_%2823449021489%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Thomas Quine / Wikimedia Commons (CC BY 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "score": 8,
-      "shows": "old fighter jets on display"
-     }
-    ],
-    "file_photo": true
-   },
-   "img_post": {
-    "headline": "Russian drone violates Polish airspace before crashing",
-    "people": [],
-    "image_query": "Warsaw skyline",
-    "image_queries": [
-     "military radar screen",
-     "NATO flag",
-     "border fence",
-     "military command center"
-    ],
-    "image_style": "incident",
-    "location": "Warsaw, Poland",
-    "nearby_city": "Warsaw, Poland",
-    "event_query": "Poland airspace violation",
-    "topic_photo": "radar screen",
-    "label": "CONFLICT",
-    "action_subject": "drone wreckage",
-    "news_time": "2026-12-26T20:18:39+00:00"
-   },
-   "created_at": "2026-12-26T23:01:18.397046+00:00",
-   "news_time": "2026-12-26T20:18:39+00:00",
-   "news_latest": "2026-12-26T22:53:09+00:00",
-   "importance": 9,
-   "caption": "🚨 BREAKING: Russian drone violates Polish airspace before crashing\n\nOfficials report that a Russian unmanned aerial vehicle entered Polish airspace. Poland's defence minister stated the drone's flight path was likely disrupted by Ukraine.\n\nWhat we know so far:\n• Finland also reported a new Russian military airspace violation\n• Incidents raise concerns the war could spread to NATO countries\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Poland #Russia #NATO #7SeasNews",
-   "photo_line": "📷 8/10 old fighter jets on display · FILE PHOTO",
-   "status": "posted",
-   "tg_message_id": 1978,
-   "tg_file_id": "AgACAgUAAxkDAAIHumswR0DDNs87DV0J5PjvTf9b1PFbAAIfF2sbwqOBVVRStU_yV403AQADAgADdwADPQQ",
-   "queued_at": "2026-12-26T23:01:21.040090+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-26T23:01:21.040133+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122123980623548584",
-   "posted_at": "2026-12-26T23:01:21.382075+00:00",
-   "log_text": "✅ <b>Published</b> · Dec 26 · 6:01 PM New York · 4:31 AM Sri Lanka\n\n<b>Russian drone violates Polish airspace before crashing</b>\n<i>Al Jazeera, Kyiv Independent, The Independent</i>\n🟢 <b>Latest:</b> 4:23 AM Sri Lanka (8 min ago) · first reported 1:48 AM\n📷 8/10 old fighter jets on display · FILE PHOTO\n\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122123980623548584\">Open on Facebook</a>",
-   "log_chat": -1004367532135,
-   "log_msg_id": 1699,
-   "log_photo": true,
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122123980623548584_1182944054439170",
-   "fb_story_id": "1824974191945875",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-29T23:00:54.403136+00:00"
-  },
   "2f99c0a470": {
    "id": "2f99c0a470",
    "headline": "US lawmakers warn against military action after Trump hints at Cuba attack",
@@ -12844,17 +12745,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-30T22:45:46.014184+00:00",
+ "last_draft_at": "2026-12-30T23:00:50.436907+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-30T22:18:25.696296+00:00",
  "run_log": [
-  "12-30 20:16:32 run start",
-  "12-30 20:18:17 listening 10 min",
-  "12-30 20:28:21 listening done",
-  "12-30 20:28:21 run end after 709 s",
   "12-30 20:30:47 run start",
   "12-30 20:31:06 listening 11 min",
   "12-30 20:42:24 listening done",
@@ -12890,7 +12787,11 @@
   "12-30 22:45:45 run start",
   "12-30 22:46:04 listening 11 min",
   "12-30 22:57:23 listening done",
-  "12-30 22:57:23 run end after 697 s"
+  "12-30 22:57:23 run end after 697 s",
+  "12-30 23:00:50 run start",
+  "12-30 23:00:59 listening 11 min",
+  "12-30 23:12:18 listening done",
+  "12-30 23:12:18 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
