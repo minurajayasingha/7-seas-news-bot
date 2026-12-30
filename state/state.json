@@ -7782,8 +7782,6 @@
   }
  },
  "seen_links": [
-  "https://www.nytimes.com/2026/12/13/us/politics/alina-habba-richard-grenell.html",
-  "https://www.upi.com/Top_News/World-News/2026/12/13/latam-colombia-six-soldiers-killed-4-injured-northeastern-drone-attack/6261797209467/",
   "https://www.aljazeera.com/news/2026/12/13/indonesia-military-helicopter-crash-kills-six-soldiers-injures-another?traffic_source=rss",
   "https://thehill.com/homenews/house/6277995-mike-johnson-house-speaker-future/",
   "https://www.nytimes.com/2026/12/13/us/politics/mike-johnson-congress.html",
@@ -9781,7 +9779,9 @@
   "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
   "https://news.sky.com/story/resident-suspected-of-causing-deliberate-blast-in-german-building-collapse-killing-at-least-eight-people-13628576",
   "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children?traffic_source=rss",
-  "https://www.independent.co.uk/news/world/middle-east/gaza-israel-war-palestine-death-b3109911.html"
+  "https://www.independent.co.uk/news/world/middle-east/gaza-israel-war-palestine-death-b3109911.html",
+  "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss",
+  "https://news.sky.com/story/santos-goalkeeper-diogenes-vinicius-da-silva-missing-after-fatal-boating-accident-13628615"
  ],
  "recent_topics": [
   [
@@ -12366,19 +12366,30 @@
     "unicef"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-30T13:02:08.524479+00:00",
+   [
+    "accident",
+    "boat",
+    "brazil",
+    "diogen",
+    "fatal",
+    "goalkeeper",
+    "miss",
+    "santo",
+    "speedboat"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-30T12:45:47.013542+00:00",
+ "last_draft_at": "2026-12-30T13:01:02.332060+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-30T12:16:57.730037+00:00",
  "run_log": [
-  "12-30 10:45:39 run start",
-  "12-30 10:45:59 listening 11 min",
-  "12-30 10:57:17 listening done",
-  "12-30 10:57:17 run end after 698 s",
   "12-30 11:00:52 run start",
   "12-30 11:01:24 listening 11 min",
   "12-30 11:12:19 listening done",
@@ -12414,7 +12425,11 @@
   "12-30 12:45:41 run start",
   "12-30 12:46:09 listening 11 min",
   "12-30 12:57:28 listening done",
-  "12-30 12:57:28 run end after 707 s"
+  "12-30 12:57:28 run end after 707 s",
+  "12-30 13:01:01 run start",
+  "12-30 13:02:08 listening 10 min",
+  "12-30 13:12:37 listening done",
+  "12-30 13:12:37 run end after 695 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -20122,7 +20137,10 @@
     "Four people die in plane crash in southeastern Nigeria",
     "Building collapse in western Germany leaves two dead and missing",
     "Mongolia enthrones eleven year old boy as spiritual leader"
-   ]
+   ],
+   "done": {
+    "tt1": true
+   }
   }
  },
  "run_once_done": [
