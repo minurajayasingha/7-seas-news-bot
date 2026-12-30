@@ -7849,13 +7849,97 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122125194507548584_2180795319246389"
+  },
+  "b619b5f366": {
+   "id": "b619b5f366",
+   "headline": "Cuban President Miguel Diaz-Canel criticizes United States pressure",
+   "summary": "Cuban President Miguel Diaz-Canel responded to recent pressure from the United States administration following a US military attack against a shipyard in Havana. The Cuban president questioned the reasoning behind the military action and challenged images presented by the US.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "The US military attacked a shipyard in Havana",
+    "President Miguel Diaz-Canel stated Cuba will not kneel before the empire",
+    "Experts expressed skepticism regarding US images of alleged drones"
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#Cuba",
+    "#US",
+    "#WorldNews"
+   ],
+   "sources": [
+    "BBC",
+    "The Guardian"
+   ],
+   "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+   "links": [
+    [
+     "The Guardian",
+     "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+    ]
+   ],
+   "bg": {
+    "type": "people",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/24.01.2023_-_Encontro_com_o_Presidente_da_Rep%C3%BAblica_de_Cuba%2C_Miguel_D%C3%ADaz-Canel_-_52647526900.jpg/1280px-24.01.2023_-_Encontro_com_o_Presidente_da_Rep%C3%BAblica_de_Cuba%2C_Miguel_D%C3%ADaz-Canel_-_52647526900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Palácio do Planalto / Wikimedia Commons (CC BY 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": null
+     }
+    ],
+    "_loaded": 1
+   },
+   "img_post": {
+    "headline": "Cuban President Miguel Diaz-Canel criticizes United States pressure",
+    "people": [
+     "Miguel Díaz-Canel"
+    ],
+    "image_query": "Havana shipyard",
+    "image_queries": [
+     "Havana coastline",
+     "Malecón Havana",
+     "Havana harbor",
+     "Capitolio de La Habana"
+    ],
+    "image_style": "incident",
+    "location": "Havana, Cuba",
+    "nearby_city": "Havana, Cuba",
+    "event_query": "Havana shipyard military attack",
+    "topic_photo": "shipyard",
+    "label": "CONFLICT",
+    "action_subject": "shipyard attack damage",
+    "news_time": "2026-12-30T16:12:12+00:00"
+   },
+   "created_at": "2026-12-30T16:48:16.588945+00:00",
+   "news_time": "2026-12-30T16:12:12+00:00",
+   "news_latest": "2026-12-30T16:15:11+00:00",
+   "importance": 9,
+   "caption": "🚨 BREAKING: Cuban President Miguel Diaz-Canel criticizes United States pressure\n\nCuban President Miguel Diaz-Canel responded to recent pressure from the United States administration following a US military attack against a shipyard in Havana. The Cuban president questioned the reasoning behind the military action and challenged images presented by the US.\n\nWhat we know so far:\n• The US military attacked a shipyard in Havana\n• President Miguel Diaz-Canel stated Cuba will not kneel before the empire\n• Experts expressed skepticism regarding US images of alleged drones\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Cuba #US #WorldNews #7SeasNews",
+   "photo_line": "📷 photo not checked",
+   "status": "posted",
+   "tg_message_id": 2122,
+   "tg_file_id": "AgACAgUAAxkDAAIISms1NdJ3kp6K2K4Jw_S-NWQg7TRWAAJ2GWsb8pixVeQ6ZkZonh4mAQADAgADdwADPQQ",
+   "queued_at": "2026-12-30T16:48:19.143257+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-30T16:48:19.143302+00:00",
+   "post_label": "🤖 Auto-posting + Reel",
+   "fb_post_id": "1413030521900096_122125197207548584",
+   "posted_at": "2026-12-30T16:48:22.988556+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122125197207548584_1649578373519149",
+   "fb_story_id": "1928806274651207",
+   "fb_reel_id": "1918440376173275",
+   "reel_status": "live"
   }
  },
  "seen_links": [
-  "https://www.npr.org/2026/12/14/nx-s1-6070948/recent-fatal-nyc-subway-beating-fuels-debate-over-hate-crime-data",
-  "https://www.aljazeera.com/economy/2026/12/14/china-japan-and-south-korea-bring-competing-interests-to-g20?traffic_source=rss",
-  "https://www.euronews.com/2026/12/14/trump-and-kim-both-feel-the-need-to-meet-again-south-koreas-lee-says",
-  "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
   "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
   "https://abcnews.com/International/wireStory/mexico-us-push-interim-trade-deal-ahead-g20-138899350",
   "https://www.independent.co.uk/news/world/americas/mexico-donald-trump-claudia-sheinbaum-washington-g20-b3102170.html",
@@ -9851,7 +9935,11 @@
   "https://thehill.com/policy/technology/6307808-snap-snapchat-social-media-addiction-young-users/",
   "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement",
   "https://www.washingtonexaminer.com/policy/national-security/4847732/trump-learned-cuba-threat-israel-intelligence-report/",
-  "https://www.independent.co.uk/news/world/middle-east/netanyahu-trump-cuba-intelligence-strikes-b3110189.html"
+  "https://www.independent.co.uk/news/world/middle-east/netanyahu-trump-cuba-intelligence-strikes-b3110189.html",
+  "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+  "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+  "https://www.washingtonexaminer.com/news/white-house/4847689/trump-uses-holidays-cloak-and-dagger-cover-cuba-christian-datoc/",
+  "https://www.today.com/video/mike-waltz-declines-to-say-cuba-posed-imminent-threat-to-us-276078661765"
  ],
  "recent_topics": [
   [
@@ -12433,19 +12521,75 @@
     "trump"
    ],
    "7ca4e3b9e4"
+  ],
+  [
+   "2026-12-30T16:48:19.143125+00:00",
+   [
+    "13",
+    "administration",
+    "american",
+    "attack",
+    "business",
+    "cast",
+    "cuba",
+    "cuban",
+    "defianc",
+    "diaz-canel",
+    "disaster",
+    "doubt",
+    "empir",
+    "fre",
+    "kneel",
+    "liv",
+    "miami",
+    "optimistic",
+    "poll",
+    "president",
+    "pressur",
+    "reason",
+    "spell",
+    "start",
+    "strongly",
+    "support",
+    "trump",
+    "vow"
+   ],
+   "b619b5f366"
+  ],
+  [
+   "2026-12-30T16:48:22.988539+00:00",
+   [
+    "america",
+    "backyard",
+    "christian",
+    "cloak-and-dagger",
+    "cover",
+    "cuba",
+    "datoc",
+    "declin",
+    "holiday",
+    "imminent",
+    "intelligenc",
+    "israeli",
+    "learn",
+    "mik",
+    "polic",
+    "pos",
+    "threat",
+    "trump",
+    "use",
+    "waltz"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-30T16:30:52.083352+00:00",
+ "last_draft_at": "2026-12-30T16:45:49.288742+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-30T16:15:47.964255+00:00",
  "run_log": [
-  "12-30 14:15:43 run start",
-  "12-30 14:16:19 listening 11 min",
-  "12-30 14:27:12 listening done",
-  "12-30 14:27:12 run end after 688 s",
   "12-30 14:30:53 run start",
   "12-30 14:31:03 listening 11 min",
   "12-30 14:42:23 listening done",
@@ -12481,12 +12625,15 @@
   "12-30 16:30:51 run start",
   "12-30 16:31:59 listening 10 min",
   "12-30 16:42:28 listening done",
-  "12-30 16:42:28 run end after 696 s"
+  "12-30 16:42:28 run end after 696 s",
+  "12-30 16:45:48 run start",
+  "12-30 16:49:05 listening 8 min",
+  "12-30 16:57:29 listening done",
+  "12-30 16:57:29 run end after 700 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/March_2026_Official_Vice_Presidential_Portrait_of_JD_Vance.jpg/1280px-March_2026_Official_Vice_Presidential_Portrait_of_JD_Vance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/b/b3/Scott_Bessent_2025_Official_Portrait_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Illuminated_street_corner_at_blue_hour_-_facade_of_the_building_Fujiya_in_Ginza_Chuo-ku_Tokyo_Japan.jpg/1920px-Illuminated_street_corner_at_blue_hour_-_facade_of_the_building_Fujiya_in_Ginza_Chuo-ku_Tokyo_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Donald_Trump_official_portrait_%28cropped%29.jpg/1280px-Donald_Trump_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -12525,7 +12672,8 @@
    "https://upload.wikimedia.org/wikipedia/commons/5/5a/US_Capitol_dome_Jan_2006.jpg",
    "https://live.staticflickr.com/5208/5278767922_87bb5c55b1_b.jpg",
    "https://upload.wikimedia.org/wikipedia/commons/1/1a/Ohio_House_of_Representatives_Chamber_2018a.jpg",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Urban_Search_and_Rescue_%28DLR_4678c998%29.jpg/1920px-Urban_Search_and_Rescue_%28DLR_4678c998%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Urban_Search_and_Rescue_%28DLR_4678c998%29.jpg/1920px-Urban_Search_and_Rescue_%28DLR_4678c998%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/24.01.2023_-_Encontro_com_o_Presidente_da_Rep%C3%BAblica_de_Cuba%2C_Miguel_D%C3%ADaz-Canel_-_52647526900.jpg/1280px-24.01.2023_-_Encontro_com_o_Presidente_da_Rep%C3%BAblica_de_Cuba%2C_Miguel_D%C3%ADaz-Canel_-_52647526900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -13081,17 +13229,6 @@
       "short": "WIKIMEDIA COMMONS",
       "portrait": false,
       "only": false
-     }
-    ],
-    "v": 2
-   },
-   "lisa cook": {
-    "t": "2026-12-14T15:50:02.349678+00:00",
-    "photos": [
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Lisa_D._Cook%2C_Federal_Reserve_Governor.jpg/1280px-Lisa_D._Cook%2C_Federal_Reserve_Governor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Federalreserve / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS"
      }
     ],
     "v": 2
@@ -16441,6 +16578,94 @@
      }
     ],
     "v": 2
+   },
+   "miguel díaz-canel": {
+    "t": "2026-12-30T16:48:16.588741+00:00",
+    "photos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "El divo de placetas / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Visit_by_Cuban_President_Miguel_D%C3%ADaz-Canel_to_Khamenei%27s_office_in_2023_%288%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Khamenei.ir / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/24.01.2023_-_Encontro_com_o_Presidente_da_Rep%C3%BAblica_de_Cuba%2C_Miguel_D%C3%ADaz-Canel_-_52647526820_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Palácio do Planalto / Wikimedia Commons (CC BY 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Miguel_D%C3%ADaz-Canel_2022-11-22_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "duma.gov.ru / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/24.01.2023_-_Encontro_com_o_Presidente_da_Rep%C3%BAblica_de_Cuba%2C_Miguel_D%C3%ADaz-Canel_-_52647566443.jpg/1280px-24.01.2023_-_Encontro_com_o_Presidente_da_Rep%C3%BAblica_de_Cuba%2C_Miguel_D%C3%ADaz-Canel_-_52647566443.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Palácio do Planalto / Wikimedia Commons (CC BY 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": false
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/24.01.2023_-_Encontro_com_o_Presidente_da_Rep%C3%BAblica_de_Cuba%2C_Miguel_D%C3%ADaz-Canel.jpg/1280px-24.01.2023_-_Encontro_com_o_Presidente_da_Rep%C3%BAblica_de_Cuba%2C_Miguel_D%C3%ADaz-Canel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Palácio do Planalto / Wikimedia Commons (CC BY 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": false
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/22.06.2023_-_Encontro_com_o_Presidente_da_Rep%C3%BAblica_de_Cuba%2C_Miguel_D%C3%ADaz-Canel_Berm%C3%BAdez_%2852993012222%29.jpg/1280px-22.06.2023_-_Encontro_com_o_Presidente_da_Rep%C3%BAblica_de_Cuba%2C_Miguel_D%C3%ADaz-Canel_Berm%C3%BAdez_%2852993012222%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Palácio do Planalto from Brasilia, Brasil / Wikimedia Commons (CC BY 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": false
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Visit_by_Cuban_President_Miguel_D%C3%ADaz-Canel_to_Khamenei%27s_office_in_2023_%288%29.jpg/1280px-Visit_by_Cuban_President_Miguel_D%C3%ADaz-Canel_to_Khamenei%27s_office_in_2023_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Khamenei.ir / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": false
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/24.01.2023_-_Encontro_com_o_Presidente_da_Rep%C3%BAblica_de_Cuba%2C_Miguel_D%C3%ADaz-Canel_-_52647566483.jpg/1280px-24.01.2023_-_Encontro_com_o_Presidente_da_Rep%C3%BAblica_de_Cuba%2C_Miguel_D%C3%ADaz-Canel_-_52647566483.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Palácio do Planalto / Wikimedia Commons (CC BY 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": false
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/24.01.2023_-_Encontro_com_o_Presidente_da_Rep%C3%BAblica_de_Cuba%2C_Miguel_D%C3%ADaz-Canel_-_52647526820.jpg/1280px-24.01.2023_-_Encontro_com_o_Presidente_da_Rep%C3%BAblica_de_Cuba%2C_Miguel_D%C3%ADaz-Canel_-_52647526820.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Palácio do Planalto / Wikimedia Commons (CC BY 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": false
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/24.01.2023_-_Encontro_com_o_Presidente_da_Rep%C3%BAblica_de_Cuba%2C_Miguel_D%C3%ADaz-Canel_-_52647526900.jpg/1280px-24.01.2023_-_Encontro_com_o_Presidente_da_Rep%C3%BAblica_de_Cuba%2C_Miguel_D%C3%ADaz-Canel_-_52647526900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Palácio do Planalto / Wikimedia Commons (CC BY 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": false
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/02.12.2023_-_Reuni%C3%A3o_com_o_Presidente_da_Rep%C3%BAblica_de_Cuba%2C_Miguel_D%C3%ADaz-Canel_-_53371461063.jpg/1280px-02.12.2023_-_Reuni%C3%A3o_com_o_Presidente_da_Rep%C3%BAblica_de_Cuba%2C_Miguel_D%C3%ADaz-Canel_-_53371461063.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Lula Oficial / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": false,
+      "only": false
+     }
+    ],
+    "v": 2
    }
   },
   "recent_ideas": [
@@ -18968,10 +19193,10 @@
   "2026-12-27": 19,
   "2026-12-28": 20,
   "2026-12-29": 22,
-  "2026-12-30": 9
+  "2026-12-30": 10
  },
- "last_auto_at": "2026-12-30T16:31:45.374009+00:00",
- "last_post_at": "2026-12-30T16:31:50.727253+00:00",
+ "last_auto_at": "2026-12-30T16:48:22.988556+00:00",
+ "last_post_at": "2026-12-30T16:48:28.655623+00:00",
  "reels_count": {
   "2026-12-23": 3,
   "2026-12-25": 3,
@@ -18979,7 +19204,7 @@
   "2026-12-27": 3,
   "2026-12-28": 3,
   "2026-12-29": 3,
-  "2026-12-30": 1
+  "2026-12-30": 2
  },
  "roundup": {
   "2026-12-22": {
