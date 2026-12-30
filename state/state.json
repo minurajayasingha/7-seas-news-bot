@@ -7861,12 +7861,6 @@
   }
  },
  "seen_links": [
-  "https://www.nytimes.com/2026/12/13/us/politics/mike-johnson-congress.html",
-  "https://www.upi.com/Top_News/US/2026/12/13/Indiana-fatal-mall-shotoing/6361797214156/",
-  "https://www.newsweek.com/manhunt-after-teen-shot-dead-at-indiana-mall-near-university-12821386",
-  "https://www.foxnews.com/politics/trump-meets-saudi-defense-chief-florida-amid-iran-blockade-houthi-strikes",
-  "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran",
-  "https://www.cbsnews.com/news/trump-israeli-prime-minister-gadi-eisenkot-expected-meeting-florida/",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-eisenkot-meeting-israel-maraalago-b3101935.html",
   "https://www.nbcnews.com/politics/trump-administration/trump-set-meet-new-israeli-pm-gadi-eisenkot-rcna614366",
   "https://www.upi.com/Top_News/World-News/2026/12/13/israel-trump-eisenkot-netanyahu-gaza/3051797196987/",
@@ -9860,7 +9854,13 @@
   "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss",
   "https://news.sky.com/story/santos-goalkeeper-diogenes-vinicius-da-silva-missing-after-fatal-boating-accident-13628615",
   "https://www.independent.co.uk/news/world/middle-east/israel-settler-palestine-eisenkot-west-bank-b3110136.html",
-  "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss"
+  "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss",
+  "https://www.theguardian.com/world/2026/dec/30/pope-concern-welfare-cuba-us-attack",
+  "https://www.washingtonexaminer.com/news/world/4847438/cuban-delcy-rodriguez-interesting-people-trump/",
+  "https://www.dw.com/en/us-strikes-on-cuba-draw-african-criticism/a-80319339?maca=en-rss-en-world-4025-rdf",
+  "https://www.euronews.com/2026/12/30/us-case-for-cuba-strike-echoes-the-war-on-iraq-cubas-ambassador-tells-euronews",
+  "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
+  "https://www.nbcnews.com/world/asia/dune-part-three-set-release-china-previews-canceled-dalai-lama-rcna617008"
  ],
  "recent_topics": [
   [
@@ -12478,19 +12478,64 @@
     "west"
    ],
    "9f2b78aff8"
+  ],
+  [
+   "2026-12-30T13:46:12.066344+00:00",
+   [
+    "affirm",
+    "attack",
+    "break",
+    "concern",
+    "cuba",
+    "cuban",
+    "delcy",
+    "interest",
+    "leo",
+    "peopl",
+    "plea",
+    "pop",
+    "rais",
+    "respect",
+    "rodriguez",
+    "silenc",
+    "sovereignty",
+    "strik",
+    "talk",
+    "ther",
+    "trump",
+    "urg",
+    "urgent",
+    "welfar",
+    "xiv"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-30T13:46:12.829201+00:00",
+   [
+    "african",
+    "ambassador",
+    "cas",
+    "criticism",
+    "cuba",
+    "draw",
+    "echo",
+    "euronew",
+    "iraq",
+    "strik",
+    "tell",
+    "war"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-30T13:30:46.165375+00:00",
+ "last_draft_at": "2026-12-30T13:45:59.957220+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-30T13:15:43.054050+00:00",
  "run_log": [
-  "12-30 11:27:40 run start",
-  "12-30 11:29:54 listening 9 min",
-  "12-30 11:39:11 listening done",
-  "12-30 11:39:11 run end after 691 s",
   "12-30 11:40:01 run start",
   "12-30 11:40:10 listening 11 min",
   "12-30 11:51:30 listening done",
@@ -12526,7 +12571,11 @@
   "12-30 13:30:45 run start",
   "12-30 13:30:55 listening 11 min",
   "12-30 13:42:14 listening done",
-  "12-30 13:42:14 run end after 689 s"
+  "12-30 13:42:14 run end after 689 s",
+  "12-30 13:45:59 run start",
+  "12-30 13:47:54 listening 10 min",
+  "12-30 13:57:33 listening done",
+  "12-30 13:57:33 run end after 694 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
