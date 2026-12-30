@@ -7605,14 +7605,97 @@
     "shares": 0
    },
    "stats_at": "2026-12-30T06:00:50.651453+00:00"
+  },
+  "51780aa5e0": {
+   "id": "51780aa5e0",
+   "headline": "Trump says Secretary of State Rubio delivers US terms to Cuba",
+   "summary": "President Donald Trump stated that Secretary of State Marco Rubio has been instructed to deliver the terms of the United States to Cuba. According to reports, talks between officials are ongoing.",
+   "label": "DIPLOMACY",
+   "hook": "What terms should the United States set in these talks with Cuba?",
+   "key_points": [
+    "President Trump made the announcement regarding Cuba.",
+    "Marco Rubio is tasked with delivering US terms."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USPolitics",
+    "#Cuba",
+    "#MarcoRubio"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "UPI"
+   ],
+   "link": "https://www.upi.com/Top_News/US/2026/12/30/latam-us-Rubio-delivering-terms-Cuba/1101798606295/",
+   "links": [
+    [
+     "UPI",
+     "https://www.upi.com/Top_News/US/2026/12/30/latam-us-Rubio-delivering-terms-Cuba/1101798606295/"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss"
+    ]
+   ],
+   "bg": {
+    "type": "people",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg/1280px-January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Daniel Torok / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 7,
+      "shows": "portrait of Donald Trump"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Trump says Secretary of State Rubio delivers US terms to Cuba",
+    "people": [
+     "Donald Trump"
+    ],
+    "image_query": "White House",
+    "image_queries": [
+     "US Capitol dome",
+     "Department of State building",
+     "Havana street",
+     "White House exterior"
+    ],
+    "image_style": "person",
+    "location": "Washington, D.C., US",
+    "nearby_city": "Washington, D.C.",
+    "event_query": "",
+    "topic_photo": "diplomatic meeting",
+    "label": "DIPLOMACY",
+    "action_subject": "",
+    "news_time": "2026-12-30T02:59:33+00:00"
+   },
+   "created_at": "2026-12-30T06:34:27.462831+00:00",
+   "news_time": "2026-12-30T02:59:33+00:00",
+   "news_latest": "2026-12-30T05:58:15+00:00",
+   "importance": 7,
+   "caption": "Trump says Secretary of State Rubio delivers US terms to Cuba\n\nPresident Donald Trump stated that Secretary of State Marco Rubio has been instructed to deliver the terms of the United States to Cuba. According to reports, talks between officials are ongoing.\n\n💬 What terms should the United States set in these talks with Cuba?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USPolitics #Cuba #MarcoRubio #7SeasNews",
+   "photo_line": "📷 7/10 portrait of Donald Trump",
+   "status": "posted",
+   "tg_message_id": 2110,
+   "tg_file_id": "AgACAgUAAxkDAAIIPms0pgIZ6lliPxLQeAABLVdWfuslCQACIRJrG_KYqVUPDqCPLkzp2AEAAwIAA3cAAz0E",
+   "queued_at": "2026-12-30T06:34:42.621631+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-30T06:34:42.621654+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122125055025548584",
+   "posted_at": "2026-12-30T06:34:42.982126+00:00",
+   "log_text": "⚠️ <b>Published, but it looks like an earlier post</b>\n\n<b>Trump says Secretary of State Rubio delivers US terms to Cuba</b>\nEarlier: <i>US Secretary of State Marco Rubio discusses military action on Cuba</i>\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122125055025548584\">Open on Facebook</a>\nSame news? Tap 🗑 Delete.",
+   "log_chat": "8136351758",
+   "log_msg_id": 2111,
+   "log_photo": false,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122125055025548584_2453305148829352"
   }
  },
  "seen_links": [
-  "https://thehill.com/homenews/state-watch/6277334-mamdani-condemns-gop-silence/",
-  "https://www.washingtonexaminer.com/news/crime/4832934/mamdani-bigotry-mosque-attacks-milwaukee-shooting/",
-  "https://www.washingtonpost.com/technology/2026/12/13/biden-era-commerce-secretary-accuses-lutnick-dereliction-duty-nvidia/",
-  "https://www.theguardian.com/us-news/2026/dec/13/nvidia-scandal-howard-lutnick",
-  "https://www.theguardian.com/us-news/2026/dec/13/woman-killed-off-duty-border-patrol-officer-san-francisco",
   "https://www.nbcnews.com/news/us-news/san-francisco-woman-shot-killed-duty-cbp-officer-identified-family-rcna614314",
   "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
   "https://www.france24.com/en/david-lisnard-slams-political-violence-and-calls-for-spirit-of-independence",
@@ -9607,7 +9690,12 @@
   "https://www.washingtonexaminer.com/policy/technology/4847532/meta-ai-chief-slur-leak-remarks-replace-humans/",
   "https://thehill.com/policy/technology/6307099-meta-executive-alexandr-wang-ai-comments/",
   "https://www.euronews.com/2026/12/30/north-korean-leader-condemns-us-attack-on-cuba-pledging-bigger-nuclear-arsenal-to-protect-",
-  "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html"
+  "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+  "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+  "https://www.washingtonpost.com/politics/2026/12/29/mar-a-lago-trump-hears-praise-latin-american-leaders/",
+  "https://www.nbcnews.com/now/video/trump-says-administration-wants-a-free-cuba-276067397524",
+  "https://www.upi.com/Top_News/US/2026/12/30/latam-us-Rubio-delivering-terms-Cuba/1101798606295/",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss"
  ],
  "recent_topics": [
   [
@@ -11987,19 +12075,30 @@
     "vow"
    ],
    "a56cc5c019"
+  ],
+  [
+   "2026-12-30T06:34:42.621512+00:00",
+   [
+    "cuba",
+    "daily",
+    "deliver",
+    "hold",
+    "rubio",
+    "strik",
+    "talk",
+    "term",
+    "trump"
+   ],
+   "51780aa5e0"
   ]
  ],
- "last_draft_at": "2026-12-30T06:15:41.936470+00:00",
+ "last_draft_at": "2026-12-30T06:31:03.299140+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-30T06:00:50.651453+00:00",
  "run_log": [
-  "12-30 04:01:39 run start",
-  "12-30 04:02:11 listening 11 min",
-  "12-30 04:13:04 listening done",
-  "12-30 04:13:04 run end after 685 s",
   "12-30 04:15:39 run start",
   "12-30 04:15:49 listening 11 min",
   "12-30 04:27:07 listening done",
@@ -12035,12 +12134,15 @@
   "12-30 06:15:41 run start",
   "12-30 06:16:01 listening 11 min",
   "12-30 06:27:20 listening done",
-  "12-30 06:27:20 run end after 699 s"
+  "12-30 06:27:20 run end after 699 s",
+  "12-30 06:31:02 run start",
+  "12-30 06:34:58 listening 8 min",
+  "12-30 06:42:31 listening done",
+  "12-30 06:42:31 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Donald_Trump_RNC_July_2016.jpg/1280px-Donald_Trump_RNC_July_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/c/c5/Belgrade_Cityscape_-_CC_%286645342979%29.jpg",
    "https://upload.wikimedia.org/wikipedia/commons/3/37/Radomir_Sai%C4%8Di%C4%87_at_a_Student_List_event_in_October_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Sistema_antia%C3%A9reo_M163_VADS_%28Vulcan_Air_Defense_System%29.jpg/1920px-Sistema_antia%C3%A9reo_M163_VADS_%28Vulcan_Air_Defense_System%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -12079,7 +12181,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Visits_the_Boeing_Aerospace_factory_in_Berkley%2C_Missouri_on_June_5%2C_2024%2C_for_an_informal_ceremony_of_the_first_delivery_of_the_F-15EX_fighter_jet_aircraft_to_be_flown_to_the_Portland_Air_National_Guard_Base_in_Portland%2C_Oregon_-_12.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/7/78/In_preparation_for_the_Derek_Chauvin_trial%2C_security_fencing_surrounds_the_US_District_Court_building_in_downtown_Minneapolis%2C_Minnesota_%2851002818133%29.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Downtown_Washington_DC_and_DCA.jpg/1920px-Downtown_Washington_DC_and_DCA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Kim_Jong-un_%282023-09-13%29_%28cropped%29%282%29.jpg/1280px-Kim_Jong-un_%282023-09-13%29_%28cropped%29%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Kim_Jong-un_%282023-09-13%29_%28cropped%29%282%29.jpg/1280px-Kim_Jong-un_%282023-09-13%29_%28cropped%29%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg/1280px-January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -18522,10 +18625,10 @@
   "2026-12-27": 19,
   "2026-12-28": 20,
   "2026-12-29": 22,
-  "2026-12-30": 1
+  "2026-12-30": 2
  },
- "last_auto_at": "2026-12-30T05:16:36.453340+00:00",
- "last_post_at": "2026-12-30T05:16:40.826792+00:00",
+ "last_auto_at": "2026-12-30T06:34:42.982126+00:00",
+ "last_post_at": "2026-12-30T06:34:48.662548+00:00",
  "reels_count": {
   "2026-12-22": 3,
   "2026-12-23": 3,
