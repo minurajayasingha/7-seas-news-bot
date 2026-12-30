@@ -7695,8 +7695,6 @@
   }
  },
  "seen_links": [
-  "https://www.washingtonpost.com/politics/2026/12/13/2028-democratic-field-thats-all-straight-white-men-concerns-nj-governor/",
-  "https://thehill.com/homenews/administration/6276254-trump-g20-summit-miami/",
   "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
   "https://www.theguardian.com/us-news/2026/dec/13/nithya-raman-los-angeles-mayor-swearing-in",
   "https://abcnews.com/Politics/wireStory/democratic-socialist-nithya-raman-sworn-los-angeles-mayor-138889520",
@@ -9694,7 +9692,9 @@
   "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
   "https://abcnews.com/International/wireStory/pope-urges-urgent-talks-us-cuba-affirms-respect-139255588",
   "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-  "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry"
+  "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry",
+  "https://www.independent.co.uk/news/world/americas/us-politics/us-strikes-cuba-raul-castro-b3110007.html",
+  "https://www.france24.com/en/donald-trump-defends-cuba-strikes-at-summit"
  ],
  "recent_topics": [
   [
@@ -12096,19 +12096,36 @@
     "turkiy"
    ],
    "d4e74cdf8f"
+  ],
+  [
+   "2026-12-30T10:45:59.458733+00:00",
+   [
+    "cuba",
+    "defend",
+    "donald",
+    "island",
+    "key",
+    "meet",
+    "player",
+    "push",
+    "really",
+    "regim",
+    "run",
+    "strik",
+    "summit",
+    "toppl",
+    "trump"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-30T10:31:13.845158+00:00",
+ "last_draft_at": "2026-12-30T10:45:39.343562+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-30T10:15:44.898887+00:00",
  "run_log": [
-  "12-30 08:19:40 run start",
-  "12-30 08:19:50 listening 11 min",
-  "12-30 08:31:08 listening done",
-  "12-30 08:31:08 run end after 687 s",
   "12-30 08:32:08 run start",
   "12-30 08:32:37 listening 11 min",
   "12-30 08:43:55 listening done",
@@ -12144,7 +12161,11 @@
   "12-30 10:31:13 run start",
   "12-30 10:32:25 listening 10 min",
   "12-30 10:42:54 listening done",
-  "12-30 10:42:54 run end after 700 s"
+  "12-30 10:42:54 run end after 700 s",
+  "12-30 10:45:39 run start",
+  "12-30 10:45:59 listening 11 min",
+  "12-30 10:57:17 listening done",
+  "12-30 10:57:17 run end after 698 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
