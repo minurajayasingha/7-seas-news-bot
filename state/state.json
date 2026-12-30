@@ -8030,8 +8030,6 @@
   }
  },
  "seen_links": [
-  "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
-  "https://abcnews.com/International/wireStory/amazon-leader-raoni-metuktire-fierce-defender-indigenous-lands-138914575",
   "https://www.france24.com/en/americas/20261214-brazilian-indigenous-leader-raoni-amazon-rainforest-defender-dies-at-94",
   "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
   "https://kyivindependent.com/chechen-commander-fighting-for-russia-in-ukraine-reportedly-killed/",
@@ -10029,7 +10027,9 @@
   "https://www.newsweek.com/trump-sues-california-new-ice-restrictions-12899932",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-sues-california-ice-newsom-no-kings-b3110367.html",
   "https://www.upi.com/Top_News/World-News/2026/12/30/latam-brazil-bolsonaro-sentence-reduction/2701798664856/",
-  "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html"
+  "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html",
+  "https://thehill.com/regulation/court-battles/6308917-trump-construction-projects-ncpc-federal-judge-ruling/",
+  "https://www.cbsnews.com/news/trump-golf-course-new-years-eve-ruling-dc-lawsuit/"
  ],
  "recent_topics": [
   [
@@ -12918,19 +12918,35 @@
     "trump"
    ],
    "d43b5f719c"
+  ],
+  [
+   "2026-12-30T22:31:00.465992+00:00",
+   [
+    "admin",
+    "block",
+    "cours",
+    "declin",
+    "federal",
+    "forward",
+    "golf",
+    "judg",
+    "let",
+    "meet",
+    "mov",
+    "project",
+    "trump",
+    "vot"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-30T22:18:55.381976+00:00",
+ "last_draft_at": "2026-12-30T22:30:48.636442+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-30T22:18:25.696296+00:00",
  "run_log": [
-  "12-30 19:52:19 run start",
-  "12-30 19:53:30 listening 10 min",
-  "12-30 20:03:59 listening done",
-  "12-30 20:03:59 run end after 700 s",
   "12-30 20:04:30 run start",
   "12-30 20:04:40 listening 11 min",
   "12-30 20:15:58 listening done",
@@ -12966,7 +12982,11 @@
   "12-30 22:18:25 run start",
   "12-30 22:19:14 listening 11 min",
   "12-30 22:30:08 listening done",
-  "12-30 22:30:08 run end after 703 s"
+  "12-30 22:30:08 run end after 703 s",
+  "12-30 22:30:48 run start",
+  "12-30 22:31:00 listening 11 min",
+  "12-30 22:42:19 listening done",
+  "12-30 22:42:19 run end after 691 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
