@@ -7740,8 +7740,6 @@
   }
  },
  "seen_links": [
-  "https://www.france24.com/en/americas/20261214-brazilian-indigenous-leader-raoni-amazon-rainforest-defender-dies-at-94",
-  "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
   "https://kyivindependent.com/chechen-commander-fighting-for-russia-in-ukraine-reportedly-killed/",
   "https://www.washingtonexaminer.com/news/business/4833595/jensen-huang-excluded-mar-a-lago-g20-dinner-guest-list/",
   "https://www.foxnews.com/politics/trumps-mar-a-lago-power-dinner-draws-techs-biggest-names-one-titan-notably-absent",
@@ -9739,52 +9737,11 @@
   "https://www.upi.com/Top_News/World-News/2026/12/30/latam-brazil-bolsonaro-sentence-reduction/2701798664856/",
   "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html",
   "https://thehill.com/regulation/court-battles/6308917-trump-construction-projects-ncpc-federal-judge-ruling/",
-  "https://www.cbsnews.com/news/trump-golf-course-new-years-eve-ruling-dc-lawsuit/"
+  "https://www.cbsnews.com/news/trump-golf-course-new-years-eve-ruling-dc-lawsuit/",
+  "https://thehill.com/newsletters/defense-national-security/6309047-trump-notified-congress-cuban-facilities/",
+  "https://www.washingtonexaminer.com/news/white-house/4848234/trump-informs-congress-cuba-strikes/"
  ],
  "recent_topics": [
-  [
-   "2026-12-27T23:31:08.115524+00:00",
-   [
-    "accident",
-    "boat",
-    "capsiz",
-    "coast",
-    "ecuador",
-    "heavy",
-    "kill",
-    "lash",
-    "least",
-    "link",
-    "nino",
-    "nino-fuell",
-    "rain",
-    "region",
-    "six",
-    "storm"
-   ],
-   "1f792099a1"
-  ],
-  [
-   "2026-12-27T23:31:12.217470+00:00",
-   [
-    "chanc",
-    "cuba",
-    "dangerou",
-    "fre",
-    "intervention",
-    "iran",
-    "military",
-    "ocasio-cortez",
-    "result",
-    "suffer",
-    "territory",
-    "tread",
-    "trump",
-    "very",
-    "warn"
-   ],
-   "skipped"
-  ],
   [
    "2026-12-28T00:01:33.365042+00:00",
    [
@@ -12648,19 +12605,33 @@
     "vot"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-30T23:31:15.291144+00:00",
+   [
+    "congress",
+    "cuba",
+    "extremely",
+    "formally",
+    "good",
+    "grassley",
+    "inform",
+    "later",
+    "letter",
+    "strik",
+    "talk",
+    "trump"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-30T23:16:07.644994+00:00",
+ "last_draft_at": "2026-12-30T23:31:05.082378+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-30T23:15:46.017525+00:00",
  "run_log": [
-  "12-30 20:45:45 run start",
-  "12-30 20:46:43 listening 11 min",
-  "12-30 20:57:13 listening done",
-  "12-30 20:57:13 run end after 688 s",
   "12-30 21:00:47 run start",
   "12-30 21:01:46 listening 11 min",
   "12-30 21:12:14 listening done",
@@ -12696,7 +12667,11 @@
   "12-30 23:15:45 run start",
   "12-30 23:16:27 listening 11 min",
   "12-30 23:27:21 listening done",
-  "12-30 23:27:21 run end after 695 s"
+  "12-30 23:27:21 run end after 695 s",
+  "12-30 23:31:04 run start",
+  "12-30 23:31:15 listening 11 min",
+  "12-30 23:42:34 listening done",
+  "12-30 23:42:34 run end after 689 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
