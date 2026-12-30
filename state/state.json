@@ -7713,11 +7713,94 @@
     "shares": 0
    },
    "stats_at": "2026-12-30T05:00:54.254199+00:00"
+  },
+  "a56cc5c019": {
+   "id": "a56cc5c019",
+   "headline": "Kim Jong-un vows more missiles after US attack on Cuba",
+   "summary": "North Korean leader Kim Jong-un announced plans to deploy more long-range missiles and expand the nuclear arsenal. He spoke at the Supreme People's Assembly, describing the United States as a rogue state.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Kim spoke to the Supreme People's Assembly on Tuesday",
+    "The North Korean leader called the US a rogue state",
+    "He cited the American attack on Cuba as an incentive"
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#NorthKorea",
+    "#KimJongUn",
+    "#WorldNews"
+   ],
+   "sources": [
+    "Euronews",
+    "New York Times"
+   ],
+   "link": "https://www.euronews.com/2026/12/30/north-korean-leader-condemns-us-attack-on-cuba-pledging-bigger-nuclear-arsenal-to-protect-",
+   "links": [
+    [
+     "Euronews",
+     "https://www.euronews.com/2026/12/30/north-korean-leader-condemns-us-attack-on-cuba-pledging-bigger-nuclear-arsenal-to-protect-"
+    ],
+    [
+     "New York Times",
+     "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html"
+    ]
+   ],
+   "bg": {
+    "type": "people",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Kim_Jong-un_%282023-09-13%29_%28cropped%29%282%29.jpg/1280px-Kim_Jong-un_%282023-09-13%29_%28cropped%29%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Владимир Смирнов / ТАСС / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "Kim Jong-un portrait"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Kim Jong-un vows more missiles after US attack on Cuba",
+    "people": [
+     "Kim Jong-un"
+    ],
+    "image_query": "Pyongyang skyline",
+    "image_queries": [
+     "Pyongyang cityscape",
+     "North Korea flag",
+     "Supreme People Assembly",
+     "government building Pyongyang"
+    ],
+    "image_style": "person",
+    "location": "Pyongyang, North Korea",
+    "nearby_city": "Pyongyang, North Korea",
+    "event_query": "Supreme People Assembly Pyongyang",
+    "topic_photo": "missile launch",
+    "label": "CONFLICT",
+    "action_subject": "",
+    "news_time": "2026-12-30T03:59:05+00:00"
+   },
+   "created_at": "2026-12-30T05:16:25.643771+00:00",
+   "news_time": "2026-12-30T03:59:05+00:00",
+   "news_latest": "2026-12-30T04:58:20+00:00",
+   "importance": 8,
+   "caption": "Kim Jong-un vows more missiles after US attack on Cuba\n\nNorth Korean leader Kim Jong-un announced plans to deploy more long-range missiles and expand the nuclear arsenal. He spoke at the Supreme People's Assembly, describing the United States as a rogue state.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#NorthKorea #KimJongUn #WorldNews #7SeasNews",
+   "photo_line": "📷 10/10 Kim Jong-un portrait",
+   "status": "posted",
+   "tg_message_id": 2108,
+   "tg_file_id": "AgACAgUAAxkDAAIIPGs0k7NClgGgBP9LySezyEOw6i_dAAIKEmsb8pipVcRCCq07PX5HAQADAgADdwADPQQ",
+   "queued_at": "2026-12-30T05:16:36.103517+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-30T05:16:36.103543+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122125036503548584",
+   "posted_at": "2026-12-30T05:16:36.453340+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122125036503548584_3613884555456153"
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/americas/us-politics/haley-stevens-ferndale-resolution-pulled-b3101896.html",
-  "https://thehill.com/homenews/house/6277223-ferndale-removes-stevens-resolution/",
   "https://thehill.com/homenews/state-watch/6277334-mamdani-condemns-gop-silence/",
   "https://www.washingtonexaminer.com/news/crime/4832934/mamdani-bigotry-mosque-attacks-milwaukee-shooting/",
   "https://www.washingtonpost.com/technology/2026/12/13/biden-era-commerce-secretary-accuses-lutnick-dereliction-duty-nvidia/",
@@ -9715,7 +9798,9 @@
   "https://www.axios.com/2026/12/29/white-house-space-national-security-strategy",
   "https://www.newsweek.com/meta-ai-chief-apologizes-for-slur-says-remarks-were-taken-out-of-context-12893509",
   "https://www.washingtonexaminer.com/policy/technology/4847532/meta-ai-chief-slur-leak-remarks-replace-humans/",
-  "https://thehill.com/policy/technology/6307099-meta-executive-alexandr-wang-ai-comments/"
+  "https://thehill.com/policy/technology/6307099-meta-executive-alexandr-wang-ai-comments/",
+  "https://www.euronews.com/2026/12/30/north-korean-leader-condemns-us-attack-on-cuba-pledging-bigger-nuclear-arsenal-to-protect-",
+  "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html"
  ],
  "recent_topics": [
   [
@@ -12086,19 +12171,41 @@
     "warn"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-30T05:16:36.103377+00:00",
+   [
+    "arsenal",
+    "attack",
+    "bigger",
+    "condemn",
+    "cuba",
+    "deploy",
+    "jong-un",
+    "kim",
+    "korea",
+    "korean",
+    "leader",
+    "long-rang",
+    "missil",
+    "north",
+    "nuclear",
+    "pledg",
+    "protect",
+    "pyongyang",
+    "strik",
+    "vow"
+   ],
+   "a56cc5c019"
   ]
  ],
- "last_draft_at": "2026-12-30T05:01:29.543781+00:00",
+ "last_draft_at": "2026-12-30T05:15:47.642874+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-30T05:00:54.254199+00:00",
  "run_log": [
-  "12-30 02:45:35 run start",
-  "12-30 02:45:44 listening 11 min",
-  "12-30 02:57:02 listening done",
-  "12-30 02:57:02 run end after 687 s",
   "12-30 03:00:48 run start",
   "12-30 03:01:31 listening 11 min",
   "12-30 03:12:28 listening done",
@@ -12134,12 +12241,15 @@
   "12-30 05:00:50 run start",
   "12-30 05:02:08 listening 10 min",
   "12-30 05:12:37 listening done",
-  "12-30 05:12:37 run end after 707 s"
+  "12-30 05:12:37 run end after 707 s",
+  "12-30 05:15:44 run start",
+  "12-30 05:16:49 listening 10 min",
+  "12-30 05:27:17 listening done",
+  "12-30 05:27:17 run end after 692 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://upload.wikimedia.org/wikipedia/commons/e/e1/White_House_Washington.JPG",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Donald_Trump_RNC_July_2016.jpg/1280px-Donald_Trump_RNC_July_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/c/c5/Belgrade_Cityscape_-_CC_%286645342979%29.jpg",
    "https://upload.wikimedia.org/wikipedia/commons/3/37/Radomir_Sai%C4%8Di%C4%87_at_a_Student_List_event_in_October_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -12178,7 +12288,8 @@
    "https://upload.wikimedia.org/wikipedia/commons/8/82/Robert_F._Kennedy_Department_of_Justice_Building%2C_Washington%2C_D.C.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Visits_the_Boeing_Aerospace_factory_in_Berkley%2C_Missouri_on_June_5%2C_2024%2C_for_an_informal_ceremony_of_the_first_delivery_of_the_F-15EX_fighter_jet_aircraft_to_be_flown_to_the_Portland_Air_National_Guard_Base_in_Portland%2C_Oregon_-_12.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/7/78/In_preparation_for_the_Derek_Chauvin_trial%2C_security_fencing_surrounds_the_US_District_Court_building_in_downtown_Minneapolis%2C_Minnesota_%2851002818133%29.jpg",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Downtown_Washington_DC_and_DCA.jpg/1920px-Downtown_Washington_DC_and_DCA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Downtown_Washington_DC_and_DCA.jpg/1920px-Downtown_Washington_DC_and_DCA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Kim_Jong-un_%282023-09-13%29_%28cropped%29%282%29.jpg/1280px-Kim_Jong-un_%282023-09-13%29_%28cropped%29%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -12731,59 +12842,6 @@
      {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Ambassador_Brian_McFeeters_courtesy_call_to_Leader_of_the_Opposition_Datuk_Sri_Anwar_Ibrahim_%2851564506008%29.jpg/1280px-Ambassador_Brian_McFeeters_courtesy_call_to_Leader_of_the_Opposition_Datuk_Sri_Anwar_Ibrahim_%2851564506008%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "United States Embassy Kuala Lumpur from Kuala Lumpur, Malays / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": false
-     }
-    ],
-    "v": 2
-   },
-   "ivanka trump": {
-    "t": "2026-12-14T06:01:47.724391+00:00",
-    "photos": [
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Ivanka_Trump_official_portrait_2020.jpg/1280px-Ivanka_Trump_official_portrait_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Andrea Hanks/Official White House Photo / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS"
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Ivanka_Trump_official_portrait_%281%29.jpg/1280px-Ivanka_Trump_official_portrait_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Andrea Hanks/Official White House Photo / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Ivanka_Trump_official_photo.jpg/1280px-Ivanka_Trump_official_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Official White House Photo by Stephanie Chasez / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ivanka_Trump_%2850456400358%29.jpg/1280px-Ivanka_Trump_%2850456400358%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
-      "only": true
-     },
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Ivanka_Trump_arrives_at_the_Capitol_for_the_58th_Presidential_Inauguration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "credit": "DoD photo by U.S. Air Force Staff Sgt. Marianique Santos / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Ivanka_Trump_disembarks_Air_Force_One_upon_arrival_at_the_Pennsylvania_Air_National_Guard%E2%80%99s_171st_Air_Refueling_Wing.jpg/1280px-Ivanka_Trump_disembarks_Air_Force_One_upon_arrival_at_the_Pennsylvania_Air_National_Guard%E2%80%99s_171st_Air_Refueling_Wing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "(U.S. Air National Guard Photo by Senior Airman Kyle Brooks) / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": false
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Ivanka_Trump_Roundtable_on_W-GDP_Initiative_%2832163577607%29.jpg/1280px-Ivanka_Trump_Roundtable_on_W-GDP_Initiative_%2832163577607%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "usbotschaftberlin / Wikimedia Commons (Public domain)",
       "short": "WIKIMEDIA COMMONS",
       "portrait": false,
       "only": false
@@ -16101,6 +16159,52 @@
      }
     ],
     "v": 2
+   },
+   "kim jong-un": {
+    "t": "2026-12-30T05:16:24.687473+00:00",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Kim_Jong-un_and_Vladimir_Putin_%282023-09-13%29_12_%28cropped_2%29.jpg/1280px-Kim_Jong-un_and_Vladimir_Putin_%282023-09-13%29_12_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Владимир Смирнов / ТАСС / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Kim_Jong-un_%282023-09-13%29_%28cropped%29.jpg/1280px-Kim_Jong-un_%282023-09-13%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Владимир Смирнов / ТАСС / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Kim_Jong-un_%282023-09-13%29.jpg/1280px-Kim_Jong-un_%282023-09-13%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Владимир Смирнов / ТАСС / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Kim_Jong-un_%282023-09-13%29_%28cropped%29%282%29.jpg/1280px-Kim_Jong-un_%282023-09-13%29_%28cropped%29%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Владимир Смирнов / ТАСС / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Kim_Jong-un_%282019-04-25%29_03_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "The Presidential Press and Information Office / Wikimedia Commons (CC BY 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Kim_Jong-Un_Photorealistic-Sketch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "User P388388 on Wikimedia Commons / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": false
+     }
+    ],
+    "v": 2
    }
   },
   "recent_ideas": [
@@ -16118,21 +16222,6 @@
    "us district court building"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Ballot_box_in_Denver%2C_October_2020.jpg/1920px-Ballot_box_in_Denver%2C_October_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|620e6e23": {
-    "s": 0,
-    "w": "ballot drop box",
-    "p": "close-up of a small object/text sign"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Little_Island%2C_Washington%2C_D.C.%2C_2009%2C_with_Rosslyn_skyline.jpg/1920px-Little_Island%2C_Washington%2C_D.C.%2C_2009%2C_with_Rosslyn_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|620e6e23": {
-    "s": 3,
-    "w": "Washington D.C. skyline",
-    "p": "city skyline instead of the voting action"
-   },
-   "https://upload.wikimedia.org/wikipedia/commons/e/e9/Indiana_State_Senate_Chamber%2C_Indiana_Statehouse%2C_Indianapolis%2C_Indiana.jpg|620e6e23": {
-    "s": 6,
-    "w": "Senate chamber with desks",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Donald_Trump_RNC_July_2016.jpg/1280px-Donald_Trump_RNC_July_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Donald Trump": {
     "s": 10,
     "w": "Donald Trump speaking at podium",
@@ -18617,21 +18706,36 @@
     "s": 6,
     "w": "Washington DC skyline overview",
     "p": "Generic city overview instead of specific White House report context"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Starstreak_launcher_on_Dartmoor.jpg/1920px-Starstreak_launcher_on_Dartmoor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|eb9bf159|2": {
+    "s": 0,
+    "w": "missile launcher and soldier",
+    "p": "wrong country/context (North Korea missile story vs British Starstreak launcher "
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Antelope_Air_Defense_System_Display_at_Tainan_Air_Froce_Base_Apron_20130810.jpg/1920px-Antelope_Air_Defense_System_Display_at_Tainan_Air_Froce_Base_Apron_20130810.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|eb9bf159|2": {
+    "s": 0,
+    "w": "air defense missile truck",
+    "p": "wrong country"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Kim_Jong-un_%282023-09-13%29_%28cropped%29%282%29.jpg/1280px-Kim_Jong-un_%282023-09-13%29_%28cropped%29%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Kim Jong-un": {
+    "s": 10,
+    "w": "Kim Jong-un portrait",
+    "p": ""
    }
   }
  },
  "comment_perm_told": true,
  "auto_count": {
-  "2026-12-23": 28,
   "2026-12-24": 17,
   "2026-12-25": 8,
   "2026-12-26": 21,
   "2026-12-27": 19,
   "2026-12-28": 20,
-  "2026-12-29": 22
+  "2026-12-29": 22,
+  "2026-12-30": 1
  },
- "last_auto_at": "2026-12-30T03:52:02.650113+00:00",
- "last_post_at": "2026-12-30T03:52:08.578234+00:00",
+ "last_auto_at": "2026-12-30T05:16:36.453340+00:00",
+ "last_post_at": "2026-12-30T05:16:40.826792+00:00",
  "reels_count": {
   "2026-12-22": 3,
   "2026-12-23": 3,
