@@ -9804,23 +9804,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-27T05:31:04.996421+00:00",
-   [
-    "activity",
-    "ambassador",
-    "attention",
-    "cuba",
-    "draw",
-    "ever",
-    "isolat",
-    "military",
-    "most",
-    "regim",
-    "shaky"
-   ],
-   "skipped"
-  ],
-  [
    "2026-12-27T08:18:05.827190+00:00",
    [
     "ahead",
@@ -12199,17 +12182,13 @@
    "a56cc5c019"
   ]
  ],
- "last_draft_at": "2026-12-30T05:15:47.642874+00:00",
+ "last_draft_at": "2026-12-30T05:30:50.036993+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-30T05:00:54.254199+00:00",
  "run_log": [
-  "12-30 03:00:48 run start",
-  "12-30 03:01:31 listening 11 min",
-  "12-30 03:12:28 listening done",
-  "12-30 03:12:28 run end after 700 s",
   "12-30 03:16:17 run start",
   "12-30 03:16:18 listening 11 min",
   "12-30 03:28:03 listening done",
@@ -12245,7 +12224,11 @@
   "12-30 05:15:44 run start",
   "12-30 05:16:49 listening 10 min",
   "12-30 05:27:17 listening done",
-  "12-30 05:27:17 run end after 692 s"
+  "12-30 05:27:17 run end after 692 s",
+  "12-30 05:30:47 run start",
+  "12-30 05:31:08 listening 11 min",
+  "12-30 05:42:32 listening done",
+  "12-30 05:42:32 run end after 704 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -19777,7 +19760,7 @@
    }
   },
   "2026-12-29": {
-   "status": "building",
+   "status": "built",
    "plan": {
     "parts": [
      {
@@ -19972,5 +19955,5 @@
   "long_preview:2026-12-27b",
   "long_preview:2026-12-27d"
  ],
- "report_done": "2026-12-28"
+ "report_done": "2026-12-29"
 }
