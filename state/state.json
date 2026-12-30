@@ -7736,11 +7736,92 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122125237077548584_1221397897129138"
+  },
+  "6937221400": {
+   "id": "6937221400",
+   "headline": "Commercial flights resume over Cuba after airspace restrictions lift",
+   "summary": "Commercial flights over Cuba resumed after the Federal Aviation Administration lifted airspace restrictions. Meanwhile, U.S. immigration detainees face uncertainty as Cuba halts migrant deportation flights.",
+   "label": "DIPLOMACY",
+   "hook": "How will the halt in deportation flights affect ICE detention centers in the U.S.?",
+   "key_points": [
+    "Commercial flights over Cuba resumed Wednesday.",
+    "Two American Airlines jets flew through Cuban airspace.",
+    "ICE detainees worry about third-country deportations."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Cuba",
+    "#Aviation",
+    "#Immigration"
+   ],
+   "sources": [
+    "NBC News",
+    "The Hill"
+   ],
+   "link": "https://www.nbcnews.com/news/us-news/cubans-us-fear-third-country-deportations-now-cuba-not-accepting-migra-rcna617051",
+   "links": [
+    [
+     "NBC News",
+     "https://www.nbcnews.com/news/us-news/cubans-us-fear-third-country-deportations-now-cuba-not-accepting-migra-rcna617051"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/policy/transportation/6308355-cuba-commercial-flights-faa/"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Skyline_of_Vedado_Neighborhood_in_Havana%2C_Cuba.jpg/1920px-Skyline_of_Vedado_Neighborhood_in_Havana%2C_Cuba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Flickr User: Kuhnmi / Wikimedia Commons (CC BY 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 5,
+      "shows": "Havana skyline at night"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Commercial flights resume over Cuba after airspace restrictions lift",
+    "people": [],
+    "image_query": "Havana skyline",
+    "image_queries": [
+     "airport terminal",
+     "airplane in flight",
+     "air traffic control tower",
+     "commercial airliner"
+    ],
+    "image_style": "scene",
+    "location": "Havana, Cuba",
+    "nearby_city": "Havana, Cuba",
+    "event_query": "commercial flight Cuba airspace",
+    "topic_photo": "airport terminal",
+    "label": "DIPLOMACY",
+    "action_subject": "commercial airliner",
+    "news_time": "2026-12-30T18:00:26+00:00"
+   },
+   "created_at": "2026-12-30T20:46:26.541457+00:00",
+   "news_time": "2026-12-30T18:00:26+00:00",
+   "news_latest": "2026-12-30T20:37:34+00:00",
+   "importance": 6,
+   "caption": "Commercial flights resume over Cuba after airspace restrictions lift\n\nCommercial flights over Cuba resumed after the Federal Aviation Administration lifted airspace restrictions. Meanwhile, U.S. immigration detainees face uncertainty as Cuba halts migrant deportation flights.\n\n💬 How will the halt in deportation flights affect ICE detention centers in the U.S.?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Cuba #Aviation #Immigration #7SeasNews",
+   "photo_line": "📷 5/10 Havana skyline at night",
+   "status": "posted",
+   "tg_message_id": 2128,
+   "tg_file_id": "AgACAgUAAxkDAAIIUGs1baRWQeVbOcfzopt0RiieiwlPAAJ9G2sb8pixVeIoQz9wnujAAQADAgADdwADPQQ",
+   "queued_at": "2026-12-30T20:46:28.865466+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-30T20:46:28.865500+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122125241013548584",
+   "posted_at": "2026-12-30T20:46:29.246086+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122125241013548584_1506177414965387"
   }
  },
  "seen_links": [
-  "https://www.newsweek.com/prince-harry-meghan-markle-security-politics-mp-letter-12821797",
-  "https://www.washingtonpost.com/world/2026/12/14/uk-lawmakers-urge-review-prince-harrys-security-british-media-report/",
   "https://abcnews.com/International/wireStory/british-mps-home-secretary-review-prince-harrys-police-138903511",
   "https://thehill.com/homenews/campaign/6278862-yale-poll-democratic-republican-primary-race/",
   "https://www.independent.co.uk/news/world/americas/us-politics/vance-rubio-republican-nomination-2028-poll-b3102226.html",
@@ -9738,7 +9819,9 @@
   "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
   "https://news.sky.com/story/snapchat-owners-settle-lawsuit-over-claims-platform-harmed-teens-mental-health-13625976",
   "https://thehill.com/homenews/administration/6308623-somalia-objects-trump-remittance-ban/",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss"
+  "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
+  "https://www.nbcnews.com/news/us-news/cubans-us-fear-third-country-deportations-now-cuba-not-accepting-migra-rcna617051",
+  "https://thehill.com/policy/transportation/6308355-cuba-commercial-flights-faa/"
  ],
  "recent_topics": [
   [
@@ -12561,19 +12644,32 @@
     "vital"
    ],
    "146d6eb605"
+  ],
+  [
+   "2026-12-30T20:46:28.865329+00:00",
+   [
+    "accept",
+    "commercial",
+    "cuba",
+    "cuban",
+    "deportation",
+    "fear",
+    "flight",
+    "migrant",
+    "now",
+    "resum",
+    "third-country"
+   ],
+   "6937221400"
   ]
  ],
- "last_draft_at": "2026-12-30T20:30:47.497175+00:00",
+ "last_draft_at": "2026-12-30T20:45:45.627291+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-30T20:16:32.897855+00:00",
  "run_log": [
-  "12-30 18:31:17 run start",
-  "12-30 18:31:31 listening 11 min",
-  "12-30 18:42:51 listening done",
-  "12-30 18:42:51 run end after 694 s",
   "12-30 18:43:32 run start",
   "12-30 18:44:50 listening 10 min",
   "12-30 18:55:20 listening done",
@@ -12609,7 +12705,11 @@
   "12-30 20:30:47 run start",
   "12-30 20:31:06 listening 11 min",
   "12-30 20:42:24 listening done",
-  "12-30 20:42:24 run end after 697 s"
+  "12-30 20:42:24 run end after 697 s",
+  "12-30 20:45:45 run start",
+  "12-30 20:46:43 listening 11 min",
+  "12-30 20:57:13 listening done",
+  "12-30 20:57:13 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -12625,7 +12725,6 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Hart_Senate_Office_Building_Hearing_Room.jpg/1920px-Hart_Senate_Office_Building_Hearing_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Howard_Lutnick_2025.jpg/1280px-Howard_Lutnick_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Doors_Open_Milwaukee_2023_37_%28Federal_Building--courtroom_of_Hon._Lynn_Adelman%29.jpg/1920px-Doors_Open_Milwaukee_2023_37_%28Federal_Building--courtroom_of_Hon._Lynn_Adelman%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Skyline_of_Vedado_Neighborhood_in_Havana%2C_Cuba.jpg/1920px-Skyline_of_Vedado_Neighborhood_in_Havana%2C_Cuba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/8/8c/White_House_exterior_press_stands_001.jpeg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/City_of_London_skyline_from_London_City_Hall_-_Oct_2008.jpg/1920px-City_of_London_skyline_from_London_City_Hall_-_Oct_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Police_Tape_at_Minnesota_Governor%27s_Mansion_-_Philando_Castile_%2828147264095%29.jpg/1920px-Police_Tape_at_Minnesota_Governor%27s_Mansion_-_Philando_Castile_%2828147264095%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -12653,7 +12752,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/John_Fetterman_1.jpg/1280px-John_Fetterman_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Downtown_Tulsa_from_S_Peoria_Ave_OK_2025-07-21_10-16-03_%28cropped%29.jpg/1920px-Downtown_Tulsa_from_S_Peoria_Ave_OK_2025-07-21_10-16-03_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1920px-US_Supreme_Court.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://upload.wikimedia.org/wikipedia/commons/6/6d/Mogadishu_Skyline_5th_picture.jpg"
+   "https://upload.wikimedia.org/wikipedia/commons/6/6d/Mogadishu_Skyline_5th_picture.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Skyline_of_Vedado_Neighborhood_in_Havana%2C_Cuba.jpg/1920px-Skyline_of_Vedado_Neighborhood_in_Havana%2C_Cuba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -16675,11 +16775,6 @@
    "mogadishu skyline"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Beverley_Guildhall_Courtroom.jpg/1920px-Beverley_Guildhall_Courtroom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|105b6a17": {
-    "s": 7,
-    "w": "courtroom interior",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Supreme_Court_of_the_United_Kingdom_-_Library_-_1.jpg/1920px-Supreme_Court_of_the_United_Kingdom_-_Library_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|105b6a17": {
     "s": 5,
     "w": "library interior",
@@ -19174,6 +19269,11 @@
     "s": 5,
     "w": "Mogadishu skyline",
     "p": "calm cityscape instead of specific economic action"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Skyline_of_Vedado_Neighborhood_in_Havana%2C_Cuba.jpg/1920px-Skyline_of_Vedado_Neighborhood_in_Havana%2C_Cuba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|b91223f5|2": {
+    "s": 5,
+    "w": "Havana skyline at night",
+    "p": "City skyline for an aviation story; lacks the main action of commercial flights."
    }
   }
  },
@@ -19185,10 +19285,10 @@
   "2026-12-27": 19,
   "2026-12-28": 20,
   "2026-12-29": 22,
-  "2026-12-30": 14
+  "2026-12-30": 15
  },
- "last_auto_at": "2026-12-30T20:18:01.496920+00:00",
- "last_post_at": "2026-12-30T20:18:06.064119+00:00",
+ "last_auto_at": "2026-12-30T20:46:29.246086+00:00",
+ "last_post_at": "2026-12-30T20:46:34.549059+00:00",
  "reels_count": {
   "2026-12-23": 3,
   "2026-12-25": 3,
