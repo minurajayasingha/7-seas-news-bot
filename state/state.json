@@ -7852,8 +7852,6 @@
   }
  },
  "seen_links": [
-  "https://www.upi.com/Top_News/US/2026/12/14/g20-florida/8011797260242/",
-  "https://www.washingtonexaminer.com/policy/defense/4833391/trump-floats-veto-ndaa-guardrails-iran-war/",
   "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-at-g20-touts-record-of-settling-wars-wants-to-get-iran?traffic_source=rss",
   "https://www.washingtonexaminer.com/news/world/4833396/vietnam-approves-trump-tower-hanoi-us-trade-deal/",
   "https://www.washingtonpost.com/politics/2026/12/14/us-canada-unfinished-trade-deal-highlights-lack-g-20-agreements/",
@@ -9851,7 +9849,9 @@
   "https://thehill.com/homenews/senate/6308692-tillis-warns-trump-military-wars/",
   "https://www.washingtonexaminer.com/news/senate/4848139/thom-tillis-military-actions-recipe-for-disaster-gop-2028/",
   "https://www.newsweek.com/ted-cruz-says-more-cuba-strikes-possible-dismisses-invasion-fears-12897435",
-  "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss"
+  "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+  "https://www.washingtonexaminer.com/news/justice/4848105/wilmerhale-lawyer-chinese-espionage-trump-security-clearances/",
+  "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html"
  ],
  "recent_topics": [
   [
@@ -12758,17 +12758,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-30T21:16:25.176374+00:00",
+ "last_draft_at": "2026-12-30T21:30:41.816251+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-30T21:15:53.849400+00:00",
  "run_log": [
-  "12-30 19:08:05 run start",
-  "12-30 19:08:15 listening 11 min",
-  "12-30 19:19:34 listening done",
-  "12-30 19:19:34 run end after 688 s",
   "12-30 19:20:07 run start",
   "12-30 19:20:51 listening 11 min",
   "12-30 19:31:46 listening done",
@@ -12804,7 +12800,11 @@
   "12-30 21:15:53 run start",
   "12-30 21:16:45 listening 11 min",
   "12-30 21:27:39 listening done",
-  "12-30 21:27:39 run end after 706 s"
+  "12-30 21:27:39 run end after 706 s",
+  "12-30 21:30:41 run start",
+  "12-30 21:31:13 listening 11 min",
+  "12-30 21:42:08 listening done",
+  "12-30 21:42:08 run end after 686 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
