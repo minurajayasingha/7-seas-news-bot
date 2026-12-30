@@ -7782,8 +7782,6 @@
   }
  },
  "seen_links": [
-  "https://www.france24.com/en/asia-pacific/20261213-australia-antisemitism-deadly-bondi-beach-shooting",
-  "https://www.axios.com/2026/12/14/grenell-habba-kennedy-center-case",
   "https://www.nytimes.com/2026/12/13/us/politics/alina-habba-richard-grenell.html",
   "https://www.upi.com/Top_News/World-News/2026/12/13/latam-colombia-six-soldiers-killed-4-injured-northeastern-drone-attack/6261797209467/",
   "https://www.aljazeera.com/news/2026/12/13/indonesia-military-helicopter-crash-kills-six-soldiers-injures-another?traffic_source=rss",
@@ -9781,7 +9779,9 @@
   "https://www.washingtonexaminer.com/op-eds/4847089/us-strikes-cuba-free-cuba/",
   "https://abcnews.com/International/wireStory/german-police-seek-question-hospitalized-man-explosion-building-139256419",
   "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
-  "https://news.sky.com/story/resident-suspected-of-causing-deliberate-blast-in-german-building-collapse-killing-at-least-eight-people-13628576"
+  "https://news.sky.com/story/resident-suspected-of-causing-deliberate-blast-in-german-building-collapse-killing-at-least-eight-people-13628576",
+  "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children?traffic_source=rss",
+  "https://www.independent.co.uk/news/world/middle-east/gaza-israel-war-palestine-death-b3109911.html"
  ],
  "recent_topics": [
   [
@@ -12344,19 +12344,37 @@
     "suspect"
    ],
    "de528204f1"
+  ],
+  [
+   "2026-12-30T12:46:09.342140+00:00",
+   [
+    "21000",
+    "75000",
+    "attack",
+    "board",
+    "ceasefir",
+    "children",
+    "continu",
+    "cross",
+    "despit",
+    "gaza",
+    "israel",
+    "join",
+    "kill",
+    "launch",
+    "toll",
+    "unicef"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-30T12:30:40.125458+00:00",
+ "last_draft_at": "2026-12-30T12:45:47.013542+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-30T12:16:57.730037+00:00",
  "run_log": [
-  "12-30 10:31:13 run start",
-  "12-30 10:32:25 listening 10 min",
-  "12-30 10:42:54 listening done",
-  "12-30 10:42:54 run end after 700 s",
   "12-30 10:45:39 run start",
   "12-30 10:45:59 listening 11 min",
   "12-30 10:57:17 listening done",
@@ -12392,7 +12410,11 @@
   "12-30 12:30:39 run start",
   "12-30 12:31:13 listening 11 min",
   "12-30 12:42:07 listening done",
-  "12-30 12:42:07 run end after 687 s"
+  "12-30 12:42:07 run end after 687 s",
+  "12-30 12:45:41 run start",
+  "12-30 12:46:09 listening 11 min",
+  "12-30 12:57:28 listening done",
+  "12-30 12:57:28 run end after 707 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
