@@ -7754,8 +7754,6 @@
   }
  },
  "seen_links": [
-  "https://www.newsweek.com/us-soldier-holding-russian-flag-for-lavrov-g20-arrival-sparks-anger-12821777",
-  "https://kyivindependent.com/12-ukrainian-women-file-un-complaints-after-surviving-sexual-violence-by-russian-soldiers/",
   "https://www.cbsnews.com/news/crime-boss-robberies-sentenced-to-death-japan/",
   "https://abcnews.com/International/wireStory/japanese-court-hands-luffy-robbery-ringleader-death-sentence-138900897",
   "https://abcnews.com/International/wireStory/japanese-man-jailed-china-spying-heading-home-after-138898601",
@@ -9753,7 +9751,9 @@
   "https://www.foxnews.com/politics/schumer-snubs-el-sayed-gives-fetterman-key-position-incoming-dem-wanted",
   "https://www.independent.co.uk/news/world/americas/alexandr-wang-meta-ai-comments-reaction-b3110259.html",
   "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-  "https://www.today.com/video/meta-ai-chief-apologizes-over-leaked-remarks-from-private-event-276083269550"
+  "https://www.today.com/video/meta-ai-chief-apologizes-over-leaked-remarks-from-private-event-276083269550",
+  "https://www.france24.com/en/trump-overturns-obama-s-openings-to-iran-and-cuba",
+  "https://www.washingtonexaminer.com/news/washington-secrets/4846440/how-trump-cuba-gamble-could-pay-off/"
  ],
  "recent_topics": [
   [
@@ -12471,19 +12471,29 @@
     "using"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-30T17:33:53.732133+00:00",
+   [
+    "cuba",
+    "gambl",
+    "iran",
+    "obama",
+    "open",
+    "overturn",
+    "pay",
+    "trump"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-30T17:11:55.624602+00:00",
+ "last_draft_at": "2026-12-30T17:33:34.514762+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-30T17:11:29.109907+00:00",
  "run_log": [
-  "12-30 14:57:07 listening done",
-  "12-30 14:57:07 run end after 688 s",
-  "12-30 15:00:51 run start",
-  "12-30 15:03:19 listening 9 min",
   "12-30 15:12:32 listening done",
   "12-30 15:12:32 run end after 700 s",
   "12-30 15:15:47 run start",
@@ -12519,7 +12529,11 @@
   "12-30 17:21:12 run start",
   "12-30 17:21:12 listening 11 min",
   "12-30 17:32:56 listening done",
-  "12-30 17:32:56 run end after 704 s"
+  "12-30 17:32:56 run end after 704 s",
+  "12-30 17:33:34 run start",
+  "12-30 17:33:53 listening 11 min",
+  "12-30 17:45:11 listening done",
+  "12-30 17:45:11 run end after 697 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
