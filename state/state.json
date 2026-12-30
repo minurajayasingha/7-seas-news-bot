@@ -7712,12 +7712,97 @@
    "extra_msgs": [
     2106
    ]
+  },
+  "741ab4bbc7": {
+   "id": "741ab4bbc7",
+   "headline": "White House releases reports on Cuba and space strategy",
+   "summary": "The State Department released a report declaring Cuba a hub for foreign influence. Separately, the White House issued a strategy regarding space threats.",
+   "label": "US POLITICS",
+   "hook": "Should the United States pursue offensive operations in space?",
+   "key_points": [
+    "Cuba is labeled the capital of twenty-first century communism.",
+    "A new strategy addresses offensive space operations.",
+    "Secretary of State Marco Rubio engages in talks."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#WhiteHouse",
+    "#SpaceStrategy",
+    "#Cuba"
+   ],
+   "sources": [
+    "Axios",
+    "Fox News",
+    "The Hill"
+   ],
+   "link": "https://www.foxnews.com/politics/asra-nomani-white-house-invokes-report-cubas-decades-long-political-terrorism-against-us",
+   "links": [
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/asra-nomani-white-house-invokes-report-cubas-decades-long-political-terrorism-against-us"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/administration/6306985-rubio-trump-cuba-strikes/"
+    ],
+    [
+     "Axios",
+     "https://www.axios.com/2026/12/29/white-house-space-national-security-strategy"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Downtown_Washington_DC_and_DCA.jpg/1920px-Downtown_Washington_DC_and_DCA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "DHS Photo by Tia Dufour / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 6,
+      "shows": "Washington DC skyline overview"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "White House releases reports on Cuba and space strategy",
+    "people": [],
+    "image_query": "White House exterior",
+    "image_queries": [
+     "US Capitol building",
+     "Pentagon building",
+     "State Department building",
+     "rocket launch"
+    ],
+    "image_style": "scene",
+    "location": "Washington, DC, US",
+    "nearby_city": "Washington, DC",
+    "event_query": "",
+    "topic_photo": "space satellite",
+    "label": "US POLITICS",
+    "action_subject": "",
+    "news_time": "2026-12-29T22:45:45+00:00"
+   },
+   "created_at": "2026-12-30T03:52:00.457734+00:00",
+   "news_time": "2026-12-29T22:45:45+00:00",
+   "news_latest": "2026-12-30T03:07:41+00:00",
+   "importance": 7,
+   "caption": "White House releases reports on Cuba and space strategy\n\nThe State Department released a report declaring Cuba a hub for foreign influence. Separately, the White House issued a strategy regarding space threats.\n\n💬 Should the United States pursue offensive operations in space?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#WhiteHouse #SpaceStrategy #Cuba #7SeasNews",
+   "photo_line": "📷 6/10 Washington DC skyline overview",
+   "status": "posted",
+   "tg_message_id": 2107,
+   "tg_file_id": "AgACAgUAAxkDAAIIO2s0f-IHuKY0X9vfnKPWCuYNTOO2AALsEWsb8pipVR9slQi1b5P2AQADAgADdwADPQQ",
+   "queued_at": "2026-12-30T03:52:02.365852+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-30T03:52:02.365872+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122125006161548584",
+   "posted_at": "2026-12-30T03:52:02.650113+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122125006161548584_1165154779471386"
   }
  },
  "seen_links": [
-  "https://www.foxnews.com/politics/mamdanis-150m-response-chefs-killing-mocked-tone-deaf",
-  "https://www.euronews.com/video/2026/12/13/us-killing-of-chinese-chef-sparks-nationwide-protests",
-  "https://www.washingtonexaminer.com/news/campaigns/presidential/4832950/jd-vance-marco-rubio-2028-gop-primary-poll/",
   "https://www.nbcnews.com/meet-the-press/video/kornacki-vance-and-rubio-tied-in-early-2028-poll-among-both-maga-and-traditional-republicans-275189317767",
   "https://www.nbcnews.com/politics/politics-news/poll-americans-split-top-priorities-congress-big-democratic-wins-rcna613281",
   "https://www.nbcnews.com/politics/2028-election/poll-2028-democratic-republican-primary-leader-harris-vance-rubio-rcna613282",
@@ -9714,7 +9799,10 @@
   "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
   "https://www.upi.com/Top_News/US/2026/12/29/latam-us-venezuelan-man-charges-miami-maduro-money-laundering/9911798576553/",
   "https://news.sky.com/story/code-stolen-from-advanced-ai-model-in-hack-on-google-13628561",
-  "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+  "https://www.foxnews.com/politics/asra-nomani-white-house-invokes-report-cubas-decades-long-political-terrorism-against-us",
+  "https://thehill.com/homenews/administration/6306985-rubio-trump-cuba-strikes/",
+  "https://www.axios.com/2026/12/29/white-house-space-national-security-strategy"
  ],
  "recent_topics": [
   [
@@ -12037,19 +12125,40 @@
     "stolen"
    ],
    "80df748956"
+  ],
+  [
+   "2026-12-30T03:52:02.365716+00:00",
+   [
+    "asra",
+    "bid",
+    "cuba",
+    "decades-long",
+    "destroy",
+    "hous",
+    "invok",
+    "nomani",
+    "political",
+    "possibl",
+    "prepar",
+    "question",
+    "rais",
+    "rubio",
+    "spac",
+    "strik",
+    "terrorism",
+    "threat",
+    "whit"
+   ],
+   "741ab4bbc7"
   ]
  ],
- "last_draft_at": "2026-12-30T03:37:36.740681+00:00",
+ "last_draft_at": "2026-12-30T03:49:31.525764+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-30T03:00:51.955862+00:00",
  "run_log": [
-  "12-30 01:00:49 run start",
-  "12-30 01:01:27 listening 11 min",
-  "12-30 01:12:22 listening done",
-  "12-30 01:12:22 run end after 693 s",
   "12-30 01:15:52 run start",
   "12-30 01:17:09 listening 10 min",
   "12-30 01:27:38 listening done",
@@ -12085,12 +12194,15 @@
   "12-30 03:37:36 run start",
   "12-30 03:38:09 listening 11 min",
   "12-30 03:49:03 listening done",
-  "12-30 03:49:03 run end after 687 s"
+  "12-30 03:49:03 run end after 687 s",
+  "12-30 03:49:31 run start",
+  "12-30 03:52:18 listening 9 min",
+  "12-30 04:01:05 listening done",
+  "12-30 04:01:05 run end after 694 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Air_Force_One_VC-32A_HGR_MD2.jpg/1920px-Air_Force_One_VC-32A_HGR_MD2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/e/e1/White_House_Washington.JPG",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Donald_Trump_RNC_July_2016.jpg/1280px-Donald_Trump_RNC_July_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/c/c5/Belgrade_Cityscape_-_CC_%286645342979%29.jpg",
@@ -12129,7 +12241,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Donald_Trump_August_19%2C_2015_rotated.jpg/1280px-Donald_Trump_August_19%2C_2015_rotated.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/8/82/Robert_F._Kennedy_Department_of_Justice_Building%2C_Washington%2C_D.C.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Visits_the_Boeing_Aerospace_factory_in_Berkley%2C_Missouri_on_June_5%2C_2024%2C_for_an_informal_ceremony_of_the_first_delivery_of_the_F-15EX_fighter_jet_aircraft_to_be_flown_to_the_Portland_Air_National_Guard_Base_in_Portland%2C_Oregon_-_12.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://upload.wikimedia.org/wikipedia/commons/7/78/In_preparation_for_the_Derek_Chauvin_trial%2C_security_fencing_surrounds_the_US_District_Court_building_in_downtown_Minneapolis%2C_Minnesota_%2851002818133%29.jpg"
+   "https://upload.wikimedia.org/wikipedia/commons/7/78/In_preparation_for_the_Derek_Chauvin_trial%2C_security_fencing_surrounds_the_US_District_Court_building_in_downtown_Minneapolis%2C_Minnesota_%2851002818133%29.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Downtown_Washington_DC_and_DCA.jpg/1920px-Downtown_Washington_DC_and_DCA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -16069,11 +16182,6 @@
    "us district court building"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Early_Voting_0123_%2830620205375%29.jpg/1920px-Early_Voting_0123_%2830620205375%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|620e6e23": {
-    "s": 0,
-    "w": "politicians campaigning outdoors",
-    "p": "shows campaigning outdoors instead of politicians voting"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Ballot_box_in_Denver%2C_October_2020.jpg/1920px-Ballot_box_in_Denver%2C_October_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|620e6e23": {
     "s": 0,
     "w": "ballot drop box",
@@ -18568,6 +18676,11 @@
     "s": 10,
     "w": "US District Court building",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Downtown_Washington_DC_and_DCA.jpg/1920px-Downtown_Washington_DC_and_DCA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|7864c90b|2": {
+    "s": 6,
+    "w": "Washington DC skyline overview",
+    "p": "Generic city overview instead of specific White House report context"
    }
   }
  },
@@ -18579,10 +18692,10 @@
   "2026-12-26": 21,
   "2026-12-27": 19,
   "2026-12-28": 20,
-  "2026-12-29": 21
+  "2026-12-29": 22
  },
- "last_auto_at": "2026-12-30T01:16:56.399487+00:00",
- "last_post_at": "2026-12-30T01:17:01.477961+00:00",
+ "last_auto_at": "2026-12-30T03:52:02.650113+00:00",
+ "last_post_at": "2026-12-30T03:52:08.578234+00:00",
  "reels_count": {
   "2026-12-22": 3,
   "2026-12-23": 3,
