@@ -9734,26 +9734,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-28T00:46:55.610873+00:00",
-   [
-    "avoid",
-    "bessent",
-    "direct",
-    "escalation",
-    "iran",
-    "leader",
-    "letter",
-    "need",
-    "scoop",
-    "seek",
-    "sent",
-    "talk",
-    "told",
-    "vanc"
-   ],
-   "8dc1f6909c"
-  ],
-  [
    "2026-12-28T04:03:01.327754+00:00",
    [
     "car",
@@ -12659,17 +12639,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2026-12-31T00:25:58.766471+00:00",
+ "last_draft_at": "2026-12-31T00:38:18.089483+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-31T00:13:13.367956+00:00",
  "run_log": [
-  "12-30 22:18:25 run start",
-  "12-30 22:19:14 listening 11 min",
-  "12-30 22:30:08 listening done",
-  "12-30 22:30:08 run end after 703 s",
   "12-30 22:30:48 run start",
   "12-30 22:31:00 listening 11 min",
   "12-30 22:42:19 listening done",
@@ -12705,7 +12681,11 @@
   "12-31 00:25:58 run start",
   "12-31 00:26:00 listening 11 min",
   "12-31 00:37:45 listening done",
-  "12-31 00:37:45 run end after 707 s"
+  "12-31 00:37:45 run end after 707 s",
+  "12-31 00:38:17 run start",
+  "12-31 00:38:37 listening 11 min",
+  "12-31 00:49:56 listening done",
+  "12-31 00:49:56 run end after 699 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
