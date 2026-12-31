@@ -7731,8 +7731,6 @@
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks?traffic_source=rss",
-  "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
   "https://abcnews.com/International/wireStory/gunmen-kill-13-attack-southwestern-colombia-138912175",
   "https://abcnews.com/International/wireStory/colombia-seeks-extradite-suspects-us-alleged-plot-kill-138907055",
   "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
@@ -9730,7 +9728,9 @@
   "https://www.upi.com/Top_News/US/2026/12/30/route-66-is-now-a-national-historic-trail/5941798673505/",
   "https://www.independent.co.uk/news/world/americas/route-66-national-historic-trail-trump-b3110377.html",
   "https://www.euronews.com/video/2026/12/30/powerful-winter-storm-unleashes-floods-across-northern-california",
-  "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
+  "https://www.cbsnews.com/news/pope-leo-cuba-u-s-talks/",
+  "https://www.foxnews.com/world/pope-faces-backlash-over-cuba-remarks-critics-spotlight-slaughtered-christians"
  ],
  "recent_topics": [
   [
@@ -12640,19 +12640,32 @@
     "winter"
    ],
    "87c6dfb898"
+  ],
+  [
+   "2026-12-31T00:26:00.569138+00:00",
+   [
+    "backlash",
+    "call",
+    "christian",
+    "critic",
+    "cuba",
+    "fac",
+    "pop",
+    "remark",
+    "slaughter",
+    "spotlight",
+    "talk"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-31T00:14:05.877730+00:00",
+ "last_draft_at": "2026-12-31T00:25:58.766471+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-31T00:13:13.367956+00:00",
  "run_log": [
-  "12-30 22:06:05 run start",
-  "12-30 22:07:49 listening 10 min",
-  "12-30 22:17:53 listening done",
-  "12-30 22:17:53 run end after 707 s",
   "12-30 22:18:25 run start",
   "12-30 22:19:14 listening 11 min",
   "12-30 22:30:08 listening done",
@@ -12688,7 +12701,11 @@
   "12-31 00:13:13 run start",
   "12-31 00:14:25 listening 10 min",
   "12-31 00:24:53 listening done",
-  "12-31 00:24:53 run end after 700 s"
+  "12-31 00:24:53 run end after 700 s",
+  "12-31 00:25:58 run start",
+  "12-31 00:26:00 listening 11 min",
+  "12-31 00:37:45 listening done",
+  "12-31 00:37:45 run end after 707 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
