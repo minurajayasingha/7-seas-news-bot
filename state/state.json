@@ -8588,8 +8588,6 @@
   }
  },
  "seen_links": [
-  "https://thehill.com/homenews/administration/6280521-lutnick-will-not-share-trump-conversations/",
-  "https://www.nytimes.com/2026/12/14/us/politics/g20-summit-dinner-jensen-huang-trump.html",
   "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss",
   "https://www.euronews.com/2026/12/15/how-many-more-soldiers-merz-confronts-lavrov-over-ukraine-war-at-g20-summit",
   "https://www.euronews.com/video/2026/12/15/us-trump-hosts-g20-leaders-for-formal-banquet-in-palm-beach",
@@ -10587,7 +10585,9 @@
   "https://kyivindependent.com/ukrainians-endure-mass-power-outages-on-new-years-eve-after-russia-pounds-energy-infrastructure-ahead-of-ceasefire/",
   "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
   "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
-  "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention"
+  "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention",
+  "https://www.independent.co.uk/news/world/americas/us-politics/trump-botched-reflecting-pool-renovations-adviser-b3110728.html",
+  "https://www.washingtonpost.com/politics/2026/12/31/trumps-allies-holding-new-years-eve-session-rush-presidents-projects/"
  ],
  "recent_topics": [
   [
@@ -13679,19 +13679,41 @@
     "strik"
    ],
    "badc2bed23"
+  ],
+  [
+   "2026-12-31T16:01:08.141107+00:00",
+   [
+    "adviser",
+    "ally",
+    "botch",
+    "castro",
+    "cuba",
+    "diaz-canel",
+    "eve",
+    "hold",
+    "liken",
+    "lipstick",
+    "pig",
+    "pool",
+    "power",
+    "president",
+    "project",
+    "putt",
+    "reflect",
+    "rush",
+    "session",
+    "trump"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-31T15:47:29.573508+00:00",
+ "last_draft_at": "2026-12-31T16:00:47.941217+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-31T15:47:05.344392+00:00",
  "run_log": [
-  "12-31 13:45:48 run start",
-  "12-31 13:46:52 listening 10 min",
-  "12-31 13:57:21 listening done",
-  "12-31 13:57:21 run end after 692 s",
   "12-31 14:00:50 run start",
   "12-31 14:01:27 listening 11 min",
   "12-31 14:12:24 listening done",
@@ -13727,7 +13749,11 @@
   "12-31 15:47:04 run start",
   "12-31 15:48:10 listening 10 min",
   "12-31 15:58:38 listening done",
-  "12-31 15:58:38 run end after 693 s"
+  "12-31 15:58:38 run end after 693 s",
+  "12-31 16:00:47 run start",
+  "12-31 16:01:08 listening 11 min",
+  "12-31 16:12:26 listening done",
+  "12-31 16:12:26 run end after 699 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
