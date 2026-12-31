@@ -7818,11 +7818,96 @@
     "shares": 0
    },
    "stats_at": "2026-12-31T02:15:50.398047+00:00"
+  },
+  "f48efee5d8": {
+   "id": "f48efee5d8",
+   "headline": "Ukraine and Russia begin New Year ceasefire after prisoner exchange",
+   "summary": "Ukraine and Russia started a New Year ceasefire after exchanging 1,400 prisoners of war. The ceasefire began hours after Russian missile and drone attacks disrupted water and power supplies in parts of Ukraine.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "1,400 prisoners of war were exchanged.",
+    "Missile and drone attacks hit water and power supplies.",
+    "A New Year ceasefire took effect."
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#Ukraine",
+    "#Russia",
+    "#Ceasefire"
+   ],
+   "sources": [
+    "CBS News",
+    "Newsweek"
+   ],
+   "link": "https://www.newsweek.com/dsas-responses-to-russia-invading-ukraine-and-us-striking-cuba-compared-12899424",
+   "links": [
+    [
+     "Newsweek",
+     "https://www.newsweek.com/dsas-responses-to-russia-invading-ukraine-and-us-striking-cuba-compared-12899424"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Ukraine",
+    "lat": 50.45,
+    "lon": 30.51666667,
+    "country": "Ukraine",
+    "state": "",
+    "pin": false,
+    "fit": true
+   },
+   "img_post": {
+    "headline": "Ukraine and Russia begin New Year ceasefire after prisoner exchange",
+    "people": [],
+    "image_query": "Kyiv city",
+    "image_queries": [
+     "Kyiv power station",
+     "Ukrainian flag",
+     "Moscow Kremlin",
+     "border crossing"
+    ],
+    "image_style": "incident",
+    "location": "Ukraine",
+    "nearby_city": "Kyiv, Ukraine",
+    "event_query": "Ukraine Russia prisoner exchange",
+    "topic_photo": "cargo ship",
+    "label": "CONFLICT",
+    "action_subject": "Ukrainian soldiers",
+    "news_time": "2026-12-31T00:56:20+00:00"
+   },
+   "created_at": "2026-12-31T02:46:16.157651+00:00",
+   "news_time": "2026-12-31T00:56:20+00:00",
+   "news_latest": "2026-12-31T01:58:16+00:00",
+   "importance": 9,
+   "caption": "🚨 BREAKING: Ukraine and Russia begin New Year ceasefire after prisoner exchange\n\nUkraine and Russia started a New Year ceasefire after exchanging 1,400 prisoners of war. The ceasefire began hours after Russian missile and drone attacks disrupted water and power supplies in parts of Ukraine.\n\nWhat we know so far:\n• 1,400 prisoners of war were exchanged.\n• Missile and drone attacks hit water and power supplies.\n• A New Year ceasefire took effect.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Ukraine #Russia #Ceasefire #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 2137,
+   "tg_file_id": "AgACAgUAAxkDAAIIWWs1wflfySkpBgFRopAFabXuBzygAALRG2sb8pixVabWDMZLe6ZbAQADAgADdwADPQQ",
+   "queued_at": "2026-12-31T02:46:18.286689+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-31T02:46:18.286741+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122125298259548584",
+   "posted_at": "2026-12-31T02:46:18.615015+00:00",
+   "log_text": "⚠️ <b>Published, but it looks like an earlier post</b>\n\n<b>Ukraine and Russia begin New Year ceasefire after prisoner exchange</b>\nEarlier: <i>Russia and Ukraine set to swap 700 prisoners</i>\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122125298259548584\">Open on Facebook</a>\nSame news? Tap 🗑 Delete.",
+   "log_chat": "8136351758",
+   "log_msg_id": 2138,
+   "log_photo": false,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122125298259548584_1744173323888004",
+   "fb_story_id": "1182505574687666"
   }
  },
  "seen_links": [
-  "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return",
-  "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
   "https://thehill.com/homenews/state-watch/6279677-howe-oklahoma-police-force-resigned/",
   "https://www.upi.com/Top_News/US/2026/12/14/town-police-force-resigns-after-officer-uses-stun-gun-during-traffic-stop/4421797276505/",
   "https://www.independent.co.uk/news/world/americas/crime/howe-oklahoma-pepper-spray-driver-b3102316.html",
@@ -9820,7 +9905,9 @@
   "https://www.upi.com/Top_News/World-News/2026/12/30/latam-ecuador-military-plane-crashes-at-cuenca-airport/9721798680101/",
   "https://www.foxnews.com/world/dramatic-video-shows-military-plane-slamming-buildings-near-ecuador-airport",
   "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175",
-  "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html"
+  "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
+  "https://www.newsweek.com/dsas-responses-to-russia-invading-ukraine-and-us-striking-cuba-compared-12899424",
+  "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
  ],
  "recent_topics": [
   [
@@ -12808,19 +12895,32 @@
     "video"
    ],
    "198e3981bc"
+  ],
+  [
+   "2026-12-31T02:46:18.286583+00:00",
+   [
+    "begin",
+    "ceasefir",
+    "compar",
+    "cuba",
+    "deadly",
+    "dsa",
+    "invad",
+    "respons",
+    "russia",
+    "strik",
+    "ukrain"
+   ],
+   "f48efee5d8"
   ]
  ],
- "last_draft_at": "2026-12-31T02:30:44.381285+00:00",
+ "last_draft_at": "2026-12-31T02:45:43.553937+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-31T02:15:50.398047+00:00",
  "run_log": [
-  "12-31 00:25:58 run start",
-  "12-31 00:26:00 listening 11 min",
-  "12-31 00:37:45 listening done",
-  "12-31 00:37:45 run end after 707 s",
   "12-31 00:38:17 run start",
   "12-31 00:38:37 listening 11 min",
   "12-31 00:49:56 listening done",
@@ -12856,7 +12956,11 @@
   "12-31 02:30:43 run start",
   "12-31 02:31:34 listening 11 min",
   "12-31 02:42:28 listening done",
-  "12-31 02:42:28 run end after 704 s"
+  "12-31 02:42:28 run end after 704 s",
+  "12-31 02:45:43 run start",
+  "12-31 02:46:35 listening 11 min",
+  "12-31 02:57:29 listening done",
+  "12-31 02:57:29 run end after 705 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -19432,10 +19536,10 @@
   "2026-12-27": 19,
   "2026-12-28": 20,
   "2026-12-29": 22,
-  "2026-12-30": 22
+  "2026-12-30": 23
  },
- "last_auto_at": "2026-12-31T01:46:27.887009+00:00",
- "last_post_at": "2026-12-31T01:46:33.384323+00:00",
+ "last_auto_at": "2026-12-31T02:46:18.615015+00:00",
+ "last_post_at": "2026-12-31T02:46:22.682777+00:00",
  "reels_count": {
   "2026-12-23": 3,
   "2026-12-25": 3,
