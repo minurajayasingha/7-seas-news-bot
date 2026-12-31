@@ -7818,13 +7818,93 @@
     "shares": 0
    },
    "stats_at": "2026-12-31T01:15:50.274795+00:00"
+  },
+  "198e3981bc": {
+   "id": "198e3981bc",
+   "headline": "Military plane crashes into buildings during landing in Ecuador",
+   "summary": "An Ecuadorian military aircraft crashed into buildings in Cuenca after overshooting a runway during landing. Ecuador's Ministry of National Defense confirmed the incident involving the Beechcraft King Air 350i.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "The crash occurred Wednesday afternoon in Cuenca.",
+    "This is the second crash there in under three months."
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#Ecuador",
+    "#WorldNews",
+    "#Aviation"
+   ],
+   "sources": [
+    "Fox News",
+    "UPI"
+   ],
+   "link": "https://www.upi.com/Top_News/World-News/2026/12/30/latam-ecuador-military-plane-crashes-at-cuenca-airport/9721798680101/",
+   "links": [
+    [
+     "UPI",
+     "https://www.upi.com/Top_News/World-News/2026/12/30/latam-ecuador-military-plane-crashes-at-cuenca-airport/9721798680101/"
+    ],
+    [
+     "Fox News",
+     "https://www.foxnews.com/world/dramatic-video-shows-military-plane-slamming-buildings-near-ecuador-airport"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/20181208_Kawasaki_C-2_landing_Naha_Air_Show_2018-2.jpg/1920px-20181208_Kawasaki_C-2_landing_Naha_Air_Show_2018-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Balon Greyjoy / Wikimedia Commons (CC0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 8,
+      "shows": "military transport airplane"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "Military plane crashes into buildings during landing in Ecuador",
+    "people": [],
+    "image_query": "Cuenca Ecuador skyline",
+    "image_queries": [
+     "Ecuador airport",
+     "airplane runway",
+     "military aircraft",
+     "emergency response"
+    ],
+    "image_style": "incident",
+    "location": "Cuenca, Ecuador",
+    "nearby_city": "Quito, Ecuador",
+    "event_query": "Cuenca plane crash",
+    "topic_photo": "airport runway",
+    "label": "WORLD",
+    "action_subject": "military airplane",
+    "news_time": "2026-12-31T01:25:04+00:00"
+   },
+   "created_at": "2026-12-31T01:46:24.864462+00:00",
+   "news_time": "2026-12-31T01:25:04+00:00",
+   "news_latest": "2026-12-31T01:41:24+00:00",
+   "importance": 7,
+   "caption": "🚨 BREAKING: Military plane crashes into buildings during landing in Ecuador\n\nAn Ecuadorian military aircraft crashed into buildings in Cuenca after overshooting a runway during landing. Ecuador's Ministry of National Defense confirmed the incident involving the Beechcraft King Air 350i.\n\nWhat we know so far:\n• The crash occurred Wednesday afternoon in Cuenca.\n• This is the second crash there in under three months.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Ecuador #WorldNews #Aviation #7SeasNews",
+   "photo_line": "📷 8/10 military transport airplane · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 2136,
+   "tg_file_id": "AgACAgUAAxkDAAIIWGs1s_PvAd45rtyhZFs8rcmhue01AALLG2sb8pixVQmvZS7283R4AQADAgADdwADPQQ",
+   "queued_at": "2026-12-31T01:46:27.528779+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-31T01:46:27.528806+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122125286241548584",
+   "posted_at": "2026-12-31T01:46:27.887009+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122125286241548584_1820960412295962",
+   "fb_story_id": "1714724240063885"
   }
  },
  "seen_links": [
-  "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
-  "https://kyivindependent.com/moscow-will-likely-escalate-hybrid-attacks-in-europe-next-year-uk-defense-chief-warns/",
-  "https://www.independent.co.uk/news/world/americas/us-politics/trump-eisenhower-building-paint-job-b3102462.html",
-  "https://www.foxnews.com/world/exclusive-inside-push-win-trumps-backing-next-un-chief",
   "https://thehill.com/homenews/senate/6279590-blumenthal-probes-trump-ballroom-donations/",
   "https://www.washingtonpost.com/politics/2026/12/14/white-house-ballroom-donors-pressed-allegations-favorable-treatment/",
   "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return",
@@ -9820,7 +9900,11 @@
   "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
   "https://thehill.com/homenews/state-watch/6309181-epstein-zorro-ranch-report/",
   "https://www.upi.com/Top_News/US/2026/12/30/new-mexico-commission-releases-report-on-epstein-ranch/8211798678282/",
-  "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch"
+  "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
+  "https://www.foxnews.com/world/rubio-kept-secret-backchannel-castro-family-open-after-bombs-fell-havana-shipyard",
+  "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+  "https://www.upi.com/Top_News/World-News/2026/12/30/latam-ecuador-military-plane-crashes-at-cuenca-airport/9721798680101/",
+  "https://www.foxnews.com/world/dramatic-video-shows-military-plane-slamming-buildings-near-ecuador-airport"
  ],
  "recent_topics": [
   [
@@ -12767,19 +12851,56 @@
     "zorro"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-31T01:46:05.272364+00:00",
+   [
+    "backchannel",
+    "bomb",
+    "castro",
+    "crisi",
+    "cuba",
+    "family",
+    "fell",
+    "focu",
+    "havana",
+    "intentional",
+    "kept",
+    "key",
+    "open",
+    "play",
+    "rubio",
+    "secret",
+    "shipyard"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-31T01:46:27.528653+00:00",
+   [
+    "airport",
+    "build",
+    "dramatic",
+    "ecuador",
+    "land",
+    "military",
+    "near",
+    "plan",
+    "show",
+    "slam",
+    "slamm",
+    "video"
+   ],
+   "198e3981bc"
   ]
  ],
- "last_draft_at": "2026-12-31T01:30:45.458237+00:00",
+ "last_draft_at": "2026-12-31T01:45:45.122027+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-31T01:15:50.274795+00:00",
  "run_log": [
-  "12-30 23:31:04 run start",
-  "12-30 23:31:15 listening 11 min",
-  "12-30 23:42:34 listening done",
-  "12-30 23:42:34 run end after 689 s",
   "12-30 23:47:53 run start",
   "12-30 23:48:13 listening 11 min",
   "12-30 23:59:32 listening done",
@@ -12815,12 +12936,15 @@
   "12-31 01:30:45 run start",
   "12-31 01:30:58 listening 11 min",
   "12-31 01:42:18 listening done",
-  "12-31 01:42:18 run end after 693 s"
+  "12-31 01:42:18 run end after 693 s",
+  "12-31 01:45:44 run start",
+  "12-31 01:46:46 listening 10 min",
+  "12-31 01:57:15 listening done",
+  "12-31 01:57:15 run end after 691 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg/1280px-Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Havana_street_view.jpg/1920px-Havana_street_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/5/50/Vladimir_Putin_%282026_02_23%29_%283x4_cropped%3B_Rule_of_thirds%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Hart_Senate_Office_Building_Hearing_Room.jpg/1920px-Hart_Senate_Office_Building_Hearing_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -12859,7 +12983,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Donald_Trump_official_portrait_%28cropped%29.jpg/1280px-Donald_Trump_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Capitol_at_Dusk.JPG/1920px-Capitol_at_Dusk.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/California_State_Capitol_building.jpg/1920px-California_State_Capitol_building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Donald_Trump_New_Hampshire_Town_Hall.jpg/1280px-Donald_Trump_New_Hampshire_Town_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Donald_Trump_New_Hampshire_Town_Hall.jpg/1280px-Donald_Trump_New_Hampshire_Town_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/20181208_Kawasaki_C-2_landing_Naha_Air_Show_2018-2.jpg/1920px-20181208_Kawasaki_C-2_landing_Naha_Air_Show_2018-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -16867,7 +16992,6 @@
    }
   },
   "recent_ideas": [
-   "robert f. kennedy department of justice building",
    "fighter jet takeoff",
    "us district court building",
    "us capitol dome",
@@ -16878,14 +17002,10 @@
    "mogadishu skyline",
    "white house",
    "us capitol building",
-   "california state capitol building"
+   "california state capitol building",
+   "military airplane"
   ],
   "checked": {
-   "https://upload.wikimedia.org/wikipedia/commons/f/f1/Luigi_Mangione%2C_hero_of_the_people_-_Marseilles%2C_France.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|person: Luigi Mangione": {
-    "s": 0,
-    "w": "graffiti on wall",
-    "p": "Photo shows graffiti of Luigi Mangione, not Luigi Mangione himself in a courtroo"
-   },
    "https://upload.wikimedia.org/wikipedia/commons/8/87/Merged_CCTV_of_suspect_in_Thompson%27s_murder_%28no_watermark_or_cursor%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|person: Luigi Mangione": {
     "s": 10,
     "w": "Luigi Mangione",
@@ -19380,6 +19500,11 @@
     "s": 0,
     "w": "protest fire and barricade",
     "p": "shows protest and fire instead of a prisoner swap"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/20181208_Kawasaki_C-2_landing_Naha_Air_Show_2018-2.jpg/1920px-20181208_Kawasaki_C-2_landing_Naha_Air_Show_2018-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|19226ec2|2": {
+    "s": 8,
+    "w": "military transport airplane",
+    "p": ""
    }
   }
  },
@@ -19391,10 +19516,10 @@
   "2026-12-27": 19,
   "2026-12-28": 20,
   "2026-12-29": 22,
-  "2026-12-30": 21
+  "2026-12-30": 22
  },
- "last_auto_at": "2026-12-31T00:52:53.519288+00:00",
- "last_post_at": "2026-12-31T00:52:59.139556+00:00",
+ "last_auto_at": "2026-12-31T01:46:27.887009+00:00",
+ "last_post_at": "2026-12-31T01:46:33.384323+00:00",
  "reels_count": {
   "2026-12-23": 3,
   "2026-12-25": 3,
