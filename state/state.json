@@ -8323,8 +8323,6 @@
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss",
-  "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
   "https://abcnews.com/International/wireStory/biggest-prisoner-swap-russia-ukraine-war-expected-place-138933195",
   "https://www.independent.co.uk/news/world/europe/ukrain-russia-prisoner-swap-belarus-b3102941.html",
   "https://www.aljazeera.com/news/2026/12/15/netanyahu-mobilises-supporters-against-israels-new-eisenkot?traffic_source=rss",
@@ -10322,7 +10320,9 @@
   "https://www.washingtonexaminer.com/policy/defense/4849161/us-seizes-475-million-iran-cryptocurrency-terrorism-victims-2026/",
   "https://thehill.com/policy/defense/6310450-centcom-seized-iranian-crypto-assets/",
   "https://thehill.com/policy/energy-environment/6310581-georgia-ocmulgee-national-park/",
-  "https://www.independent.co.uk/news/world/americas/ocmulgee-mounds-national-park-georgia-b3110804.html"
+  "https://www.independent.co.uk/news/world/americas/ocmulgee-mounds-national-park-georgia-b3110804.html",
+  "https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-files-oklahoma-lawsuit-b3110819.html",
+  "https://thehill.com/homenews/state-watch/6310285-oklahoma-attorney-general-epstein-victims/"
  ],
  "recent_topics": [
   [
@@ -13376,19 +13376,36 @@
     "second"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-31T20:31:08.123083+00:00",
+   [
+    "absolutely",
+    "attorney",
+    "cit",
+    "defens",
+    "doj",
+    "epstein",
+    "fil",
+    "general",
+    "least",
+    "oklahoma",
+    "potential",
+    "seek",
+    "unredact",
+    "victim",
+    "withhold"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-31T20:15:32.425560+00:00",
+ "last_draft_at": "2026-12-31T20:30:45.556401+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-31T19:45:41.171378+00:00",
  "run_log": [
-  "12-31 18:00:46 run start",
-  "12-31 18:00:56 listening 11 min",
-  "12-31 18:12:14 listening done",
-  "12-31 18:12:14 run end after 688 s",
   "12-31 18:15:33 run start",
   "12-31 18:15:50 listening 11 min",
   "12-31 18:27:14 listening done",
@@ -13424,7 +13441,11 @@
   "12-31 20:15:31 run start",
   "12-31 20:16:43 listening 10 min",
   "12-31 20:27:11 listening done",
-  "12-31 20:27:11 run end after 699 s"
+  "12-31 20:27:11 run end after 699 s",
+  "12-31 20:30:45 run start",
+  "12-31 20:31:08 listening 11 min",
+  "12-31 20:42:26 listening done",
+  "12-31 20:42:26 run end after 701 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
