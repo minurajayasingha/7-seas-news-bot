@@ -10420,25 +10420,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-28T21:30:57.555122+00:00",
-   [
-    "address",
-    "around",
-    "attack",
-    "break",
-    "city",
-    "corbyn",
-    "crowd",
-    "cuba",
-    "gather",
-    "jeremy",
-    "london",
-    "protest",
-    "world"
-   ],
-   "skipped"
-  ],
-  [
    "2026-12-28T22:16:11.398431+00:00",
    [
     "58000",
@@ -13452,17 +13433,13 @@
    "03d054c849"
   ]
  ],
- "last_draft_at": "2026-12-31T21:15:42.420765+00:00",
+ "last_draft_at": "2026-12-31T21:27:39.150223+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-31T20:45:38.524258+00:00",
  "run_log": [
-  "12-31 19:00:43 run start",
-  "12-31 19:01:48 listening 10 min",
-  "12-31 19:12:16 listening done",
-  "12-31 19:12:16 run end after 693 s",
   "12-31 19:15:36 run start",
   "12-31 19:15:46 listening 11 min",
   "12-31 19:27:04 listening done",
@@ -13498,7 +13475,11 @@
   "12-31 21:15:41 run start",
   "12-31 21:15:51 listening 11 min",
   "12-31 21:27:12 listening done",
-  "12-31 21:27:12 run end after 690 s"
+  "12-31 21:27:12 run end after 690 s",
+  "12-31 21:27:38 run start",
+  "12-31 21:27:48 listening 11 min",
+  "12-31 21:39:06 listening done",
+  "12-31 21:39:06 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
