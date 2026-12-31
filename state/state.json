@@ -8410,10 +8410,6 @@
   }
  },
  "seen_links": [
-  "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
-  "https://www.independent.co.uk/news/uk/politics/andy-burnham-boris-johnson-uk-ukraine-policy-b3102646.html",
-  "https://www.independent.co.uk/news/world/americas/us-politics/trump-arlington-arch-appeals-court-b3102949.html",
-  "https://www.washingtonpost.com/politics/2026/12/15/justice-dept-asks-appeals-court-allow-trumps-arch-citing-risks-harm-death/",
   "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/",
   "https://www.independent.co.uk/tech/nvidia-suspends-china-ai-chips-b3102859.html",
   "https://www.euronews.com/2026/12/15/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua-president-de-la-espriella-says",
@@ -10409,33 +10405,13 @@
   "https://thehill.com/policy/defense/6310205-carlson-attacks-hegseth-iran-strikes/",
   "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision",
   "https://www.washingtonpost.com/politics/2026/12/31/rep-nancy-mace-overcharged-housing-reimbursement-program-ethics-review-finds/",
-  "https://thehill.com/homenews/house/6310269-house-ethics-nancy-mace-lodging-reimbursements/"
+  "https://thehill.com/homenews/house/6310269-house-ethics-nancy-mace-lodging-reimbursements/",
+  "https://www.washingtonexaminer.com/news/house/4849147/hakeem-jeffries-noncommittal-continuing-house-china-committee/",
+  "https://thehill.com/homenews/house/6310255-jeffries-evaluates-china-select-committee-future/",
+  "https://www.nbcnews.com/politics/white-house/trump-briefed-cuban-drones-target-mar-lago-rcna617265",
+  "https://thehill.com/homenews/administration/6310089-donald-trump-mar-a-lago-club-new-years-eve-ticket-prices/"
  ],
  "recent_topics": [
-  [
-   "2026-12-28T19:37:36.973544+00:00",
-   [
-    "attack",
-    "call",
-    "critic",
-    "cuba",
-    "defund",
-    "democratic",
-    "forcefully",
-    "further",
-    "hegseth",
-    "impeachment",
-    "military",
-    "odd",
-    "push",
-    "republican",
-    "respond",
-    "spur",
-    "trump",
-    "warn"
-   ],
-   "skipped"
-  ],
   [
    "2026-12-28T20:46:53.497535+00:00",
    [
@@ -13439,19 +13415,32 @@
     "staff"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-31T19:31:20.206989+00:00",
+   [
+    "brief",
+    "confirm",
+    "cuban",
+    "dron",
+    "mar-a-lago",
+    "member",
+    "much",
+    "pay",
+    "ring",
+    "target",
+    "trump"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-31T19:15:36.713261+00:00",
+ "last_draft_at": "2026-12-31T19:30:49.200236+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-31T18:45:45.610721+00:00",
  "run_log": [
-  "12-31 17:00:49 run start",
-  "12-31 17:02:07 listening 10 min",
-  "12-31 17:12:35 listening done",
-  "12-31 17:12:35 run end after 706 s",
   "12-31 17:16:16 run start",
   "12-31 17:16:18 listening 11 min",
   "12-31 17:28:03 listening done",
@@ -13487,7 +13476,11 @@
   "12-31 19:15:36 run start",
   "12-31 19:15:46 listening 11 min",
   "12-31 19:27:04 listening done",
-  "12-31 19:27:04 run end after 688 s"
+  "12-31 19:27:04 run end after 688 s",
+  "12-31 19:30:48 run start",
+  "12-31 19:31:20 listening 11 min",
+  "12-31 19:42:38 listening done",
+  "12-31 19:42:38 run end after 709 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
