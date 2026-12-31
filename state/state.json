@@ -7821,8 +7821,6 @@
   }
  },
  "seen_links": [
-  "https://thehill.com/homenews/senate/6279590-blumenthal-probes-trump-ballroom-donations/",
-  "https://www.washingtonpost.com/politics/2026/12/14/white-house-ballroom-donors-pressed-allegations-favorable-treatment/",
   "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return",
   "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
   "https://thehill.com/homenews/state-watch/6279677-howe-oklahoma-police-force-resigned/",
@@ -9820,7 +9818,9 @@
   "https://www.foxnews.com/world/rubio-kept-secret-backchannel-castro-family-open-after-bombs-fell-havana-shipyard",
   "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
   "https://www.upi.com/Top_News/World-News/2026/12/30/latam-ecuador-military-plane-crashes-at-cuenca-airport/9721798680101/",
-  "https://www.foxnews.com/world/dramatic-video-shows-military-plane-slamming-buildings-near-ecuador-airport"
+  "https://www.foxnews.com/world/dramatic-video-shows-military-plane-slamming-buildings-near-ecuador-airport",
+  "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175",
+  "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html"
  ],
  "recent_topics": [
   [
@@ -12810,17 +12810,13 @@
    "198e3981bc"
   ]
  ],
- "last_draft_at": "2026-12-31T02:16:10.182872+00:00",
+ "last_draft_at": "2026-12-31T02:30:44.381285+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-31T02:15:50.398047+00:00",
  "run_log": [
-  "12-31 00:13:13 run start",
-  "12-31 00:14:25 listening 10 min",
-  "12-31 00:24:53 listening done",
-  "12-31 00:24:53 run end after 700 s",
   "12-31 00:25:58 run start",
   "12-31 00:26:00 listening 11 min",
   "12-31 00:37:45 listening done",
@@ -12856,7 +12852,11 @@
   "12-31 02:15:50 run start",
   "12-31 02:16:19 listening 11 min",
   "12-31 02:27:37 listening done",
-  "12-31 02:27:37 run end after 707 s"
+  "12-31 02:27:37 run end after 707 s",
+  "12-31 02:30:43 run start",
+  "12-31 02:31:34 listening 11 min",
+  "12-31 02:42:28 listening done",
+  "12-31 02:42:28 run end after 704 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
