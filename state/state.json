@@ -7979,11 +7979,97 @@
     "shares": 0
    },
    "stats_at": "2026-12-31T06:28:00.472623+00:00"
+  },
+  "9904184168": {
+   "id": "9904184168",
+   "headline": "Bus crash on icy road in Turkey kills 23 people",
+   "summary": "At least 23 people died after a tour bus en route to Tbilisi rolled off an icy road in eastern Turkey. About 250 rescuers responded to the accident, which occurred on a road covered in black ice.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "Rescuers dispatched included police, ambulance, and disaster teams",
+    "Twenty people were pronounced dead at the scene",
+    "Three additional people died in the hospital"
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#Turkey",
+    "#WorldNews",
+    "#BusAccident"
+   ],
+   "sources": [
+    "Euronews",
+    "The Independent"
+   ],
+   "link": "https://www.euronews.com/2026/12/31/at-least-23-killed-as-tour-bus-en-route-to-tbilisi-skids-off-icy-road-in-eastern-turkey",
+   "links": [
+    [
+     "Euronews",
+     "https://www.euronews.com/2026/12/31/at-least-23-killed-as-tour-bus-en-route-to-tbilisi-skids-off-icy-road-in-eastern-turkey"
+    ],
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/middle-east/turkey-bus-accident-erzurum-deaths-latest-b3110485.html"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Police_car_of_Turkey_01.jpg/1920px-Police_car_of_Turkey_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Dickelbers / Wikimedia Commons (CC BY-SA 3.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 8,
+      "shows": "Turkish police vehicle"
+     }
+    ],
+    "file_photo": true,
+    "_loaded": 1
+   },
+   "img_post": {
+    "headline": "Bus crash on icy road in Turkey kills 23 people",
+    "people": [],
+    "image_query": "icy road Turkey",
+    "image_queries": [
+     "snowy mountain road",
+     "emergency ambulance vehicle",
+     "rescue team operation",
+     "highway winter conditions"
+    ],
+    "image_style": "incident",
+    "location": "Turkey",
+    "nearby_city": "Ankara, Turkey",
+    "event_query": "Turkey bus crash",
+    "topic_photo": "icy road",
+    "label": "WORLD",
+    "action_subject": "rescue team emergency",
+    "news_time": "2026-12-31T06:30:05+00:00"
+   },
+   "created_at": "2026-12-31T07:05:35.999274+00:00",
+   "news_time": "2026-12-31T06:30:05+00:00",
+   "news_latest": "2026-12-31T07:02:15+00:00",
+   "importance": 7,
+   "caption": "🚨 BREAKING: Bus crash on icy road in Turkey kills 23 people\n\nAt least 23 people died after a tour bus en route to Tbilisi rolled off an icy road in eastern Turkey. About 250 rescuers responded to the accident, which occurred on a road covered in black ice.\n\nWhat we know so far:\n• Rescuers dispatched included police, ambulance, and disaster teams\n• Twenty people were pronounced dead at the scene\n• Three additional people died in the hospital\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Turkey #WorldNews #BusAccident #7SeasNews",
+   "photo_line": "📷 8/10 Turkish police vehicle · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 2142,
+   "tg_file_id": "AgACAgUAAxkDAAIIXms1_sHcHSVrBvvrUVpUKo32C3goAALmEmsbJv-xVV_GthUcDrxzAQADAgADdwADPQQ",
+   "queued_at": "2026-12-31T07:05:38.216160+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-31T07:05:38.216197+00:00",
+   "post_label": "🤖 Auto-posting + Reel",
+   "fb_post_id": "1413030521900096_122125339497548584",
+   "posted_at": "2026-12-31T07:05:38.517861+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122125339497548584_30528843086717336",
+   "fb_story_id": "1747480167090914",
+   "fb_reel_id": "29225313987150849",
+   "reel_status": "live"
   }
  },
  "seen_links": [
-  "https://www.nbcnews.com/politics/doge/trump-administration-federal-unions-reach-deal-doge-cuts-rcna614566",
-  "https://thehill.com/regulation/court-battles/6279652-trump-federal-worker-reduction-force-settlement/",
   "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
   "https://www.theguardian.com/world/2026/dec/14/trump-host-g20-at-his-own-resort",
   "https://thehill.com/homenews/administration/6280009-biden-trump-phone-call/",
@@ -9981,7 +10067,9 @@
   "https://news.sky.com/story/iran-media-broadcasts-video-that-depicts-trumps-assassination-13628818",
   "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
   "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-  "https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815"
+  "https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815",
+  "https://www.euronews.com/2026/12/31/at-least-23-killed-as-tour-bus-en-route-to-tbilisi-skids-off-icy-road-in-eastern-turkey",
+  "https://www.independent.co.uk/news/world/middle-east/turkey-bus-accident-erzurum-deaths-latest-b3110485.html"
  ],
  "recent_topics": [
   [
@@ -12987,19 +13075,36 @@
     "ukrain"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-31T07:05:38.216015+00:00",
+   [
+    "23",
+    "bus",
+    "die",
+    "eastern",
+    "icy",
+    "kill",
+    "least",
+    "peopl",
+    "road",
+    "roll",
+    "rout",
+    "skid",
+    "tbilisi",
+    "tour",
+    "turkey"
+   ],
+   "9904184168"
   ]
  ],
- "last_draft_at": "2026-12-31T06:52:53.596472+00:00",
+ "last_draft_at": "2026-12-31T07:05:13.344475+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-31T06:28:00.472623+00:00",
  "run_log": [
-  "12-31 04:30:46 run start",
-  "12-31 04:31:05 listening 11 min",
-  "12-31 04:42:24 listening done",
-  "12-31 04:42:24 run end after 698 s",
   "12-31 04:45:40 run start",
   "12-31 04:46:14 listening 11 min",
   "12-31 04:57:07 listening done",
@@ -13035,12 +13140,15 @@
   "12-31 06:52:53 run start",
   "12-31 06:52:55 listening 11 min",
   "12-31 07:04:40 listening done",
-  "12-31 07:04:40 run end after 707 s"
+  "12-31 07:04:40 run end after 707 s",
+  "12-31 07:05:12 run start",
+  "12-31 07:06:18 listening 10 min",
+  "12-31 07:16:46 listening done",
+  "12-31 07:16:46 run end after 693 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://upload.wikimedia.org/wikipedia/commons/5/50/Vladimir_Putin_%282026_02_23%29_%283x4_cropped%3B_Rule_of_thirds%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Hart_Senate_Office_Building_Hearing_Room.jpg/1920px-Hart_Senate_Office_Building_Hearing_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Howard_Lutnick_2025.jpg/1280px-Howard_Lutnick_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Doors_Open_Milwaukee_2023_37_%28Federal_Building--courtroom_of_Hon._Lynn_Adelman%29.jpg/1920px-Doors_Open_Milwaukee_2023_37_%28Federal_Building--courtroom_of_Hon._Lynn_Adelman%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -13079,7 +13187,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/California_State_Capitol_building.jpg/1920px-California_State_Capitol_building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Donald_Trump_New_Hampshire_Town_Hall.jpg/1280px-Donald_Trump_New_Hampshire_Town_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/20181208_Kawasaki_C-2_landing_Naha_Air_Show_2018-2.jpg/1920px-20181208_Kawasaki_C-2_landing_Naha_Air_Show_2018-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg/1920px-Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg/1920px-Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Police_car_of_Turkey_01.jpg/1920px-Police_car_of_Turkey_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -17087,7 +17196,6 @@
    }
   },
   "recent_ideas": [
-   "us district court building",
    "us capitol dome",
    "house of representatives chamber",
    "search and rescue team",
@@ -17098,14 +17206,10 @@
    "us capitol building",
    "california state capitol building",
    "military airplane",
-   "mar-a-lago, florida"
+   "mar-a-lago, florida",
+   "emergency services of that city"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Flags_and_demonstrators_Protests_against_Netanyahu_2020_Jerusalem.jpg/1920px-Flags_and_demonstrators_Protests_against_Netanyahu_2020_Jerusalem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|1547b1a3": {
-    "s": 10,
-    "w": "protest crowd with flags",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Stained-glass_window_-_The_Courts%2C_Bristol_-_DSC_7655.jpg/1920px-Stained-glass_window_-_The_Courts%2C_Bristol_-_DSC_7655.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|0f7e092d": {
     "s": 0,
     "w": "stained glass window",
@@ -19600,6 +19704,11 @@
     "s": 10,
     "w": "Mar-a-Lago resort exterior in Florida",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Police_car_of_Turkey_01.jpg/1920px-Police_car_of_Turkey_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|d405a3c1|2": {
+    "s": 8,
+    "w": "Turkish police vehicle",
+    "p": ""
    }
   }
  },
@@ -19611,18 +19720,18 @@
   "2026-12-28": 20,
   "2026-12-29": 22,
   "2026-12-30": 24,
-  "2026-12-31": 1
+  "2026-12-31": 2
  },
- "last_auto_at": "2026-12-31T05:01:40.492261+00:00",
- "last_post_at": "2026-12-31T05:01:45.384012+00:00",
+ "last_auto_at": "2026-12-31T07:05:38.517861+00:00",
+ "last_post_at": "2026-12-31T07:05:42.626199+00:00",
  "reels_count": {
-  "2026-12-23": 3,
   "2026-12-25": 3,
   "2026-12-26": 3,
   "2026-12-27": 3,
   "2026-12-28": 3,
   "2026-12-29": 3,
-  "2026-12-30": 3
+  "2026-12-30": 3,
+  "2026-12-31": 1
  },
  "roundup": {
   "2026-12-23": {
