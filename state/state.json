@@ -7982,8 +7982,6 @@
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/americas/us-politics/trump-g20-family-photo-b3102494.html",
-  "https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html",
   "https://www.nbcnews.com/politics/doge/trump-administration-federal-unions-reach-deal-doge-cuts-rcna614566",
   "https://thehill.com/regulation/court-battles/6279652-trump-federal-worker-reduction-force-settlement/",
   "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
@@ -9981,7 +9979,9 @@
   "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
   "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
   "https://news.sky.com/story/iran-media-broadcasts-video-that-depicts-trumps-assassination-13628818",
-  "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+  "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+  "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+  "https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815"
  ],
  "recent_topics": [
   [
@@ -12971,19 +12971,31 @@
     "video"
    ],
    "52df9ad0d5"
+  ],
+  [
+   "2026-12-31T06:52:55.272107+00:00",
+   [
+    "appear",
+    "begin",
+    "ceasefir",
+    "deadly",
+    "effect",
+    "hold",
+    "russia",
+    "strik",
+    "tak",
+    "ukrain"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-31T06:40:21.354144+00:00",
+ "last_draft_at": "2026-12-31T06:52:53.596472+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-31T06:28:00.472623+00:00",
  "run_log": [
-  "12-31 04:15:56 run start",
-  "12-31 04:17:42 listening 10 min",
-  "12-31 04:27:46 listening done",
-  "12-31 04:27:46 run end after 710 s",
   "12-31 04:30:46 run start",
   "12-31 04:31:05 listening 11 min",
   "12-31 04:42:24 listening done",
@@ -13019,7 +13031,11 @@
   "12-31 06:40:20 run start",
   "12-31 06:40:52 listening 11 min",
   "12-31 06:51:47 listening done",
-  "12-31 06:51:47 run end after 686 s"
+  "12-31 06:51:47 run end after 686 s",
+  "12-31 06:52:53 run start",
+  "12-31 06:52:55 listening 11 min",
+  "12-31 07:04:40 listening done",
+  "12-31 07:04:40 run end after 707 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
