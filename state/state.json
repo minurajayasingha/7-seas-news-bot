@@ -8592,8 +8592,6 @@
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/video/newsfeed/2026/12/15/mexican-influencer-shot-dead-during-livestream-3?traffic_source=rss",
-  "https://www.independent.co.uk/news/world/americas/mexico-social-media-influencer-dead-facebook-livestream-b3102654.html",
   "https://www.upi.com/Top_News/World-News/2026/12/14/syria-IS-leader-detained/1771797300078/",
   "https://www.foxnews.com/world/isis-leader-tied-al-baghdadi-deadly-2019-manbij-bombing-captured-major-syrian-raid",
   "https://www.upi.com/Top_News/US/2026/12/14/House-passes-healthcare-bill/4411797306395/",
@@ -10591,7 +10589,9 @@
   "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
   "https://www.foxnews.com/world/cuba-residents-describe-life-communist-rule-see-hope-trumps-airstrikes",
   "https://www.newsweek.com/what-noble-falcon-26-pentagon-nuclear-12903423",
-  "https://www.theguardian.com/us-news/2027/jan/01/nick-minchin-911-attacks-pentagon-crash-comments-ntwnfb"
+  "https://www.theguardian.com/us-news/2027/jan/01/nick-minchin-911-attacks-pentagon-crash-comments-ntwnfb",
+  "https://www.washingtonexaminer.com/news/white-house/4848694/ritchie-torres-bucks-trump-communism-crackdown-cuba/",
+  "https://www.independent.co.uk/news/world/americas/us-politics/us-intelligence-trump-cuba-missiles-b3110517.html"
  ],
  "recent_topics": [
   [
@@ -13690,19 +13690,34 @@
     "venezuela"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-31T14:01:27.738878+00:00",
+   [
+    "buck",
+    "build",
+    "claim",
+    "communism",
+    "crackdown",
+    "cuba",
+    "intelligenc",
+    "missil",
+    "operation",
+    "ritchi",
+    "shr",
+    "torr",
+    "trump"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-31T13:46:15.433616+00:00",
+ "last_draft_at": "2026-12-31T14:00:54.591271+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-31T13:45:49.276921+00:00",
  "run_log": [
-  "12-31 11:15:37 run start",
-  "12-31 11:15:46 listening 11 min",
-  "12-31 11:27:05 listening done",
-  "12-31 11:27:05 run end after 687 s",
   "12-31 11:30:49 run start",
   "12-31 11:33:09 listening 9 min",
   "12-31 11:42:22 listening done",
@@ -13738,7 +13753,11 @@
   "12-31 13:45:48 run start",
   "12-31 13:46:52 listening 10 min",
   "12-31 13:57:21 listening done",
-  "12-31 13:57:21 run end after 692 s"
+  "12-31 13:57:21 run end after 692 s",
+  "12-31 14:00:50 run start",
+  "12-31 14:01:27 listening 11 min",
+  "12-31 14:12:24 listening done",
+  "12-31 14:12:24 run end after 693 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
