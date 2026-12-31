@@ -8687,8 +8687,6 @@
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/americas/crime/oklahoma-elderly-driver-taser-pepper-spray-howe-video-b3102769.html",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/15/entire-police-department-resigns-after-70-year-old-woman-is-tasered?traffic_source=rss",
   "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
   "https://www.newsweek.com/scott-jennings-warns-howard-lutnick-of-gop-rough-ride-over-nvidia-12825381",
   "https://thehill.com/homenews/administration/6280521-lutnick-will-not-share-trump-conversations/",
@@ -10686,7 +10684,9 @@
   "https://www.foxnews.com/politics/cuban-dissident-disappearance-raises-red-flags-repression-surges-us-strikes",
   "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss",
   "https://www.independent.co.uk/news/world/americas/us-politics/year-review-politics-2026-trump-epstein-cuba-iran-b3110220.html",
-  "https://www.theguardian.com/politics/video/2026/dec/31/trump-2027-what-to-expect-politics-weekly-america"
+  "https://www.theguardian.com/politics/video/2026/dec/31/trump-2027-what-to-expect-politics-weekly-america",
+  "https://kyivindependent.com/ukrainians-endure-mass-power-outages-on-new-years-eve-after-russia-pounds-energy-infrastructure-ahead-of-ceasefire/",
+  "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"
  ],
  "recent_topics": [
   [
@@ -13822,19 +13822,37 @@
     "wors"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-31T14:58:22.318419+00:00",
+   [
+    "ahead",
+    "attack",
+    "ceasefir",
+    "end",
+    "endur",
+    "energy",
+    "enter",
+    "eve",
+    "infrastructur",
+    "mass",
+    "outag",
+    "pound",
+    "power",
+    "russia",
+    "threat",
+    "ukrainian"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-31T14:46:38.566381+00:00",
+ "last_draft_at": "2026-12-31T14:58:13.337843+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-31T14:46:08.570473+00:00",
  "run_log": [
-  "12-31 12:16:29 run start",
-  "12-31 12:16:48 listening 11 min",
-  "12-31 12:28:08 listening done",
-  "12-31 12:28:08 run end after 698 s",
   "12-31 12:46:06 run start",
   "12-31 12:47:27 listening 10 min",
   "12-31 12:57:54 listening done",
@@ -13870,7 +13888,11 @@
   "12-31 14:46:08 run start",
   "12-31 14:46:40 listening 11 min",
   "12-31 14:57:35 listening done",
-  "12-31 14:57:35 run end after 687 s"
+  "12-31 14:57:35 run end after 687 s",
+  "12-31 14:58:12 run start",
+  "12-31 14:58:22 listening 11 min",
+  "12-31 15:09:42 listening done",
+  "12-31 15:09:42 run end after 689 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -21708,7 +21730,8 @@
     "Snapchat owner agrees to pay up to 500 million dollars"
    ],
    "done": {
-    "tt1": true
+    "tt1": true,
+    "tt2": true
    }
   }
  },
