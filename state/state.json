@@ -8589,13 +8589,98 @@
     "shares": 0
    },
    "stats_at": "2026-12-31T13:45:49.276921+00:00"
+  },
+  "478da92b9c": {
+   "id": "478da92b9c",
+   "headline": "Cuban dissident Manuel Cuesta Morua disappears following US strikes in Havana",
+   "summary": "State security took Cuban dissident Manuel Cuesta Morua hours after US strikes in Havana. His family reports his whereabouts remain unknown.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "State security detained Manuel Cuesta Morua hours after the US strikes.",
+    "Residents in the Casablanca neighbourhood reported being terrified by the bombing campaign."
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#Cuba",
+    "#Havana",
+    "#WorldNews"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "Fox News"
+   ],
+   "link": "https://www.foxnews.com/politics/cuban-dissident-disappearance-raises-red-flags-repression-surges-us-strikes",
+   "links": [
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/cuban-dissident-disappearance-raises-red-flags-repression-surges-us-strikes"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://live.staticflickr.com/7274/7450816458_51fa4527e3_b.jpg",
+      "credit": "lyman erskine / Flickr (CC BY 2.0)",
+      "short": "FLICKR",
+      "score": 5,
+      "shows": "Havana skyline at night"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Cuban dissident Manuel Cuesta Morua disappears following US strikes in Havana",
+    "people": [
+     "Manuel Cuesta Morua"
+    ],
+    "image_query": "Havana skyline",
+    "image_queries": [
+     "Havana streets",
+     "Havana neighbourhood",
+     "Havana waterfront",
+     "Havana architecture"
+    ],
+    "image_style": "incident",
+    "location": "Havana, Cuba",
+    "nearby_city": "Havana, Cuba",
+    "event_query": "Havana airstrike damage",
+    "topic_photo": "city street",
+    "label": "CONFLICT",
+    "action_subject": "smoke from explosion",
+    "news_time": "2026-12-31T13:19:06+00:00"
+   },
+   "created_at": "2026-12-31T14:16:10.652562+00:00",
+   "news_time": "2026-12-31T13:19:06+00:00",
+   "news_latest": "2026-12-31T14:02:51+00:00",
+   "importance": 9,
+   "caption": "🚨 BREAKING: Cuban dissident Manuel Cuesta Morua disappears following US strikes in Havana\n\nState security took Cuban dissident Manuel Cuesta Morua hours after US strikes in Havana. His family reports his whereabouts remain unknown.\n\nWhat we know so far:\n• State security detained Manuel Cuesta Morua hours after the US strikes.\n• Residents in the Casablanca neighbourhood reported being terrified by the bombing campaign.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Cuba #Havana #WorldNews #7SeasNews",
+   "photo_line": "📷 5/10 Havana skyline at night",
+   "status": "posted",
+   "tg_message_id": 2153,
+   "tg_file_id": "AgACAgUAAxkDAAIIaWs2Y6wz-NqiCWZJRFv0RgexfTbkAAJ_EmsbJv-5VTPkq1W1yyvkAQADAgADdwADPQQ",
+   "queued_at": "2026-12-31T14:16:12.790151+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-31T14:16:12.790177+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122125429239548584",
+   "posted_at": "2026-12-31T14:16:13.093014+00:00",
+   "log_text": "⚠️ <b>Published, but it looks like an earlier post</b>\n\n<b>Cuban dissident Manuel Cuesta Morua disappears following US strikes in Havana</b>\nEarlier: <i>Airlines continue cancelling flights following US military strikes on Havana</i>\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122125429239548584\">Open on Facebook</a>\nSame news? Tap 🗑 Delete.",
+   "log_chat": "8136351758",
+   "log_msg_id": 2154,
+   "log_photo": false,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122125429239548584_3228944784118295",
+   "fb_story_id": "1867494504459739"
   }
  },
  "seen_links": [
-  "https://www.upi.com/Top_News/World-News/2026/12/14/syria-IS-leader-detained/1771797300078/",
-  "https://www.foxnews.com/world/isis-leader-tied-al-baghdadi-deadly-2019-manbij-bombing-captured-major-syrian-raid",
-  "https://www.upi.com/Top_News/US/2026/12/14/House-passes-healthcare-bill/4411797306395/",
-  "https://thehill.com/homenews/6280375-house-passes-bipartisan-healthcare-package/",
   "https://www.newsweek.com/trumps-doge-layoff-plans-could-become-public-as-democrats-take-congress-12825257",
   "https://www.washingtonexaminer.com/news/senate/4834293/congress-ndaa-deal-trump-veto/",
   "https://www.independent.co.uk/news/world/americas/crime/oklahoma-elderly-driver-taser-pepper-spray-howe-video-b3102769.html",
@@ -10591,7 +10676,11 @@
   "https://www.newsweek.com/what-noble-falcon-26-pentagon-nuclear-12903423",
   "https://www.theguardian.com/us-news/2027/jan/01/nick-minchin-911-attacks-pentagon-crash-comments-ntwnfb",
   "https://www.washingtonexaminer.com/news/white-house/4848694/ritchie-torres-bucks-trump-communism-crackdown-cuba/",
-  "https://www.independent.co.uk/news/world/americas/us-politics/us-intelligence-trump-cuba-missiles-b3110517.html"
+  "https://www.independent.co.uk/news/world/americas/us-politics/us-intelligence-trump-cuba-missiles-b3110517.html",
+  "https://www.independent.co.uk/news/world/americas/us-politics/rick-scott-castro-diaz-canel-trump-cuba-b3110661.html",
+  "https://www.aljazeera.com/features/2026/12/31/from-the-castros-to-president-diaz-canel-who-holds-power-in-cuba?traffic_source=rss",
+  "https://www.foxnews.com/politics/cuban-dissident-disappearance-raises-red-flags-repression-surges-us-strikes",
+  "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss"
  ],
  "recent_topics": [
   [
@@ -13709,19 +13798,55 @@
     "trump"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-31T14:15:57.861362+00:00",
+   [
+    "bar",
+    "behind",
+    "call",
+    "castro",
+    "cuba",
+    "diaz-canel",
+    "florida",
+    "get",
+    "hell",
+    "hold",
+    "lif",
+    "power",
+    "president",
+    "senator",
+    "spend"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-31T14:16:12.790022+00:00",
+   [
+    "cuban",
+    "disappearanc",
+    "dissident",
+    "end",
+    "flag",
+    "havana",
+    "rais",
+    "red",
+    "reflect",
+    "repression",
+    "strik",
+    "surg",
+    "want"
+   ],
+   "478da92b9c"
   ]
  ],
- "last_draft_at": "2026-12-31T14:00:54.591271+00:00",
+ "last_draft_at": "2026-12-31T14:15:38.703417+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-31T13:45:49.276921+00:00",
  "run_log": [
-  "12-31 11:30:49 run start",
-  "12-31 11:33:09 listening 9 min",
-  "12-31 11:42:22 listening done",
-  "12-31 11:42:22 run end after 692 s",
   "12-31 11:46:12 run start",
   "12-31 11:46:14 listening 11 min",
   "12-31 11:57:57 listening done",
@@ -13757,12 +13882,15 @@
   "12-31 14:00:50 run start",
   "12-31 14:01:27 listening 11 min",
   "12-31 14:12:24 listening done",
-  "12-31 14:12:24 run end after 693 s"
+  "12-31 14:12:24 run end after 693 s",
+  "12-31 14:15:38 run start",
+  "12-31 14:16:30 listening 11 min",
+  "12-31 14:27:23 listening done",
+  "12-31 14:27:23 run end after 704 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/City_of_London_skyline_from_London_City_Hall_-_Oct_2008.jpg/1920px-City_of_London_skyline_from_London_City_Hall_-_Oct_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Police_Tape_at_Minnesota_Governor%27s_Mansion_-_Philando_Castile_%2828147264095%29.jpg/1920px-Police_Tape_at_Minnesota_Governor%27s_Mansion_-_Philando_Castile_%2828147264095%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/2010-07-11_Skyline_Leverkusen_Bayerwerk.jpg/1920px-2010-07-11_Skyline_Leverkusen_Bayerwerk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/f/f0/New_Ulaanbaatar_skyline_%287341288738%29.jpg",
@@ -13801,7 +13929,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/2019-05-30_Karlspreistr%C3%A4ger_2019_Ant%C3%B3nio_Guterres-6352.jpg/1280px-2019-05-30_Karlspreistr%C3%A4ger_2019_Ant%C3%B3nio_Guterres-6352.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Margitszigeti_t%C3%A1bor_2.jpg/1920px-Margitszigeti_t%C3%A1bor_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Clay_County_Courthouse_courtroom_in_2007.jpg/1920px-The_Clay_County_Courthouse_courtroom_in_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Cranes_After_Dark.jpg/1920px-Cranes_After_Dark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Cranes_After_Dark.jpg/1920px-Cranes_After_Dark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://live.staticflickr.com/7274/7450816458_51fa4527e3_b.jpg"
   ],
   "pools": {
    "donald trump": {
@@ -17872,11 +18001,6 @@
    "container port cranes"
   ],
   "checked": {
-   "https://upload.wikimedia.org/wikipedia/commons/5/55/Wahlkabine_%28fcm%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|3c3800d3": {
-    "s": 7,
-    "w": "person in voting booth",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Kevin_Hassett_official_photo.jpg/1280px-Kevin_Hassett_official_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Kevin Hassett": {
     "s": 10,
     "w": "Kevin Hassett portrait",
@@ -20371,6 +20495,11 @@
     "s": 0,
     "w": "West Virginia State Capitol building",
     "p": "Wrong state/location; shows West Virginia Capitol instead of New Mexico"
+   },
+   "https://live.staticflickr.com/7274/7450816458_51fa4527e3_b.jpg|506122d7|2": {
+    "s": 5,
+    "w": "Havana skyline at night",
+    "p": "calm city skyline when story is about strikes"
    }
   }
  },
@@ -20382,10 +20511,10 @@
   "2026-12-28": 20,
   "2026-12-29": 22,
   "2026-12-30": 24,
-  "2026-12-31": 11
+  "2026-12-31": 12
  },
- "last_auto_at": "2026-12-31T13:31:16.419409+00:00",
- "last_post_at": "2026-12-31T13:31:20.887494+00:00",
+ "last_auto_at": "2026-12-31T14:16:13.093014+00:00",
+ "last_post_at": "2026-12-31T14:16:17.627909+00:00",
  "reels_count": {
   "2026-12-25": 3,
   "2026-12-26": 3,
