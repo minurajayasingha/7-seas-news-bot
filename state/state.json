@@ -7883,11 +7883,93 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122125312497548584_1134512749635156"
+  },
+  "52df9ad0d5": {
+   "id": "52df9ad0d5",
+   "headline": "Donald Trump considers new military strikes against Iran",
+   "summary": "Donald Trump is considering new military strikes against Iran, according to multiple US media outlets. Meanwhile, Iranian state media broadcast a video depicting an assassination of Trump.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Trump convened a meeting with his national security team in Florida.",
+    "US officials met in Ohio with an Israeli national security delegation."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#WorldNews",
+    "#USPolitics",
+    "#Iran"
+   ],
+   "sources": [
+    "Sky News",
+    "The Guardian"
+   ],
+   "link": "https://news.sky.com/story/iran-media-broadcasts-video-that-depicts-trumps-assassination-13628818",
+   "links": [
+    [
+     "Sky News",
+     "https://news.sky.com/story/iran-media-broadcasts-video-that-depicts-trumps-assassination-13628818"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg/1920px-Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Jud McCranie / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "Mar-a-Lago resort exterior in Florida"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Donald Trump considers new military strikes against Iran",
+    "people": [
+     "Donald Trump"
+    ],
+    "image_query": "Mar-a-Lago estate Florida",
+    "image_queries": [
+     "White House exterior",
+     "US Capitol building",
+     "Pentagon building",
+     "State Department building"
+    ],
+    "image_style": "scene",
+    "location": "Mar-a-Lago, Florida",
+    "nearby_city": "Miami, Florida",
+    "event_query": "Donald Trump national security meeting",
+    "topic_photo": "judge gavel",
+    "label": "CONFLICT",
+    "action_subject": "military meeting",
+    "news_time": "2026-12-31T02:29:02+00:00"
+   },
+   "created_at": "2026-12-31T05:01:31.734814+00:00",
+   "news_time": "2026-12-31T02:29:02+00:00",
+   "news_latest": "2026-12-31T04:41:00+00:00",
+   "importance": 8,
+   "caption": "Donald Trump considers new military strikes against Iran\n\nDonald Trump is considering new military strikes against Iran, according to multiple US media outlets. Meanwhile, Iranian state media broadcast a video depicting an assassination of Trump.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#WorldNews #USPolitics #Iran #7SeasNews",
+   "photo_line": "📷 10/10 Mar-a-Lago resort exterior in Florida",
+   "status": "posted",
+   "tg_message_id": 2140,
+   "tg_file_id": "AgACAgUAAxkDAAIIXGs14bMUUSy71Lk3Ikibq9-CFEJLAAL3G2sb8pixVVvIpMvUtUOWAQADAgADdwADPQQ",
+   "queued_at": "2026-12-31T05:01:40.099609+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-31T05:01:40.099645+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122125320213548584",
+   "posted_at": "2026-12-31T05:01:40.492261+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122125320213548584_1899020058220159"
   }
  },
  "seen_links": [
-  "https://www.axios.com/2026/12/14/james-comey-charges-tossed-judge",
-  "https://www.newsweek.com/trump-and-carney-g20-group-photo-positions-compared-to-prior-leader-events-12824123",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-g20-family-photo-b3102494.html",
   "https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html",
   "https://www.nbcnews.com/politics/doge/trump-administration-federal-unions-reach-deal-doge-cuts-rcna614566",
@@ -9885,7 +9967,9 @@
   "https://abcnews.com/International/wireStory/australian-supermarket-chain-expects-resume-online-services-january-139275254",
   "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
   "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-  "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss"
+  "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+  "https://news.sky.com/story/iran-media-broadcasts-video-that-depicts-trumps-assassination-13628818",
+  "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
  ],
  "recent_topics": [
   [
@@ -12859,19 +12943,31 @@
     "sudan"
    ],
    "1e6b3f29ff"
+  ],
+  [
+   "2026-12-31T05:01:40.099478+00:00",
+   [
+    "assassination",
+    "attack",
+    "broadcast",
+    "depict",
+    "iran",
+    "media",
+    "mull",
+    "reportedly",
+    "trump",
+    "video"
+   ],
+   "52df9ad0d5"
   ]
  ],
- "last_draft_at": "2026-12-31T04:45:41.192534+00:00",
+ "last_draft_at": "2026-12-31T05:00:47.587877+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-31T04:15:56.887393+00:00",
  "run_log": [
-  "12-31 02:30:43 run start",
-  "12-31 02:31:34 listening 11 min",
-  "12-31 02:42:28 listening done",
-  "12-31 02:42:28 run end after 704 s",
   "12-31 02:45:43 run start",
   "12-31 02:46:35 listening 11 min",
   "12-31 02:57:29 listening done",
@@ -12907,12 +13003,15 @@
   "12-31 04:45:40 run start",
   "12-31 04:46:14 listening 11 min",
   "12-31 04:57:07 listening done",
-  "12-31 04:57:07 run end after 686 s"
+  "12-31 04:57:07 run end after 686 s",
+  "12-31 05:00:45 run start",
+  "12-31 05:01:53 listening 10 min",
+  "12-31 05:12:23 listening done",
+  "12-31 05:12:23 run end after 697 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Havana_street_view.jpg/1920px-Havana_street_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/5/50/Vladimir_Putin_%282026_02_23%29_%283x4_cropped%3B_Rule_of_thirds%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Hart_Senate_Office_Building_Hearing_Room.jpg/1920px-Hart_Senate_Office_Building_Hearing_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Howard_Lutnick_2025.jpg/1280px-Howard_Lutnick_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -12951,7 +13050,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Capitol_at_Dusk.JPG/1920px-Capitol_at_Dusk.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/California_State_Capitol_building.jpg/1920px-California_State_Capitol_building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Donald_Trump_New_Hampshire_Town_Hall.jpg/1280px-Donald_Trump_New_Hampshire_Town_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/20181208_Kawasaki_C-2_landing_Naha_Air_Show_2018-2.jpg/1920px-20181208_Kawasaki_C-2_landing_Naha_Air_Show_2018-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/20181208_Kawasaki_C-2_landing_Naha_Air_Show_2018-2.jpg/1920px-20181208_Kawasaki_C-2_landing_Naha_Air_Show_2018-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg/1920px-Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -16959,7 +17059,6 @@
    }
   },
   "recent_ideas": [
-   "fighter jet takeoff",
    "us district court building",
    "us capitol dome",
    "house of representatives chamber",
@@ -16970,29 +17069,10 @@
    "white house",
    "us capitol building",
    "california state capitol building",
-   "military airplane"
+   "military airplane",
+   "mar-a-lago, florida"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Eisenhower_Executive_Office_Building_exterior_from_the_southeast.jpg/1920px-Eisenhower_Executive_Office_Building_exterior_from_the_southeast.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|1167f69e": {
-    "s": 6,
-    "w": "Eisenhower Executive Office Building",
-    "p": "Generic Washington building for a diplomatic news story"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Bolstering_Air_Defense_and_Ukraine%27s_Progress_Toward_NATO_Volodymyr_Zelenskyy_and_Jens_Stoltenberg_Met_with_Students_of_the_National_Defense_University._%2853689503498%29.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|77b8d688": {
-    "s": 0,
-    "w": "Ukrainian soldier with medal",
-    "p": "photo shows a soldier with a medal, not an air defense system"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Crimea._Bakhchysarai._Basenko_Street_P9140974_2600.jpg/1920px-Crimea._Bakhchysarai._Basenko_Street_P9140974_2600.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|77b8d688": {
-    "s": 4,
-    "w": "street in bakhchysarai crimea",
-    "p": "shows a calm street instead of the strike event"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Elizabeth_Holmes_at_a_Nuclear_nonproliferation_discussion_in_2013_-_130417-D-NI589-107_%28cropped%29.jpg/1280px-Elizabeth_Holmes_at_a_Nuclear_nonproliferation_discussion_in_2013_-_130417-D-NI589-107_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Elizabeth Holmes": {
-    "s": 10,
-    "w": "Elizabeth Holmes",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Flags_and_demonstrators_Protests_against_Netanyahu_2020_Jerusalem.jpg/1920px-Flags_and_demonstrators_Protests_against_Netanyahu_2020_Jerusalem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|1547b1a3": {
     "s": 10,
     "w": "protest crowd with flags",
@@ -19472,21 +19552,41 @@
     "s": 0,
     "w": "Rescue workers near muddy river",
     "p": "Wrong event and location; story is about a drone strike in Sudan, not landslide "
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Meeting_Fert%C3%A9_Alais-0114.jpg/1920px-Meeting_Fert%C3%A9_Alais-0114.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|c97c15c9|2": {
+    "s": 0,
+    "w": "propeller airplane on field",
+    "p": "not a military meeting"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Soldiers_and_Sailors_Monument%2C_Boston_Common%2C_Boston%2C_Massachusetts_2.jpg/1920px-Soldiers_and_Sailors_Monument%2C_Boston_Common%2C_Boston%2C_Massachusetts_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|c97c15c9|2": {
+    "s": 0,
+    "w": "monument and statues",
+    "p": "photo shows a monument instead of military strikes or soldiers"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/United_States_Army_General_Daniel_Hokanson%2C_chief%2C_National_Guard_Bureau%2C_visits_the_USS_Gerald_R._Ford_%28CVN_78%29_underway_in_the_Atlantic_Ocean_on_March_4%2C_2023_-_4.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|c97c15c9|2": {
+    "s": 0,
+    "w": "military officers in room",
+    "p": "Wrong setting; officers posing/smiling on USS Gerald R. Ford, unrelated to Mar-a"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg/1920px-Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|c97c15c9|2": {
+    "s": 10,
+    "w": "Mar-a-Lago resort exterior in Florida",
+    "p": ""
    }
   }
  },
  "comment_perm_told": true,
  "auto_count": {
-  "2026-12-24": 17,
   "2026-12-25": 8,
   "2026-12-26": 21,
   "2026-12-27": 19,
   "2026-12-28": 20,
   "2026-12-29": 22,
-  "2026-12-30": 24
+  "2026-12-30": 24,
+  "2026-12-31": 1
  },
- "last_auto_at": "2026-12-31T04:17:29.746145+00:00",
- "last_post_at": "2026-12-31T04:17:34.098996+00:00",
+ "last_auto_at": "2026-12-31T05:01:40.492261+00:00",
+ "last_post_at": "2026-12-31T05:01:45.384012+00:00",
  "reels_count": {
   "2026-12-23": 3,
   "2026-12-25": 3,
@@ -19497,206 +19597,6 @@
   "2026-12-30": 3
  },
  "roundup": {
-  "2026-12-22": {
-   "status": "built",
-   "plan": {
-    "parts": [
-     {
-      "name": "WAR & CONFLICT",
-      "tag": "#warnews",
-      "stories": [
-       2,
-       25,
-       5,
-       23,
-       4
-      ],
-      "hook": "US strikes Iraq. Russia kills six.",
-      "title": "US military strikes vehicle in Iraq amid Iran war flare-up",
-      "question": "How will the Iran war flare-up impact the region?",
-      "hashtags": [
-       "#conflict",
-       "#military"
-      ],
-      "tags": [
-       "us military",
-       "iraq strike",
-       "iran war",
-       "russia attacks",
-       "ukraine missile",
-       "north korea"
-      ],
-      "of": 3
-     },
-     {
-      "name": "US NEWS",
-      "tag": "#usnews",
-      "stories": [
-       11,
-       1,
-       6,
-       7,
-       9,
-       12,
-       14,
-       17,
-       22,
-       15,
-       3
-      ],
-      "hook": "Senate summons Hegseth. AI rules set.",
-      "title": "Senate committee summons Defense Secretary Pete Hegseth over Iran war",
-      "question": "What measures should the government take regarding AI chips?",
-      "hashtags": [
-       "#uspolitics",
-       "#congress"
-      ],
-      "tags": [
-       "us politics",
-       "pete hegseth",
-       "white house",
-       "ai chip exports",
-       "congress news",
-       "dhs secretary"
-      ],
-      "of": 3
-     },
-     {
-      "name": "WORLD NEWS",
-      "tag": "#worldnews",
-      "stories": [
-       24,
-       8,
-       13,
-       16,
-       18,
-       19,
-       20,
-       21,
-       10
-      ],
-      "hook": "Clint Eastwood dies at 96. Peru mudslide.",
-      "title": "Oscar-winning director and actor Clint Eastwood dies at 96",
-      "question": "",
-      "hashtags": [
-       "#worldnews",
-       "#clinteastwood"
-      ],
-      "tags": [
-       "clint eastwood",
-       "israeli prime minister",
-       "global economy",
-       "peru mudslide",
-       "spacex starship",
-       "social security"
-      ],
-      "of": 3
-     }
-    ],
-    "dropped": [
-     {
-      "n": 10,
-      "why": "Minor tech outage"
-     }
-    ],
-    "ids": [
-     "ad87daf5da",
-     "c9512424b1",
-     "68c7200c98",
-     "f34e6540f4",
-     "7861ffb527",
-     "c38a46b021",
-     "e61c792cf3",
-     "de764f95f2",
-     "18b097c9d7",
-     "852715cb9f",
-     "d3cc3239ec",
-     "b5710680eb",
-     "e6202bbb3c",
-     "2ef9903d1b",
-     "d382783321",
-     "691366f641",
-     "0001cc48e5",
-     "ff3d24f17a",
-     "8313561be6",
-     "b134fd0c4d",
-     "8d174482e5",
-     "563281b72d",
-     "208d657efd",
-     "9d703fb848",
-     "51d3f18db5"
-    ]
-   },
-   "heads": [
-    "Red Cross denies consultation on headquarters sale to Trump foundation",
-    "US military strikes vehicle in Iraq amid Iran war flare-up",
-    "Former US ambassador who spied for Cuba surrenders citizenship",
-    "North Korean leader Kim calls for expanding nuclear forces",
-    "Zelensky says Ukraine uses domestically produced ballistic missile",
-    "Democrat accuses Trump of violating Constitution by hosting G20 at resort",
-    "US House votes 331-0 to limit AI chip exports",
-    "Israeli Prime Minister Gadi Eisenkot meets President Donald Trump",
-    "White House releases legal framework to confront artificial intelligence dangers",
-    "Xbox outage locks players out of games for hours",
-    "Senate committee summons Defense Secretary Pete Hegseth over Iran war",
-    "119th Congress concludes work as Republican bills fail",
-    "New export controls push global AI chip industry lower",
-    "CDC unveils five-part strategy following measles outbreak",
-    "Georgia judge overturns Democratic state House victory",
-    "Mudslide in Peru kills at least 23 people",
-    "White House names Jarrod Agen as next communications director",
-    "SpaceX recovers both stages of Starship rocket in Texas",
-    "Valeriy Zaluzhny resigns from UK ambassadorship",
-    "University reports project Social Security funds will deplete sooner",
-    "Argentine court sentences members of Diego Maradona medical team",
-    "DHS Secretary Mullin sets self-deportation deadline for Somali refugees",
-    "U intelligence finds Nvidia chips in Iranian drones",
-    "Oscar-winning director and actor Clint Eastwood dies at 96",
-    "Russian attacks kill six people in Zaporizhzhia"
-   ],
-   "asked_at": "2026-12-23T05:00:54.346854+00:00",
-   "test": false,
-   "msg_id": 1895,
-   "approved_by": "auto",
-   "approved_at": "2026-12-23T08:15:46.760238+00:00",
-   "dispatch_at": "2026-12-23T08:15:46.760246+00:00",
-   "dispatch_tries": 1,
-   "headlines": [
-    "US military strikes vehicle in Iraq amid Iran war flare-up",
-    "Russian attacks kill six people in Zaporizhzhia",
-    "Zelensky says Ukraine uses domestically produced ballistic missile",
-    "U intelligence finds Nvidia chips in Iranian drones",
-    "North Korean leader Kim calls for expanding nuclear forces",
-    "Senate committee summons Defense Secretary Pete Hegseth over Iran war",
-    "Red Cross denies consultation on headquarters sale to Trump foundation",
-    "Democrat accuses Trump of violating Constitution by hosting G20 at resort",
-    "US House votes 331-0 to limit AI chip exports",
-    "White House releases legal framework to confront artificial intelligence dangers",
-    "119th Congress concludes work as Republican bills fail",
-    "CDC unveils five-part strategy following measles outbreak",
-    "White House names Jarrod Agen as next communications director",
-    "DHS Secretary Mullin sets self-deportation deadline for Somali refugees",
-    "Georgia judge overturns Democratic state House victory",
-    "Former US ambassador who spied for Cuba surrenders citizenship",
-    "Oscar-winning director and actor Clint Eastwood dies at 96",
-    "Israeli Prime Minister Gadi Eisenkot meets President Donald Trump",
-    "New export controls push global AI chip industry lower",
-    "Mudslide in Peru kills at least 23 people",
-    "SpaceX recovers both stages of Starship rocket in Texas",
-    "Valeriy Zaluzhny resigns from UK ambassadorship",
-    "University reports project Social Security funds will deplete sooner",
-    "Argentine court sentences members of Diego Maradona medical team",
-    "Xbox outage locks players out of games for hours"
-   ],
-   "done": {
-    "tt1": true,
-    "log1": true,
-    "tt2": true,
-    "log2": true,
-    "tt3": true,
-    "log3": true
-   }
-  },
   "2026-12-23": {
    "status": "built",
    "plan": {
@@ -20710,6 +20610,191 @@
     "tt2": true,
     "tt3": true
    }
+  },
+  "2026-12-30": {
+   "status": "building",
+   "plan": {
+    "parts": [
+     {
+      "name": "WAR & CONFLICT",
+      "tag": "#warnews",
+      "stories": [
+       1,
+       23,
+       5,
+       21,
+       19,
+       3,
+       10,
+       15,
+       24,
+       8,
+       9
+      ],
+      "hook": "US strikes Cuba. Ceasefire in Ukraine.",
+      "title": "US strikes Cuba as Ukraine and Russia begin New Year ceasefire",
+      "question": "Will the new ceasefire in Ukraine hold through the New Year?",
+      "hashtags": [
+       "#cuba",
+       "#ukraine"
+      ],
+      "tags": [
+       "cuba missile",
+       "ukraine ceasefire",
+       "us strikes",
+       "russia prisoner swap",
+       "cuba conflict",
+       "national security"
+      ],
+      "of": 3
+     },
+     {
+      "name": "US NEWS",
+      "tag": "#usnews",
+      "stories": [
+       4,
+       16,
+       18,
+       12,
+       6,
+       17,
+       11
+      ],
+      "hook": "Congress targets Trump. New laws signed.",
+      "title": "Congress targets Trump with war powers resolutions and new bans",
+      "question": "Will Congress successfully pass the war powers resolutions against Trump?",
+      "hashtags": [
+       "#congress",
+       "#trump"
+      ],
+      "tags": [
+       "trump administration",
+       "congress war powers",
+       "immigration lawsuit",
+       "tulsa monument",
+       "healthcare agenda",
+       "january 6 report"
+      ],
+      "of": 3
+     },
+     {
+      "name": "WORLD NEWS",
+      "tag": "#worldnews",
+      "stories": [
+       20,
+       7,
+       22,
+       14,
+       13
+      ],
+      "hook": "Storms flood California. Plane crashes.",
+      "title": "Winter storm floods California and military plane crashes in Ecuador",
+      "question": "",
+      "hashtags": [
+       "#california",
+       "#storm"
+      ],
+      "tags": [
+       "california storm",
+       "building collapse",
+       "ecuador plane crash",
+       "somalia money transfer",
+       "snapchat settlement",
+       "world news"
+      ],
+      "of": 3
+     }
+    ],
+    "dropped": [
+     {
+      "n": 2,
+      "why": "Covered by headline 1 and 19"
+     }
+    ],
+    "ids": [
+     "a56cc5c019",
+     "51780aa5e0",
+     "d4e74cdf8f",
+     "73df7ff403",
+     "e73f0fb143",
+     "1f0ea540bf",
+     "de528204f1",
+     "9f2b78aff8",
+     "7ca4e3b9e4",
+     "b619b5f366",
+     "6032cf9253",
+     "d3f18851af",
+     "2c5cebd3bc",
+     "146d6eb605",
+     "6937221400",
+     "f4fbfa5a37",
+     "9513c37b9a",
+     "d43b5f719c",
+     "2ca3fb4ee6",
+     "87c6dfb898",
+     "b4dadb258e",
+     "198e3981bc",
+     "f48efee5d8",
+     "1e6b3f29ff"
+    ]
+   },
+   "heads": [
+    "Kim Jong-un vows more missiles after US attack on Cuba",
+    "Trump says Secretary of State Rubio delivers US terms to Cuba",
+    "Turkey says all Russian missile systems have left country",
+    "Congress prepares war powers resolutions targeting Donald Trump",
+    "Pope Leo XIV calls for talks following US strikes in Cuba",
+    "Democrats prepare healthcare agenda for new Congress following midterms",
+    "German police investigate resident after apartment building collapse kills eight",
+    "Israel considers new settler homes in occupied West Bank",
+    "Netanyahu denies reports he gave Trump intelligence on Cuba",
+    "Cuban President Miguel Diaz-Canel criticizes United States pressure",
+    "Chuck Schumer gives John Fetterman Senate Foreign Relations Committee seat",
+    "Trump designates Tulsa race massacre site as national monument",
+    "Snapchat owner agrees to pay up to 500 million dollars",
+    "Somalia objects to US proposal to prohibit money transfers",
+    "Commercial flights resume over Cuba after airspace restrictions lift",
+    "President Trump signs bill banning death and war bets",
+    "House Republican report finds security and intelligence failures on January 6",
+    "Trump administration sues California over new immigration enforcement restrictions",
+    "Trump convenes national security meeting at Mar-a-Lago",
+    "Winter storm floods northern California towns",
+    "Ukraine and Russia exchange prisoners in US-brokered swap",
+    "Military plane crashes into buildings during landing in Ecuador",
+    "Ukraine and Russia begin New Year ceasefire after prisoner exchange",
+    "Drone strike kills Al Jazeera cameraman in Sudan"
+   ],
+   "asked_at": "2026-12-31T05:00:47.587164+00:00",
+   "test": false,
+   "approved_by": "auto",
+   "approved_at": "2026-12-31T05:00:47.587181+00:00",
+   "dispatch_at": "2026-12-31T05:00:47.587183+00:00",
+   "dispatch_tries": 1,
+   "headlines": [
+    "Kim Jong-un vows more missiles after US attack on Cuba",
+    "Ukraine and Russia begin New Year ceasefire after prisoner exchange",
+    "Pope Leo XIV calls for talks following US strikes in Cuba",
+    "Ukraine and Russia exchange prisoners in US-brokered swap",
+    "Trump convenes national security meeting at Mar-a-Lago",
+    "Turkey says all Russian missile systems have left country",
+    "Cuban President Miguel Diaz-Canel criticizes United States pressure",
+    "Commercial flights resume over Cuba after airspace restrictions lift",
+    "Drone strike kills Al Jazeera cameraman in Sudan",
+    "Israel considers new settler homes in occupied West Bank",
+    "Netanyahu denies reports he gave Trump intelligence on Cuba",
+    "Congress prepares war powers resolutions targeting Donald Trump",
+    "President Trump signs bill banning death and war bets",
+    "Trump administration sues California over new immigration enforcement restrictions",
+    "Trump designates Tulsa race massacre site as national monument",
+    "Democrats prepare healthcare agenda for new Congress following midterms",
+    "House Republican report finds security and intelligence failures on January 6",
+    "Chuck Schumer gives John Fetterman Senate Foreign Relations Committee seat",
+    "Winter storm floods northern California towns",
+    "German police investigate resident after apartment building collapse kills eight",
+    "Military plane crashes into buildings during landing in Ecuador",
+    "Somalia objects to US proposal to prohibit money transfers",
+    "Snapchat owner agrees to pay up to 500 million dollars"
+   ]
   }
  },
  "run_once_done": [
