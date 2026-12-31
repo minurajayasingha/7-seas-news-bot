@@ -8060,11 +8060,88 @@
     "shares": 0
    },
    "stats_at": "2026-12-31T08:30:46.960089+00:00"
+  },
+  "d703e32334": {
+   "id": "d703e32334",
+   "headline": "Hezbollah supporters block roads and burn tyres in Beirut",
+   "summary": "Supporters of Hezbollah blocked roads and burned tyres in Beirut amid government moves to disarm the group and prosecute alleged smugglers. The Central Bank of Lebanon is also at the center of an ongoing dispute between Hezbollah and the government.",
+   "label": "CONFLICT",
+   "hook": "Should the government proceed with plans to disarm Hezbollah?",
+   "key_points": [
+    "Protesters blocked roads near the central bank.",
+    "Demonstrators burned tyres in Beirut."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Lebanon",
+    "#Beirut",
+    "#Hezbollah"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "Euronews"
+   ],
+   "link": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss"
+    ],
+    [
+     "Euronews",
+     "https://www.euronews.com/video/2026/12/31/hezbollah-supporters-block-beirut-roads-with-burning-tyres"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Beirut, Lebanon",
+    "lat": 33.89805556,
+    "lon": 35.50583333,
+    "country": "Lebanon",
+    "state": ""
+   },
+   "img_post": {
+    "headline": "Hezbollah supporters block roads and burn tyres in Beirut",
+    "people": [],
+    "image_query": "Beirut city",
+    "image_queries": [
+     "Central Bank of Lebanon",
+     "Beirut streets",
+     "Lebanese flag",
+     "city traffic"
+    ],
+    "image_style": "scene",
+    "location": "Beirut, Lebanon",
+    "nearby_city": "Beirut, Lebanon",
+    "event_query": "Beirut road protest",
+    "topic_photo": "burning tyres",
+    "label": "CONFLICT",
+    "action_subject": "protest crowd with burning tyres",
+    "news_time": "2026-12-31T05:15:42+00:00"
+   },
+   "created_at": "2026-12-31T08:46:27.378222+00:00",
+   "news_time": "2026-12-31T05:15:42+00:00",
+   "news_latest": "2026-12-31T08:36:54+00:00",
+   "importance": 6,
+   "caption": "Hezbollah supporters block roads and burn tyres in Beirut\n\nSupporters of Hezbollah blocked roads and burned tyres in Beirut amid government moves to disarm the group and prosecute alleged smugglers. The Central Bank of Lebanon is also at the center of an ongoing dispute between Hezbollah and the government.\n\n💬 Should the government proceed with plans to disarm Hezbollah?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Lebanon #Beirut #Hezbollah #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 2144,
+   "tg_file_id": "AgACAgUAAxkDAAIIYGs2FmWlGbp-eHrTkI4KReD7Imp0AAJkE2sbJv-xVcjstR0VQLajAQADAgADdwADPQQ",
+   "queued_at": "2026-12-31T08:46:29.327442+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-31T08:46:29.327468+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122125354323548584",
+   "posted_at": "2026-12-31T08:46:29.700906+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122125354323548584_1490505596006454"
   }
  },
  "seen_links": [
-  "https://thehill.com/homenews/administration/6280009-biden-trump-phone-call/",
-  "https://www.washingtonexaminer.com/news/white-house/4834066/trump-says-he-hasnt-spoken-to-biden-in-a-long-time-dont-want-to-embarrass-him/",
   "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
   "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel",
   "https://www.washingtonexaminer.com/news/justice/4834101/california-supreme-court-weighs-newsom-bid-commute-death-sentences/",
@@ -10062,7 +10139,9 @@
   "https://www.euronews.com/2026/12/31/at-least-23-killed-as-tour-bus-en-route-to-tbilisi-skids-off-icy-road-in-eastern-turkey",
   "https://www.independent.co.uk/news/world/middle-east/turkey-bus-accident-erzurum-deaths-latest-b3110485.html",
   "https://www.france24.com/en/middle-east/20261231-guterres-hails-un-peacekeepers-in-lebanon-before-mandate-expires",
-  "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss"
+  "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
+  "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
+  "https://www.euronews.com/video/2026/12/31/hezbollah-supporters-block-beirut-roads-with-burning-tyres"
  ],
  "recent_topics": [
   [
@@ -13105,19 +13184,33 @@
     "unifil"
    ],
    "2310b05e26"
+  ],
+  [
+   "2026-12-31T08:46:29.327308+00:00",
+   [
+    "bank",
+    "beirut",
+    "block",
+    "burn",
+    "central",
+    "hezbollah",
+    "lebanon",
+    "near",
+    "protester",
+    "road",
+    "supporter",
+    "tyr"
+   ],
+   "d703e32334"
   ]
  ],
- "last_draft_at": "2026-12-31T08:31:22.330895+00:00",
+ "last_draft_at": "2026-12-31T08:45:38.701263+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-31T08:30:46.960089+00:00",
  "run_log": [
-  "12-31 06:27:59 run start",
-  "12-31 06:28:26 listening 11 min",
-  "12-31 06:39:46 listening done",
-  "12-31 06:39:46 run end after 706 s",
   "12-31 06:40:20 run start",
   "12-31 06:40:52 listening 11 min",
   "12-31 06:51:47 listening done",
@@ -13153,7 +13246,11 @@
   "12-31 08:30:46 run start",
   "12-31 08:31:40 listening 11 min",
   "12-31 08:42:34 listening done",
-  "12-31 08:42:34 run end after 707 s"
+  "12-31 08:42:34 run end after 707 s",
+  "12-31 08:45:38 run start",
+  "12-31 08:46:41 listening 10 min",
+  "12-31 08:57:09 listening done",
+  "12-31 08:57:09 run end after 691 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -19778,10 +19875,10 @@
   "2026-12-28": 20,
   "2026-12-29": 22,
   "2026-12-30": 24,
-  "2026-12-31": 3
+  "2026-12-31": 4
  },
- "last_auto_at": "2026-12-31T08:17:51.184799+00:00",
- "last_post_at": "2026-12-31T08:17:58.217709+00:00",
+ "last_auto_at": "2026-12-31T08:46:29.700906+00:00",
+ "last_post_at": "2026-12-31T08:46:33.895844+00:00",
  "reels_count": {
   "2026-12-25": 3,
   "2026-12-26": 3,
