@@ -8604,8 +8604,6 @@
   }
  },
  "seen_links": [
-  "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
-  "https://www.independent.co.uk/news/world/americas/jfk-airport-planes-collision-b3102831.html",
   "https://www.nbcnews.com/news/us-news/two-planes-collide-jfk-airport-tarmac-minor-injuries-el-al-endeavour-rcna614664",
   "https://www.newsweek.com/two-planes-collide-at-jfk-airport-in-new-york-12825508",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-melania-joke-g20-summit-b3102865.html",
@@ -10603,7 +10601,9 @@
   "https://www.washingtonpost.com/politics/2026/12/31/trumps-allies-holding-new-years-eve-session-rush-presidents-projects/",
   "https://www.upi.com/Top_News/US/2026/12/31/latam-us-trump-refined-copper-tariff/6031798731674/",
   "https://www.washingtonexaminer.com/news/white-house/4848807/copper-prices-soar-overnight-15-percent-tariff-trump/",
-  "https://thehill.com/homenews/administration/6309784-us-imposes-refined-copper-tariffs/"
+  "https://thehill.com/homenews/administration/6309784-us-imposes-refined-copper-tariffs/",
+  "https://www.independent.co.uk/news/world/americas/us-politics/jd-vance-cuba-strikes-caroline-sunshine-b3110785.html",
+  "https://www.france24.com/en/video/20261231-us-intelligence-contradicts-trump-s-justification-for-cuba-strikes"
  ],
  "recent_topics": [
   [
@@ -13687,19 +13687,34 @@
     "trump"
    ],
    "993ff2bd5d"
+  ],
+  [
+   "2026-12-31T18:00:56.727233+00:00",
+   [
+    "contradict",
+    "cuba",
+    "down",
+    "former",
+    "intelligenc",
+    "justification",
+    "must",
+    "pip",
+    "staffer",
+    "step",
+    "strik",
+    "trump",
+    "vanc"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-31T17:46:16.315177+00:00",
+ "last_draft_at": "2026-12-31T18:00:46.491257+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-31T17:45:44.556237+00:00",
  "run_log": [
-  "12-31 15:35:15 run start",
-  "12-31 15:35:47 listening 11 min",
-  "12-31 15:46:40 listening done",
-  "12-31 15:46:40 run end after 685 s",
   "12-31 15:47:04 run start",
   "12-31 15:48:10 listening 10 min",
   "12-31 15:58:38 listening done",
@@ -13735,7 +13750,11 @@
   "12-31 17:45:44 run start",
   "12-31 17:46:35 listening 11 min",
   "12-31 17:57:29 listening done",
-  "12-31 17:57:29 run end after 704 s"
+  "12-31 17:57:29 run end after 704 s",
+  "12-31 18:00:46 run start",
+  "12-31 18:00:56 listening 11 min",
+  "12-31 18:12:14 listening done",
+  "12-31 18:12:14 run end after 688 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
