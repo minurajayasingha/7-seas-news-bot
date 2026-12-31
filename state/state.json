@@ -7728,11 +7728,93 @@
     "shares": 0
    },
    "stats_at": "2026-12-31T00:13:13.367956+00:00"
+  },
+  "b4dadb258e": {
+   "id": "b4dadb258e",
+   "headline": "Ukraine and Russia exchange prisoners in US-brokered swap",
+   "summary": "A holiday ceasefire between Russia and Ukraine took effect on Wednesday night alongside a prisoner swap that sent hundreds of soldiers home. Hours before the truce, Russian missiles struck Kyiv and multiple regions, causing major power cuts.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "A New Year's holiday ceasefire began Wednesday night",
+    "Hundreds of soldiers returned home from the swap",
+    "At least nine regions reported major power cuts"
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Ukraine",
+    "#Russia",
+    "#WorldNews"
+   ],
+   "sources": [
+    "CBS News",
+    "New York Times"
+   ],
+   "link": "https://www.cbsnews.com/video/ukrainian-russian-prisoners-of-war-freed-us-brokered-swap/",
+   "links": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/video/ukrainian-russian-prisoners-of-war-freed-us-brokered-swap/"
+    ],
+    [
+     "New York Times",
+     "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Kyiv, Ukraine",
+    "lat": 50.45,
+    "lon": 30.52333333,
+    "country": "Ukraine",
+    "state": ""
+   },
+   "img_post": {
+    "headline": "Ukraine and Russia exchange prisoners in US-brokered swap",
+    "people": [],
+    "image_query": "Kyiv city",
+    "image_queries": [
+     "Ukrainian city skyline",
+     "power lines winter",
+     "military checkpoint Ukraine",
+     "residential building damage"
+    ],
+    "image_style": "incident",
+    "location": "Kyiv, Ukraine",
+    "nearby_city": "Kyiv, Ukraine",
+    "event_query": "Kyiv missile attack",
+    "topic_photo": "power outage",
+    "label": "CONFLICT",
+    "action_subject": "missile strike damage",
+    "news_time": "2026-12-30T21:07:09+00:00"
+   },
+   "created_at": "2026-12-31T00:52:50.826671+00:00",
+   "news_time": "2026-12-30T21:07:09+00:00",
+   "news_latest": "2026-12-31T00:36:15+00:00",
+   "importance": 9,
+   "caption": "Ukraine and Russia exchange prisoners in US-brokered swap\n\nA holiday ceasefire between Russia and Ukraine took effect on Wednesday night alongside a prisoner swap that sent hundreds of soldiers home. Hours before the truce, Russian missiles struck Kyiv and multiple regions, causing major power cuts.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Ukraine #Russia #WorldNews #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 2134,
+   "tg_file_id": "AgACAgUAAxkDAAIIVms1p2T45GgJO_DYnd29I8IZj2gmAAKmG2sb8pixVZImkMZajNUHAQADAgADdwADPQQ",
+   "queued_at": "2026-12-31T00:52:53.155292+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-31T00:52:53.155333+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122125278663548584",
+   "posted_at": "2026-12-31T00:52:53.519288+00:00",
+   "log_text": "⚠️ <b>Published, but it looks like an earlier post</b>\n\n<b>Ukraine and Russia exchange prisoners in US-brokered swap</b>\nEarlier: <i>Russia and Ukraine set to swap 700 prisoners</i>\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122125278663548584\">Open on Facebook</a>\nSame news? Tap 🗑 Delete.",
+   "log_chat": "8136351758",
+   "log_msg_id": 2135,
+   "log_photo": false,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122125278663548584_1169360409324995"
   }
  },
  "seen_links": [
-  "https://abcnews.com/International/wireStory/gunmen-kill-13-attack-southwestern-colombia-138912175",
-  "https://abcnews.com/International/wireStory/colombia-seeks-extradite-suspects-us-alleged-plot-kill-138907055",
   "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
   "https://www.newsweek.com/democratic-governor-warns-of-male-dominated-2028-fieldwhat-do-polls-show-12823993",
   "https://thehill.com/homenews/campaign/6279486-sherrill-democratic-candidates-diversity/",
@@ -9730,7 +9812,9 @@
   "https://www.euronews.com/video/2026/12/30/powerful-winter-storm-unleashes-floods-across-northern-california",
   "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
   "https://www.cbsnews.com/news/pope-leo-cuba-u-s-talks/",
-  "https://www.foxnews.com/world/pope-faces-backlash-over-cuba-remarks-critics-spotlight-slaughtered-christians"
+  "https://www.foxnews.com/world/pope-faces-backlash-over-cuba-remarks-critics-spotlight-slaughtered-christians",
+  "https://www.cbsnews.com/video/ukrainian-russian-prisoners-of-war-freed-us-brokered-swap/",
+  "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html"
  ],
  "recent_topics": [
   [
@@ -12637,19 +12721,34 @@
     "talk"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-31T00:52:53.155142+00:00",
+   [
+    "broker",
+    "city",
+    "fre",
+    "hour",
+    "kyiv",
+    "missil",
+    "pound",
+    "prisoner",
+    "russian",
+    "swap",
+    "truc",
+    "ukrainian",
+    "war"
+   ],
+   "b4dadb258e"
   ]
  ],
- "last_draft_at": "2026-12-31T00:38:18.089483+00:00",
+ "last_draft_at": "2026-12-31T00:50:35.297731+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-31T00:13:13.367956+00:00",
  "run_log": [
-  "12-30 22:30:48 run start",
-  "12-30 22:31:00 listening 11 min",
-  "12-30 22:42:19 listening done",
-  "12-30 22:42:19 run end after 691 s",
   "12-30 22:45:45 run start",
   "12-30 22:46:04 listening 11 min",
   "12-30 22:57:23 listening done",
@@ -12685,7 +12784,11 @@
   "12-31 00:38:17 run start",
   "12-31 00:38:37 listening 11 min",
   "12-31 00:49:56 listening done",
-  "12-31 00:49:56 run end after 699 s"
+  "12-31 00:49:56 run end after 699 s",
+  "12-31 00:50:34 run start",
+  "12-31 00:53:08 listening 9 min",
+  "12-31 01:02:22 listening done",
+  "12-31 01:02:22 run end after 707 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -16751,11 +16854,6 @@
    "california state capitol building"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Stained-glass_window_-_The_Courts%2C_Bristol_-_DSC_7655.jpg/1920px-Stained-glass_window_-_The_Courts%2C_Bristol_-_DSC_7655.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4b1212f1": {
-    "s": 0,
-    "w": "stained glass window",
-    "p": "Photo shows a stained glass window instead of a courtroom."
-   },
    "https://upload.wikimedia.org/wikipedia/commons/f/f1/Luigi_Mangione%2C_hero_of_the_people_-_Marseilles%2C_France.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|person: Luigi Mangione": {
     "s": 0,
     "w": "graffiti on wall",
@@ -19250,6 +19348,11 @@
     "s": 2,
     "w": "street with houses and cars",
     "p": "calm street instead of flood"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Barricades_at_independence_square_on_fire_during_clashes_in_Kyiv%2C_Ukraine._Events_of_February_18%2C_2014.jpg/1920px-Barricades_at_independence_square_on_fire_during_clashes_in_Kyiv%2C_Ukraine._Events_of_February_18%2C_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|ff88e38b|2": {
+    "s": 0,
+    "w": "protest fire and barricade",
+    "p": "shows protest and fire instead of a prisoner swap"
    }
   }
  },
@@ -19261,10 +19364,10 @@
   "2026-12-27": 19,
   "2026-12-28": 20,
   "2026-12-29": 22,
-  "2026-12-30": 20
+  "2026-12-30": 21
  },
- "last_auto_at": "2026-12-31T00:02:48.886439+00:00",
- "last_post_at": "2026-12-31T00:03:47.046572+00:00",
+ "last_auto_at": "2026-12-31T00:52:53.519288+00:00",
+ "last_post_at": "2026-12-31T00:52:59.139556+00:00",
  "reels_count": {
   "2026-12-23": 3,
   "2026-12-25": 3,
