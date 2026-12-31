@@ -8307,16 +8307,177 @@
    "fb_story_id": "1859143655335906",
    "fb_reel_id": "2272188113359881",
    "reel_status": "live"
+  },
+  "316712e018": {
+   "id": "316712e018",
+   "headline": "US administration sets fifty percent tariffs on Canadian autos and steel",
+   "summary": "New US tariffs on Canadian cars, auto parts, and steel are scheduled to take effect on New Year’s Day amid a trade dispute. The White House valued the tariffs at twenty billion dollars in a legal battle as Washington and Ottawa negotiate a trade agreement. Analysts warn the policy could raise costs and reduce vehicle supply for consumers.",
+   "label": "ECONOMY",
+   "hook": "Will these tariffs successfully pressure Canada into a new trade deal?",
+   "key_points": [
+    "Levies apply to large and small cars, trucks, and steel.",
+    "The measures are part of an ongoing trade conflict."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Tariffs",
+    "#TradeWar",
+    "#CanadaUS"
+   ],
+   "sources": [
+    "Newsweek",
+    "The Hill"
+   ],
+   "link": "https://www.newsweek.com/donald-trump-canada-tariffs-auto-deadline-12900752",
+   "links": [
+    [
+     "Newsweek",
+     "https://www.newsweek.com/donald-trump-canada-tariffs-auto-deadline-12900752"
+    ],
+    [
+     "Newsweek",
+     "https://www.newsweek.com/trump-administration-canada-tariffs-trade-deal-12902358"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/administration/6308812-newyear-tariffs-us-canada-trade-war/"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Cranes_After_Dark.jpg/1920px-Cranes_After_Dark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Eric Kilby / Wikimedia Commons (CC BY-SA 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 8,
+      "shows": "container port cranes at sunset"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "US administration sets fifty percent tariffs on Canadian autos and steel",
+    "people": [],
+    "image_query": "White House exterior",
+    "image_queries": [
+     "auto assembly line",
+     "freight truck",
+     "steel mill",
+     "US Capitol building"
+    ],
+    "image_style": "scene",
+    "location": "Washington, US",
+    "nearby_city": "Washington, D.C.",
+    "event_query": "Washington trade talks",
+    "topic_photo": "cargo ship",
+    "label": "ECONOMY",
+    "action_subject": "cargo truck",
+    "news_time": "2026-12-31T11:00:00+00:00"
+   },
+   "created_at": "2026-12-31T13:16:37.943108+00:00",
+   "news_time": "2026-12-31T11:00:00+00:00",
+   "news_latest": "2026-12-31T13:00:00+00:00",
+   "importance": 7,
+   "caption": "US administration sets fifty percent tariffs on Canadian autos and steel\n\nNew US tariffs on Canadian cars, auto parts, and steel are scheduled to take effect on New Year’s Day amid a trade dispute. The White House valued the tariffs at twenty billion dollars in a legal battle as Washington and Ottawa negotiate a trade agreement. Analysts warn the policy could raise costs and reduce vehicle supply for consumers.\n\n💬 Will these tariffs successfully pressure Canada into a new trade deal?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Tariffs #TradeWar #CanadaUS #7SeasNews",
+   "photo_line": "📷 8/10 container port cranes at sunset · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 2150,
+   "tg_file_id": "AgACAgUAAxkDAAIIZms2VbjR4GgrRRKdfh1FTBKp1IsgAAIwEmsbJv-5VYWvQB5wQxORAQADAgADdwADPQQ",
+   "queued_at": "2026-12-31T13:16:40.532801+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_label": "🤖 Auto-posting",
+   "post_at": "2026-12-31T13:17:13.664320+00:00",
+   "fb_post_id": "1413030521900096_122125417059548584",
+   "posted_at": "2026-12-31T13:17:08.531303+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122125417059548584_979471041786550"
+  },
+  "a544bfa93f": {
+   "id": "a544bfa93f",
+   "headline": "US Embassy in Cuba issues security alert after strikes",
+   "summary": "The U.S. Embassy in Havana issued a security alert advising Americans to consider departing or sheltering in place. U.S. strikes briefly paused most flights in and out of the country, disrupting travel between Cuba and Florida.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "U.S. air travel to Cuba has been cancelled since the strike.",
+    "Local organisations estimate between 5,000 and 12,000 Americans are stranded.",
+    "A small number of Americans arrived in Miami on charter flights."
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#Cuba",
+    "#USEmbassy",
+    "#Travel"
+   ],
+   "sources": [
+    "France 24",
+    "The Hill"
+   ],
+   "link": "https://thehill.com/policy/international/6309429-us-cuba-strikes-americans-travel-advisory/",
+   "links": [
+    [
+     "The Hill",
+     "https://thehill.com/policy/international/6309429-us-cuba-strikes-americans-travel-advisory/"
+    ],
+    [
+     "France 24",
+     "https://www.france24.com/en/video/20261231-i-escaped-americans-arrive-in-miami-on-charter-flights-from-cuba"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Havana, Cuba",
+    "lat": 23.13666667,
+    "lon": -82.35888889,
+    "country": "Cuba",
+    "state": ""
+   },
+   "img_post": {
+    "headline": "US Embassy in Cuba issues security alert after strikes",
+    "people": [],
+    "image_query": "Havana skyline",
+    "image_queries": [
+     "Havana harbor",
+     "Jose Marti International Airport",
+     "Miami International Airport",
+     "US Embassy Havana"
+    ],
+    "image_style": "incident",
+    "location": "Havana, Cuba",
+    "nearby_city": "Havana, Cuba",
+    "event_query": "Havana naval shipyard strike",
+    "topic_photo": "airport terminal",
+    "label": "CONFLICT",
+    "action_subject": "warship",
+    "news_time": "2026-12-31T12:29:47+00:00"
+   },
+   "created_at": "2026-12-31T13:17:06.373903+00:00",
+   "news_time": "2026-12-31T12:29:47+00:00",
+   "news_latest": "2026-12-31T12:59:05+00:00",
+   "importance": 8,
+   "caption": "🚨 BREAKING: US Embassy in Cuba issues security alert after strikes\n\nThe U.S. Embassy in Havana issued a security alert advising Americans to consider departing or sheltering in place. U.S. strikes briefly paused most flights in and out of the country, disrupting travel between Cuba and Florida.\n\nWhat we know so far:\n• U.S. air travel to Cuba has been cancelled since the strike.\n• Local organisations estimate between 5,000 and 12,000 Americans are stranded.\n• A small number of Americans arrived in Miami on charter flights.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Cuba #USEmbassy #Travel #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 2151,
+   "tg_file_id": "AgACAgUAAxkDAAIIZ2s2VdO7WH3ojtl9ZelAKIKJsIfcAAIxEmsbJv-5VScw3CckBmvEAQADAgADdwADPQQ",
+   "queued_at": "2026-12-31T13:17:08.203158+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-31T13:17:08.203174+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122125416843548584",
+   "posted_at": "2026-12-31T13:17:08.531303+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122125416843548584_1193581496862860",
+   "fb_story_id": "1049124704930881"
   }
  },
  "seen_links": [
-  "https://thehill.com/policy/technology/6279754-lawmakers-demand-nvidia-chip-ban/",
-  "https://www.cbsnews.com/news/trump-would-waive-executive-privilege-howard-lutnick-testimony/",
-  "https://thehill.com/policy/energy-environment/6279833-trump-g20-china-oil-deal-xi-jinping-florida/",
-  "https://www.independent.co.uk/news/world/americas/crime/jacky-liang-suspect-naizaya-gaddist-court-subway-killing-b3102522.html",
-  "https://www.upi.com/Top_News/US/2026/12/14/jacky-liang-court-teen/6651797270597/",
-  "https://kyivindependent.com/g20-summit-exposes-divisions-among-world-leaders-on-everything-from-russias-war-to-global-economy/",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/14/russia-ukraine-war-dominates-discussions-at-g20-summit?traffic_source=rss",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-g20-gold-statue-miami-golf-club-b3102696.html",
   "https://www.nytimes.com/2026/12/14/us/politics/trump-gold-statue-g20.html",
   "https://www.washingtonexaminer.com/news/justice/4834272/red-blue-states-trump-lawsuit-prediction-market-rules/",
@@ -10309,7 +10470,14 @@
   "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
   "https://www.independent.co.uk/news/world/americas/iran-united-states-donald-trump-tehran-israel-b3110587.html",
   "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
-  "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+  "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+  "https://www.newsweek.com/trump-faces-backlash-after-triple-veto-12903278",
+  "https://www.washingtonexaminer.com/policy/foreign-policy/4836571/six-alliance-headaches-trump-administration-2026/",
+  "https://www.newsweek.com/donald-trump-canada-tariffs-auto-deadline-12900752",
+  "https://www.newsweek.com/trump-administration-canada-tariffs-trade-deal-12902358",
+  "https://thehill.com/homenews/administration/6308812-newyear-tariffs-us-canada-trade-war/",
+  "https://thehill.com/policy/international/6309429-us-cuba-strikes-americans-travel-advisory/",
+  "https://www.france24.com/en/video/20261231-i-escaped-americans-arrive-in-miami-on-charter-flights-from-cuba"
  ],
  "recent_topics": [
   [
@@ -13317,19 +13485,69 @@
     "villag"
    ],
    "7d9ea583c8"
+  ],
+  [
+   "2026-12-31T13:16:12.302489+00:00",
+   [
+    "administration",
+    "allianc",
+    "backlash",
+    "fac",
+    "headach",
+    "six",
+    "tripl",
+    "trump",
+    "veto"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-31T13:16:40.532669+00:00",
+   [
+    "20",
+    "administration",
+    "auto",
+    "backfir",
+    "billion",
+    "canada",
+    "canadian",
+    "deadlin",
+    "effect",
+    "loom",
+    "pric",
+    "put",
+    "set",
+    "steel",
+    "tag",
+    "tariff",
+    "trump"
+   ],
+   "316712e018"
+  ],
+  [
+   "2026-12-31T13:17:08.203011+00:00",
+   [
+    "american",
+    "arriv",
+    "charter",
+    "consider",
+    "cuba",
+    "embassy",
+    "escap",
+    "flight",
+    "leav",
+    "miami"
+   ],
+   "a544bfa93f"
   ]
  ],
- "last_draft_at": "2026-12-31T13:00:55.946295+00:00",
+ "last_draft_at": "2026-12-31T13:15:37.129817+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-31T12:46:07.151528+00:00",
  "run_log": [
-  "12-31 10:30:52 run start",
-  "12-31 10:31:36 listening 11 min",
-  "12-31 10:42:29 listening done",
-  "12-31 10:42:29 run end after 696 s",
   "12-31 10:45:44 run start",
   "12-31 10:45:54 listening 11 min",
   "12-31 10:57:12 listening done",
@@ -13365,12 +13583,15 @@
   "12-31 13:00:55 run start",
   "12-31 13:01:14 listening 11 min",
   "12-31 13:12:32 listening done",
-  "12-31 13:12:32 run end after 697 s"
+  "12-31 13:12:32 run end after 697 s",
+  "12-31 13:15:36 run start",
+  "12-31 13:17:42 listening 9 min",
+  "12-31 13:27:21 listening done",
+  "12-31 13:27:21 run end after 704 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://upload.wikimedia.org/wikipedia/commons/8/8c/White_House_exterior_press_stands_001.jpeg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/City_of_London_skyline_from_London_City_Hall_-_Oct_2008.jpg/1920px-City_of_London_skyline_from_London_City_Hall_-_Oct_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Police_Tape_at_Minnesota_Governor%27s_Mansion_-_Philando_Castile_%2828147264095%29.jpg/1920px-Police_Tape_at_Minnesota_Governor%27s_Mansion_-_Philando_Castile_%2828147264095%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/2010-07-11_Skyline_Leverkusen_Bayerwerk.jpg/1920px-2010-07-11_Skyline_Leverkusen_Bayerwerk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -13409,7 +13630,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Police_car_of_Turkey_01.jpg/1920px-Police_car_of_Turkey_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/2019-05-30_Karlspreistr%C3%A4ger_2019_Ant%C3%B3nio_Guterres-6352.jpg/1280px-2019-05-30_Karlspreistr%C3%A4ger_2019_Ant%C3%B3nio_Guterres-6352.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Margitszigeti_t%C3%A1bor_2.jpg/1920px-Margitszigeti_t%C3%A1bor_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Clay_County_Courthouse_courtroom_in_2007.jpg/1920px-The_Clay_County_Courthouse_courtroom_in_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Clay_County_Courthouse_courtroom_in_2007.jpg/1920px-The_Clay_County_Courthouse_courtroom_in_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Cranes_After_Dark.jpg/1920px-Cranes_After_Dark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -17466,7 +17688,6 @@
    }
   },
   "recent_ideas": [
-   "search and rescue team",
    "tulsa, us",
    "supreme court, washington dc",
    "mogadishu skyline",
@@ -17477,34 +17698,10 @@
    "mar-a-lago, florida",
    "emergency services of that city",
    "police tape",
-   "courtroom"
+   "courtroom",
+   "container port cranes"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Mitsubishi_L200_in_Bruneian_military_police_service.jpg/1920px-Mitsubishi_L200_in_Bruneian_military_police_service.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|2a5d2055": {
-    "s": 0,
-    "w": "Malaysian military police pickup truck",
-    "p": "Wrong country and irrelevant topic to US politics"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Pete_Hegseth_%2852251960853%29.jpg/1280px-Pete_Hegseth_%2852251960853%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Pete Hegseth": {
-    "s": 10,
-    "w": "Pete Hegseth speaking on stage",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/CFP2006_Voting_Databases_Concurrent_Session_%28146450368%29.jpg/1920px-CFP2006_Voting_Databases_Concurrent_Session_%28146450368%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|131443a8": {
-    "s": 6,
-    "w": "people at conference table",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Virginia_voter_gets_election_materials_from_polling_station_worker_before_voting_in_US_presidential_election%2C_Nov._8%2C_2016.jpg/1920px-Virginia_voter_gets_election_materials_from_polling_station_worker_before_voting_in_US_presidential_election%2C_Nov._8%2C_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|131443a8": {
-    "s": 10,
-    "w": "voters at polling station",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Tokyo_Main_Library_of_the_National_Diet_Library_20190202.jpg/1920px-Tokyo_Main_Library_of_the_National_Diet_Library_20190202.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|9bb02a10": {
-    "s": 6,
-    "w": "National Diet Building in Tokyo",
-    "p": "shows building instead of military spending action"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Vote-case-9982.jpg/1920px-Vote-case-9982.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|3c3800d3": {
     "s": 0,
     "w": "Russian ballot box",
@@ -19979,6 +20176,31 @@
     "s": 0,
     "w": "Beirut downtown clock tower",
     "p": "Story is about UN peacekeepers withdrawing from southern Lebanon, but photo show"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/1999_Dodge_Ram_Cab_2500_4x4_stakebed.jpg/1920px-1999_Dodge_Ram_Cab_2500_4x4_stakebed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|ac437e98|2": {
+    "s": 5,
+    "w": "white cargo truck",
+    "p": "Generic stock photo of a truck, not specifically related to autos/steel tariffs."
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/U.S._Service_members_pose_for_a_photo_after_ringing_the_closing_bell_at_the_New_York_Stock_Exchange_in_New_York_May_24%2C_2013_130524-O-ZZ999-002.jpg/1920px-U.S._Service_members_pose_for_a_photo_after_ringing_the_closing_bell_at_the_New_York_Stock_Exchange_in_New_York_May_24%2C_2013_130524-O-ZZ999-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|ac437e98|2": {
+    "s": 0,
+    "w": "soldiers posing at stock exchange",
+    "p": "photo shows soldiers posing at stock exchange instead of cargo trucks, autos or "
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Cranes_After_Dark.jpg/1920px-Cranes_After_Dark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|ac437e98|2": {
+    "s": 8,
+    "w": "container port cranes at sunset",
+    "p": ""
+   },
+   "https://live.staticflickr.com/5208/5278767922_87bb5c55b1_b.jpg|8dc0cbfe|2": {
+    "s": 3,
+    "w": "Havana skyline, Cuba",
+    "p": "shows a calm city skyline instead of the strike"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Skyline_of_Vedado_Neighborhood_in_Havana%2C_Cuba.jpg/1920px-Skyline_of_Vedado_Neighborhood_in_Havana%2C_Cuba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|8dc0cbfe|2": {
+    "s": 3,
+    "w": "Havana skyline at night",
+    "p": "City skyline for strike story"
    }
   }
  },
@@ -19990,10 +20212,10 @@
   "2026-12-28": 20,
   "2026-12-29": 22,
   "2026-12-30": 24,
-  "2026-12-31": 8
+  "2026-12-31": 10
  },
- "last_auto_at": "2026-12-31T12:46:48.674096+00:00",
- "last_post_at": "2026-12-31T12:46:52.753338+00:00",
+ "last_auto_at": "2026-12-31T13:17:08.531303+00:00",
+ "last_post_at": "2026-12-31T13:17:34.408168+00:00",
  "reels_count": {
   "2026-12-25": 3,
   "2026-12-26": 3,
