@@ -8417,8 +8417,6 @@
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/news/2026/12/15/netanyahu-mobilises-supporters-against-israels-new-eisenkot?traffic_source=rss",
-  "https://www.washingtonexaminer.com/news/world/4833290/eisenkot-trump-support-alliance-survives-netanyahu/",
   "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
   "https://www.newsweek.com/family-teen-naizaya-gaddist-murder-jacky-liang-video-flips-off-crowd-12825550",
   "https://www.cbsnews.com/news/north-korea-nuclear-us-south-korea-bolstering-forces/",
@@ -10416,7 +10414,9 @@
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-files-oklahoma-lawsuit-b3110819.html",
   "https://thehill.com/homenews/state-watch/6310285-oklahoma-attorney-general-epstein-victims/",
   "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss",
-  "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua"
+  "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+  "https://thehill.com/homenews/administration/6310777-state-department-fires-ali-motamedi/",
+  "https://www.washingtonpost.com/politics/2026/12/31/state-department-fires-ali-motamedi-who-appeared-with-john-mcentee/"
  ],
  "recent_topics": [
   [
@@ -13433,17 +13433,13 @@
    "03d054c849"
   ]
  ],
- "last_draft_at": "2026-12-31T21:27:39.150223+00:00",
+ "last_draft_at": "2026-12-31T21:39:33.450381+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-31T20:45:38.524258+00:00",
  "run_log": [
-  "12-31 19:15:36 run start",
-  "12-31 19:15:46 listening 11 min",
-  "12-31 19:27:04 listening done",
-  "12-31 19:27:04 run end after 688 s",
   "12-31 19:30:48 run start",
   "12-31 19:31:20 listening 11 min",
   "12-31 19:42:38 listening done",
@@ -13479,7 +13475,11 @@
   "12-31 21:27:38 run start",
   "12-31 21:27:48 listening 11 min",
   "12-31 21:39:06 listening done",
-  "12-31 21:39:06 run end after 688 s"
+  "12-31 21:39:06 run end after 688 s",
+  "12-31 21:39:33 run start",
+  "12-31 21:40:18 listening 11 min",
+  "12-31 21:51:11 listening done",
+  "12-31 21:51:11 run end after 698 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
