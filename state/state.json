@@ -7642,15 +7642,177 @@
     "shares": 0
    },
    "stats_at": "2026-12-30T23:15:46.017525+00:00"
+  },
+  "2ca3fb4ee6": {
+   "id": "2ca3fb4ee6",
+   "headline": "Trump convenes national security meeting at Mar-a-Lago",
+   "summary": "President Donald Trump is holding a meeting with his national security team at Mar-a-Lago. U.S. officials report that Trump is weighing whether to resume major combat operations in Iran in the coming days.",
+   "label": "CONFLICT",
+   "hook": "Will these discussions lead to fresh military strikes in Iran?",
+   "key_points": [
+    "Cabinet members and top officials are expected to attend.",
+    "A U.S. team met an Israeli team on Tuesday.",
+    "Vice President Vance and Secretary of State Marco Rubio are among attendees."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USPolitics",
+    "#Iran",
+    "#NationalSecurity"
+   ],
+   "sources": [
+    "Axios",
+    "Fox News"
+   ],
+   "link": "https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago",
+   "links": [
+    [
+     "Fox News",
+     "https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago"
+    ],
+    [
+     "Axios",
+     "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+    ]
+   ],
+   "bg": {
+    "type": "people",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Donald_Trump_New_Hampshire_Town_Hall.jpg/1280px-Donald_Trump_New_Hampshire_Town_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Michael Vadon / Wikimedia Commons (CC BY-SA 2.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "Donald Trump at podium"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Trump convenes national security meeting at Mar-a-Lago",
+    "people": [
+     "Donald Trump"
+    ],
+    "image_query": "Mar-a-Lago resort exterior",
+    "image_queries": [
+     "White House exterior",
+     "Pentagon building",
+     "US Capitol dome",
+     "State Department building"
+    ],
+    "image_style": "scene",
+    "location": "Palm Beach, United States",
+    "nearby_city": "Miami, Florida",
+    "event_query": "Mar-a-Lago national security meeting",
+    "topic_photo": "national security meeting",
+    "label": "CONFLICT",
+    "action_subject": "",
+    "news_time": "2026-12-30T21:13:14+00:00"
+   },
+   "created_at": "2026-12-31T00:02:07.105526+00:00",
+   "news_time": "2026-12-30T21:13:14+00:00",
+   "news_latest": "2026-12-30T23:45:09+00:00",
+   "importance": 8,
+   "caption": "Trump convenes national security meeting at Mar-a-Lago\n\nPresident Donald Trump is holding a meeting with his national security team at Mar-a-Lago. U.S. officials report that Trump is weighing whether to resume major combat operations in Iran in the coming days.\n\n💬 Will these discussions lead to fresh military strikes in Iran?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USPolitics #Iran #NationalSecurity #7SeasNews",
+   "photo_line": "📷 10/10 Donald Trump at podium",
+   "status": "posted",
+   "tg_message_id": 2132,
+   "tg_file_id": "AgACAgUAAxkDAAIIVGs1m4Fgr0yzZDWhi3XQJAABemMv_QACmBtrG_KYsVUBZIl_Uop1igEAAwIAA3cAAz0E",
+   "queued_at": "2026-12-31T00:02:09.342836+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_label": "🤖 Auto-posting",
+   "post_at": "2026-12-31T00:02:53.331656+00:00",
+   "fb_post_id": "1413030521900096_122125272225548584",
+   "posted_at": "2026-12-31T00:02:48.886439+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122125272225548584_2388538688357298"
+  },
+  "87c6dfb898": {
+   "id": "87c6dfb898",
+   "headline": "Winter storm floods northern California towns",
+   "summary": "A winter storm floods towns across northern California, stranding vehicles and damaging businesses. Forecasters warn that heavy rain, strong winds and mountain snow could continue.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "Storm prompts warnings of more floods and mudslides",
+    "Disrupts travel and celebrations"
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#CaliforniaStorm",
+    "#Weather",
+    "#News"
+   ],
+   "sources": [
+    "BBC",
+    "Euronews"
+   ],
+   "link": "https://www.euronews.com/video/2026/12/30/powerful-winter-storm-unleashes-floods-across-northern-california",
+   "links": [
+    [
+     "Euronews",
+     "https://www.euronews.com/video/2026/12/30/powerful-winter-storm-unleashes-floods-across-northern-california"
+    ],
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "California",
+    "lat": 37.265,
+    "lon": -119.25,
+    "country": "United States of America",
+    "state": "California",
+    "_loaded": 0
+   },
+   "img_post": {
+    "headline": "Winter storm floods northern California towns",
+    "people": [],
+    "image_query": "northern California landscape",
+    "image_queries": [
+     "flooded street",
+     "submerged vehicle",
+     "winter storm",
+     "mountain snow"
+    ],
+    "image_style": "incident",
+    "location": "California, US",
+    "nearby_city": "Sacramento, California",
+    "event_query": "California winter storm flood",
+    "topic_photo": "heavy rain",
+    "label": "WORLD",
+    "action_subject": "flooded street",
+    "news_time": "2026-12-30T21:31:57+00:00"
+   },
+   "created_at": "2026-12-31T00:02:46.825367+00:00",
+   "news_time": "2026-12-30T21:31:57+00:00",
+   "news_latest": "2026-12-30T22:12:44+00:00",
+   "importance": 7,
+   "caption": "🚨 BREAKING: Winter storm floods northern California towns\n\nA winter storm floods towns across northern California, stranding vehicles and damaging businesses. Forecasters warn that heavy rain, strong winds and mountain snow could continue.\n\nWhat we know so far:\n• Storm prompts warnings of more floods and mudslides\n• Disrupts travel and celebrations\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#CaliforniaStorm #Weather #News #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 2133,
+   "tg_file_id": "AgACAgUAAxkDAAIIVWs1m6iaBlsYo1UCmtcxFCuTZNjiAAKZG2sb8pixVbfJAAHks1lcMQEAAwIAA3cAAz0E",
+   "queued_at": "2026-12-31T00:02:48.576016+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2026-12-31T00:02:48.576056+00:00",
+   "post_label": "🤖 Auto-posting + Reel",
+   "fb_post_id": "1413030521900096_122125271787548584",
+   "posted_at": "2026-12-31T00:02:48.886439+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122125271787548584_3798373250337478",
+   "fb_story_id": "4218687804929913",
+   "fb_reel_id": "2300654914208389",
+   "reel_status": "live"
   }
  },
  "seen_links": [
-  "https://kyivindependent.com/chechen-commander-fighting-for-russia-in-ukraine-reportedly-killed/",
-  "https://www.washingtonexaminer.com/news/business/4833595/jensen-huang-excluded-mar-a-lago-g20-dinner-guest-list/",
-  "https://www.foxnews.com/politics/trumps-mar-a-lago-power-dinner-draws-techs-biggest-names-one-titan-notably-absent",
-  "https://www.nytimes.com/2026/12/14/us/politics/g20-trump-south-africa.html",
-  "https://www.washingtonexaminer.com/news/white-house/4833589/melania-trump-announces-nuclear-science-education-initiative-at-g20-use-technology-morally/",
-  "https://www.foxnews.com/politics/melania-trump-unveils-global-nuclear-education-initiative-goal-reaching-1m-students",
   "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks?traffic_source=rss",
   "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
   "https://abcnews.com/International/wireStory/gunmen-kill-13-attack-southwestern-colombia-138912175",
@@ -9644,35 +9806,15 @@
   "https://thehill.com/regulation/court-battles/6308917-trump-construction-projects-ncpc-federal-judge-ruling/",
   "https://www.cbsnews.com/news/trump-golf-course-new-years-eve-ruling-dc-lawsuit/",
   "https://thehill.com/newsletters/defense-national-security/6309047-trump-notified-congress-cuban-facilities/",
-  "https://www.washingtonexaminer.com/news/white-house/4848234/trump-informs-congress-cuba-strikes/"
+  "https://www.washingtonexaminer.com/news/white-house/4848234/trump-informs-congress-cuba-strikes/",
+  "https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago",
+  "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
+  "https://www.upi.com/Top_News/US/2026/12/30/route-66-is-now-a-national-historic-trail/5941798673505/",
+  "https://www.independent.co.uk/news/world/americas/route-66-national-historic-trail-trump-b3110377.html",
+  "https://www.euronews.com/video/2026/12/30/powerful-winter-storm-unleashes-floods-across-northern-california",
+  "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss"
  ],
  "recent_topics": [
-  [
-   "2026-12-28T00:01:33.365042+00:00",
-   [
-    "12",
-    "airspac",
-    "ballistic",
-    "border",
-    "call",
-    "country",
-    "dron",
-    "european",
-    "homegrown",
-    "incursion",
-    "kill",
-    "least",
-    "mileston",
-    "missil",
-    "neighbour",
-    "russian",
-    "spill",
-    "strik",
-    "ukrain",
-    "using"
-   ],
-   "7f392bd15a"
-  ],
   [
    "2026-12-28T00:46:55.610873+00:00",
    [
@@ -12528,19 +12670,67 @@
     "trump"
    ],
    "skipped"
+  ],
+  [
+   "2026-12-31T00:02:09.342660+00:00",
+   [
+    "consider",
+    "conven",
+    "fresh",
+    "iran",
+    "mar-a-lago",
+    "meet",
+    "mov",
+    "national",
+    "security",
+    "strik",
+    "trump",
+    "weigh"
+   ],
+   "2ca3fb4ee6"
+  ],
+  [
+   "2026-12-31T00:02:12.037023+00:00",
+   [
+    "66",
+    "designation",
+    "finally",
+    "historic",
+    "iconic",
+    "national",
+    "now",
+    "rout",
+    "trail",
+    "win"
+   ],
+   "skipped"
+  ],
+  [
+   "2026-12-31T00:02:48.575897+00:00",
+   [
+    "across",
+    "california",
+    "flood",
+    "northern",
+    "powerful",
+    "pummel",
+    "storm",
+    "street",
+    "submerg",
+    "unleash",
+    "vehicl",
+    "winter"
+   ],
+   "87c6dfb898"
   ]
  ],
- "last_draft_at": "2026-12-30T23:47:54.096267+00:00",
+ "last_draft_at": "2026-12-31T00:00:57.541416+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-30T23:15:46.017525+00:00",
  "run_log": [
-  "12-30 21:15:53 run start",
-  "12-30 21:16:45 listening 11 min",
-  "12-30 21:27:39 listening done",
-  "12-30 21:27:39 run end after 706 s",
   "12-30 21:30:41 run start",
   "12-30 21:31:13 listening 11 min",
   "12-30 21:42:08 listening done",
@@ -12576,12 +12766,15 @@
   "12-30 23:47:53 run start",
   "12-30 23:48:13 listening 11 min",
   "12-30 23:59:32 listening done",
-  "12-30 23:59:32 run end after 698 s"
+  "12-30 23:59:32 run end after 698 s",
+  "12-31 00:00:57 run start",
+  "12-31 00:03:56 listening 9 min",
+  "12-31 00:12:43 listening done",
+  "12-31 00:12:43 run end after 706 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://upload.wikimedia.org/wikipedia/commons/e/e6/E._Barrett_Prettyman_United_States_Courthouse_-_Federal_Court_in_Washington_D.C._%2854269426413%29.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg/1280px-Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Havana_street_view.jpg/1920px-Havana_street_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/5/50/Vladimir_Putin_%282026_02_23%29_%283x4_cropped%3B_Rule_of_thirds%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -12620,7 +12813,8 @@
    "https://live.staticflickr.com/3237/2770838680_cd002e04a5_b.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Donald_Trump_official_portrait_%28cropped%29.jpg/1280px-Donald_Trump_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Capitol_at_Dusk.JPG/1920px-Capitol_at_Dusk.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/California_State_Capitol_building.jpg/1920px-California_State_Capitol_building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/California_State_Capitol_building.jpg/1920px-California_State_Capitol_building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Donald_Trump_New_Hampshire_Town_Hall.jpg/1280px-Donald_Trump_New_Hampshire_Town_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -16642,36 +16836,6 @@
    "california state capitol building"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Reflejo_del_Casco_Antiguo_--_2021_--_Buitrago_del_Lozoya%2C_Madrid%2C_Espa%C3%B1a_01.jpg/1920px-Reflejo_del_Casco_Antiguo_--_2021_--_Buitrago_del_Lozoya%2C_Madrid%2C_Espa%C3%B1a_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4b60f66a": {
-    "s": 0,
-    "w": "castle and river landscape",
-    "p": "wrong city and wrong action"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Madrid_street_artist_1160386.jpg/1920px-Madrid_street_artist_1160386.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4b60f66a": {
-    "s": 0,
-    "w": "person in costume on street",
-    "p": "Photo shows a performer in costume, completely unrelated to a police fraud inqui"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/SSG_Desiree_Palacios_makes_final_settings_on_her_camera_before_a_sortie_in_a_F-16D_Fighting_Falcon.jpg/1920px-SSG_Desiree_Palacios_makes_final_settings_on_her_camera_before_a_sortie_in_a_F-16D_Fighting_Falcon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|db82e4dc": {
-    "s": 8,
-    "w": "fighter pilot holding camera",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Queensland_Police_officers_on_the_beat%2C_Brisbane%2C_2025.jpg/1920px-Queensland_Police_officers_on_the_beat%2C_Brisbane%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|689a4fd1": {
-    "s": 0,
-    "w": "police officers on bikes",
-    "p": "Wrong city/event context"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Sydney_skyline_%2823700049033%29.jpg/1920px-Sydney_skyline_%2823700049033%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|689a4fd1": {
-    "s": 3,
-    "w": "Sydney skyline view",
-    "p": "shows a calm skyline instead of police or the Bondi attack action"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Clay_County_Courthouse_courtroom_in_2007.jpg/1920px-The_Clay_County_Courthouse_courtroom_in_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4b1212f1": {
-    "s": 7,
-    "w": "courtroom",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Stained-glass_window_-_The_Courts%2C_Bristol_-_DSC_7655.jpg/1920px-Stained-glass_window_-_The_Courts%2C_Bristol_-_DSC_7655.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4b1212f1": {
     "s": 0,
     "w": "stained glass window",
@@ -19141,6 +19305,36 @@
     "s": 10,
     "w": "California state capitol building",
     "p": ""
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/8/8c/White_House_exterior_press_stands_001.jpeg|6b3a9cd3|2": {
+    "s": 0,
+    "w": "White House press booths",
+    "p": "wrong location, story is about Mar-a-Lago"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/White_House_exterior_press_stands_001.jpeg/1920px-White_House_exterior_press_stands_001.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|6b3a9cd3|2": {
+    "s": 0,
+    "w": "tents outside a building",
+    "p": "wrong location, photo is not Mar-a-Lago"
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/1/1f/United_States_Department_of_State_Building_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|6b3a9cd3|2": {
+    "s": 0,
+    "w": "hotel hallway interior",
+    "p": "Wrong location, shows a hallway instead of the State Department building."
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Los_Angeles_and_skyline_at_night%2C_California%2C_U.S.jpg/1920px-Los_Angeles_and_skyline_at_night%2C_California%2C_U.S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|b4189ed1|2": {
+    "s": 2,
+    "w": "Los Angeles highway skyline",
+    "p": "shows a highway skyline instead of flooding"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/City_and_US_Flags_in_front_of_555_California_Street_in_San_Francisco.jpg/1920px-City_and_US_Flags_in_front_of_555_California_Street_in_San_Francisco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|b4189ed1|2": {
+    "s": 2,
+    "w": "US and California flags",
+    "p": "shows flags instead of a flood"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Coso_Square_in_Bernal_Heights%2C_San_Francisco%2C_California%2C_US.jpg/1920px-Coso_Square_in_Bernal_Heights%2C_San_Francisco%2C_California%2C_US.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|b4189ed1|2": {
+    "s": 2,
+    "w": "street with houses and cars",
+    "p": "calm street instead of flood"
    }
   }
  },
@@ -19152,10 +19346,10 @@
   "2026-12-27": 19,
   "2026-12-28": 20,
   "2026-12-29": 22,
-  "2026-12-30": 18
+  "2026-12-30": 20
  },
- "last_auto_at": "2026-12-30T22:07:22.438820+00:00",
- "last_post_at": "2026-12-30T22:07:40.445307+00:00",
+ "last_auto_at": "2026-12-31T00:02:48.886439+00:00",
+ "last_post_at": "2026-12-31T00:03:47.046572+00:00",
  "reels_count": {
   "2026-12-23": 3,
   "2026-12-25": 3,
@@ -19163,7 +19357,7 @@
   "2026-12-27": 3,
   "2026-12-28": 3,
   "2026-12-29": 3,
-  "2026-12-30": 2
+  "2026-12-30": 3
  },
  "roundup": {
   "2026-12-22": {
