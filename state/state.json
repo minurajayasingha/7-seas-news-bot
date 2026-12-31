@@ -7821,9 +7821,6 @@
   }
  },
  "seen_links": [
-  "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
-  "https://www.newsweek.com/democratic-governor-warns-of-male-dominated-2028-fieldwhat-do-polls-show-12823993",
-  "https://thehill.com/homenews/campaign/6279486-sherrill-democratic-candidates-diversity/",
   "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
   "https://kyivindependent.com/moscow-will-likely-escalate-hybrid-attacks-in-europe-next-year-uk-defense-chief-warns/",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-eisenhower-building-paint-job-b3102462.html",
@@ -9820,7 +9817,10 @@
   "https://www.cbsnews.com/news/pope-leo-cuba-u-s-talks/",
   "https://www.foxnews.com/world/pope-faces-backlash-over-cuba-remarks-critics-spotlight-slaughtered-christians",
   "https://www.cbsnews.com/video/ukrainian-russian-prisoners-of-war-freed-us-brokered-swap/",
-  "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html"
+  "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+  "https://thehill.com/homenews/state-watch/6309181-epstein-zorro-ranch-report/",
+  "https://www.upi.com/Top_News/US/2026/12/30/new-mexico-commission-releases-report-on-epstein-ranch/8211798678282/",
+  "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch"
  ],
  "recent_topics": [
   [
@@ -12746,19 +12746,36 @@
     "war"
    ],
    "b4dadb258e"
+  ],
+  [
+   "2026-12-31T01:30:58.419312+00:00",
+   [
+    "abus",
+    "allow",
+    "commission",
+    "epstein",
+    "failur",
+    "institutional",
+    "mexico",
+    "miss",
+    "ranch",
+    "releas",
+    "reveal",
+    "show",
+    "sign",
+    "warn",
+    "zorro"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2026-12-31T01:16:12.242226+00:00",
+ "last_draft_at": "2026-12-31T01:30:45.458237+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-31T01:15:50.274795+00:00",
  "run_log": [
-  "12-30 23:15:45 run start",
-  "12-30 23:16:27 listening 11 min",
-  "12-30 23:27:21 listening done",
-  "12-30 23:27:21 run end after 695 s",
   "12-30 23:31:04 run start",
   "12-30 23:31:15 listening 11 min",
   "12-30 23:42:34 listening done",
@@ -12794,7 +12811,11 @@
   "12-31 01:15:49 run start",
   "12-31 01:16:43 listening 11 min",
   "12-31 01:27:36 listening done",
-  "12-31 01:27:36 run end after 707 s"
+  "12-31 01:27:36 run end after 707 s",
+  "12-31 01:30:45 run start",
+  "12-31 01:30:58 listening 11 min",
+  "12-31 01:42:18 listening done",
+  "12-31 01:42:18 run end after 693 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
