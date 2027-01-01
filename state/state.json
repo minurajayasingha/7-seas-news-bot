@@ -1,91 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "2f1dec5093": {
-   "id": "2f1dec5093",
-   "headline": "US and Cuba share history of tensions",
-   "summary": "US and Cuba ties ended after Fidel Castro led a Communist revolution that overthrew a US-backed dictator. Reports outline a timeline of tensions spanning from the Bay of Pigs to Trump's strikes.",
-   "label": "DIPLOMACY",
-   "hook": "",
-   "key_points": [
-    "Tensions include nuclear weapons and a failed invasion",
-    "Reports mention Venezuela in relation to US-Cuba ties"
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#USCuba",
-    "#WorldNews",
-    "#History"
-   ],
-   "sources": [
-    "Al Jazeera",
-    "The Independent"
-   ],
-   "link": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions?traffic_source=rss",
-   "links": [
-    [
-     "Al Jazeera",
-     "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions?traffic_source=rss"
-    ],
-    [
-     "The Independent",
-     "https://www.independent.co.uk/news/world/americas/donald-trump-cuba-strikes-us-b3109034.html"
-    ]
-   ],
-   "bg": {
-    "type": "map",
-    "photos": [],
-    "location": "Havana, Cuba",
-    "lat": 23.13666667,
-    "lon": -82.35888889,
-    "country": "Cuba",
-    "state": ""
-   },
-   "img_post": {
-    "headline": "US and Cuba share history of tensions",
-    "people": [],
-    "image_query": "Havana skyline",
-    "image_queries": [
-     "Bay of Pigs",
-     "Havana air strikes",
-     "US Capitol building",
-     "Venezuela landscape"
-    ],
-    "image_style": "scene",
-    "location": "Havana, Cuba",
-    "nearby_city": "Havana, Cuba",
-    "event_query": "US Cuba relations timeline",
-    "topic_photo": "diplomatic flags",
-    "label": "DIPLOMACY",
-    "action_subject": "historic documents",
-    "news_time": "2026-12-28T10:18:58+00:00"
-   },
-   "created_at": "2026-12-28T11:01:26.907454+00:00",
-   "news_time": "2026-12-28T10:18:58+00:00",
-   "news_latest": "2026-12-28T10:44:34+00:00",
-   "importance": 6,
-   "caption": "US and Cuba share history of tensions\n\nUS and Cuba ties ended after Fidel Castro led a Communist revolution that overthrew a US-backed dictator. Reports outline a timeline of tensions spanning from the Bay of Pigs to Trump's strikes.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USCuba #WorldNews #History #7SeasNews",
-   "photo_line": "📷 news map (no fitting photo)",
-   "status": "posted",
-   "tg_message_id": 2054,
-   "tg_file_id": "AgACAgUAAxkDAAIIBmsyQYilk2ml9IvegtjOpLGbrXqaAAKIFGsbuCKQVZGY7x7eW2a_AQADAgADdwADPQQ",
-   "queued_at": "2026-12-28T11:01:29.386041+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-28T11:01:29.386063+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122124384093548584",
-   "posted_at": "2026-12-28T11:01:29.761793+00:00",
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122124384093548584_1525637009441637",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-31T10:30:53.066927+00:00"
-  },
   "c0c9da641c": {
    "id": "c0c9da641c",
    "headline": "Incoming Democratic Senate faces unchanged Supreme Court composition",
@@ -13069,17 +12984,13 @@
    "3751139e26"
   ]
  ],
- "last_draft_at": "2027-01-01T10:45:59.227471+00:00",
+ "last_draft_at": "2027-01-01T11:00:43.242127+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-01T10:45:33.115994+00:00",
  "run_log": [
-  "01-01 08:45:35 run start",
-  "01-01 08:46:25 listening 11 min",
-  "01-01 08:57:19 listening done",
-  "01-01 08:57:19 run end after 704 s",
   "01-01 09:00:44 run start",
   "01-01 09:00:53 listening 11 min",
   "01-01 09:12:12 listening done",
@@ -13115,7 +13026,11 @@
   "01-01 10:45:32 run start",
   "01-01 10:46:08 listening 11 min",
   "01-01 10:57:02 listening done",
-  "01-01 10:57:02 run end after 689 s"
+  "01-01 10:57:02 run end after 689 s",
+  "01-01 11:00:42 run start",
+  "01-01 11:00:52 listening 11 min",
+  "01-01 11:12:10 listening done",
+  "01-01 11:12:10 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
