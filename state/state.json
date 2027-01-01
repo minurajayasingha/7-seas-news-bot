@@ -1,93 +1,6 @@
 {
  "tg_offset": 495893098,
  "drafts": {
-  "7ca1a42eb6": {
-   "id": "7ca1a42eb6",
-   "headline": "Thailand Supreme Court suspends twenty-five senators over vote-rigging",
-   "summary": "Thailand’s Supreme Court has suspended 25 sitting senators. The action follows allegations of vote-rigging during the 2024 Senate election.",
-   "label": "ELECTIONS",
-   "hook": "Should courts have the power to suspend elected officials during investigations?",
-   "key_points": [
-    "The Election Commission accused 77 people of rigging votes.",
-    "The case involves the 2024 Senate election."
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#Thailand",
-    "#SupremeCourt",
-    "#WorldNews"
-   ],
-   "sources": [
-    "ABC News",
-    "Al Jazeera"
-   ],
-   "link": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
-   "links": [
-    [
-     "Al Jazeera",
-     "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss"
-    ],
-    [
-     "ABC News",
-     "https://abcnews.com/International/wireStory/thailands-supreme-court-suspends-25-senators-alleged-vote-139214072"
-    ]
-   ],
-   "bg": {
-    "type": "map",
-    "photos": [],
-    "location": "Thailand",
-    "lat": 15.0,
-    "lon": 101.0,
-    "country": "Thailand",
-    "state": "",
-    "pin": false,
-    "fit": true
-   },
-   "img_post": {
-    "headline": "Thailand Supreme Court suspends twenty-five senators over vote-rigging",
-    "people": [],
-    "image_query": "Supreme Court building",
-    "image_queries": [
-     "Bangkok city",
-     "courtroom",
-     "voting booth",
-     "government building"
-    ],
-    "image_style": "scene",
-    "location": "Thailand",
-    "nearby_city": "Bangkok, Thailand",
-    "event_query": "Thailand Supreme Court",
-    "topic_photo": "judge gavel",
-    "label": "ELECTIONS",
-    "action_subject": "courtroom",
-    "news_time": "2026-12-28T16:26:24+00:00"
-   },
-   "created_at": "2026-12-28T19:03:38.941723+00:00",
-   "news_time": "2026-12-28T16:26:24+00:00",
-   "news_latest": "2026-12-28T18:41:07+00:00",
-   "importance": 7,
-   "caption": "Thailand Supreme Court suspends twenty-five senators over vote-rigging\n\nThailand’s Supreme Court has suspended 25 sitting senators. The action follows allegations of vote-rigging during the 2024 Senate election.\n\n💬 Should courts have the power to suspend elected officials during investigations?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Thailand #SupremeCourt #WorldNews #7SeasNews",
-   "photo_line": "📷 news map (no fitting photo)",
-   "status": "posted",
-   "tg_message_id": 2070,
-   "tg_file_id": "AgACAgUAAxkDAAIIFmsysoyAh3NfQGaBMG7twkJwO7xsAAKCFWsbuCKQVbwHTOBtNYUyAQADAgADdwADPQQ",
-   "queued_at": "2026-12-28T19:03:40.773096+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-28T19:03:40.773121+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122124534165548584",
-   "posted_at": "2026-12-28T19:03:41.071262+00:00",
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122124534165548584_29912753745008108",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-31T18:45:45.610721+00:00"
-  },
   "7fac7cee6f": {
    "id": "7fac7cee6f",
    "headline": "Russia frees beach soccer player Letícia Villar Pais to Brazil",
@@ -12769,17 +12682,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2027-01-01T18:47:01.869451+00:00",
+ "last_draft_at": "2027-01-01T19:00:52.621555+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 13,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-01T18:46:26.700586+00:00",
  "run_log": [
-  "01-01 16:45:35 run start",
-  "01-01 16:46:29 listening 11 min",
-  "01-01 16:57:23 listening done",
-  "01-01 16:57:23 run end after 707 s",
   "01-01 17:01:13 run start",
   "01-01 17:01:15 listening 11 min",
   "01-01 17:13:00 listening done",
@@ -12815,7 +12724,11 @@
   "01-01 18:46:26 run start",
   "01-01 18:47:02 listening 11 min",
   "01-01 18:57:59 listening done",
-  "01-01 18:57:59 run end after 693 s"
+  "01-01 18:57:59 run end after 693 s",
+  "01-01 19:00:52 run start",
+  "01-01 19:01:25 listening 11 min",
+  "01-01 19:12:18 listening done",
+  "01-01 19:12:18 run end after 686 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
