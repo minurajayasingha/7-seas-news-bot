@@ -10340,25 +10340,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-29T07:31:25.434486+00:00",
-   [
-    "american",
-    "ask",
-    "bank",
-    "expect",
-    "expert",
-    "impact",
-    "military",
-    "outlook",
-    "russia",
-    "target",
-    "ukrain",
-    "war",
-    "warn"
-   ],
-   "a55ec0276f"
-  ],
-  [
    "2026-12-29T08:31:10.640075+00:00",
    [
     "down",
@@ -13381,17 +13362,13 @@
    "fa2b74a106"
   ]
  ],
- "last_draft_at": "2027-01-01T07:16:06.035008+00:00",
+ "last_draft_at": "2027-01-01T07:30:41.568711+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-01T06:45:55.274313+00:00",
  "run_log": [
-  "01-01 05:00:45 run start",
-  "01-01 05:00:57 listening 11 min",
-  "01-01 05:12:17 listening done",
-  "01-01 05:12:17 run end after 691 s",
   "01-01 05:15:46 run start",
   "01-01 05:15:56 listening 11 min",
   "01-01 05:27:16 listening done",
@@ -13427,7 +13404,11 @@
   "01-01 07:16:05 run start",
   "01-01 07:16:07 listening 11 min",
   "01-01 07:27:52 listening done",
-  "01-01 07:27:52 run end after 706 s"
+  "01-01 07:27:52 run end after 706 s",
+  "01-01 07:30:41 run start",
+  "01-01 07:30:59 listening 11 min",
+  "01-01 07:42:19 listening done",
+  "01-01 07:42:19 run end after 698 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
