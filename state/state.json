@@ -7940,11 +7940,92 @@
     "shares": 0
    },
    "stats_at": "2027-01-01T19:46:01.308923+00:00"
+  },
+  "a7e4a9dd50": {
+   "id": "a7e4a9dd50",
+   "headline": "Celebratory gunfire leaves one dead and multiple injured across US",
+   "summary": "New Year celebrations involved multiple shootings across Texas and the US. Falling gunfire left several children hurt and one woman struck in the head by a stray bullet.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "Several children were injured by falling gunfire in Texas.",
+    "A woman was struck in the head outside an apartment.",
+    "Shootings occurred during New Year celebrations."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USNews",
+    "#NewYear",
+    "#Safety"
+   ],
+   "sources": [
+    "BBC",
+    "The Independent"
+   ],
+   "link": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+   "links": [
+    [
+     "BBC",
+     "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/americas/crime/new-years-shooting-celebratory-gunfire-houston-nashville-b3111145.html"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://live.staticflickr.com/24/66296057_a7aac27011_b.jpg",
+      "credit": "Ken Lund / Flickr (CC BY-SA 2.0)",
+      "short": "FLICKR",
+      "score": 5,
+      "shows": "Texas skyline"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "Celebratory gunfire leaves one dead and multiple injured across US",
+    "people": [],
+    "image_query": "Texas skyline",
+    "image_queries": [
+     "apartment building exterior",
+     "street at night",
+     "city skyline",
+     "police tape crime scene"
+    ],
+    "image_style": "incident",
+    "location": "Texas, US",
+    "nearby_city": "Austin, Texas",
+    "event_query": "Texas New Year celebration",
+    "topic_photo": "city skyline",
+    "label": "WORLD",
+    "action_subject": "police tape crime scene",
+    "news_time": "2027-01-01T18:14:15+00:00"
+   },
+   "created_at": "2027-01-01T20:31:07.680220+00:00",
+   "news_time": "2027-01-01T18:14:15+00:00",
+   "news_latest": "2027-01-01T19:52:32+00:00",
+   "importance": 6,
+   "caption": "Celebratory gunfire leaves one dead and multiple injured across US\n\nNew Year celebrations involved multiple shootings across Texas and the US. Falling gunfire left several children hurt and one woman struck in the head by a stray bullet.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USNews #NewYear #Safety #7SeasNews",
+   "photo_line": "📷 5/10 Texas skyline",
+   "status": "posted",
+   "tg_message_id": 2190,
+   "tg_file_id": "AgACAgUAAxkDAAIIjms4DQ1i-YsSA4hZHC39NY6-I6eUAAIOGWsb3TPAVbeBqHiq3W2nAQADAgADdwADPQQ",
+   "queued_at": "2027-01-01T20:31:09.904305+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2027-01-01T20:31:09.904331+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122125817529548584",
+   "posted_at": "2027-01-01T20:31:10.236206+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122125817529548584_2332277110671420"
   }
  },
  "seen_links": [
-  "https://www.washingtonexaminer.com/news/world/4834919/steve-witkoff-jared-kushner-refuse-call-russian-invasion-ukraine-illegal/",
-  "https://www.foxnews.com/politics/americans-stuck-changing-clocks-gop-clash-derails-permanent-daylight-saving-time-push",
   "https://thehill.com/homenews/senate/6282922-cotton-blocks-scott-daylight-saving/",
   "https://www.euronews.com/2026/12/15/us-citizen-sentenced-to-75-years-in-prison-in-russia-in-drug-smuggling-case",
   "https://www.cbsnews.com/news/russia-sentences-americans-prison-drug-smuggling-charges/",
@@ -9942,7 +10023,9 @@
   "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
   "https://www.cbsnews.com/news/cuba-says-drones-bombed-military-site-defensive/",
   "https://www.foxnews.com/world/pope-leo-expresses-deep-sorrow-kidnapping-slaughter-christians-mozambique",
-  "https://www.cbsnews.com/news/pope-new-years-message-condemns-slaughter-christians/"
+  "https://www.cbsnews.com/news/pope-new-years-message-condemns-slaughter-christians/",
+  "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+  "https://www.independent.co.uk/news/world/americas/crime/new-years-shooting-celebratory-gunfire-houston-nashville-b3111145.html"
  ],
  "recent_topics": [
   [
@@ -12798,19 +12881,33 @@
     "sorrow"
    ],
    "4279fc2c71"
+  ],
+  [
+   "2027-01-01T20:31:09.904165+00:00",
+   [
+    "across",
+    "celebration",
+    "celebratory",
+    "dead",
+    "eight",
+    "gunfir",
+    "hurt",
+    "leav",
+    "multipl",
+    "peopl",
+    "texa",
+    "wound"
+   ],
+   "a7e4a9dd50"
   ]
  ],
- "last_draft_at": "2027-01-01T20:15:35.318571+00:00",
+ "last_draft_at": "2027-01-01T20:30:41.526871+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 13,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-01T19:46:01.308923+00:00",
  "run_log": [
-  "01-01 18:09:42 run start",
-  "01-01 18:09:53 listening 11 min",
-  "01-01 18:21:18 listening done",
-  "01-01 18:21:18 run end after 695 s",
   "01-01 18:21:48 run start",
   "01-01 18:23:02 listening 10 min",
   "01-01 18:33:31 listening done",
@@ -12846,12 +12943,15 @@
   "01-01 20:15:35 run start",
   "01-01 20:15:45 listening 11 min",
   "01-01 20:27:04 listening done",
-  "01-01 20:27:04 run end after 689 s"
+  "01-01 20:27:04 run end after 689 s",
+  "01-01 20:30:41 run start",
+  "01-01 20:31:26 listening 11 min",
+  "01-01 20:42:22 listening done",
+  "01-01 20:42:22 run end after 701 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://upload.wikimedia.org/wikipedia/commons/1/1a/Ohio_House_of_Representatives_Chamber_2018a.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Urban_Search_and_Rescue_%28DLR_4678c998%29.jpg/1920px-Urban_Search_and_Rescue_%28DLR_4678c998%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/24.01.2023_-_Encontro_com_o_Presidente_da_Rep%C3%BAblica_de_Cuba%2C_Miguel_D%C3%ADaz-Canel_-_52647526900.jpg/1280px-24.01.2023_-_Encontro_com_o_Presidente_da_Rep%C3%BAblica_de_Cuba%2C_Miguel_D%C3%ADaz-Canel_-_52647526900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/John_Fetterman_1.jpg/1280px-John_Fetterman_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -12890,7 +12990,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/U_S_Secretary_of_Defense_Pete_Hegseth_Unleashes_U_S_Military_Drone_Dominance_%289172754%29.jpg/1920px-U_S_Secretary_of_Defense_Pete_Hegseth_Unleashes_U_S_Military_Drone_Dominance_%289172754%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/John_Roberts_by_Gage_Skidmore_2.jpg/1280px-John_Roberts_by_Gage_Skidmore_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Miami_skyline_from_the_ocean.jpg/1920px-Miami_skyline_from_the_ocean.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Iowa_House_of_Representatives_chamber_05.jpg/1920px-Iowa_House_of_Representatives_chamber_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Iowa_House_of_Representatives_chamber_05.jpg/1920px-Iowa_House_of_Representatives_chamber_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://live.staticflickr.com/24/66296057_a7aac27011_b.jpg"
   ],
   "pools": {
    "donald trump": {
@@ -16900,11 +17001,6 @@
    "house of representatives chamber"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Police_officers_with_Inline_skates_in_Paris_%283384610983%29.jpg/1920px-Police_officers_with_Inline_skates_in_Paris_%283384610983%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|edc0c76e": {
-    "s": 10,
-    "w": "Paris police officers on rollerblades",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/61-220-0366_Sadky_UPA_Soldiers_Mass_Grave_RB.jpg/1920px-61-220-0366_Sadky_UPA_Soldiers_Mass_Grave_RB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|09f66c0c": {
     "s": 0,
     "w": "memorial mound with cross",
@@ -19399,6 +19495,11 @@
     "s": 0,
     "w": "Pope smiling in white",
     "p": "Mood is wrong: smiling portrait when story is about a slaughter of Christians"
+   },
+   "https://live.staticflickr.com/24/66296057_a7aac27011_b.jpg|34846192|2": {
+    "s": 5,
+    "w": "Texas skyline",
+    "p": "shows a calm city skyline instead of the crime scene"
    }
   }
  },
@@ -19410,10 +19511,10 @@
   "2026-12-29": 22,
   "2026-12-30": 24,
   "2026-12-31": 23,
-  "2027-01-01": 12
+  "2027-01-01": 13
  },
- "last_auto_at": "2027-01-01T19:31:16.780721+00:00",
- "last_post_at": "2027-01-01T19:31:21.527047+00:00",
+ "last_auto_at": "2027-01-01T20:31:10.236206+00:00",
+ "last_post_at": "2027-01-01T20:31:15.349421+00:00",
  "reels_count": {
   "2026-12-26": 3,
   "2026-12-27": 3,
