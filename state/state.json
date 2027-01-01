@@ -7845,11 +7845,92 @@
    "extra_msgs": [],
    "cleared": true,
    "fb_comment_id": "122125790517548584_1891442648840223"
+  },
+  "4279fc2c71": {
+   "id": "4279fc2c71",
+   "headline": "Pope Leo condemns recent slaughter of Christians in Mozambique",
+   "summary": "Pope Leo XIV expressed deep sorrow over attacks in northern Mozambique. Dozens of people were beheaded after Islamic jihadists stormed a Catholic church.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "Attacks occurred in northern Mozambique",
+    "Pope Leo XIV appealed to authorities for religious freedom"
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Mozambique",
+    "#WorldNews",
+    "#PopeLeo"
+   ],
+   "sources": [
+    "CBS News",
+    "Fox News"
+   ],
+   "link": "https://www.foxnews.com/world/pope-leo-expresses-deep-sorrow-kidnapping-slaughter-christians-mozambique",
+   "links": [
+    [
+     "Fox News",
+     "https://www.foxnews.com/world/pope-leo-expresses-deep-sorrow-kidnapping-slaughter-christians-mozambique"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/pope-new-years-message-condemns-slaughter-christians/"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Mozambique",
+    "lat": -18.25,
+    "lon": 35.0,
+    "country": "Mozambique",
+    "state": "",
+    "pin": false,
+    "fit": true
+   },
+   "img_post": {
+    "headline": "Pope Leo condemns recent slaughter of Christians in Mozambique",
+    "people": [
+     "Pope Leo"
+    ],
+    "image_query": "Catholic church building",
+    "image_queries": [
+     "Catholic church",
+     "church interior",
+     "religious gathering",
+     "church exterior"
+    ],
+    "image_style": "incident",
+    "location": "Mozambique",
+    "nearby_city": "Maputo, Mozambique",
+    "event_query": "Mozambique church attack",
+    "topic_photo": "church building",
+    "label": "CONFLICT",
+    "action_subject": "police tape crime scene",
+    "news_time": "2027-01-01T14:07:00+00:00"
+   },
+   "created_at": "2027-01-01T19:31:12.493612+00:00",
+   "news_time": "2027-01-01T14:07:00+00:00",
+   "news_latest": "2027-01-01T16:31:01+00:00",
+   "importance": 7,
+   "caption": "Pope Leo condemns recent slaughter of Christians in Mozambique\n\nPope Leo XIV expressed deep sorrow over attacks in northern Mozambique. Dozens of people were beheaded after Islamic jihadists stormed a Catholic church.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Mozambique #WorldNews #PopeLeo #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 2189,
+   "tg_file_id": "AgACAgUAAxkDAAIIjWs3_wSHQoJvdGtQW8AKRg-LGpj3AAL3GGsb3TPAVeo1YhXhE6nTAQADAgADdwADPQQ",
+   "queued_at": "2027-01-01T19:31:16.472839+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2027-01-01T19:31:16.472874+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122125808937548584",
+   "posted_at": "2027-01-01T19:31:16.780721+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122125808937548584_4182124568756073"
   }
  },
  "seen_links": [
-  "https://www.washingtonpost.com/politics/2026/12/15/witkoff-kushner-demur-when-asked-whether-russia-illegally-invaded-ukraine/",
-  "https://www.cbsnews.com/news/kushner-witkoff-russia-ukraine-illegal-invasion/",
   "https://www.washingtonexaminer.com/news/world/4834919/steve-witkoff-jared-kushner-refuse-call-russian-invasion-ukraine-illegal/",
   "https://www.foxnews.com/politics/americans-stuck-changing-clocks-gop-clash-derails-permanent-daylight-saving-time-push",
   "https://thehill.com/homenews/senate/6282922-cotton-blocks-scott-daylight-saving/",
@@ -9847,35 +9928,11 @@
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-new-year-message-rock-and-roll-b3111147.html",
   "https://www.washingtonexaminer.com/news/white-house/4849648/trump-preaches-unity-new-years-day-america-ready-rock-roll/",
   "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
-  "https://www.cbsnews.com/news/cuba-says-drones-bombed-military-site-defensive/"
+  "https://www.cbsnews.com/news/cuba-says-drones-bombed-military-site-defensive/",
+  "https://www.foxnews.com/world/pope-leo-expresses-deep-sorrow-kidnapping-slaughter-christians-mozambique",
+  "https://www.cbsnews.com/news/pope-new-years-message-condemns-slaughter-christians/"
  ],
  "recent_topics": [
-  [
-   "2026-12-29T19:33:10.427847+00:00",
-   [
-    "altman",
-    "amodei",
-    "artificial",
-    "ceo",
-    "committe",
-    "company",
-    "congress",
-    "congressional",
-    "democrat",
-    "feb",
-    "february",
-    "head",
-    "hear",
-    "intelligenc",
-    "leader",
-    "major",
-    "musk",
-    "tech",
-    "testify",
-    "zuckerberg"
-   ],
-   "skipped"
-  ],
   [
    "2026-12-29T19:46:06.469284+00:00",
    [
@@ -12766,19 +12823,33 @@
     "use"
    ],
    "skipped"
+  ],
+  [
+   "2027-01-01T19:31:16.472692+00:00",
+   [
+    "christian",
+    "condemn",
+    "deep",
+    "express",
+    "kidnapp",
+    "leo",
+    "messag",
+    "mozambiqu",
+    "pop",
+    "recent",
+    "slaughter",
+    "sorrow"
+   ],
+   "4279fc2c71"
   ]
  ],
- "last_draft_at": "2027-01-01T19:16:12.568340+00:00",
+ "last_draft_at": "2027-01-01T19:30:41.909191+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 13,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-01T18:46:26.700586+00:00",
  "run_log": [
-  "01-01 17:15:37 run start",
-  "01-01 17:15:57 listening 11 min",
-  "01-01 17:27:15 listening done",
-  "01-01 17:27:15 run end after 697 s",
   "01-01 17:30:36 run start",
   "01-01 17:31:20 listening 11 min",
   "01-01 17:42:14 listening done",
@@ -12814,7 +12885,11 @@
   "01-01 19:16:11 run start",
   "01-01 19:16:55 listening 11 min",
   "01-01 19:27:53 listening done",
-  "01-01 19:27:53 run end after 702 s"
+  "01-01 19:27:53 run end after 702 s",
+  "01-01 19:30:41 run start",
+  "01-01 19:31:29 listening 11 min",
+  "01-01 19:42:23 listening done",
+  "01-01 19:42:23 run end after 702 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -13549,7 +13624,7 @@
     "v": 2
    },
    "pope leo": {
-    "t": "2026-12-15T16:47:54.240551+00:00",
+    "t": "2027-01-01T19:30:58.850755+00:00",
     "photos": [
      {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Pope_Leo_XIV_2_%284x5_cropped%29.png/1280px-Pope_Leo_XIV_2_%284x5_cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -13559,35 +13634,7 @@
       "only": true
      },
      {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Pope_Leo_XIV_3_%28cropped%29.jpg/1280px-Pope_Leo_XIV_3_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Edgar Beltrán , The Pillar / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Pope_Leo_XIV_2025_%28cropped%29.png/1280px-Pope_Leo_XIV_2025_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Edgar Beltrán , The Pillar / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Pope_Leo_XIV_3_%283x4_cropped%29_%282%29.jpg/1280px-Pope_Leo_XIV_3_%283x4_cropped%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Edgar Beltrán , The Pillar / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Pope_Leo_XIV_3_%283x4_cropped%29_V2.png/1280px-Pope_Leo_XIV_3_%283x4_cropped%29_V2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Edgar Beltrán , The Pillar / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Pope_Leo_XIV_3_%28cropped%29.png/1280px-Pope_Leo_XIV_3_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Pope_Leo_XIV_2_%28cropped%29.png/1280px-Pope_Leo_XIV_2_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Edgar Beltrán , The Pillar / Wikimedia Commons (CC BY-SA 4.0)",
       "short": "WIKIMEDIA COMMONS",
       "portrait": true,
@@ -13598,13 +13645,6 @@
       "credit": "Geni / Wikimedia Commons (CC BY-SA 4.0)",
       "short": "WIKIMEDIA COMMONS",
       "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Pope_Leo_XIV_waving_2.jpg/1280px-Pope_Leo_XIV_waving_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "INFOWeather1 / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": false,
       "only": true
      },
      {
@@ -16903,21 +16943,6 @@
    "house of representatives chamber"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Marco_Rubio_%2822086263123%29.jpg/1280px-Marco_Rubio_%2822086263123%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Marco Rubio": {
-    "s": 10,
-    "w": "Marco Rubio speaking with microphone",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Agriculteurs_bloquant_l%27autoroute_%C3%A0_Agen%2C_24_janvier_2024_%283%29.jpg/1920px-Agriculteurs_bloquant_l%27autoroute_%C3%A0_Agen%2C_24_janvier_2024_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|edc0c76e": {
-    "s": 0,
-    "w": "protesting tractor and Occitan flag",
-    "p": "Photo shows a tractor and flag, but the story is about police deployments and pr"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Brochettes_lors_du_passage_d%27une_manifestation.jpg/1920px-Brochettes_lors_du_passage_d%27une_manifestation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|edc0c76e": {
-    "s": 0,
-    "w": "street food vendor grilling meat",
-    "p": "photo shows food vendor, not police or protests"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Police_officers_with_Inline_skates_in_Paris_%283384610983%29.jpg/1920px-Police_officers_with_Inline_skates_in_Paris_%283384610983%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|edc0c76e": {
     "s": 10,
     "w": "Paris police officers on rollerblades",
@@ -19402,6 +19427,21 @@
     "s": 6,
     "w": "House of Representatives chamber",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Pope_Leo_X_-_Santa_Maria_in_Aracoeli_-_Rome_2016.jpg/1280px-Pope_Leo_X_-_Santa_Maria_in_Aracoeli_-_Rome_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Pope Leo": {
+    "s": 0,
+    "w": "Statue of Pope Leo",
+    "p": "Photo shows a statue, not a real person, and is unrelated to Mozambique."
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Shoe_of_pope_leo_XIII.JPG/1280px-Shoe_of_pope_leo_XIII.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Pope Leo": {
+    "s": 0,
+    "w": "close-up of an embroidered shoe",
+    "p": "close-up of a small museum object, not Pope Leo"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Pope_Leo_XIV_2_%284x5_cropped%29.png/1280px-Pope_Leo_XIV_2_%284x5_cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Pope Leo": {
+    "s": 0,
+    "w": "Pope smiling in white",
+    "p": "Mood is wrong: smiling portrait when story is about a slaughter of Christians"
    }
   }
  },
@@ -19413,10 +19453,10 @@
   "2026-12-29": 22,
   "2026-12-30": 24,
   "2026-12-31": 23,
-  "2027-01-01": 11
+  "2027-01-01": 12
  },
- "last_auto_at": "2027-01-01T19:16:39.893361+00:00",
- "last_post_at": "2027-01-01T19:16:45.290647+00:00",
+ "last_auto_at": "2027-01-01T19:31:16.780721+00:00",
+ "last_post_at": "2027-01-01T19:31:21.527047+00:00",
  "reels_count": {
   "2026-12-26": 3,
   "2026-12-27": 3,
