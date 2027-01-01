@@ -8508,8 +8508,6 @@
   }
  },
  "seen_links": [
-  "https://www.upi.com/Top_News/World-News/2026/12/15/latam-haiti-carrefour-operations-deaths/4401797346511/",
-  "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
   "https://thehill.com/homenews/administration/6281223-german-chancellor-condemns-russia/",
   "https://www.independent.co.uk/news/world/americas/trump-mar-a-lago-dinner-g20-b3102932.html",
   "https://www.washingtonexaminer.com/news/world/4834453/russia-vance-rubio-sergey-lavrov-g20-photo/",
@@ -10507,39 +10505,11 @@
   "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html",
   "https://thehill.com/regulation/court-battles/6310444-john-roberts-supreme-court-2026-report/",
   "https://www.nbcnews.com/politics/supreme-court/chief-justice-john-roberts-calls-mutual-respect-divided-washington-rcna617257",
-  "https://www.washingtonpost.com/politics/2026/12/31/chief-justice-roberts-extols-independence-democrats-push-supreme-court-changes/"
+  "https://www.washingtonpost.com/politics/2026/12/31/chief-justice-roberts-extols-independence-democrats-push-supreme-court-changes/",
+  "https://www.foxnews.com/world/tehran-says-revenge-khamenei-killing-certain-trump-weighs-iran-dust-off",
+  "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html"
  ],
  "recent_topics": [
-  [
-   "2026-12-29T00:31:05.892942+00:00",
-   [
-    "black",
-    "blam",
-    "cas",
-    "cuba",
-    "democratic",
-    "department",
-    "doctrin",
-    "donro",
-    "fund",
-    "hit",
-    "liv",
-    "lutnick",
-    "mak",
-    "matter",
-    "meet",
-    "mov",
-    "need",
-    "now",
-    "outrag",
-    "project",
-    "protest",
-    "tiktok",
-    "trump",
-    "used"
-   ],
-   "skipped"
-  ],
   [
    "2026-12-29T03:48:28.902939+00:00",
    [
@@ -13472,19 +13442,36 @@
     "washington"
    ],
    "skipped"
+  ],
+  [
+   "2027-01-01T00:30:53.273209+00:00",
+   [
+    "certain",
+    "critical",
+    "dust-off",
+    "iran",
+    "khamenei",
+    "kill",
+    "mistak",
+    "plan",
+    "reshap",
+    "reveng",
+    "secret",
+    "tehran",
+    "trump",
+    "war",
+    "weigh"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2027-01-01T00:15:38.693842+00:00",
+ "last_draft_at": "2027-01-01T00:30:42.003302+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2026-12-31T23:45:37.696380+00:00",
  "run_log": [
-  "12-31 22:03:46 run start",
-  "12-31 22:03:55 listening 11 min",
-  "12-31 22:15:13 listening done",
-  "12-31 22:15:13 run end after 687 s",
   "12-31 22:23:10 run start",
   "12-31 22:25:28 listening 9 min",
   "12-31 22:34:41 listening done",
@@ -13520,7 +13507,11 @@
   "01-01 00:15:38 run start",
   "01-01 00:15:47 listening 11 min",
   "01-01 00:27:06 listening done",
-  "01-01 00:27:06 run end after 687 s"
+  "01-01 00:27:06 run end after 687 s",
+  "01-01 00:30:41 run start",
+  "01-01 00:30:53 listening 11 min",
+  "01-01 00:42:12 listening done",
+  "01-01 00:42:12 run end after 690 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
