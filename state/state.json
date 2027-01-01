@@ -1,104 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "2dc9455533": {
-   "id": "2dc9455533",
-   "headline": "Russian President Vladimir Putin hosts Slovak Prime Minister Robert Fico",
-   "summary": "Russian President Vladimir Putin has hosted Slovak Prime Minister Robert Fico in the Kremlin. This marks a rare visit to Moscow by a European Union leader as the conflict in Ukraine approaches its five-year mark.",
-   "label": "DIPLOMACY",
-   "hook": "Should European Union leaders visit Moscow during the conflict in Ukraine?",
-   "key_points": [
-    "Meeting took place in the Kremlin.",
-    "Robert Fico is the Slovak Prime Minister.",
-    "Visit is considered a rare trip by an EU leader."
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#WorldNews",
-    "#Diplomacy",
-    "#Russia"
-   ],
-   "sources": [
-    "ABC News",
-    "The Independent"
-   ],
-   "link": "https://abcnews.com/International/wireStory/putin-hosts-slovakian-prime-minister-fico-rare-visit-139205887",
-   "links": [
-    [
-     "ABC News",
-     "https://abcnews.com/International/wireStory/putin-hosts-slovakian-prime-minister-fico-rare-visit-139205887"
-    ],
-    [
-     "The Independent",
-     "https://www.independent.co.uk/news/world/europe/vladimir-putin-russia-robert-fico-ukraine-moscow-b3109048.html"
-    ]
-   ],
-   "bg": {
-    "type": "people",
-    "photos": [
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Vladimir_Putin_%282026_02_23%29_%283x4_cropped%3B_Rule_of_thirds%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "credit": "Kremlin.ru / Wikimedia Commons (CC BY 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "score": null
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Robert_Fico_%2854359410894%29.jpg/1280px-Robert_Fico_%2854359410894%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Gage Skidmore from Surprise, AZ, United States of America / Wikimedia Commons (CC BY-SA 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "score": 10,
-      "shows": "Robert Fico speaking"
-     }
-    ]
-   },
-   "img_post": {
-    "headline": "Russian President Vladimir Putin hosts Slovak Prime Minister Robert Fico",
-    "people": [
-     "Vladimir Putin",
-     "Robert Fico"
-    ],
-    "image_query": "Moscow Kremlin",
-    "image_queries": [
-     "Moscow Kremlin",
-     "Kremlin interior",
-     "Moscow city",
-     "Russian flag"
-    ],
-    "image_style": "scene",
-    "location": "Moscow, Russia",
-    "nearby_city": "Moscow, Russia",
-    "event_query": "Putin meets Fico in Moscow",
-    "topic_photo": "diplomatic meeting",
-    "label": "DIPLOMACY",
-    "action_subject": "",
-    "news_time": "2026-12-28T10:07:44+00:00"
-   },
-   "created_at": "2026-12-28T10:33:21.010858+00:00",
-   "news_time": "2026-12-28T10:07:44+00:00",
-   "news_latest": "2026-12-28T10:18:29+00:00",
-   "importance": 7,
-   "caption": "Russian President Vladimir Putin hosts Slovak Prime Minister Robert Fico\n\nRussian President Vladimir Putin has hosted Slovak Prime Minister Robert Fico in the Kremlin. This marks a rare visit to Moscow by a European Union leader as the conflict in Ukraine approaches its five-year mark.\n\n💬 Should European Union leaders visit Moscow during the conflict in Ukraine?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#WorldNews #Diplomacy #Russia #7SeasNews",
-   "photo_line": "📷 10/10 Robert Fico speaking",
-   "status": "posted",
-   "tg_message_id": 2053,
-   "tg_file_id": "AgACAgUAAxkDAAIIBWsyOvOqiujZhGk6CLBxyvKb-sX0AAJ_FGsbuCKQVVBYXzvHNudXAQADAgADdwADPQQ",
-   "queued_at": "2026-12-28T10:33:23.600801+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-28T10:33:23.600831+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122124377829548584",
-   "posted_at": "2026-12-28T10:33:23.975367+00:00",
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122124377829548584_1197336969364035",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-31T10:30:53.066927+00:00"
-  },
   "2f1dec5093": {
    "id": "2f1dec5093",
    "headline": "US and Cuba share history of tensions",
@@ -13167,17 +13069,13 @@
    "3751139e26"
   ]
  ],
- "last_draft_at": "2027-01-01T10:20:01.112248+00:00",
+ "last_draft_at": "2027-01-01T10:32:08.011886+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-01T09:43:34.545669+00:00",
  "run_log": [
-  "01-01 08:16:04 run start",
-  "01-01 08:16:06 listening 11 min",
-  "01-01 08:27:51 listening done",
-  "01-01 08:27:51 run end after 706 s",
   "01-01 08:31:14 run start",
   "01-01 08:31:52 listening 11 min",
   "01-01 08:42:47 listening done",
@@ -13213,7 +13111,11 @@
   "01-01 10:20:00 run start",
   "01-01 10:20:09 listening 11 min",
   "01-01 10:31:29 listening done",
-  "01-01 10:31:29 run end after 689 s"
+  "01-01 10:31:29 run end after 689 s",
+  "01-01 10:32:07 run start",
+  "01-01 10:32:41 listening 11 min",
+  "01-01 10:43:37 listening done",
+  "01-01 10:43:37 run end after 689 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
