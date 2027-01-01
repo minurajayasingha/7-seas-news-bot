@@ -8334,11 +8334,89 @@
     "shares": 0
    },
    "stats_at": "2027-01-01T07:45:36.350282+00:00"
+  },
+  "3751139e26": {
+   "id": "3751139e26",
+   "headline": "Mourners mark anniversary of deadly Swiss ski resort fire",
+   "summary": "Authorities, families, and friends gathered at a Swiss Alpine resort to mark the anniversary of a deadly nightclub fire. A criminal investigation into the incident remains ongoing.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "The fire broke out in a bar in Crans-Montana.",
+    "Forty-one people were killed while celebrating the New Year.",
+    "A criminal investigation into the incident is ongoing."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Switzerland",
+    "#WorldNews",
+    "#CransMontana"
+   ],
+   "sources": [
+    "ABC News",
+    "France 24"
+   ],
+   "link": "https://abcnews.com/International/wireStory/mourners-gather-swiss-alpine-ski-resort-mark-anniversary-139295723",
+   "links": [
+    [
+     "ABC News",
+     "https://abcnews.com/International/wireStory/mourners-gather-swiss-alpine-ski-resort-mark-anniversary-139295723"
+    ],
+    [
+     "France 24",
+     "https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Crans-Montana, Switzerland",
+    "lat": 46.31194444,
+    "lon": 7.4825,
+    "country": "Switzerland",
+    "state": ""
+   },
+   "img_post": {
+    "headline": "Mourners mark anniversary of deadly Swiss ski resort fire",
+    "people": [],
+    "image_query": "Crans-Montana ski resort",
+    "image_queries": [
+     "Swiss Alps ski resort",
+     "Crans-Montana village",
+     "Swiss mountains",
+     "Switzerland ski town"
+    ],
+    "image_style": "incident",
+    "location": "Crans-Montana, Switzerland",
+    "nearby_city": "Bern, Switzerland",
+    "event_query": "Crans-Montana bar fire memorial",
+    "topic_photo": "alpine resort",
+    "label": "WORLD",
+    "action_subject": "fire investigators",
+    "news_time": "2027-01-01T03:16:07+00:00"
+   },
+   "created_at": "2027-01-01T08:31:34.329172+00:00",
+   "news_time": "2027-01-01T03:16:07+00:00",
+   "news_latest": "2027-01-01T08:29:07+00:00",
+   "importance": 6,
+   "caption": "Mourners mark anniversary of deadly Swiss ski resort fire\n\nAuthorities, families, and friends gathered at a Swiss Alpine resort to mark the anniversary of a deadly nightclub fire. A criminal investigation into the incident remains ongoing.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Switzerland #WorldNews #CransMontana #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 2173,
+   "tg_file_id": "AgACAgUAAxkDAAIIfWs3ZGiySbLhzYHfGzX2zjcIJh_tAAITFmsbJv_BVb5uY_TgUneKAQADAgADdwADPQQ",
+   "queued_at": "2027-01-01T08:31:36.495719+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2027-01-01T08:31:36.495742+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122125662933548584",
+   "posted_at": "2027-01-01T08:31:36.859178+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122125662933548584_1368751292002396"
   }
  },
  "seen_links": [
-  "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-  "https://www.axios.com/2026/12/15/trump-bbc-defamation-lawsuit-deposition-january",
   "https://kyivindependent.com/seven-tests-to-spot-bad-analysis-of-russias-war-on-ukraine/",
   "https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html",
   "https://www.washingtonexaminer.com/policy/foreign-policy/4834610/eu-kaja-kallas-extend-olive-branch-israel/",
@@ -10336,29 +10414,11 @@
   "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
   "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
   "https://thehill.com/homenews/administration/6311182-trump-invokes-communist-control-act-cuba/",
-  "https://www.foxnews.com/politics/trump-turns-sights-cuba-communist-allies-america-invoking-decades-old-cold-war-law"
+  "https://www.foxnews.com/politics/trump-turns-sights-cuba-communist-allies-america-invoking-decades-old-cold-war-law",
+  "https://abcnews.com/International/wireStory/mourners-gather-swiss-alpine-ski-resort-mark-anniversary-139295723",
+  "https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire"
  ],
  "recent_topics": [
-  [
-   "2026-12-29T08:31:10.640075+00:00",
-   [
-    "down",
-    "family",
-    "fatally",
-    "gunn",
-    "investigator",
-    "official",
-    "oregon",
-    "polic",
-    "reveal",
-    "see",
-    "shot",
-    "unarm",
-    "way",
-    "woman"
-   ],
-   "125b7a1ffb"
-  ],
   [
    "2026-12-29T09:18:42.622387+00:00",
    [
@@ -13360,19 +13420,36 @@
     "war-era"
    ],
    "fa2b74a106"
+  ],
+  [
+   "2027-01-01T08:31:36.495601+00:00",
+   [
+    "alpin",
+    "anniversary",
+    "bar",
+    "bereav",
+    "crans-montana",
+    "deadly",
+    "fir",
+    "gather",
+    "mark",
+    "mourner",
+    "nightclub",
+    "resort",
+    "ski",
+    "survivor",
+    "swiss"
+   ],
+   "3751139e26"
   ]
  ],
- "last_draft_at": "2027-01-01T08:16:05.421070+00:00",
+ "last_draft_at": "2027-01-01T08:31:15.206754+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-01T07:45:36.350282+00:00",
  "run_log": [
-  "01-01 06:00:42 run start",
-  "01-01 06:00:53 listening 11 min",
-  "01-01 06:12:11 listening done",
-  "01-01 06:12:11 run end after 688 s",
   "01-01 06:15:35 run start",
   "01-01 06:16:20 listening 11 min",
   "01-01 06:27:14 listening done",
@@ -13408,7 +13485,11 @@
   "01-01 08:16:04 run start",
   "01-01 08:16:06 listening 11 min",
   "01-01 08:27:51 listening done",
-  "01-01 08:27:51 run end after 706 s"
+  "01-01 08:27:51 run end after 706 s",
+  "01-01 08:31:14 run start",
+  "01-01 08:31:52 listening 11 min",
+  "01-01 08:42:47 listening done",
+  "01-01 08:42:47 run end after 692 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -17523,11 +17604,6 @@
    "university campus"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Mankato_Federal_Courthouse_%26_Post_Office.jpg/1920px-Mankato_Federal_Courthouse_%26_Post_Office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|38d0316d": {
-    "s": 5,
-    "w": "Historic brick federal building",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Red_Hook_Container_Terminal_New_York_September_2016_002.jpg/1920px-Red_Hook_Container_Terminal_New_York_September_2016_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|93a7a307": {
     "s": 7,
     "w": "container port cranes",
@@ -20022,6 +20098,11 @@
     "s": 0,
     "w": "E. Barrett Prettyman United States Court",
     "p": "wrong city/state, courthouse is in Washington DC not California"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Fire_Truck_at_Fire_Administration_Building.jpg/1920px-Fire_Truck_at_Fire_Administration_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|504fe360|2": {
+    "s": 0,
+    "w": "fire truck inside station",
+    "p": "Wrong country/event: story is in Switzerland, this appears to be in the US (ENGI"
    }
   }
  },
@@ -20033,10 +20114,10 @@
   "2026-12-29": 22,
   "2026-12-30": 24,
   "2026-12-31": 23,
-  "2027-01-01": 1
+  "2027-01-01": 2
  },
- "last_auto_at": "2027-01-01T06:16:07.082729+00:00",
- "last_post_at": "2027-01-01T06:16:11.757334+00:00",
+ "last_auto_at": "2027-01-01T08:31:36.859178+00:00",
+ "last_post_at": "2027-01-01T08:31:42.117423+00:00",
  "reels_count": {
   "2026-12-25": 3,
   "2026-12-26": 3,
