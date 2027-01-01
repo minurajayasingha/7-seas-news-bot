@@ -1,94 +1,6 @@
 {
  "tg_offset": 495893098,
  "drafts": {
-  "29c38b8a91": {
-   "id": "29c38b8a91",
-   "headline": "Experts question Trump claims regarding Cuban drones",
-   "summary": "Weapons experts and reports question Trump administration claims about Cuban drones posing a threat to the United States mainland. Officials describe the systems as rudimentary short- to medium-range equipment, citing scant evidence following an attack on Havana.",
-   "label": "WORLD",
-   "hook": "",
-   "key_points": [
-    "Cuba faces a U.S. oil blockade",
-    "Images posted by President Trump showed short- to medium-range systems",
-    "Experts describe the drones as rudimentary garage experiments"
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#Cuba",
-    "#USNews",
-    "#WorldNews"
-   ],
-   "sources": [
-    "New York Times",
-    "The Independent"
-   ],
-   "link": "https://www.independent.co.uk/news/world/americas/donald-trump-elliott-abrams-cuban-iran-experts-b3109326.html",
-   "links": [
-    [
-     "The Independent",
-     "https://www.independent.co.uk/news/world/americas/donald-trump-elliott-abrams-cuban-iran-experts-b3109326.html"
-    ],
-    [
-     "New York Times",
-     "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html"
-    ]
-   ],
-   "bg": {
-    "type": "map",
-    "photos": [],
-    "location": "Havana, Cuba",
-    "lat": 23.13666667,
-    "lon": -82.35888889,
-    "country": "Cuba",
-    "state": ""
-   },
-   "img_post": {
-    "headline": "Experts question Trump claims regarding Cuban drones",
-    "people": [
-     "Donald Trump"
-    ],
-    "image_query": "Havana skyline",
-    "image_queries": [
-     "Pentagon building",
-     "military drone",
-     "White House",
-     "U.S. Capitol building"
-    ],
-    "image_style": "scene",
-    "location": "Havana, Cuba",
-    "nearby_city": "Havana, Cuba",
-    "event_query": "Havana drone attack",
-    "topic_photo": "military drone",
-    "label": "WORLD",
-    "action_subject": "military drone",
-    "news_time": "2026-12-28T19:55:38+00:00"
-   },
-   "created_at": "2026-12-28T22:31:53.185288+00:00",
-   "news_time": "2026-12-28T19:55:38+00:00",
-   "news_latest": "2026-12-28T22:15:44+00:00",
-   "importance": 7,
-   "caption": "Experts question Trump claims regarding Cuban drones\n\nWeapons experts and reports question Trump administration claims about Cuban drones posing a threat to the United States mainland. Officials describe the systems as rudimentary short- to medium-range equipment, citing scant evidence following an attack on Havana.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Cuba #USNews #WorldNews #7SeasNews",
-   "photo_line": "📷 news map (no fitting photo)",
-   "status": "posted",
-   "tg_message_id": 2076,
-   "tg_file_id": "AgACAgUAAxkDAAIIHGsy41sycK7ZzMcqWuoHM_5DKWfLAAKWFWsbuCKQVYqSdEh6eaEpAQADAgADdwADPQQ",
-   "queued_at": "2026-12-28T22:31:55.523419+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-28T22:31:55.523456+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122124573243548584",
-   "posted_at": "2026-12-28T22:31:55.891300+00:00",
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122124573243548584_1874799820420760",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-31T21:51:44.430344+00:00"
-  },
   "7cf3dcac75": {
    "id": "7cf3dcac75",
    "headline": "Four people die in plane crash in southeastern Nigeria",
@@ -12402,17 +12314,13 @@
    "a7e4a9dd50"
   ]
  ],
- "last_draft_at": "2027-01-01T22:15:41.314402+00:00",
+ "last_draft_at": "2027-01-01T22:30:37.277605+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 13,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-01T21:45:36.760185+00:00",
  "run_log": [
-  "01-01 20:00:44 run start",
-  "01-01 20:01:17 listening 11 min",
-  "01-01 20:12:11 listening done",
-  "01-01 20:12:11 run end after 687 s",
   "01-01 20:15:35 run start",
   "01-01 20:15:45 listening 11 min",
   "01-01 20:27:04 listening done",
@@ -12448,7 +12356,11 @@
   "01-01 22:15:40 run start",
   "01-01 22:15:50 listening 11 min",
   "01-01 22:27:09 listening done",
-  "01-01 22:27:09 run end after 688 s"
+  "01-01 22:27:09 run end after 688 s",
+  "01-01 22:30:36 run start",
+  "01-01 22:30:46 listening 11 min",
+  "01-01 22:42:05 listening done",
+  "01-01 22:42:05 run end after 689 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
