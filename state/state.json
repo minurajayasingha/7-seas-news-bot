@@ -1,99 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "700e0b17bc": {
-   "id": "700e0b17bc",
-   "headline": "Three explosions rock southern suburbs of Beirut",
-   "summary": "Three explosions and a fire hit Beirut's southern suburbs. According to a Hezbollah member of parliament, a chemical reaction at a shoe factory caused the incident.",
-   "label": "WORLD",
-   "hook": "",
-   "key_points": [
-    "Emergency crews responded to thick smoke.",
-    "No casualties are confirmed yet."
-   ],
-   "breaking": true,
-   "hashtags": [
-    "#Beirut",
-    "#Lebanon",
-    "#WorldNews"
-   ],
-   "sources": [
-    "Al Jazeera",
-    "Euronews"
-   ],
-   "link": "https://www.euronews.com/video/2026/12/28/flames-and-thick-smoke-after-three-blasts-rock-beiruts-southern-suburbs",
-   "links": [
-    [
-     "Euronews",
-     "https://www.euronews.com/video/2026/12/28/flames-and-thick-smoke-after-three-blasts-rock-beiruts-southern-suburbs"
-    ],
-    [
-     "Al Jazeera",
-     "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss"
-    ]
-   ],
-   "bg": {
-    "type": "photo",
-    "photos": [
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Fire_truck_at_Ma%C3%AFdo_reunion.jpg/1920px-Fire_truck_at_Ma%C3%AFdo_reunion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Parchaco / Wikimedia Commons (CC0)",
-      "short": "WIKIMEDIA COMMONS",
-      "score": 8,
-      "shows": "fire truck on road"
-     }
-    ],
-    "file_photo": true,
-    "_loaded": 1
-   },
-   "img_post": {
-    "headline": "Three explosions rock southern suburbs of Beirut",
-    "people": [],
-    "image_query": "Beirut southern suburbs",
-    "image_queries": [
-     "Beirut city skyline",
-     "factory building exterior",
-     "emergency response vehicles",
-     "street in Beirut"
-    ],
-    "image_style": "incident",
-    "location": "Beirut, Lebanon",
-    "nearby_city": "Beirut, Lebanon",
-    "event_query": "Beirut factory fire explosions",
-    "topic_photo": "industrial factory",
-    "label": "WORLD",
-    "action_subject": "fire and smoke",
-    "news_time": "2026-12-28T07:20:59+00:00"
-   },
-   "created_at": "2026-12-28T09:04:01.510131+00:00",
-   "news_time": "2026-12-28T07:20:59+00:00",
-   "news_latest": "2026-12-28T07:51:29+00:00",
-   "importance": 7,
-   "caption": "🚨 BREAKING: Three explosions rock southern suburbs of Beirut\n\nThree explosions and a fire hit Beirut's southern suburbs. According to a Hezbollah member of parliament, a chemical reaction at a shoe factory caused the incident.\n\nWhat we know so far:\n• Emergency crews responded to thick smoke.\n• No casualties are confirmed yet.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Beirut #Lebanon #WorldNews #7SeasNews",
-   "photo_line": "📷 8/10 fire truck on road · FILE PHOTO",
-   "status": "posted",
-   "tg_message_id": 2051,
-   "tg_file_id": "AgACAgUAAxkDAAIIA2syJgbZk4J2TURv3neTpQvkDxsEAAIgFGsbuCKQVTUBnbiScxigAQADAgADdwADPQQ",
-   "queued_at": "2026-12-28T09:04:06.981787+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-28T09:04:06.981809+00:00",
-   "post_label": "🤖 Auto-posting + Reel",
-   "fb_post_id": "1413030521900096_122124353325548584",
-   "posted_at": "2026-12-28T09:04:07.621889+00:00",
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122124353325548584_1243516691672010",
-   "fb_story_id": "1489146350079836",
-   "fb_reel_id": "1961967431878632",
-   "reel_status": "live",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-31T08:30:46.960089+00:00"
-  },
   "574d1101d3": {
    "id": "574d1101d3",
    "headline": "Taiwan rejects Trump remarks calling island part of China",
@@ -13449,17 +13356,13 @@
    "3751139e26"
   ]
  ],
- "last_draft_at": "2027-01-01T08:46:05.975679+00:00",
+ "last_draft_at": "2027-01-01T09:00:45.212832+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-01T08:45:35.626025+00:00",
  "run_log": [
-  "01-01 06:30:37 run start",
-  "01-01 06:30:45 listening 11 min",
-  "01-01 06:42:04 listening done",
-  "01-01 06:42:04 run end after 687 s",
   "01-01 06:45:54 run start",
   "01-01 06:46:41 listening 11 min",
   "01-01 06:57:36 listening done",
@@ -13495,7 +13398,11 @@
   "01-01 08:45:35 run start",
   "01-01 08:46:25 listening 11 min",
   "01-01 08:57:19 listening done",
-  "01-01 08:57:19 run end after 704 s"
+  "01-01 08:57:19 run end after 704 s",
+  "01-01 09:00:44 run start",
+  "01-01 09:00:53 listening 11 min",
+  "01-01 09:12:12 listening done",
+  "01-01 09:12:12 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
