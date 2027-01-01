@@ -7669,8 +7669,6 @@
   }
  },
  "seen_links": [
-  "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss",
-  "https://www.nbcnews.com/world/united-kingdom/trump-angry-bird-leaked-memo-uk-ambassador-christian-turner-says-putin-rcna614769",
   "https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html",
   "https://kyivindependent.com/explainer-why-is-putin-even-talking-about-ukraines-constitutional-court/",
   "https://www.cbsnews.com/live-updates/trump-g20-press-conference-miami/",
@@ -9668,7 +9666,9 @@
   "https://www.cbsnews.com/news/connected-vehicle-security-act-china-car-ban/",
   "https://thehill.com/policy/international/6311971-china-threatens-us-car-ban/",
   "https://abcnews.com/Politics/wireStory/gov-deb-haaland-takes-office-focus-affordability-after-139301790",
-  "https://www.independent.co.uk/news/world/americas/deb-haaland-new-mexico-joe-biden-native-american-albuquerque-b3111194.html"
+  "https://www.independent.co.uk/news/world/americas/deb-haaland-new-mexico-joe-biden-native-american-albuquerque-b3111194.html",
+  "https://thehill.com/policy/international/6312090-cuban-official-drones-defensive-u-s-strike/",
+  "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss"
  ],
  "recent_topics": [
   [
@@ -12378,19 +12378,46 @@
     "vow"
    ],
    "f148ca0553"
+  ],
+  [
+   "2027-01-01T23:28:40.103423+00:00",
+   [
+    "assessment",
+    "believ",
+    "bomb",
+    "china",
+    "claim",
+    "cuba",
+    "cuban",
+    "defensiv",
+    "destroy",
+    "develop",
+    "did",
+    "dron",
+    "havana",
+    "imminent",
+    "intel",
+    "intelligenc",
+    "military",
+    "pos",
+    "purely",
+    "rely",
+    "sit",
+    "strik",
+    "target",
+    "threat",
+    "use"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2027-01-01T23:16:13.808176+00:00",
+ "last_draft_at": "2027-01-01T23:28:30.257474+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 13,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-01T22:45:40.964276+00:00",
  "run_log": [
-  "01-01 21:00:49 run start",
-  "01-01 21:01:21 listening 11 min",
-  "01-01 21:12:15 listening done",
-  "01-01 21:12:15 run end after 686 s",
   "01-01 21:15:36 run start",
   "01-01 21:16:08 listening 11 min",
   "01-01 21:27:26 listening done",
@@ -12426,13 +12453,15 @@
   "01-01 23:16:13 run start",
   "01-01 23:17:24 listening 10 min",
   "01-01 23:27:54 listening done",
-  "01-01 23:27:54 run end after 700 s"
+  "01-01 23:27:54 run end after 700 s",
+  "01-01 23:28:29 run start",
+  "01-01 23:29:08 listening 11 min",
+  "01-01 23:40:01 listening done",
+  "01-01 23:40:01 run end after 691 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Downtown_Tulsa_from_S_Peoria_Ave_OK_2025-07-21_10-16-03_%28cropped%29.jpg/1920px-Downtown_Tulsa_from_S_Peoria_Ave_OK_2025-07-21_10-16-03_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1920px-US_Supreme_Court.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/6/6d/Mogadishu_Skyline_5th_picture.jpg",
    "https://live.staticflickr.com/3237/2770838680_cd002e04a5_b.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Donald_Trump_official_portrait_%28cropped%29.jpg/1280px-Donald_Trump_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -12470,7 +12499,9 @@
    "https://live.staticflickr.com/24/66296057_a7aac27011_b.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/London%2C_Trafalgar_Square_--_2016_--_4856.jpg/1920px-London%2C_Trafalgar_Square_--_2016_--_4856.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Pope_Leo_XIV_3_%283x4_cropped%29.png/1280px-Pope_Leo_XIV_3_%283x4_cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Downtown_Washington_DC_and_DCA.jpg/1920px-Downtown_Washington_DC_and_DCA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Downtown_Washington_DC_and_DCA.jpg/1920px-Downtown_Washington_DC_and_DCA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/London_MMB_%C2%BB1E6_Lightning.jpg/1920px-London_MMB_%C2%BB1E6_Lightning.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://upload.wikimedia.org/wikipedia/commons/3/37/Xi_Jinping_in_Beijing_on_May_13%2C_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   ],
   "pools": {
    "donald trump": {
@@ -16424,7 +16455,6 @@
    }
   },
   "recent_ideas": [
-   "courtroom",
    "container port cranes",
    "tel aviv skyline",
    "shipping containers",
@@ -16435,29 +16465,10 @@
    "collapsed building rescue",
    "supreme court interior",
    "military drone",
-   "house of representatives chamber"
+   "house of representatives chamber",
+   "lightning"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Tim_Scott_%2853298993894%29.jpg/1280px-Tim_Scott_%2853298993894%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Tim Scott": {
-    "s": 10,
-    "w": "Tim Scott speaking at podium",
-    "p": ""
-   },
-   "https://upload.wikimedia.org/wikipedia/commons/3/38/Oregon_Department_of_Justice_building.JPG|212ec5b7": {
-    "s": 10,
-    "w": "Oregon State Office Building",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Ukraine_evacuates_Ukrainian_and_foreign_citizens_from_Wuhan_21.jpg/1920px-Ukraine_evacuates_Ukrainian_and_foreign_citizens_from_Wuhan_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|563537a1": {
-    "s": 0,
-    "w": "buses on the road",
-    "p": "shows emergency buses instead of Ukrainian citizens celebrating Christmas"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Odesa_2021-11-30_2.jpg/1920px-Odesa_2021-11-30_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|563537a1": {
-    "s": 0,
-    "w": "Odesa street at night",
-    "p": "Wrong city; photo shows Odesa, story is about Kyiv"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/2019-07-21_City_Sightseeing_Kyiv_bus.jpg/1920px-2019-07-21_City_Sightseeing_Kyiv_bus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|563537a1": {
     "s": 7,
     "w": "sightseeing bus in Kyiv",
@@ -18937,6 +18948,26 @@
     "s": 5,
     "w": "Washington DC skyline and monuments",
     "p": "Cityscape photo instead of the presidential memorandum document"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/London_Air_Ambulance_Skoda_Octavia_car%2C_RC51CUE._London_E8._%284554711615%29.jpg/1920px-London_Air_Ambulance_Skoda_Octavia_car%2C_RC51CUE._London_E8._%284554711615%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|0cb91f0f|2": {
+    "s": 6,
+    "w": "London emergency services car",
+    "p": "generic file photo of city emergency service for storm story"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/London_MMB_%C2%BB1E6_Lightning.jpg/1920px-London_MMB_%C2%BB1E6_Lightning.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|0cb91f0f|2": {
+    "s": 10,
+    "w": "lightning over a building",
+    "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/02_09_2016_-_Encontro_com_o_presidente_da_Rep%C3%BAblica_Popular_da_China%2C_Xi_Jinping_%2836656978431%29.jpg/1280px-02_09_2016_-_Encontro_com_o_presidente_da_Rep%C3%BAblica_Popular_da_China%2C_Xi_Jinping_%2836656978431%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Xi Jinping": {
+    "s": 0,
+    "w": "Xi Jinping at meeting",
+    "p": "wrong city/location, story is about Taipei"
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/3/37/Xi_Jinping_in_Beijing_on_May_13%2C_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|person: Xi Jinping": {
+    "s": 10,
+    "w": "Xi Jinping portrait",
+    "p": ""
    }
   }
  },
@@ -20223,6 +20254,33 @@
       "fact": "Trump invoked a Cold War-era law."
      },
      "source": "0 1 11 11739 12 12907909 1600 1954 1959 2 2018 2021 2026 2027 202701 20270101 21 25 29 3 379 382 383 386 388 4 6 897"
+    },
+    "f00d096789": {
+     "sentences": [
+      {
+       "say": "ABC News reports that Taiwan President Lai Ching te called for peace and preservation of the status quo in a New Year address.",
+       "show": "Taiwan President calls for peace"
+      },
+      {
+       "say": "ABC News reports that Taiwan is a self ruled island claimed by China as part of its territory.",
+       "show": ""
+      },
+      {
+       "say": "ABC News reports that Lai stated the people have a right to a life based on freedom.",
+       "show": "Right to freedom"
+      },
+      {
+       "say": "ABC News reports that Taiwan must keep strengthening national defense capabilities.",
+       "show": ""
+      }
+     ],
+     "raw": {
+      "topic": "TAIWAN RELATIONS",
+      "card_title": "TAIWAN ADDRESS",
+      "numbers": [],
+      "fact": "Taiwan President calls for peace and status quo preservation."
+     },
+     "source": "15 2 2026 2027 37 40 5 6 90"
     }
    },
    "photo2": {
@@ -20236,6 +20294,18 @@
        "short": "WIKIMEDIA COMMONS",
        "score": 5,
        "shows": "Washington DC skyline and monuments"
+      }
+     ]
+    },
+    "f00d096789": {
+     "type": "people",
+     "photos": [
+      {
+       "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Xi_Jinping_in_Beijing_on_May_13%2C_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+       "credit": "Juan Diego Cano / Wikimedia Commons (Public domain)",
+       "short": "WIKIMEDIA COMMONS",
+       "score": 10,
+       "shows": "Xi Jinping portrait"
       }
      ]
     }
@@ -20446,7 +20516,7 @@
     },
     {
      "id": "49eca27a9f",
-     "status": "written",
+     "status": "ready",
      "titles": [
       "Storm Éric slams France, snarling new year travel with wind, rain and snow",
       "Storm Eric ushers in UK new year with snow, ice and wind warnings"
@@ -20511,6 +20581,19 @@
        "label": "WORLD",
        "action_subject": "snowstorm",
        "news_time": "2027-01-01T10:18:09+00:00"
+      },
+      "bg": {
+       "type": "photo",
+       "photos": [
+        {
+         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/London_MMB_%C2%BB1E6_Lightning.jpg/1920px-London_MMB_%C2%BB1E6_Lightning.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+         "credit": "mattbuck ( category ) / Wikimedia Commons (CC BY-SA 4.0)",
+         "short": "WIKIMEDIA COMMONS",
+         "score": 10,
+         "shows": "lightning over a building"
+        }
+       ],
+       "file_photo": true
       }
      }
     },
