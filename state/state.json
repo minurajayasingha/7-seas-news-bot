@@ -8235,14 +8235,102 @@
     "shares": 0
    },
    "stats_at": "2027-01-01T05:45:33.304485+00:00"
+  },
+  "fa2b74a106": {
+   "id": "fa2b74a106",
+   "headline": "Trump directs attorney general to review Communist Control Act for Cuba ties",
+   "summary": "President Donald Trump directed the attorney general to determine whether people or groups linked to Cuba's government could face legal liability. Trump invoked the 1954 Communist Control Act following an administration strike on the island nation. Critics state the law is unconstitutional under the First Amendment.",
+   "label": "US POLITICS",
+   "hook": "Will the Communist Control Act withstand legal challenges regarding free speech?",
+   "key_points": [
+    "Trump invoked the 1954 law on Thursday.",
+    "The memo targets suspected allies of Havana in America.",
+    "Free-speech experts question the law's legal scrutiny."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USPolitics",
+    "#Cuba",
+    "#LegalNews"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "Fox News",
+    "Newsweek",
+    "The Guardian",
+    "The Hill"
+   ],
+   "link": "https://www.newsweek.com/trump-invokes-cold-war-era-law-targeting-cuba-as-free-speech-debate-emerges-12907909",
+   "links": [
+    [
+     "Newsweek",
+     "https://www.newsweek.com/trump-invokes-cold-war-era-law-targeting-cuba-as-free-speech-debate-emerges-12907909"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss"
+    ],
+    [
+     "The Guardian",
+     "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
+    ],
+    [
+     "The Hill",
+     "https://thehill.com/homenews/administration/6311182-trump-invokes-communist-control-act-cuba/"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Washington, DC, US",
+    "lat": 38.90472222,
+    "lon": -77.01638889,
+    "country": "United States of America",
+    "state": "District of Columbia"
+   },
+   "img_post": {
+    "headline": "Trump directs attorney general to review Communist Control Act for Cuba ties",
+    "people": [
+     "Donald Trump"
+    ],
+    "image_query": "White House",
+    "image_queries": [
+     "US Capitol dome",
+     "Department of Justice building",
+     "Havana Cuba street",
+     "Supreme Court building"
+    ],
+    "image_style": "scene",
+    "location": "Washington, DC, US",
+    "nearby_city": "Washington, DC",
+    "event_query": "White House memo signing",
+    "topic_photo": "judge gavel",
+    "label": "US POLITICS",
+    "action_subject": "presidential memorandum document",
+    "news_time": "2027-01-01T00:28:50+00:00"
+   },
+   "created_at": "2027-01-01T06:16:04.660439+00:00",
+   "news_time": "2027-01-01T00:28:50+00:00",
+   "news_latest": "2027-01-01T04:16:15+00:00",
+   "importance": 7,
+   "caption": "Trump directs attorney general to review Communist Control Act for Cuba ties\n\nPresident Donald Trump directed the attorney general to determine whether people or groups linked to Cuba's government could face legal liability. Trump invoked the 1954 Communist Control Act following an administration strike on the island nation. Critics state the law is unconstitutional under the First Amendment.\n\n💬 Will the Communist Control Act withstand legal challenges regarding free speech?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USPolitics #Cuba #LegalNews #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 2172,
+   "tg_file_id": "AgACAgUAAxkDAAIIfGs3RKaDASi-XhvtzoUTGz3YxRKzAAKDE2sbJv-5VbXQ9KDVkPbAAQADAgADdwADPQQ",
+   "queued_at": "2027-01-01T06:16:06.767924+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2027-01-01T06:16:06.767945+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122125625139548584",
+   "posted_at": "2027-01-01T06:16:07.082729+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122125625139548584_3166866400312023"
   }
  },
  "seen_links": [
-  "https://www.washingtonpost.com/politics/2026/12/15/gop-senate-margin-narrows-first-incoming-democrat-joins-chamber/",
-  "https://www.foxnews.com/politics/schumer-gets-early-christmas-gift-gops-senate-majority-shrinks",
-  "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-  "https://www.theguardian.com/world/2026/dec/15/afd-state-leader-office-mass-deportations",
-  "https://abcnews.com/International/wireStory/germanys-governor-lays-plans-migrants-media-gender-inclusive-138937322",
   "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
   "https://www.axios.com/2026/12/15/trump-bbc-defamation-lawsuit-deposition-january",
   "https://kyivindependent.com/seven-tests-to-spot-bad-analysis-of-russias-war-on-ukraine/",
@@ -10237,7 +10325,12 @@
   "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
   "https://www.newsweek.com/trump-says-castros-will-leave-cuba-fidels-daughter-wants-to-return-12908084",
   "https://www.newsweek.com/trumps-warnings-on-phase-two-for-cuba-what-hes-said-on-further-strikes-12906874",
-  "https://www.washingtonpost.com/world/2026/12/31/cuban-president-miguel-daz-canel-defiant-new-year-eve-message/"
+  "https://www.washingtonpost.com/world/2026/12/31/cuban-president-miguel-daz-canel-defiant-new-year-eve-message/",
+  "https://www.newsweek.com/trump-invokes-cold-war-era-law-targeting-cuba-as-free-speech-debate-emerges-12907909",
+  "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+  "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+  "https://thehill.com/homenews/administration/6311182-trump-invokes-communist-control-act-cuba/",
+  "https://www.foxnews.com/politics/trump-turns-sights-cuba-communist-allies-america-invoking-decades-old-cold-war-law"
  ],
  "recent_topics": [
   [
@@ -13277,19 +13370,50 @@
     "warn"
    ],
    "skipped"
+  ],
+  [
+   "2027-01-01T06:16:06.767766+00:00",
+   [
+    "ally",
+    "america",
+    "anti-communist",
+    "cold",
+    "communist",
+    "cuba",
+    "cuban",
+    "debat",
+    "decades-old",
+    "direct",
+    "emerg",
+    "free-speech",
+    "government",
+    "invok",
+    "involv",
+    "law",
+    "official",
+    "regim",
+    "seek",
+    "sight",
+    "supporter",
+    "target",
+    "tie",
+    "trigger",
+    "trump",
+    "turn",
+    "use",
+    "war",
+    "war-era"
+   ],
+   "fa2b74a106"
   ]
  ],
- "last_draft_at": "2027-01-01T06:00:42.774896+00:00",
+ "last_draft_at": "2027-01-01T06:15:35.520105+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-01T05:45:33.304485+00:00",
  "run_log": [
-  "01-01 03:45:35 run start",
-  "01-01 03:46:31 listening 11 min",
-  "01-01 03:57:25 listening done",
-  "01-01 03:57:25 run end after 709 s",
   "01-01 04:00:42 run start",
   "01-01 04:00:51 listening 11 min",
   "01-01 04:12:10 listening done",
@@ -13325,7 +13449,11 @@
   "01-01 06:00:42 run start",
   "01-01 06:00:53 listening 11 min",
   "01-01 06:12:11 listening done",
-  "01-01 06:12:11 run end after 688 s"
+  "01-01 06:12:11 run end after 688 s",
+  "01-01 06:15:35 run start",
+  "01-01 06:16:20 listening 11 min",
+  "01-01 06:27:14 listening done",
+  "01-01 06:27:14 run end after 699 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -19944,16 +20072,16 @@
  },
  "comment_perm_told": true,
  "auto_count": {
-  "2026-12-25": 8,
   "2026-12-26": 21,
   "2026-12-27": 19,
   "2026-12-28": 20,
   "2026-12-29": 22,
   "2026-12-30": 24,
-  "2026-12-31": 23
+  "2026-12-31": 23,
+  "2027-01-01": 1
  },
- "last_auto_at": "2027-01-01T03:17:22.486394+00:00",
- "last_post_at": "2027-01-01T03:17:27.395622+00:00",
+ "last_auto_at": "2027-01-01T06:16:07.082729+00:00",
+ "last_post_at": "2027-01-01T06:16:11.757334+00:00",
  "reels_count": {
   "2026-12-25": 3,
   "2026-12-26": 3,
