@@ -1,95 +1,6 @@
 {
  "tg_offset": 495893092,
  "drafts": {
-  "c0c9da641c": {
-   "id": "c0c9da641c",
-   "headline": "Incoming Democratic Senate faces unchanged Supreme Court composition",
-   "summary": "When Democrats take control of Congress on Jan. 3, the Supreme Court will remain unchanged. Two justices chose not to retire during the outgoing GOP Senate, leaving congressional Democrats facing a high court that has pushed the law rightward.",
-   "label": "US POLITICS",
-   "hook": "How will congressional Democrats reshape the Supreme Court with the new Senate majority?",
-   "key_points": [
-    "Democrats will hold a 56-44 majority in the Senate",
-    "Justices Alito and Thomas stayed on the Supreme Court",
-    "Congressional Democrats are pressing for change"
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#USPolitics",
-    "#SupremeCourt",
-    "#Senate"
-   ],
-   "sources": [
-    "Washington Examiner",
-    "Washington Post"
-   ],
-   "link": "https://www.washingtonexaminer.com/news/supreme-court/4837720/alito-thomas-supreme-court-democratic-senate/",
-   "links": [
-    [
-     "Washington Examiner",
-     "https://www.washingtonexaminer.com/news/supreme-court/4837720/alito-thomas-supreme-court-democratic-senate/"
-    ],
-    [
-     "Washington Post",
-     "https://www.washingtonpost.com/politics/2026/12/28/emboldened-congressional-democrats-are-eager-reshape-supreme-court/"
-    ]
-   ],
-   "bg": {
-    "type": "photo",
-    "photos": [
-     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/E._Barrett_Prettyman_United_States_Courthouse_-_Federal_Court_in_Washington_D.C._%2854269426413%29.jpg",
-      "credit": "Tony Webster / Wikimedia Commons (CC BY-SA 2.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "score": 10,
-      "shows": "E. Barrett Prettyman United States Court"
-     }
-    ]
-   },
-   "img_post": {
-    "headline": "Incoming Democratic Senate faces unchanged Supreme Court composition",
-    "people": [],
-    "image_query": "US Capitol building",
-    "image_queries": [
-     "Senate chamber",
-     "Supreme Court building",
-     "Capitol Hill",
-     "voting booth"
-    ],
-    "image_style": "scene",
-    "location": "Washington, United States",
-    "nearby_city": "Washington, D.C.",
-    "event_query": "US Senate session",
-    "topic_photo": "judge gavel",
-    "label": "US POLITICS",
-    "action_subject": "judge gavel",
-    "news_time": "2026-12-28T11:00:00+00:00"
-   },
-   "created_at": "2026-12-28T12:02:11.863571+00:00",
-   "news_time": "2026-12-28T11:00:00+00:00",
-   "news_latest": "2026-12-28T12:00:00+00:00",
-   "importance": 7,
-   "caption": "Incoming Democratic Senate faces unchanged Supreme Court composition\n\nWhen Democrats take control of Congress on Jan. 3, the Supreme Court will remain unchanged. Two justices chose not to retire during the outgoing GOP Senate, leaving congressional Democrats facing a high court that has pushed the law rightward.\n\n💬 How will congressional Democrats reshape the Supreme Court with the new Senate majority?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USPolitics #SupremeCourt #Senate #7SeasNews",
-   "photo_line": "📷 10/10 E. Barrett Prettyman United States Court",
-   "status": "posted",
-   "tg_message_id": 2055,
-   "tg_file_id": "AgACAgUAAxkDAAIIB2syT8YzArbY5kPV3_PN6GKx-XJdAAKiFGsbuCKQVW0DnZxLlwr1AQADAgADdwADPQQ",
-   "queued_at": "2026-12-28T12:02:15.162995+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-28T12:02:15.163018+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122124400107548584",
-   "posted_at": "2026-12-28T12:02:15.511663+00:00",
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122124400107548584_1500335171446505",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-31T11:30:50.102438+00:00"
-  },
   "823df0438c": {
    "id": "823df0438c",
    "headline": "Hundreds gather in Miami following United States airstrikes in Cuba",
@@ -8145,15 +8056,97 @@
     "shares": 0
    },
    "stats_at": "2027-01-01T11:45:41.885967+00:00"
+  },
+  "1d093f2f9f": {
+   "id": "1d093f2f9f",
+   "headline": "Flash floods kill at least four on Indonesia island",
+   "summary": "Heavy rains triggered flash floods on Indonesia's Sulawesi island, leaving at least four people dead. Search and rescue teams continue searching for 13 missing residents, according to disaster officials.",
+   "label": "WORLD",
+   "hook": "",
+   "key_points": [
+    "Heavy rains triggered the flash floods",
+    "Search and rescue teams look for 13 missing",
+    "Disaster officials report casualties on Sulawesi island"
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#Indonesia",
+    "#FlashFlood",
+    "#WorldNews"
+   ],
+   "sources": [
+    "ABC News",
+    "Al Jazeera"
+   ],
+   "link": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss"
+    ],
+    [
+     "ABC News",
+     "https://abcnews.com/International/wireStory/flash-floods-hit-indonesias-sulawesi-island-leaving-4-139296098"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Al_Khoziny_Islamic_boarding_school_collapsed_during_evacuation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "National Agency for Disaster Countermeasure / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 8,
+      "shows": "rescuers at collapsed building"
+     }
+    ],
+    "file_photo": true,
+    "_loaded": 1
+   },
+   "img_post": {
+    "headline": "Flash floods kill at least four on Indonesia island",
+    "people": [],
+    "image_query": "Sulawesi landscape",
+    "image_queries": [
+     "Indonesian disaster relief",
+     "flood damage aerial view",
+     "search and rescue operation",
+     "heavy rain flooded street"
+    ],
+    "image_style": "incident",
+    "location": "Sulawesi, Indonesia",
+    "nearby_city": "Jakarta, Indonesia",
+    "event_query": "Sulawesi flash flood",
+    "topic_photo": "heavy rain",
+    "label": "WORLD",
+    "action_subject": "collapsed building rescue",
+    "news_time": "2027-01-01T09:14:19+00:00"
+   },
+   "created_at": "2027-01-01T12:01:24.623592+00:00",
+   "news_time": "2027-01-01T09:14:19+00:00",
+   "news_latest": "2027-01-01T11:50:58+00:00",
+   "importance": 7,
+   "caption": "🚨 BREAKING: Flash floods kill at least four on Indonesia island\n\nHeavy rains triggered flash floods on Indonesia's Sulawesi island, leaving at least four people dead. Search and rescue teams continue searching for 13 missing residents, according to disaster officials.\n\nWhat we know so far:\n• Heavy rains triggered the flash floods\n• Search and rescue teams look for 13 missing\n• Disaster officials report casualties on Sulawesi island\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Indonesia #FlashFlood #WorldNews #7SeasNews",
+   "photo_line": "📷 8/10 rescuers at collapsed building · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 2175,
+   "tg_file_id": "AgACAgUAAxkDAAIIf2s3lZahyHOIcXQQtt70tKiCLthmAAKaFmsbJv_BVTFwl3NZe2JhAQADAgADdwADPQQ",
+   "queued_at": "2027-01-01T12:01:27.017970+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2027-01-01T12:01:27.017998+00:00",
+   "post_label": "🤖 Auto-posting + Reel",
+   "fb_post_id": "1413030521900096_122125704285548584",
+   "posted_at": "2027-01-01T12:01:27.355184+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122125704285548584_2218372858714704",
+   "fb_story_id": "1527620182763409",
+   "fb_reel_id": "2276527883299755",
+   "reel_status": "live"
   }
  },
  "seen_links": [
-  "https://www.nbcnews.com/news/us-news/pet-raccoon-mauls-4-month-old-girl-death-florida-daycare-rcna614721",
-  "https://www.upi.com/Top_News/US/2026/12/15/pet-raccoon-kills-4-month-old-baby-florida/8301797352610/",
-  "https://kyivindependent.com/ukraine-orders-mandatory-evacuation-of-11-settlements-in-zaporizhzhia-oblast/",
-  "https://www.upi.com/Top_News/World-News/2026/12/15/Ukraine-deadly-Russian-strikes/6331797333230/",
-  "https://thehill.com/homenews/administration/6282193-trump-deposition-bbc-defamation-case-jan-6-capitol-riot/",
-  "https://www.washingtonexaminer.com/news/justice/4834719/judge-approved-date-trump-bbc-deposition-under-oath-defamation-lawsuit-jan-6/",
   "https://www.washingtonpost.com/business/2026/12/15/trump-sit-deposition-bbc-defamation-case-january/",
   "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
   "https://www.washingtonpost.com/politics/2026/12/15/incoming-progressive-house-freshmen-say-they-now-back-jeffries-speaker/",
@@ -10147,29 +10140,15 @@
   "https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china",
   "https://abcnews.com/International/wireStory/taiwans-lai-calls-peace-china-xi-urges-reunification-139294734",
   "https://abcnews.com/International/wireStory/storm-ric-slams-france-snarling-new-year-travel-139296783",
-  "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings"
+  "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings",
+  "https://www.independent.co.uk/news/world/europe/pope-leo-xiv-world-day-of-peace-b3111034.html",
+  "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+  "https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418",
+  "https://www.newsweek.com/pope-leo-warning-power-new-year-message-12908413",
+  "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
+  "https://abcnews.com/International/wireStory/flash-floods-hit-indonesias-sulawesi-island-leaving-4-139296098"
  ],
  "recent_topics": [
-  [
-   "2026-12-29T12:01:26.149963+00:00",
-   [
-    "back",
-    "backlash",
-    "britain",
-    "cannot",
-    "cuba",
-    "foreign",
-    "government",
-    "grow",
-    "international",
-    "refus",
-    "secretary",
-    "strik",
-    "support",
-    "trump"
-   ],
-   "skipped"
-  ],
   [
    "2026-12-29T12:16:44.910411+00:00",
    [
@@ -13038,19 +13017,57 @@
     "wind"
    ],
    "skipped"
+  ],
+  [
+   "2027-01-01T12:01:10.617274+00:00",
+   [
+    "call",
+    "china",
+    "dominat",
+    "homily",
+    "issu",
+    "lai",
+    "leo",
+    "messag",
+    "peac",
+    "pop",
+    "power",
+    "reunification",
+    "salvation",
+    "taiwan",
+    "urg",
+    "warn",
+    "world",
+    "worship"
+   ],
+   "skipped"
+  ],
+  [
+   "2027-01-01T12:01:27.017834+00:00",
+   [
+    "13",
+    "dead",
+    "flash",
+    "flood",
+    "hit",
+    "indonesia",
+    "island",
+    "kill",
+    "least",
+    "leav",
+    "miss",
+    "sulawesi"
+   ],
+   "1d093f2f9f"
   ]
  ],
- "last_draft_at": "2027-01-01T11:46:25.797762+00:00",
+ "last_draft_at": "2027-01-01T12:00:44.075415+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-01T11:45:41.885967+00:00",
  "run_log": [
-  "01-01 09:43:34 run start",
-  "01-01 09:44:28 listening 11 min",
-  "01-01 09:55:22 listening done",
-  "01-01 09:55:22 run end after 708 s",
   "01-01 09:55:54 run start",
   "01-01 09:56:03 listening 11 min",
   "01-01 10:07:21 listening done",
@@ -13086,12 +13103,15 @@
   "01-01 11:45:41 run start",
   "01-01 11:46:37 listening 11 min",
   "01-01 11:57:07 listening done",
-  "01-01 11:57:07 run end after 686 s"
+  "01-01 11:57:07 run end after 686 s",
+  "01-01 12:00:43 run start",
+  "01-01 12:02:19 listening 10 min",
+  "01-01 12:12:22 listening done",
+  "01-01 12:12:22 run end after 699 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://upload.wikimedia.org/wikipedia/commons/7/78/In_preparation_for_the_Derek_Chauvin_trial%2C_security_fencing_surrounds_the_US_District_Court_building_in_downtown_Minneapolis%2C_Minnesota_%2851002818133%29.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Downtown_Washington_DC_and_DCA.jpg/1920px-Downtown_Washington_DC_and_DCA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Kim_Jong-un_%282023-09-13%29_%28cropped%29%282%29.jpg/1280px-Kim_Jong-un_%282023-09-13%29_%28cropped%29%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg/1280px-January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -13130,7 +13150,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Stanford_University_campus_in_2016.jpg/1920px-Stanford_University_campus_in_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Governor_of_California_Gavin_Newsom_%28cropped_3x4%29.jpg/1280px-Governor_of_California_Gavin_Newsom_%28cropped_3x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/COP31_-_Gavin_Newsom_06.jpg/1280px-COP31_-_Gavin_Newsom_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/02_09_2016_-_Encontro_com_o_presidente_da_Rep%C3%BAblica_Popular_da_China%2C_Xi_Jinping_%2836748843076%29.jpg/1280px-02_09_2016_-_Encontro_com_o_presidente_da_Rep%C3%BAblica_Popular_da_China%2C_Xi_Jinping_%2836748843076%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/02_09_2016_-_Encontro_com_o_presidente_da_Rep%C3%BAblica_Popular_da_China%2C_Xi_Jinping_%2836748843076%29.jpg/1280px-02_09_2016_-_Encontro_com_o_presidente_da_Rep%C3%BAblica_Popular_da_China%2C_Xi_Jinping_%2836748843076%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://upload.wikimedia.org/wikipedia/commons/2/2d/Al_Khoziny_Islamic_boarding_school_collapsed_during_evacuation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   ],
   "pools": {
    "donald trump": {
@@ -17168,7 +17189,6 @@
    }
   },
   "recent_ideas": [
-   "military airplane",
    "mar-a-lago, florida",
    "emergency services of that city",
    "police tape",
@@ -17179,14 +17199,10 @@
    "military vehicles",
    "capitol hill",
    "voters at polling station",
-   "university campus"
+   "university campus",
+   "collapsed building rescue"
   ],
   "checked": {
-   "https://upload.wikimedia.org/wikipedia/commons/8/81/White_House_Correspondents%E2%80%99_Association_foundation_document_in_the_White_House_Press_Room_001.jpeg|e6117259": {
-    "s": 0,
-    "w": "framed historical document and portraits",
-    "p": "Photo shows a framed document and portraits, not a press conference scene."
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Back_of_the_White_House_Press_Room_001_07_53_09_319000.jpeg/1920px-Back_of_the_White_House_Press_Room_001_07_53_09_319000.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|e6117259": {
     "s": 0,
     "w": "shelf with various figurines",
@@ -19681,6 +19697,11 @@
     "s": 7,
     "w": "meeting with Brazilian officials",
     "p": ""
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/2/2d/Al_Khoziny_Islamic_boarding_school_collapsed_during_evacuation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|133e9a9a|2": {
+    "s": 8,
+    "w": "rescuers at collapsed building",
+    "p": ""
    }
   }
  },
@@ -19692,18 +19713,18 @@
   "2026-12-29": 22,
   "2026-12-30": 24,
   "2026-12-31": 23,
-  "2027-01-01": 3
+  "2027-01-01": 4
  },
- "last_auto_at": "2027-01-01T11:31:06.754238+00:00",
- "last_post_at": "2027-01-01T11:31:12.582029+00:00",
+ "last_auto_at": "2027-01-01T12:01:27.355184+00:00",
+ "last_post_at": "2027-01-01T12:01:31.981160+00:00",
  "reels_count": {
-  "2026-12-25": 3,
   "2026-12-26": 3,
   "2026-12-27": 3,
   "2026-12-28": 3,
   "2026-12-29": 3,
   "2026-12-30": 3,
-  "2026-12-31": 3
+  "2026-12-31": 3,
+  "2027-01-01": 1
  },
  "roundup": {
   "2026-12-24": {
@@ -20942,17 +20963,29 @@
      ]
     },
     {
-     "id": "67a6283cef",
-     "status": "raw",
+     "id": "5357e416c5",
+     "status": "written",
      "titles": [
+      "Pope calls for peace and salvation in New Year’s homily",
+      "Pope urges peace and salvation for world dominated by 'worship of power'",
       "Pope in New Year's message urges peace for world dominated by 'worship of power'",
       "Pope Leo Issues Warning About Power in New Year Message"
      ],
      "sources": [
       "ABC News",
-      "Newsweek"
+      "NPR",
+      "Newsweek",
+      "The Independent"
      ],
      "links": [
+      [
+       "The Independent",
+       "https://www.independent.co.uk/news/world/europe/pope-leo-xiv-world-day-of-peace-b3111034.html"
+      ],
+      [
+       "NPR",
+       "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message"
+      ],
       [
        "ABC News",
        "https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418"
@@ -20978,7 +21011,65 @@
        "https://www.newsweek.com/pope-leo-warning-power-new-year-message-12908413",
        "2027-01-01T10:31:26+00:00"
       ]
-     ]
+     ],
+     "post": {
+      "id": "5357e416c5",
+      "extra": true,
+      "headline": "Pope Leo urges peace in New Year message",
+      "summary": "Pope Leo XIV opened the new year by calling for peace and salvation. He warned that the world is dominated by a worship of power.",
+      "label": "WORLD",
+      "importance": 5,
+      "key_points": [
+       "The message was delivered on Friday.",
+       "The Pope urged people to reject the pursuit of superiority."
+      ],
+      "sources": [
+       "ABC News",
+       "NPR",
+       "Newsweek",
+       "The Independent"
+      ],
+      "links": [
+       [
+        "The Independent",
+        "https://www.independent.co.uk/news/world/europe/pope-leo-xiv-world-day-of-peace-b3111034.html"
+       ],
+       [
+        "NPR",
+        "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message"
+       ],
+       [
+        "ABC News",
+        "https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418"
+       ],
+       [
+        "Newsweek",
+        "https://www.newsweek.com/pope-leo-warning-power-new-year-message-12908413"
+       ]
+      ],
+      "news_time": "2027-01-01T10:31:26+00:00",
+      "img_post": {
+       "headline": "Pope Leo urges peace in New Year message",
+       "people": [
+        "Pope Leo XIV"
+       ],
+       "image_query": "St Peters Basilica",
+       "image_queries": [
+        "Vatican City",
+        "St Peters Square",
+        "Papal altar",
+        "Catholic church interior"
+       ],
+       "image_style": "person",
+       "location": "",
+       "nearby_city": "",
+       "event_query": "",
+       "topic_photo": "church altar",
+       "label": "WORLD",
+       "action_subject": "",
+       "news_time": "2027-01-01T10:31:26+00:00"
+      }
+     }
     },
     {
      "id": "49eca27a9f",
