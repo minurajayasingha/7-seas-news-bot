@@ -54,6 +54,7 @@ GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "").strip()
 FB_PAGE_ID = os.environ.get("FB_PAGE_ID", "").strip()
 FB_TOKEN = os.environ.get("FB_PAGE_TOKEN", "").strip()
+IG_USER_ID = os.environ.get("IG_USER_ID", "").strip()   # Instagram account linked to the Page (roundup Reels)
 PEXELS_KEY = os.environ.get("PEXELS_API_KEY", "").strip()   # optional
 PIXABAY_KEY = os.environ.get("PIXABAY_API_KEY", "").strip()  # optional
 FLICKR_KEY = os.environ.get("FLICKR_API_KEY", "").strip()    # optional: real event photos with free licences
@@ -4772,9 +4773,47 @@ def roundup_part_due(state, day_s, info, n, part):
             fb["state"] = "error"
             tg_text(f"⚠️ Facebook roundup Part {n}/{part.get('of', 3)} could not be published: <code>{html.escape(str(e))[:200]}</code>\n"
                     "It is saved as a draft in Meta Business Suite → Content → Drafts (publish it by hand).")
+    ig = part.get("ig") or {}
+    if ig.get("state") == "draft" and ig.get("id") and not done.get(f"ig{n}"):
+        done[f"ig{n}"] = True
+        try:
+            ig.update(instagram_publish(ig["id"]), state="published")
+        except Exception as e:
+            ig.update(state="error", error=str(e)[:300])
+            tg_text(f"⚠️ Instagram roundup Part {n}/{part.get('of', 3)} could not be published: "
+                    f"<code>{html.escape(str(e))[:200]}</code>\nPost the Short by hand in the Instagram app (same video as YouTube/Facebook).")
+        info.setdefault("ig", {})[str(n)] = ig              # kept in state.json (roundup.json belongs to the video job)
     if not done.get(f"log{n}") and not part.get("notice"):    # only if the notice after the upload was not sent
         done[f"log{n}"] = True
         log_note(state, roundup_part_line(n, part, at))
+
+
+def instagram_publish(container_id):
+    """Publish an uploaded Instagram Reel container (bot/uploads.instagram_upload). Waits up to ~2 min if Instagram is
+    still processing it. Returns {"media_id", "url"}. The publish call is never sent twice for a finished container."""
+    base = f"https://graph.facebook.com/{GRAPH_VERSION}"
+    for _ in range(12):
+        st = HTTP.get(f"{base}/{container_id}", timeout=30,
+                      params={"fields": "status_code,status", "access_token": FB_TOKEN}).json()
+        code = st.get("status_code", "")
+        if code == "FINISHED":
+            break
+        if code in ("ERROR", "EXPIRED") or "error" in st:
+            raise RuntimeError(f"Instagram {code or 'check'}: " + str(st.get("status") or st.get("error", ""))[:200])
+        time.sleep(10)
+    j = HTTP.post(f"{base}/{IG_USER_ID}/media_publish", timeout=60,
+                  data={"creation_id": container_id, "access_token": FB_TOKEN}).json()
+    if "error" in j or not j.get("id"):
+        raise RuntimeError("Instagram publish: " + str(j.get("error", {}).get("message", j))[:250])
+    out = {"media_id": j["id"]}
+    try:
+        link = HTTP.get(f"{base}/{j['id']}", timeout=30,
+                        params={"fields": "permalink", "access_token": FB_TOKEN}).json().get("permalink")
+        if link:
+            out["url"] = link
+    except Exception as e:
+        log("Instagram link not read:", e)
+    return out
 
 
 def tiktok_how(tt):
@@ -4812,6 +4851,11 @@ def roundup_part_line(n, part, at):
         links.append(f'<a href="{yt["url"]}">YouTube</a>')
     elif yt.get("state") == "error":
         links.append("YouTube ❌")
+    ig = part.get("ig") or {}
+    if ig.get("url"):
+        links.append(f'<a href="{ig["url"]}">Instagram</a>')
+    elif ig.get("state") == "error":
+        links.append("Instagram ❌")
     if tt.get("state") == "inbox":
         links.append("TikTok 📥 draft")
     elif tt.get("state") == "error":
@@ -4869,6 +4913,7 @@ def daily_report_text(state, day_s, info, res):
             out.append(f"<b>Part {n}/{p.get('of', 3)} · {html.escape(p.get('name', ''))}</b> · {p.get('stories', '?')} stories · "
                        f"{both_times(at)} · {ny_date_text(at)}\n"
                        f"    YouTube {platform_text(p.get('yt'))}\n    Facebook {platform_text(p.get('fb'))}\n"
+                       + (f"    Instagram {platform_text(p.get('ig'))}\n" if p.get("ig") else "") +
                        f"    TikTok {platform_text(p.get('tt', 'sent'))}"
                        + (f"\n    ⚠️ {html.escape(str(p['note'])[:150])}" if p.get("note") else ""))
     out.append(long_report(day_s))

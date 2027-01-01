@@ -80,6 +80,11 @@ Never South Asia news. Real, verified news only: a story needs 2+ different outl
   Cover date + weekday from the NEWS day via strftime. TikTok slides = cover + the bot's normal post images.
   Design preview (dry run): RUN_ONCE "roundup_preview:YYYY-MM-DD" or roundup.yml day "preview YYYY-MM-DD" →
   design_preview(): 3 TikTok covers, 3 video covers, a mid-typing frame, last frame, Part 1 video to the bot chat.
+- Instagram (Jan 2027): uploads.instagram_upload() = REELS container, upload_type=resumable → rupload.facebook.com/ig-api-upload
+  (bytes, no public URL), thumb_offset 3 s, caption = tiktok_caption, waits for FINISHED → result {"state": "draft", id}.
+  No API scheduling → main.roundup_part_due() publishes at post_at (instagram_publish: media_publish + permalink); result
+  kept in state["roundup"][day]["ig"][n] (roundup.json belongs to roundup.yml). ROUNDUP_INSTAGRAM + secret IG_USER_ID;
+  same FB_PAGE_TOKEN (needs instagram_basic + instagram_content_publish). PLATFORMS order fb, yt, ig, tt.
 - tools/youtube_token.py = one-time local OAuth helper (loopback) → refresh token. README has the owner steps.
 - bot/uploads.py = ALL roundup uploads, one section per platform with the same shape: <platform>_ready() ("" or
   "off"/"no secrets"/"manual") + upload → result dict; PLATFORMS = [(fb, Facebook), (yt, YouTube), (tt, TikTok)];

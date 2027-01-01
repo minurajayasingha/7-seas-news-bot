@@ -333,6 +333,8 @@ def send_notice(state, p, r):
     links = [f'<a href="https://www.facebook.com/reel/{fb["id"]}">Facebook</a>' if fb.get("id") and fb.get("state") in good
              else "" if fb.get("state") == "off" else "Facebook ❌",
              f'<a href="{yt["url"]}">YouTube</a>' if yt.get("url") else "" if yt.get("state") in ("off", "no secrets") else "YouTube ❌",
+             "Instagram 🕒 publishes at the time" if (r.get("ig") or {}).get("state") == "draft"
+             else "Instagram ❌" if (r.get("ig") or {}).get("state") == "error" else "",
              "TikTok 📥 draft in your inbox" if tt.get("state") == "inbox" else "TikTok ❌" if tt.get("state") == "error" else ""]
     if not (fb.get("id") or yt.get("id") or tt.get("state") == "inbox"):
         return False                                  # nothing uploaded: the bot chat already says why

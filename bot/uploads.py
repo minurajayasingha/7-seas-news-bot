@@ -6,7 +6,7 @@
 p = one part from roundup.run(): {"n", "name", "part", "texts", "at", "video", "cover_tall", "slides", …}.
 Result states are the same words for every platform (main.PLATFORM_TEXT shows them in Telegram):
     scheduled · draft · inbox · published · off · no secrets · test · error
-Results are saved per part in state/roundup.json as "fb", "yt", "tt".
+Results are saved per part in state/roundup.json as "fb", "yt", "ig", "tt".
 """
 import io
 import json
@@ -542,6 +542,51 @@ def tiktok_upload(p):
 
 
 # =============================================================================
+# INSTAGRAM — Reel. Instagram's API can't schedule: the video is uploaded now as a ready "container" (kept 24 h) and
+# main.py publishes it at the part's time (instagram_publish). Same Page token as Facebook (needs instagram_basic +
+# instagram_content_publish) + secret IG_USER_ID (the Instagram account linked to the Page).
+# =============================================================================
+
+IG_WAIT_MINUTES = 8                                # how long to wait for Instagram to finish processing the video
+
+
+def instagram_ready():
+    if not ROUNDUP_INSTAGRAM:
+        return "off"
+    return "" if (M.IG_USER_ID and M.FB_TOKEN) else "no secrets"
+
+
+def instagram_upload(video, caption, thumb_seconds=3.0):
+    """Upload one Reel straight from the bytes (resumable upload, no public link needed) and wait until Instagram has
+    processed it. Returns {"state": "draft", "id": container_id}; main.py publishes it at the time."""
+    base = f"https://graph.facebook.com/{M.GRAPH_VERSION}"
+    j = M.HTTP.post(f"{base}/{M.IG_USER_ID}/media", timeout=60, data={
+        "media_type": "REELS", "upload_type": "resumable", "caption": caption[:2200], "share_to_feed": "true",
+        "thumb_offset": str(int(thumb_seconds * 1000)), "access_token": M.FB_TOKEN}).json()
+    if "error" in j or not j.get("id"):
+        raise RuntimeError("Instagram start: " + str(j.get("error", {}).get("message", j))[:250])
+    cid = j["id"]
+    up = M.HTTP.post(j.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{M.GRAPH_VERSION}/{cid}",
+                     data=video, timeout=600, headers={"Authorization": f"OAuth {M.FB_TOKEN}", "offset": "0",
+                                                       "file_size": str(len(video))}).json()
+    if not up.get("success", True) or "error" in up:
+        raise RuntimeError("Instagram upload: " + str(up.get("error", up))[:250])
+    end = time.time() + IG_WAIT_MINUTES * 60
+    st = ""
+    while time.time() < end and time.time() - JOB_START < JOB_SAFE_MINUTES * 60:
+        s = M.HTTP.get(f"{base}/{cid}", timeout=30, params={"fields": "status_code,status",
+                                                            "access_token": M.FB_TOKEN}).json()
+        st = s.get("status_code", "")
+        if st == "FINISHED":
+            return {"id": cid, "state": "draft", "caption": caption[:2200]}
+        if st in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Instagram processing {st}: " + str(s.get("status", ""))[:200])
+        time.sleep(10)
+    # still processing: it usually finishes soon; main.py tries to publish at the time anyway
+    return {"id": cid, "state": "draft", "caption": caption[:2200], "note": f"still processing ({st or '?'})"}
+
+
+# =============================================================================
 # ALL PLATFORMS — the order the parts are uploaded in, and the key their result is saved under
 # =============================================================================
 
@@ -553,6 +598,11 @@ def _youtube(p):
     return youtube_upload(p["video"], p["texts"], p["at"])
 
 
+def _instagram(p):
+    return instagram_upload(p["video"], p["texts"]["tiktok_caption"])
+
+
 PLATFORMS = [("fb", "Facebook", facebook_ready, _facebook),
              ("yt", "YouTube", youtube_ready, _youtube),
+             ("ig", "Instagram", instagram_ready, _instagram),
              ("tt", "TikTok", tiktok_ready, tiktok_upload)]

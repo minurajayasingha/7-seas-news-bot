@@ -458,6 +458,10 @@ ROUNDUP_MUSIC = "off"                # "off" = only the bot's own sounds; or a f
                                      # royalty-free tracks you add (played quietly under the sounds)
 ROUNDUP_FACEBOOK = True              # upload each part as a Facebook Reel, scheduled at its time
 ROUNDUP_YOUTUBE = True               # upload each part as a YouTube Short (needs the YT_… secrets, see README)
+ROUNDUP_INSTAGRAM = True             # each part as an Instagram Reel (needs the IG_USER_ID secret + a Page token with
+                                     # instagram_basic + instagram_content_publish, see README "Instagram setup").
+                                     # Instagram can't schedule: the Reel is uploaded with the others and the bot
+                                     # publishes it at the part's time.
 ROUNDUP_YT_THUMB_WAIT_MINUTES = 12   # wait up to this long for YouTube to finish processing, then set the thumbnails
 ROUNDUP_TIKTOK = "photos"            # each part as a DRAFT in your TikTok app's inbox (needs the TT_… secrets, see
                                      # README "TikTok setup"); at the reminder you open it, add a sound and Post:

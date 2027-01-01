@@ -204,6 +204,25 @@ Good to know:
    (search "YouTube API Services Audit and Quota Extension Form"); until then they can be published by hand in Studio.
    Custom thumbnails need a **verified channel** (YouTube Studio → Settings → Channel → Feature eligibility).
 
+### Instagram setup (one time, about 10 minutes)
+Each roundup Short also goes to Instagram as a Reel (`ROUNDUP_INSTAGRAM = True` in `bot/settings.py`).
+Instagram can't schedule through the API, so the video is uploaded together with the others and the bot
+**publishes it at the part's time** (same time as Facebook/YouTube). The caption is the TikTok caption.
+
+1. Instagram app → Settings → Account type and tools → **Switch to professional account → Business**
+   (category Media/News Company).
+2. Facebook page 7 Seas News → Settings → **Linked accounts → Instagram → Connect**.
+3. developers.facebook.com → Tools → **Graph API Explorer** → Meta App "7 Seas News Publisher" →
+   add the permissions `instagram_basic` and `instagram_content_publish` (keep the pages_… ones) →
+   **Generate Access Token** (tick the Instagram account when Facebook asks).
+4. In "User or Page" choose **7 Seas News** (Page token), then run `me?fields=id,name,instagram_business_account`.
+   The `instagram_business_account` → `id` (starts with 1784…) is the Instagram ID.
+5. GitHub → repo → Settings → Secrets and variables → Actions:
+   - new secret **IG_USER_ID** = that Instagram ID
+   - update **FB_PAGE_TOKEN** with a never-expiring Page token that has the Instagram permissions
+     (same steps as before: Access Token Debugger → Extend, then `me/accounts` with the long user token).
+Without IG_USER_ID nothing changes (Instagram shows "not set up yet" in the daily report).
+
 ## New Year look: voice Shorts + new thumbnail (on, from the news of 1 January 2027)
 In `bot/settings.py`:
 - **On (now):** `ROUNDUP_STYLE = "swap"` and `ROUNDUP_THUMB = "new"`. It starts with the news of `ROUNDUP_NEW_FROM` (1 January 2027).
