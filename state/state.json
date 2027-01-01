@@ -8057,8 +8057,6 @@
   }
  },
  "seen_links": [
-  "https://kyivindependent.com/seven-tests-to-spot-bad-analysis-of-russias-war-on-ukraine/",
-  "https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html",
   "https://www.washingtonexaminer.com/policy/foreign-policy/4834610/eu-kaja-kallas-extend-olive-branch-israel/",
   "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss",
   "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
@@ -10056,28 +10054,11 @@
   "https://thehill.com/homenews/administration/6311182-trump-invokes-communist-control-act-cuba/",
   "https://www.foxnews.com/politics/trump-turns-sights-cuba-communist-allies-america-invoking-decades-old-cold-war-law",
   "https://abcnews.com/International/wireStory/mourners-gather-swiss-alpine-ski-resort-mark-anniversary-139295723",
-  "https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire"
+  "https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
+  "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+  "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss"
  ],
  "recent_topics": [
-  [
-   "2026-12-29T11:19:36.115911+00:00",
-   [
-    "across",
-    "australia",
-    "compar",
-    "cuba",
-    "defens",
-    "denounc",
-    "held",
-    "iran",
-    "military",
-    "pro-cuba",
-    "rally",
-    "strik",
-    "venezuela"
-   ],
-   "skipped"
-  ],
   [
    "2026-12-29T11:33:19.116099+00:00",
    [
@@ -12982,19 +12963,32 @@
     "swiss"
    ],
    "3751139e26"
+  ],
+  [
+   "2027-01-01T11:16:10.031069+00:00",
+   [
+    "13",
+    "15",
+    "attack",
+    "children",
+    "gaza",
+    "includ",
+    "israeli",
+    "kill",
+    "palestinian",
+    "rescuer",
+    "strik"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2027-01-01T11:00:43.242127+00:00",
+ "last_draft_at": "2027-01-01T11:15:34.012490+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-01T10:45:33.115994+00:00",
  "run_log": [
-  "01-01 09:00:44 run start",
-  "01-01 09:00:53 listening 11 min",
-  "01-01 09:12:12 listening done",
-  "01-01 09:12:12 run end after 687 s",
   "01-01 09:15:37 run start",
   "01-01 09:16:10 listening 11 min",
   "01-01 09:27:03 listening done",
@@ -13030,7 +13024,11 @@
   "01-01 11:00:42 run start",
   "01-01 11:00:52 listening 11 min",
   "01-01 11:12:10 listening done",
-  "01-01 11:12:10 run end after 687 s"
+  "01-01 11:12:10 run end after 687 s",
+  "01-01 11:15:33 run start",
+  "01-01 11:16:10 listening 11 min",
+  "01-01 11:27:03 listening done",
+  "01-01 11:27:03 run end after 689 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
