@@ -658,7 +658,7 @@ def when_text(t):
 
 
 def set_commands_once(state):
-    if state.get("commands_set") == 12:
+    if state.get("commands_set") == 13:
         return
     tg("setMyCommands", commands=[
         {"command": "news", "description": "Look for fresh news right now"},
@@ -668,13 +668,14 @@ def set_commands_once(state):
         {"command": "stats", "description": "Likes, comments, shares (last 24h)"},
         {"command": "reels", "description": "Status of the last Reels on Facebook"},
         {"command": "roundup", "description": "Daily roundup videos (status, test)"},
+        {"command": "instagram", "description": "Check the Instagram connection"},
         {"command": "new", "description": "Make your own post"},
         {"command": "pause", "description": "Stop automatic news"},
         {"command": "resume", "description": "Start automatic news again"},
         {"command": "channel", "description": "Link the Notices channel (uploaded videos)"},
         {"command": "help", "description": "How to use the bot"},
     ])
-    state["commands_set"] = 12
+    state["commands_set"] = 13
 
 
 def tg_download(file_id):
@@ -1048,6 +1049,8 @@ def process_telegram(state, wait=0):
                 icon = {"live": "✅ live", "processing": "⏳ still processing / not published",
                         "error": "❌ rejected", "unknown": "❓ unknown"}[st_]
                 tg_text(f"🎬 <b>{html.escape(d['headline'][:80])}</b>\n{icon}\n<i>{html.escape(detail)}</i>")
+        elif text.startswith("/instagram"):
+            tg_text(instagram_check())
         elif text.startswith("/roundup"):
             rs = state.get("roundup", {})
             if "test" in text:
@@ -1095,6 +1098,7 @@ def process_telegram(state, wait=0):
                     "/stats – likes, comments and shares of the last 24 hours\n"
                     "/stats week – posts per day vs likes/reach per post (find the best number of posts)\n"
                     "/reels – what Facebook did with the last Reels (live / processing / rejected and why)\n"
+                    "/instagram – check that the bot can post Reels to Instagram (posts nothing)\n"
                     "/roundup – daily roundup videos (status · /roundup test)\n"
                     "/status – bot summary")
 
@@ -4786,6 +4790,40 @@ def roundup_part_due(state, day_s, info, n, part):
     if not done.get(f"log{n}") and not part.get("notice"):    # only if the notice after the upload was not sent
         done[f"log{n}"] = True
         log_note(state, roundup_part_line(n, part, at))
+
+
+def instagram_check():
+    """/instagram: can the bot post roundup Reels to Instagram? Reads only, posts nothing."""
+    lines = ["📸 <b>Instagram check</b>"]
+    if not ROUNDUP_INSTAGRAM:
+        lines.append("⏸ Off in settings (ROUNDUP_INSTAGRAM = False).")
+    if not IG_USER_ID:
+        return "\n".join(lines + ["❌ The IG_USER_ID secret is missing (GitHub → Settings → Secrets → Actions)."])
+    base = f"https://graph.facebook.com/{GRAPH_VERSION}/{IG_USER_ID}"
+    try:
+        j = HTTP.get(base, timeout=30, params={"fields": "username,followers_count,media_count",
+                                               "access_token": FB_TOKEN}).json()
+    except Exception as e:
+        return "\n".join(lines + [f"❌ Instagram didn't answer: <code>{html.escape(str(e))[:200]}</code>"])
+    if "error" in j:
+        return "\n".join(lines + [f"❌ Can't read the account: <code>{html.escape(str(j['error'].get('message', j['error'])))[:250]}</code>",
+                                   "→ Update the FB_PAGE_TOKEN secret with a Page token that has instagram_basic + instagram_content_publish."])
+    lines.append(f"✅ Account: @{html.escape(j.get('username', '?'))} · {j.get('followers_count', 0)} followers · "
+                 f"{j.get('media_count', 0)} posts")
+    try:
+        q = HTTP.get(f"{base}/content_publishing_limit", timeout=30,
+                     params={"fields": "quota_usage,config", "access_token": FB_TOKEN}).json()
+    except Exception as e:
+        q = {"error": {"message": str(e)}}
+    if "error" in q:
+        lines.append(f"❌ Posting not allowed: <code>{html.escape(str(q['error'].get('message', q['error'])))[:250]}</code>\n"
+                     "→ The Page token needs instagram_content_publish.")
+    else:
+        d = (q.get("data") or [{}])[0]
+        total = (d.get("config") or {}).get("quota_total", "?")
+        lines.append(f"✅ Posting allowed · {d.get('quota_usage', 0)}/{total} posts used in the last 24 h")
+        lines.append("🎬 The next roundup Shorts will also go to Instagram as Reels, at the same times.")
+    return "\n".join(lines)
 
 
 def instagram_publish(container_id):
