@@ -1,105 +1,6 @@
 {
  "tg_offset": 495893095,
  "drafts": {
-  "4a29f4e016": {
-   "id": "4a29f4e016",
-   "headline": "US strikes naval facility in Havana, Trump says",
-   "summary": "President Trump says the United States struck a naval facility in Havana following days of military speculation. Before the attack, Cuba accused the US of presenting the country as a security threat.",
-   "label": "CONFLICT",
-   "hook": "",
-   "key_points": [
-    "Cuba accused the US of dangerously presenting it as a security threat.",
-    "The strike targeted a naval facility in Havana."
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#Cuba",
-    "#USNews",
-    "#WorldNews"
-   ],
-   "sources": [
-    "Al Jazeera",
-    "BBC",
-    "The Guardian"
-   ],
-   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "links": [
-    [
-     "BBC",
-     "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
-    ],
-    [
-     "The Guardian",
-     "https://www.theguardian.com/commentisfree/2026/dec/28/donald-trump-cuba-us-president-venezuela-takeover"
-    ],
-    [
-     "Al Jazeera",
-     "https://www.aljazeera.com/video/newsfeed/2026/12/28/us-strikes-cuba-what-we-know-so-far?traffic_source=rss"
-    ],
-    [
-     "BBC",
-     "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss"
-    ]
-   ],
-   "bg": {
-    "type": "people",
-    "photos": [
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg/1280px-Donald_Trump_at_Inaugural_parade_presidential_review_stand_01-20-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Master Sgt. Michel Sauret / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "score": 10,
-      "shows": "Donald Trump waving"
-     }
-    ]
-   },
-   "img_post": {
-    "headline": "US strikes naval facility in Havana, Trump says",
-    "people": [
-     "Donald Trump"
-    ],
-    "image_query": "Havana coastline",
-    "image_queries": [
-     "Havana harbor",
-     "Havana city view",
-     "White House",
-     "Pentagon building"
-    ],
-    "image_style": "incident",
-    "location": "Havana, Cuba",
-    "nearby_city": "Havana, Cuba",
-    "event_query": "Havana naval facility strike",
-    "topic_photo": "naval base",
-    "label": "CONFLICT",
-    "action_subject": "naval facility",
-    "news_time": "2026-12-28T09:35:35+00:00"
-   },
-   "created_at": "2026-12-28T14:31:28.295947+00:00",
-   "news_time": "2026-12-28T09:35:35+00:00",
-   "news_latest": "2026-12-28T14:23:43+00:00",
-   "importance": 10,
-   "caption": "US strikes naval facility in Havana, Trump says\n\nPresident Trump says the United States struck a naval facility in Havana following days of military speculation. Before the attack, Cuba accused the US of presenting the country as a security threat.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Cuba #USNews #WorldNews #7SeasNews",
-   "photo_line": "📷 10/10 Donald Trump waving",
-   "status": "posted",
-   "tg_message_id": 2058,
-   "tg_file_id": "AgACAgUAAxkDAAIICmsycsLnjvnUzvJDLhbbKT2ts8Q1AAIXFWsbuCKQVemFzVke3kGNAQADAgADdwADPQQ",
-   "queued_at": "2026-12-28T14:31:30.990376+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-28T14:31:30.990401+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122124457203548584",
-   "posted_at": "2026-12-28T14:31:31.319217+00:00",
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122124457203548584_1197525022830800",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-31T13:45:49.276921+00:00"
-  },
   "be0dbfd030": {
    "id": "be0dbfd030",
    "headline": "US military strikes Cuba following renewed political pressure",
@@ -13165,17 +13066,13 @@
    "9780264c24"
   ]
  ],
- "last_draft_at": "2027-01-01T14:15:35.824238+00:00",
+ "last_draft_at": "2027-01-01T14:30:41.069133+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 13,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-01T13:45:32.239639+00:00",
  "run_log": [
-  "01-01 12:00:43 run start",
-  "01-01 12:02:19 listening 10 min",
-  "01-01 12:12:22 listening done",
-  "01-01 12:12:22 run end after 699 s",
   "01-01 12:15:36 run start",
   "01-01 12:15:45 listening 11 min",
   "01-01 12:27:03 listening done",
@@ -13211,7 +13108,11 @@
   "01-01 14:15:35 run start",
   "01-01 14:15:44 listening 11 min",
   "01-01 14:27:02 listening done",
-  "01-01 14:27:02 run end after 687 s"
+  "01-01 14:27:02 run end after 687 s",
+  "01-01 14:30:40 run start",
+  "01-01 14:31:13 listening 11 min",
+  "01-01 14:42:07 listening done",
+  "01-01 14:42:07 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
