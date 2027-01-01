@@ -13320,17 +13320,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2027-01-01T04:46:33.460050+00:00",
+ "last_draft_at": "2027-01-01T05:00:48.222720+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-01T04:46:00.740014+00:00",
  "run_log": [
-  "01-01 02:34:29 run start",
-  "01-01 02:34:48 listening 11 min",
-  "01-01 02:46:08 listening done",
-  "01-01 02:46:08 run end after 698 s",
   "01-01 02:47:23 run start",
   "01-01 02:48:17 listening 11 min",
   "01-01 02:59:10 listening done",
@@ -13366,7 +13362,11 @@
   "01-01 04:46:00 run start",
   "01-01 04:46:35 listening 11 min",
   "01-01 04:57:30 listening done",
-  "01-01 04:57:30 run end after 689 s"
+  "01-01 04:57:30 run end after 689 s",
+  "01-01 05:00:45 run start",
+  "01-01 05:00:57 listening 11 min",
+  "01-01 05:12:17 listening done",
+  "01-01 05:12:17 run end after 691 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -20005,218 +20005,6 @@
   "2026-12-31": 3
  },
  "roundup": {
-  "2026-12-23": {
-   "status": "built",
-   "plan": {
-    "parts": [
-     {
-      "name": "WAR & CONFLICT",
-      "tag": "#warnews",
-      "stories": [
-       27,
-       18,
-       12,
-       19,
-       7,
-       9
-      ],
-      "hook": "Ukraine truce in effect. Drone shot down.",
-      "title": "Christmas ceasefire announced in Russia Ukraine conflict",
-      "question": "Will the Christmas ceasefire hold between Russia and Ukraine?",
-      "hashtags": [
-       "#ukraine",
-       "#conflict"
-      ],
-      "tags": [
-       "ukraine war",
-       "russia strike",
-       "christmas ceasefire",
-       "drone attack",
-       "military news",
-       "conflict update"
-      ],
-      "of": 3
-     },
-     {
-      "name": "US NEWS",
-      "tag": "#usnews",
-      "stories": [
-       13,
-       3,
-       5,
-       6,
-       22,
-       28,
-       15,
-       17
-      ],
-      "hook": "Farm bill to be signed. FBI rules broken.",
-      "title": "Trump to sign farm bill as Supreme Court adds defamation case",
-      "question": "How will the upcoming farm bill impact SNAP cuts?",
-      "hashtags": [
-       "#politics",
-       "#supremecourt"
-      ],
-      "tags": [
-       "trump farm bill",
-       "us politics",
-       "supreme court",
-       "fbi surveillance",
-       "justice department",
-       "home sales"
-      ],
-      "of": 3
-     },
-     {
-      "name": "WORLD NEWS",
-      "tag": "#worldnews",
-      "stories": [
-       4,
-       21,
-       14,
-       2,
-       8,
-       26,
-       10,
-       11,
-       16,
-       20,
-       23,
-       24,
-       1,
-       25
-      ],
-      "hook": "China trade truce extended. France poll early.",
-      "title": "US and China agree to six month trade truce extension",
-      "question": "Will the extended trade truce ease US China economic tensions?",
-      "hashtags": [
-       "#economy",
-       "#worldnews"
-      ],
-      "tags": [
-       "us china trade",
-       "france election",
-       "world economy",
-       "diplomacy",
-       "international news",
-       "global updates"
-      ],
-      "of": 3
-     }
-    ],
-    "dropped": [
-     {
-      "n": 1,
-      "why": "Minor diplomatic criticism"
-     }
-    ],
-    "ids": [
-     "7b84895133",
-     "078a77279f",
-     "b304ef62ad",
-     "cb8529f90c",
-     "e614d707a9",
-     "fd7f343219",
-     "2911bdcc7c",
-     "8aa02eacd3",
-     "6295dc93b1",
-     "65f1fbd88a",
-     "c116284ed8",
-     "75c6276c18",
-     "78c1cd3d4c",
-     "3a0d22506a",
-     "a21de7e2e7",
-     "4ec3653605",
-     "e8a7dc5881",
-     "3852317b62",
-     "19f1ca20bf",
-     "36adfd1d86",
-     "30661f388a",
-     "3de1b9e9ce",
-     "8af8bf504d",
-     "3df23ba65d",
-     "602c756ad3",
-     "e92673b8ce",
-     "0744d68c3f",
-     "f3e59b6c56"
-    ]
-   },
-   "heads": [
-    "North Korea criticizes Japan over national security strategy",
-    "Serbia student movement nominates Dejan Soskic for prime minister",
-    "Representative Raskin launches investigation into several Trump allies",
-    "China considers rare earth export ban over US chip curbs",
-    "Court ruling reveals FBI broke domestic surveillance program rules",
-    "Supreme Court adds defamation case involving Donald Trump to calendar",
-    "US military kills two people in Caribbean boat strike",
-    "UK renews calls for Jimmy Lai release after hospital report",
-    "Hezbollah supporters block Beirut airport access and roads",
-    "Santiago governor calls for Anglo American mining licence revocation",
-    "Greek court orders detention of prime minister's former aide",
-    "Finnish air force shoots down drone in airspace",
-    "Trump will sign farm bill after SNAP cuts delayed",
-    "France brings 2027 presidential election forward to April",
-    "Department of Homeland Security fires ICE officer in Maine",
-    "Six people arrested in Panama over deaths of two Americans",
-    "US new home sales hit four-year low in November",
-    "Russian strike damages Kyiv residential buildings and a school",
-    "SpaceX limits Starlink internet service in Ukraine over drone use",
-    "UAE investors leave Trump family crypto venture",
-    "US and China agree to six month trade truce extension",
-    "President Trump considers chip export bill passed by Congress",
-    "US ambassador warns Belgium over delayed F-35 jet purchase",
-    "American and five US residents detained after speedboat lands in Cuba",
-    "Three workers die in South Texas warehouse collapse",
-    "State Department revokes visas of twenty Guatemalan politicians",
-    "Donald Trump announces Russia Ukraine Christmas ceasefire in effect",
-    "Department of Justice seeks unredacted Texas voter roll"
-   ],
-   "asked_at": "2026-12-24T05:00:50.877250+00:00",
-   "test": false,
-   "msg_id": 1928,
-   "approved_by": "auto",
-   "approved_at": "2026-12-24T08:00:55.176865+00:00",
-   "dispatch_at": "2026-12-24T08:00:55.176871+00:00",
-   "dispatch_tries": 1,
-   "headlines": [
-    "Donald Trump announces Russia Ukraine Christmas ceasefire in effect",
-    "Russian strike damages Kyiv residential buildings and a school",
-    "Finnish air force shoots down drone in airspace",
-    "SpaceX limits Starlink internet service in Ukraine over drone use",
-    "US military kills two people in Caribbean boat strike",
-    "Hezbollah supporters block Beirut airport access and roads",
-    "Trump will sign farm bill after SNAP cuts delayed",
-    "Representative Raskin launches investigation into several Trump allies",
-    "Court ruling reveals FBI broke domestic surveillance program rules",
-    "Supreme Court adds defamation case involving Donald Trump to calendar",
-    "President Trump considers chip export bill passed by Congress",
-    "Department of Justice seeks unredacted Texas voter roll",
-    "Department of Homeland Security fires ICE officer in Maine",
-    "US new home sales hit four-year low in November",
-    "China considers rare earth export ban over US chip curbs",
-    "US and China agree to six month trade truce extension",
-    "France brings 2027 presidential election forward to April",
-    "Serbia student movement nominates Dejan Soskic for prime minister",
-    "UK renews calls for Jimmy Lai release after hospital report",
-    "State Department revokes visas of twenty Guatemalan politicians",
-    "Santiago governor calls for Anglo American mining licence revocation",
-    "Greek court orders detention of prime minister's former aide",
-    "Six people arrested in Panama over deaths of two Americans",
-    "UAE investors leave Trump family crypto venture",
-    "US ambassador warns Belgium over delayed F-35 jet purchase",
-    "American and five US residents detained after speedboat lands in Cuba",
-    "North Korea criticizes Japan over national security strategy",
-    "Three workers die in South Texas warehouse collapse"
-   ],
-   "done": {
-    "tt1": true,
-    "log1": true,
-    "tt2": true,
-    "log2": true,
-    "tt3": true,
-    "log3": true
-   }
-  },
   "2026-12-24": {
    "status": "built",
    "plan": {
@@ -21208,6 +20996,187 @@
     "tt2": true,
     "tt3": true
    }
+  },
+  "2026-12-31": {
+   "status": "building",
+   "plan": {
+    "parts": [
+     {
+      "name": "WAR & CONFLICT",
+      "tag": "#warnews",
+      "stories": [
+       1,
+       4,
+       7,
+       10,
+       12,
+       17,
+       18,
+       15
+      ],
+      "hook": "US weighs Iran strikes. Lebanon UN troops exit.",
+      "title": "US considers new Iran strikes and evacuates Cuba",
+      "question": "Will the US proceed with new military strikes against Iran?",
+      "hashtags": [
+       "#conflict",
+       "#middleeast"
+      ],
+      "tags": [
+       "iran strikes",
+       "cuba evacuation",
+       "un peacekeepers",
+       "hezbollah",
+       "military action",
+       "us foreign policy"
+      ],
+      "of": 3
+     },
+     {
+      "name": "US NEWS",
+      "tag": "#usnews",
+      "stories": [
+       9,
+       14,
+       16,
+       6,
+       20,
+       21,
+       22,
+       23,
+       19
+      ],
+      "hook": "US sets tariff hikes. California courts reject clemency.",
+      "title": "US sets auto and steel tariffs as California blocks clemency",
+      "question": "How will the new tariffs impact the Canadian economy?",
+      "hashtags": [
+       "#ustrade",
+       "#useconomy"
+      ],
+      "tags": [
+       "us tariffs",
+       "canadian trade",
+       "federal planning",
+       "medicaid cuts",
+       "lee zeldin",
+       "california politics"
+      ],
+      "of": 3
+     },
+     {
+      "name": "WORLD NEWS",
+      "tag": "#worldnews",
+      "stories": [
+       2,
+       5,
+       8,
+       11,
+       13
+      ],
+      "hook": "Turkey bus crash kills 23. Avalanche hits Kashmir.",
+      "title": "Bus crash in Turkey kills 23 and avalanche hits Kashmir",
+      "question": "",
+      "hashtags": [
+       "#worldnews",
+       "#tragedy"
+      ],
+      "tags": [
+       "turkey bus crash",
+       "kashmir avalanche",
+       "jeffrey epstein",
+       "hungary crime",
+       "hunger strike",
+       "international news"
+      ],
+      "of": 3
+     }
+    ],
+    "dropped": [
+     {
+      "n": 3,
+      "why": "Minor diplomatic praise of peacekeepers"
+     }
+    ],
+    "ids": [
+     "52df9ad0d5",
+     "9904184168",
+     "2310b05e26",
+     "d703e32334",
+     "2a553b7814",
+     "b5399e1dd5",
+     "eeb890b51f",
+     "7d9ea583c8",
+     "316712e018",
+     "a544bfa93f",
+     "39a0e7262f",
+     "478da92b9c",
+     "badc2bed23",
+     "993ff2bd5d",
+     "05610311f6",
+     "53b81e81f3",
+     "03d054c849",
+     "3ccf670547",
+     "789b54415f",
+     "1e3b084635",
+     "5bb19c09f2",
+     "e0b1bcd454",
+     "20d2588db0"
+    ]
+   },
+   "heads": [
+    "Donald Trump considers new military strikes against Iran",
+    "Bus crash on icy road in Turkey kills 23 people",
+    "UN chief Antonio Guterres praises UN peacekeepers in Lebanon",
+    "Hezbollah supporters block roads and burn tyres in Beirut",
+    "Hungarian police arrest man after nine year old Roma girl shot and killed",
+    "Federal Planning Board Holds Unusual New Year Eve Meeting On Trump Projects",
+    "UN peacekeepers begin withdrawing from southern Lebanon after 48 years",
+    "Avalanche strikes remote Himalayan community in Kashmir",
+    "US administration sets fifty percent tariffs on Canadian autos and steel",
+    "US Embassy in Cuba issues security alert after strikes",
+    "US investigators detail Jeffrey Epstein trafficking allegations involving New Mexico ranch",
+    "Cuban dissident Manuel Cuesta Morua disappears following US strikes in Havana",
+    "Palestinian-American Hatem Mohtaseb starts hunger strike in Israeli detention",
+    "Trump announces 15 percent tariff on refined copper imports",
+    "Trump considers new military strikes against Iran following meeting",
+    "US Central Command announces nearly 475 million dollars in Iranian cryptocurrency seizures in 2026",
+    "Cuba releases opposition leader Manuel Cuesta Morua",
+    "US works to evacuate citizens stranded in Cuba after strike",
+    "Marjorie Taylor Greene criticizes Donald Trump over world actions",
+    "House Democrats plan Monday vote to reverse Medicaid cuts",
+    "Trump names Lee Zeldin acting US ambassador to United Nations",
+    "California Governor Gavin Newsom opts state into federal program",
+    "California Supreme Court rejects Governor Newsom death row clemency bid"
+   ],
+   "asked_at": "2027-01-01T05:00:48.222058+00:00",
+   "test": false,
+   "approved_by": "auto",
+   "approved_at": "2027-01-01T05:00:48.222081+00:00",
+   "dispatch_at": "2027-01-01T05:00:48.222083+00:00",
+   "dispatch_tries": 1,
+   "headlines": [
+    "Donald Trump considers new military strikes against Iran",
+    "Hezbollah supporters block roads and burn tyres in Beirut",
+    "UN peacekeepers begin withdrawing from southern Lebanon after 48 years",
+    "US Embassy in Cuba issues security alert after strikes",
+    "Cuban dissident Manuel Cuesta Morua disappears following US strikes in Havana",
+    "Cuba releases opposition leader Manuel Cuesta Morua",
+    "US works to evacuate citizens stranded in Cuba after strike",
+    "Trump considers new military strikes against Iran following meeting",
+    "US administration sets fifty percent tariffs on Canadian autos and steel",
+    "Trump announces 15 percent tariff on refined copper imports",
+    "US Central Command announces nearly 475 million dollars in Iranian cryptocurrency seizures in 2026",
+    "Federal Planning Board Holds Unusual New Year Eve Meeting On Trump Projects",
+    "House Democrats plan Monday vote to reverse Medicaid cuts",
+    "Trump names Lee Zeldin acting US ambassador to United Nations",
+    "California Governor Gavin Newsom opts state into federal program",
+    "California Supreme Court rejects Governor Newsom death row clemency bid",
+    "Marjorie Taylor Greene criticizes Donald Trump over world actions",
+    "Bus crash on icy road in Turkey kills 23 people",
+    "Hungarian police arrest man after nine year old Roma girl shot and killed",
+    "Avalanche strikes remote Himalayan community in Kashmir",
+    "US investigators detail Jeffrey Epstein trafficking allegations involving New Mexico ranch",
+    "Palestinian-American Hatem Mohtaseb starts hunger strike in Israeli detention"
+   ]
   }
  },
  "run_once_done": [
