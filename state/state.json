@@ -9946,23 +9946,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-29T20:16:39.208524+00:00",
-   [
-    "34",
-    "abduction",
-    "aid",
-    "attack",
-    "behead",
-    "church",
-    "found",
-    "group",
-    "least",
-    "men",
-    "mozambiqu"
-   ],
-   "bf6ba279bb"
-  ],
-  [
    "2026-12-29T20:47:59.325835+00:00",
    [
     "adam",
@@ -12817,17 +12800,13 @@
    "4279fc2c71"
   ]
  ],
- "last_draft_at": "2027-01-01T20:00:44.884496+00:00",
+ "last_draft_at": "2027-01-01T20:15:35.318571+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 13,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-01T19:46:01.308923+00:00",
  "run_log": [
-  "01-01 17:57:35 run start",
-  "01-01 17:57:58 listening 11 min",
-  "01-01 18:09:16 listening done",
-  "01-01 18:09:16 run end after 701 s",
   "01-01 18:09:42 run start",
   "01-01 18:09:53 listening 11 min",
   "01-01 18:21:18 listening done",
@@ -12863,7 +12842,11 @@
   "01-01 20:00:44 run start",
   "01-01 20:01:17 listening 11 min",
   "01-01 20:12:11 listening done",
-  "01-01 20:12:11 run end after 687 s"
+  "01-01 20:12:11 run end after 687 s",
+  "01-01 20:15:35 run start",
+  "01-01 20:15:45 listening 11 min",
+  "01-01 20:27:04 listening done",
+  "01-01 20:27:04 run end after 689 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
