@@ -8510,11 +8510,97 @@
     "shares": 0
    },
    "stats_at": "2027-01-01T02:47:24.165313+00:00"
+  },
+  "20d2588db0": {
+   "id": "20d2588db0",
+   "headline": "California Supreme Court rejects Governor Newsom death row clemency bid",
+   "summary": "Governor Gavin Newsom's proposal to grant clemency to 548 convicted murderers on California's death row failed after a majority of the state Supreme Court justices did not support the plan. Meanwhile, severe storms brought heavy rain and blizzards across the state, resulting in at least one death.",
+   "label": "US POLITICS",
+   "hook": "",
+   "key_points": [
+    "The proposal aimed to affect 548 convicted murderers on death row.",
+    "Storms caused problems and rescues throughout California."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#California",
+    "#USPolitics",
+    "#SupremeCourt"
+   ],
+   "sources": [
+    "NBC News",
+    "UPI"
+   ],
+   "link": "https://www.nbcnews.com/news/us-news/newsoms-bid-commute-death-sentences-fails-california-supreme-court-rcna617317",
+   "links": [
+    [
+     "NBC News",
+     "https://www.nbcnews.com/news/us-news/newsoms-bid-commute-death-sentences-fails-california-supreme-court-rcna617317"
+    ],
+    [
+     "UPI",
+     "https://www.upi.com/Top_News/US/2026/12/31/california-storms-body-recovered/6241798745038/"
+    ]
+   ],
+   "bg": {
+    "type": "people",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/COP31_-_Gavin_Newsom_06.jpg/1280px-COP31_-_Gavin_Newsom_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Xuthoria / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 10,
+      "shows": "Gavin Newsom pointing and talking"
+     }
+    ]
+   },
+   "img_post": {
+    "headline": "California Supreme Court rejects Governor Newsom death row clemency bid",
+    "people": [
+     "Gavin Newsom"
+    ],
+    "image_query": "Supreme Court building",
+    "image_queries": [
+     "California State Capitol",
+     "death row prison fence",
+     "storm damaged road",
+     "snow covered highway"
+    ],
+    "image_style": "scene",
+    "location": "California, US",
+    "nearby_city": "Sacramento, California",
+    "event_query": "California Supreme Court building",
+    "topic_photo": "judge gavel",
+    "label": "US POLITICS",
+    "action_subject": "courtroom",
+    "news_time": "2026-12-31T21:44:05+00:00"
+   },
+   "created_at": "2027-01-01T03:17:20.069169+00:00",
+   "news_time": "2026-12-31T21:44:05+00:00",
+   "news_latest": "2027-01-01T03:06:15+00:00",
+   "importance": 7,
+   "caption": "California Supreme Court rejects Governor Newsom death row clemency bid\n\nGovernor Gavin Newsom's proposal to grant clemency to 548 convicted murderers on California's death row failed after a majority of the state Supreme Court justices did not support the plan. Meanwhile, severe storms brought heavy rain and blizzards across the state, resulting in at least one death.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#California #USPolitics #SupremeCourt #7SeasNews",
+   "photo_line": "📷 10/10 Gavin Newsom pointing and talking",
+   "status": "posted",
+   "tg_message_id": 2169,
+   "tg_file_id": "AgACAgUAAxkDAAIIeWs3GsEq8yyC79WVi509O9X8I6CoAAJJE2sbJv-5VVV2RH-nxon5AQADAgADdwADPQQ",
+   "queued_at": "2027-01-01T03:17:22.203456+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2027-01-01T03:17:22.203486+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122125603173548584",
+   "posted_at": "2027-01-01T03:17:22.486394+00:00",
+   "log_text": "⚠️ <b>Published, but it looks like an earlier post</b>\n\n<b>California Supreme Court rejects Governor Newsom death row clemency bid</b>\nEarlier: <i>California Governor Gavin Newsom opts state into federal program</i>\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122125603173548584\">Open on Facebook</a>\nSame news? Tap 🗑 Delete.",
+   "log_chat": "8136351758",
+   "log_msg_id": 2170,
+   "log_photo": false,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122125603173548584_1196411639805732"
   }
  },
  "seen_links": [
-  "https://www.euronews.com/2026/12/15/more-than-50-injured-in-explosion-at-village-festival-in-colombia",
-  "https://www.upi.com/Top_News/World-News/2026/12/15/pope-leo-world-peace-day-ai-message/5661797350369/",
   "https://www.cbsnews.com/news/pope-leo-warns-ai-warfare/",
   "https://thehill.com/homenews/senate/6281893-shaheen-accuses-trump-putin-manipulation/",
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-g20-putin-xi-dinner-mar-a-lago-b3102748.html",
@@ -10512,7 +10598,9 @@
   "https://www.independent.co.uk/news/world/americas/us-politics/trump-tucker-carlson-war-porn-iran-report-b3110836.html",
   "https://www.foxnews.com/politics/california-gov-gavin-newsom-opts-state-trump-federal-scholarship-tax-credit-program",
   "https://www.newsweek.com/california-opts-into-1700-school-tax-credit-map-shows-holdout-states-12907808",
-  "https://www.independent.co.uk/news/world/americas/gavin-newsom-democrats-california-josh-shapiro-republicans-b3110899.html"
+  "https://www.independent.co.uk/news/world/americas/gavin-newsom-democrats-california-josh-shapiro-republicans-b3110899.html",
+  "https://www.nbcnews.com/news/us-news/newsoms-bid-commute-death-sentences-fails-california-supreme-court-rcna617317",
+  "https://www.upi.com/Top_News/US/2026/12/31/california-storms-body-recovered/6241798745038/"
  ],
  "recent_topics": [
   [
@@ -13563,19 +13651,51 @@
     "trump"
    ],
    "e0b1bcd454"
+  ],
+  [
+   "2027-01-01T03:17:22.203295+00:00",
+   [
+    "alert",
+    "all",
+    "bid",
+    "blanket",
+    "body",
+    "california",
+    "choic",
+    "commut",
+    "court",
+    "credit",
+    "death",
+    "democrat",
+    "divid",
+    "fail",
+    "federal",
+    "gavin",
+    "gov",
+    "most",
+    "newsom",
+    "opt",
+    "program",
+    "recover",
+    "scholarship",
+    "school",
+    "sentenc",
+    "stat",
+    "storm",
+    "suprem",
+    "tax",
+    "trump"
+   ],
+   "20d2588db0"
   ]
  ],
- "last_draft_at": "2027-01-01T03:00:49.069711+00:00",
+ "last_draft_at": "2027-01-01T03:15:41.219710+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-01T02:47:24.165313+00:00",
  "run_log": [
-  "01-01 00:57:25 listening done",
-  "01-01 00:57:25 run end after 691 s",
-  "01-01 01:12:19 run start",
-  "01-01 01:12:29 listening 11 min",
   "01-01 01:21:11 run start",
   "01-01 01:21:12 listening 11 min",
   "01-01 01:32:55 listening done",
@@ -13611,12 +13731,15 @@
   "01-01 03:00:48 run start",
   "01-01 03:00:57 listening 11 min",
   "01-01 03:12:16 listening done",
-  "01-01 03:12:16 run end after 687 s"
+  "01-01 03:12:16 run end after 687 s",
+  "01-01 03:15:40 run start",
+  "01-01 03:17:36 listening 10 min",
+  "01-01 03:27:13 listening done",
+  "01-01 03:27:13 run end after 693 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://upload.wikimedia.org/wikipedia/commons/8/82/Robert_F._Kennedy_Department_of_Justice_Building%2C_Washington%2C_D.C.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Visits_the_Boeing_Aerospace_factory_in_Berkley%2C_Missouri_on_June_5%2C_2024%2C_for_an_informal_ceremony_of_the_first_delivery_of_the_F-15EX_fighter_jet_aircraft_to_be_flown_to_the_Portland_Air_National_Guard_Base_in_Portland%2C_Oregon_-_12.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/7/78/In_preparation_for_the_Derek_Chauvin_trial%2C_security_fencing_surrounds_the_US_District_Court_building_in_downtown_Minneapolis%2C_Minnesota_%2851002818133%29.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Downtown_Washington_DC_and_DCA.jpg/1920px-Downtown_Washington_DC_and_DCA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -13655,7 +13778,8 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Voters_receive_ballots_at_a_polling_station_in_Washington_DC%2C_5_Nov._2024.jpg/1920px-Voters_receive_ballots_at_a_polling_station_in_Washington_DC%2C_5_Nov._2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Lee_Zeldin_%2855510980159%29.jpg/1280px-Lee_Zeldin_%2855510980159%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Stanford_University_campus_in_2016.jpg/1920px-Stanford_University_campus_in_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Governor_of_California_Gavin_Newsom_%28cropped_3x4%29.jpg/1280px-Governor_of_California_Gavin_Newsom_%28cropped_3x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Governor_of_California_Gavin_Newsom_%28cropped_3x4%29.jpg/1280px-Governor_of_California_Gavin_Newsom_%28cropped_3x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/COP31_-_Gavin_Newsom_06.jpg/1280px-COP31_-_Gavin_Newsom_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -17726,36 +17850,6 @@
    "university campus"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Voting_booth_at_the_Madison_Parish_Courthouse.jpg/1920px-Voting_booth_at_the_Madison_Parish_Courthouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|d0a8c3a1": {
-    "s": 6,
-    "w": "voting booth",
-    "p": ""
-   },
-   "https://live.staticflickr.com/3640/3547624867_2601ab85a7_b.jpg|d0a8c3a1": {
-    "s": 6,
-    "w": "United States Capitol building",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Cami%C3%B3n_de_Bomberos%2C_Santiago_A74181820240526.jpg/1920px-Cami%C3%B3n_de_Bomberos%2C_Santiago_A74181820240526.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|92b39e53": {
-    "s": 8,
-    "w": "fire truck",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Fire_truck_at_Ma%C3%AFdo_reunion.jpg/1920px-Fire_truck_at_Ma%C3%AFdo_reunion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|92b39e53": {
-    "s": 8,
-    "w": "fire truck",
-    "p": ""
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Capitol_Reflecting_Pool_%28September_2023%29_05.jpg/1920px-Capitol_Reflecting_Pool_%28September_2023%29_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|82704dd7": {
-    "s": 0,
-    "w": "National Mall scene in Washington",
-    "p": "shows National Mall, not Capitol Reflecting Pool or House chamber"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Russell_Senate_Office_Building_and_Dirksen_Senate_Office_Building_-_Washington_D.C..jpg/1920px-Russell_Senate_Office_Building_and_Dirksen_Senate_Office_Building_-_Washington_D.C..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|82704dd7": {
-    "s": 7,
-    "w": "Russell Senate Office Building",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Mankato_Federal_Courthouse_%26_Post_Office.jpg/1920px-Mankato_Federal_Courthouse_%26_Post_Office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|38d0316d": {
     "s": 5,
     "w": "Historic brick federal building",
@@ -20225,6 +20319,36 @@
     "s": 10,
     "w": "Gavin Newsom official portrait",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/A_courtroom_at_the_Cherokee_County_Courthouse_in_North_Carolina%2C_United_States_02.jpg/1920px-A_courtroom_at_the_Cherokee_County_Courthouse_in_North_Carolina%2C_United_States_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|72ed3413|2": {
+    "s": 6,
+    "w": "empty courtroom interior",
+    "p": "generic courtroom, not California Supreme Court"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1920px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|72ed3413|2": {
+    "s": 0,
+    "w": "US Supreme Court building",
+    "p": "Wrong court building (US Supreme Court instead of California Supreme Court)"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/COP31_-_Gavin_Newsom_06.jpg/1280px-COP31_-_Gavin_Newsom_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Gavin Newsom": {
+    "s": 10,
+    "w": "Gavin Newsom pointing and talking",
+    "p": ""
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg|72ed3413|2": {
+    "s": 0,
+    "w": "US Supreme Court building",
+    "p": "shows US Supreme Court instead of California Supreme Court"
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1920px-Exterior_of_Supreme_Court_Building_20240601.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|72ed3413|2": {
+    "s": 0,
+    "w": "US Supreme Court building",
+    "p": "wrong state (shows US Supreme Court instead of California Supreme Court)"
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/1/1d/E._Barrett_Prettyman_United_States_Courthouse_-_2026_%2855266857098%29.jpg|72ed3413|2": {
+    "s": 0,
+    "w": "E. Barrett Prettyman United States Court",
+    "p": "wrong city/state, courthouse is in Washington DC not California"
    }
   }
  },
@@ -20236,10 +20360,10 @@
   "2026-12-28": 20,
   "2026-12-29": 22,
   "2026-12-30": 24,
-  "2026-12-31": 22
+  "2026-12-31": 23
  },
- "last_auto_at": "2027-01-01T01:58:42.491205+00:00",
- "last_post_at": "2027-01-01T01:58:47.967993+00:00",
+ "last_auto_at": "2027-01-01T03:17:22.486394+00:00",
+ "last_post_at": "2027-01-01T03:17:27.395622+00:00",
  "reels_count": {
   "2026-12-25": 3,
   "2026-12-26": 3,
