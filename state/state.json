@@ -7926,9 +7926,6 @@
   }
  },
  "seen_links": [
-  "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-doral-resort-leaders-stay.html",
-  "https://www.washingtonexaminer.com/news/house/4835022/mike-johnson-pulls-fisa-vote-amid-freedom-caucus-revolt-warrant-requirement/",
-  "https://thehill.com/homenews/house/6282500-house-gop-punts-fisa-vote/",
   "https://thehill.com/homenews/house/6282356-house-freedom-caucus-fisa-702-extension-criticism/",
   "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/",
   "https://www.upi.com/Top_News/World-News/2026/12/15/ukraine-prisoner-swap-russia/3851797360053/",
@@ -9925,7 +9922,10 @@
   "https://www.washingtonexaminer.com/policy/technology/4849694/china-ai-draft-law-extreme-risks/",
   "https://thehill.com/policy/international/6311419-china-ai-strict-controls-draft-law/",
   "https://www.nbcnews.com/news/us-news/three-hospitalized-truck-explodes-new-york-city-rcna617370",
-  "https://www.newsweek.com/box-truck-explosion-manhattan-east-village-new-years-day-12910329"
+  "https://www.newsweek.com/box-truck-explosion-manhattan-east-village-new-years-day-12910329",
+  "https://www.independent.co.uk/news/world/americas/us-politics/cuba-military-drones-china-congress-briefing-trump-b3111124.html",
+  "https://www.foxnews.com/world/declassified-intelligence-reveals-cubas-aerial-maritime-drone-buildup-us-strikes",
+  "https://news.sky.com/story/us-intelligence-did-not-believe-there-was-imminent-threat-from-cuban-drones-before-havana-airstrike-13629086"
  ],
  "recent_topics": [
   [
@@ -12782,19 +12782,43 @@
     "york"
    ],
    "skipped"
+  ],
+  [
+   "2027-01-01T17:57:58.569806+00:00",
+   [
+    "aerial",
+    "airstrik",
+    "believ",
+    "buildup",
+    "capability",
+    "chief",
+    "cuba",
+    "cuban",
+    "declassifi",
+    "did",
+    "dron",
+    "grow",
+    "havana",
+    "imminent",
+    "intelligenc",
+    "maritim",
+    "pos",
+    "reveal",
+    "strik",
+    "ther",
+    "threat",
+    "warn"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2027-01-01T17:45:58.967473+00:00",
+ "last_draft_at": "2027-01-01T17:57:35.702565+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 13,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-01T17:45:34.149197+00:00",
  "run_log": [
-  "01-01 15:30:43 run start",
-  "01-01 15:31:15 listening 11 min",
-  "01-01 15:42:09 listening done",
-  "01-01 15:42:09 run end after 685 s",
   "01-01 15:46:16 run start",
   "01-01 15:47:32 listening 10 min",
   "01-01 15:58:01 listening done",
@@ -12830,7 +12854,11 @@
   "01-01 17:45:33 run start",
   "01-01 17:47:25 listening 10 min",
   "01-01 17:57:08 listening done",
-  "01-01 17:57:08 run end after 694 s"
+  "01-01 17:57:08 run end after 694 s",
+  "01-01 17:57:35 run start",
+  "01-01 17:57:58 listening 11 min",
+  "01-01 18:09:16 listening done",
+  "01-01 18:09:16 run end after 701 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
