@@ -8406,12 +8406,107 @@
     "shares": 0
    },
    "stats_at": "2027-01-01T01:45:36.994600+00:00"
+  },
+  "e0b1bcd454": {
+   "id": "e0b1bcd454",
+   "headline": "California Governor Gavin Newsom opts state into federal program",
+   "summary": "California Governor Gavin Newsom has opted the state into a federal tax credit scholarship program launching on January 1. Private donations can qualify for federal tax credits of up to $1,700 per taxpayer.",
+   "label": "US POLITICS",
+   "hook": "Will other holdout states decide to join this federal school choice program?",
+   "key_points": [
+    "The program is set to launch on January 1.",
+    "California's governor insists the move is not a voucher.",
+    "The program features federal tax credits of up to $1,700."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#USPolitics",
+    "#SchoolChoice",
+    "#California"
+   ],
+   "sources": [
+    "Fox News",
+    "Newsweek",
+    "The Independent"
+   ],
+   "link": "https://www.foxnews.com/politics/california-gov-gavin-newsom-opts-state-trump-federal-scholarship-tax-credit-program",
+   "links": [
+    [
+     "Fox News",
+     "https://www.foxnews.com/politics/california-gov-gavin-newsom-opts-state-trump-federal-scholarship-tax-credit-program"
+    ],
+    [
+     "Newsweek",
+     "https://www.newsweek.com/california-opts-into-1700-school-tax-credit-map-shows-holdout-states-12907808"
+    ],
+    [
+     "The Independent",
+     "https://www.independent.co.uk/news/world/americas/gavin-newsom-democrats-california-josh-shapiro-republicans-b3110899.html"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Stanford_University_campus_in_2016.jpg/1920px-Stanford_University_campus_in_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Frank Schulenburg / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 7,
+      "shows": "Stanford University campus building"
+     }
+    ],
+    "file_photo": true,
+    "inset": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Governor_of_California_Gavin_Newsom_%28cropped_3x4%29.jpg/1280px-Governor_of_California_Gavin_Newsom_%28cropped_3x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Charles Ommanney – Office of the Governor of California / Wikimedia Commons (Public domain)",
+     "short": "WIKIMEDIA COMMONS",
+     "score": 10,
+     "shows": "Gavin Newsom official portrait"
+    }
+   },
+   "img_post": {
+    "headline": "California Governor Gavin Newsom opts state into federal program",
+    "people": [
+     "Gavin Newsom"
+    ],
+    "image_query": "California state capitol",
+    "image_queries": [
+     "California state capitol",
+     "classroom students learning",
+     "school building exterior",
+     "textbooks and supplies"
+    ],
+    "image_style": "scene",
+    "location": "California, US",
+    "nearby_city": "Sacramento, California",
+    "event_query": "California school choice program",
+    "topic_photo": "classroom students learning",
+    "label": "US POLITICS",
+    "action_subject": "",
+    "news_time": "2027-01-01T00:22:52+00:00"
+   },
+   "created_at": "2027-01-01T01:58:39.367210+00:00",
+   "news_time": "2027-01-01T00:22:52+00:00",
+   "news_latest": "2027-01-01T01:50:40+00:00",
+   "importance": 6,
+   "caption": "California Governor Gavin Newsom opts state into federal program\n\nCalifornia Governor Gavin Newsom has opted the state into a federal tax credit scholarship program launching on January 1. Private donations can qualify for federal tax credits of up to $1,700 per taxpayer.\n\n💬 Will other holdout states decide to join this federal school choice program?\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USPolitics #SchoolChoice #California #7SeasNews",
+   "photo_line": "📷 7/10 Stanford University campus building · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 2168,
+   "tg_file_id": "AgACAgUAAxkDAAIIeGs3CFEOQz_vBBebDF8sTEDRPMyEAAI9E2sbJv-5VeVwPFEWAw6mAQADAgADdwADPQQ",
+   "queued_at": "2027-01-01T01:58:42.129618+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2027-01-01T01:58:42.129635+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122125592853548584",
+   "posted_at": "2027-01-01T01:58:42.491205+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122125592853548584_1179994061505960"
   }
  },
  "seen_links": [
-  "https://www.nbcnews.com/news/us-news/gov-kathy-hochul-boosts-subway-security-concerns-nyc-violence-rcna614709",
-  "https://thehill.com/homenews/state-watch/6281439-hochul-pledges-subway-safety/",
-  "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss",
   "https://www.euronews.com/2026/12/15/more-than-50-injured-in-explosion-at-village-festival-in-colombia",
   "https://www.upi.com/Top_News/World-News/2026/12/15/pope-leo-world-peace-day-ai-message/5661797350369/",
   "https://www.cbsnews.com/news/pope-leo-warns-ai-warfare/",
@@ -10408,7 +10503,10 @@
   "https://www.foxnews.com/politics/state-department-fires-aide-ali-motamedi-turning-point-appearance-john-mcentee",
   "https://www.washingtonexaminer.com/news/white-house/4849337/state-department-fires-associate-john-mcentee-tpusa/",
   "https://thehill.com/homenews/administration/6311229-trump-rebukes-carlson-claims-iran-war/",
-  "https://www.independent.co.uk/news/world/americas/us-politics/trump-tucker-carlson-war-porn-iran-report-b3110836.html"
+  "https://www.independent.co.uk/news/world/americas/us-politics/trump-tucker-carlson-war-porn-iran-report-b3110836.html",
+  "https://www.foxnews.com/politics/california-gov-gavin-newsom-opts-state-trump-federal-scholarship-tax-credit-program",
+  "https://www.newsweek.com/california-opts-into-1700-school-tax-credit-map-shows-holdout-states-12907808",
+  "https://www.independent.co.uk/news/world/americas/gavin-newsom-democrats-california-josh-shapiro-republicans-b3110899.html"
  ],
  "recent_topics": [
   [
@@ -13433,19 +13531,41 @@
     "watch"
    ],
    "skipped"
+  ],
+  [
+   "2027-01-01T01:58:42.129495+00:00",
+   [
+    "1700",
+    "california",
+    "choic",
+    "credit",
+    "democrat",
+    "divid",
+    "federal",
+    "gavin",
+    "gov",
+    "holdout",
+    "map",
+    "newsom",
+    "opt",
+    "program",
+    "scholarship",
+    "school",
+    "show",
+    "stat",
+    "tax",
+    "trump"
+   ],
+   "e0b1bcd454"
   ]
  ],
- "last_draft_at": "2027-01-01T01:46:05.871530+00:00",
+ "last_draft_at": "2027-01-01T01:58:12.114155+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-01T01:45:36.994600+00:00",
  "run_log": [
-  "12-31 23:27:10 listening done",
-  "12-31 23:27:10 run end after 693 s",
-  "12-31 23:30:37 run start",
-  "12-31 23:31:10 listening 11 min",
   "12-31 23:42:04 listening done",
   "12-31 23:42:04 run end after 687 s",
   "12-31 23:45:37 run start",
@@ -13481,13 +13601,15 @@
   "01-01 01:45:36 run start",
   "01-01 01:46:20 listening 11 min",
   "01-01 01:57:13 listening done",
-  "01-01 01:57:13 run end after 696 s"
+  "01-01 01:57:13 run end after 696 s",
+  "01-01 01:58:11 run start",
+  "01-01 01:58:57 listening 11 min",
+  "01-01 02:09:52 listening done",
+  "01-01 02:09:52 run end after 700 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://live.staticflickr.com/4834/45411676915_c2b96da5f1_b.jpg",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Donald_Trump_August_19%2C_2015_rotated.jpg/1280px-Donald_Trump_August_19%2C_2015_rotated.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/8/82/Robert_F._Kennedy_Department_of_Justice_Building%2C_Washington%2C_D.C.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Visits_the_Boeing_Aerospace_factory_in_Berkley%2C_Missouri_on_June_5%2C_2024%2C_for_an_informal_ceremony_of_the_first_delivery_of_the_F-15EX_fighter_jet_aircraft_to_be_flown_to_the_Portland_Air_National_Guard_Base_in_Portland%2C_Oregon_-_12.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://upload.wikimedia.org/wikipedia/commons/7/78/In_preparation_for_the_Derek_Chauvin_trial%2C_security_fencing_surrounds_the_US_District_Court_building_in_downtown_Minneapolis%2C_Minnesota_%2851002818133%29.jpg",
@@ -13525,7 +13647,9 @@
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Skyline_of_Vedado_Neighborhood_in_Havana%2C_Cuba.jpg/1920px-Skyline_of_Vedado_Neighborhood_in_Havana%2C_Cuba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://live.staticflickr.com/3640/3547624867_2601ab85a7_b.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Voters_receive_ballots_at_a_polling_station_in_Washington_DC%2C_5_Nov._2024.jpg/1920px-Voters_receive_ballots_at_a_polling_station_in_Washington_DC%2C_5_Nov._2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Lee_Zeldin_%2855510980159%29.jpg/1280px-Lee_Zeldin_%2855510980159%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Lee_Zeldin_%2855510980159%29.jpg/1280px-Lee_Zeldin_%2855510980159%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Stanford_University_campus_in_2016.jpg/1920px-Stanford_University_campus_in_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Governor_of_California_Gavin_Newsom_%28cropped_3x4%29.jpg/1280px-Governor_of_California_Gavin_Newsom_%28cropped_3x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ],
   "pools": {
    "donald trump": {
@@ -14086,7 +14210,7 @@
     "v": 2
    },
    "gavin newsom": {
-    "t": "2026-12-14T22:31:09.911968+00:00",
+    "t": "2027-01-01T01:58:37.902769+00:00",
     "photos": [
      {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Governor_of_California_Gavin_Newsom_%28cropped_3x4%29.jpg/1280px-Governor_of_California_Gavin_Newsom_%28cropped_3x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -14101,6 +14225,13 @@
       "only": true
      },
      {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Governor_of_California_Gavin_Newsom_%28cropped_3x4%29_%282%29.jpg/1280px-Governor_of_California_Gavin_Newsom_%28cropped_3x4%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Charles Ommanney – Office of the Governor of California / Wikimedia Commons (Public domain)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Governor_of_California_Gavin_Newsom%2C_2026_Official_Portrait_2.jpg/1280px-Governor_of_California_Gavin_Newsom%2C_2026_Official_Portrait_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Charles Ommanney – Office of the Governor of California / Wikimedia Commons (Public domain)",
       "short": "WIKIMEDIA COMMONS",
@@ -14108,14 +14239,7 @@
       "only": true
      },
      {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/COP31_-_Gavin_Newsom_04.jpg/1280px-COP31_-_Gavin_Newsom_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Xuthoria / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/COP31_-_Gavin_Newsom_06.jpg/1280px-COP31_-_Gavin_Newsom_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/COP31_-_Gavin_Newsom_13.jpg/1280px-COP31_-_Gavin_Newsom_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Xuthoria / Wikimedia Commons (CC BY-SA 4.0)",
       "short": "WIKIMEDIA COMMONS",
       "portrait": true,
@@ -14129,27 +14253,6 @@
       "only": true
      },
      {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Governor_of_California_Gavin_Newsom_%28cropped_3x4%29_%282%29.jpg/1280px-Governor_of_California_Gavin_Newsom_%28cropped_3x4%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Charles Ommanney – Office of the Governor of California / Wikimedia Commons (Public domain)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/COP31_-_Gavin_Newsom_08.jpg/1280px-COP31_-_Gavin_Newsom_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Xuthoria / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/COP31_-_Gavin_Newsom_05.jpg/1280px-COP31_-_Gavin_Newsom_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Xuthoria / Wikimedia Commons (CC BY-SA 4.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "portrait": true,
-      "only": true
-     },
-     {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Gavin_Newsom_by_Gage_Skidmore_%283x4b%29.jpg/1280px-Gavin_Newsom_by_Gage_Skidmore_%283x4b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Gage Skidmore / Wikimedia Commons (CC BY-SA 3.0)",
       "short": "WIKIMEDIA COMMONS",
@@ -14157,14 +14260,35 @@
       "only": true
      },
      {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Gavin_Newsom_%2843921321124%29.jpg/1280px-Gavin_Newsom_%2843921321124%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Daniel Nesbitt / Wikimedia Commons (CC BY-SA 2.0)",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/COP31_-_Gavin_Newsom_03.jpg/1280px-COP31_-_Gavin_Newsom_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Xuthoria / Wikimedia Commons (CC BY-SA 4.0)",
       "short": "WIKIMEDIA COMMONS",
       "portrait": true,
       "only": true
      },
      {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/COP31_-_Gavin_Newsom_10.jpg/1280px-COP31_-_Gavin_Newsom_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/COP31_-_Gavin_Newsom_07.jpg/1280px-COP31_-_Gavin_Newsom_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Xuthoria / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/COP31_-_Gavin_Newsom_12.jpg/1280px-COP31_-_Gavin_Newsom_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Xuthoria / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/COP31_-_Gavin_Newsom_04.jpg/1280px-COP31_-_Gavin_Newsom_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Xuthoria / Wikimedia Commons (CC BY-SA 4.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "portrait": true,
+      "only": true
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/COP31_-_Gavin_Newsom_06.jpg/1280px-COP31_-_Gavin_Newsom_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "Xuthoria / Wikimedia Commons (CC BY-SA 4.0)",
       "short": "WIKIMEDIA COMMONS",
       "portrait": true,
@@ -17582,7 +17706,6 @@
    }
   },
   "recent_ideas": [
-   "california state capitol building",
    "military airplane",
    "mar-a-lago, florida",
    "emergency services of that city",
@@ -17593,19 +17716,10 @@
    "shipping containers",
    "military vehicles",
    "capitol hill",
-   "voters at polling station"
+   "voters at polling station",
+   "university campus"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Voters_in_queue_%283005537596%29.jpg/1920px-Voters_in_queue_%283005537596%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|d0a8c3a1": {
-    "s": 0,
-    "w": "people in a room",
-    "p": "Unrelated crowd photo, does not show a vote or Epstein files"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Ballot_Drop_Box_Boston.jpg/1920px-Ballot_Drop_Box_Boston.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|d0a8c3a1": {
-    "s": 0,
-    "w": "ballot drop box",
-    "p": "ballot box is unrelated to Congress vote on Epstein files"
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Voting_booth_at_the_Madison_Parish_Courthouse.jpg/1920px-Voting_booth_at_the_Madison_Parish_Courthouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|d0a8c3a1": {
     "s": 6,
     "w": "voting booth",
@@ -20095,6 +20209,16 @@
     "s": 10,
     "w": "Lee Zeldin speaking at podium",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Stanford_University_campus_in_2016.jpg/1920px-Stanford_University_campus_in_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|a3ea4923|2": {
+    "s": 7,
+    "w": "Stanford University campus building",
+    "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Governor_of_California_Gavin_Newsom_%28cropped_3x4%29.jpg/1280px-Governor_of_California_Gavin_Newsom_%28cropped_3x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|person: Gavin Newsom": {
+    "s": 10,
+    "w": "Gavin Newsom official portrait",
+    "p": ""
    }
   }
  },
@@ -20106,10 +20230,10 @@
   "2026-12-28": 20,
   "2026-12-29": 22,
   "2026-12-30": 24,
-  "2026-12-31": 21
+  "2026-12-31": 22
  },
- "last_auto_at": "2026-12-31T23:15:59.288510+00:00",
- "last_post_at": "2026-12-31T23:16:03.627944+00:00",
+ "last_auto_at": "2027-01-01T01:58:42.491205+00:00",
+ "last_post_at": "2027-01-01T01:58:47.967993+00:00",
  "reels_count": {
   "2026-12-25": 3,
   "2026-12-26": 3,
