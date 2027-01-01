@@ -10243,47 +10243,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-29T10:10:44.658850+00:00",
-   [
-    "attack",
-    "blackout",
-    "brief",
-    "com",
-    "crisi",
-    "cuba",
-    "economic",
-    "happen",
-    "next",
-    "tuesday"
-   ],
-   "skipped"
-  ],
-  [
-   "2026-12-29T10:11:44.939868+00:00",
-   [
-    "700",
-    "brac",
-    "crimea",
-    "hundr",
-    "impossibl",
-    "isolat",
-    "kyiv",
-    "lawmaker",
-    "major",
-    "mak",
-    "missil",
-    "moscow",
-    "pow",
-    "russia",
-    "russian-held",
-    "set",
-    "strik",
-    "swap",
-    "ukrain"
-   ],
-   "bb75c22fcf"
-  ],
-  [
    "2026-12-29T11:19:36.115911+00:00",
    [
     "across",
@@ -13208,17 +13167,13 @@
    "3751139e26"
   ]
  ],
- "last_draft_at": "2027-01-01T09:55:54.952928+00:00",
+ "last_draft_at": "2027-01-01T10:07:49.851458+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-01T09:43:34.545669+00:00",
  "run_log": [
-  "01-01 07:45:35 run start",
-  "01-01 07:46:30 listening 11 min",
-  "01-01 07:57:24 listening done",
-  "01-01 07:57:24 run end after 709 s",
   "01-01 08:00:49 run start",
   "01-01 08:00:59 listening 11 min",
   "01-01 08:12:19 listening done",
@@ -13254,7 +13209,11 @@
   "01-01 09:55:54 run start",
   "01-01 09:56:03 listening 11 min",
   "01-01 10:07:21 listening done",
-  "01-01 10:07:21 run end after 687 s"
+  "01-01 10:07:21 run end after 687 s",
+  "01-01 10:07:49 run start",
+  "01-01 10:08:09 listening 11 min",
+  "01-01 10:19:27 listening done",
+  "01-01 10:19:27 run end after 697 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
