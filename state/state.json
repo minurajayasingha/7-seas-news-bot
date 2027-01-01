@@ -1,97 +1,6 @@
 {
  "tg_offset": 495893095,
  "drafts": {
-  "823df0438c": {
-   "id": "823df0438c",
-   "headline": "Hundreds gather in Miami following United States airstrikes in Cuba",
-   "summary": "Hundreds of people gathered in Miami's Little Havana following news of United States airstrikes in Cuba. Crowds celebrated outside Café Versailles, with participants expressing hope for a regime change.",
-   "label": "CONFLICT",
-   "hook": "",
-   "key_points": [
-    "Crowds gathered outside Café Versailles in Little Havana.",
-    "People celebrated following news of the military airstrikes.",
-    "Individuals expressed hope for a change in leadership."
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#Miami",
-    "#Cuba",
-    "#USNews"
-   ],
-   "sources": [
-    "Al Jazeera",
-    "NBC News",
-    "The Independent"
-   ],
-   "link": "https://www.nbcnews.com/now/video/hundreds-celebrate-in-little-havana-as-hopes-rise-for-a-cuba-regime-change-275949125690",
-   "links": [
-    [
-     "NBC News",
-     "https://www.nbcnews.com/now/video/hundreds-celebrate-in-little-havana-as-hopes-rise-for-a-cuba-regime-change-275949125690"
-    ],
-    [
-     "The Independent",
-     "https://www.independent.co.uk/news/world/americas/cuba-fidel-castro-donald-trump-miami-marco-rubio-b3109133.html"
-    ],
-    [
-     "Al Jazeera",
-     "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss"
-    ]
-   ],
-   "bg": {
-    "type": "map",
-    "photos": [],
-    "location": "Miami, United States",
-    "lat": 25.77416667,
-    "lon": -80.19361111,
-    "country": "United States of America",
-    "state": ""
-   },
-   "img_post": {
-    "headline": "Hundreds gather in Miami following United States airstrikes in Cuba",
-    "people": [],
-    "image_query": "Little Havana Miami",
-    "image_queries": [
-     "Cafe Versailles Miami",
-     "Little Havana street",
-     "Miami skyline",
-     "Cuban flag"
-    ],
-    "image_style": "incident",
-    "location": "Miami, United States",
-    "nearby_city": "Miami, Florida",
-    "event_query": "Miami Cuba airstrike protest",
-    "topic_photo": "crowd",
-    "label": "CONFLICT",
-    "action_subject": "protest crowd with flags",
-    "news_time": "2026-12-28T08:35:44+00:00"
-   },
-   "created_at": "2026-12-28T13:31:47.010570+00:00",
-   "news_time": "2026-12-28T08:35:44+00:00",
-   "news_latest": "2026-12-28T13:23:35+00:00",
-   "importance": 9,
-   "caption": "Hundreds gather in Miami following United States airstrikes in Cuba\n\nHundreds of people gathered in Miami's Little Havana following news of United States airstrikes in Cuba. Crowds celebrated outside Café Versailles, with participants expressing hope for a regime change.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Miami #Cuba #USNews #7SeasNews",
-   "photo_line": "📷 news map (no fitting photo)",
-   "status": "posted",
-   "tg_message_id": 2057,
-   "tg_file_id": "AgACAgUAAxkDAAIICWsyZMSE9HLEgLIpkCTrUXbA3PM-AALiFGsbuCKQVSyALfqjNKXqAQADAgADdwADPQQ",
-   "queued_at": "2026-12-28T13:31:49.098122+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-28T13:31:49.098143+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122124441597548584",
-   "posted_at": "2026-12-28T13:31:49.441153+00:00",
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122124441597548584_1691064349378845",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2026-12-31T12:46:07.151528+00:00"
-  },
   "4a29f4e016": {
    "id": "4a29f4e016",
    "headline": "US strikes naval facility in Havana, Trump says",
@@ -13260,17 +13169,13 @@
    "9780264c24"
   ]
  ],
- "last_draft_at": "2027-01-01T13:15:45.610221+00:00",
+ "last_draft_at": "2027-01-01T13:30:38.600677+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 13,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-01T12:45:34.859408+00:00",
  "run_log": [
-  "01-01 11:00:42 run start",
-  "01-01 11:00:52 listening 11 min",
-  "01-01 11:12:10 listening done",
-  "01-01 11:12:10 run end after 687 s",
   "01-01 11:15:33 run start",
   "01-01 11:16:10 listening 11 min",
   "01-01 11:27:03 listening done",
@@ -13306,7 +13211,11 @@
   "01-01 13:15:45 run start",
   "01-01 13:18:20 listening 9 min",
   "01-01 13:27:33 listening done",
-  "01-01 13:27:33 run end after 708 s"
+  "01-01 13:27:33 run end after 708 s",
+  "01-01 13:30:38 run start",
+  "01-01 13:30:47 listening 11 min",
+  "01-01 13:42:06 listening done",
+  "01-01 13:42:06 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
