@@ -1,5 +1,5 @@
 {
- "tg_offset": 495893092,
+ "tg_offset": 495893095,
  "drafts": {
   "823df0438c": {
    "id": "823df0438c",
@@ -8147,8 +8147,6 @@
   }
  },
  "seen_links": [
-  "https://www.washingtonpost.com/business/2026/12/15/trump-sit-deposition-bbc-defamation-case-january/",
-  "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
   "https://www.washingtonpost.com/politics/2026/12/15/incoming-progressive-house-freshmen-say-they-now-back-jeffries-speaker/",
   "https://www.nbcnews.com/video/rep-mike-johnson-delivers-final-floor-speech-as-house-speaker-275314245542",
   "https://www.upi.com/Top_News/US/2026/12/15/china-trump-xi-meeting/3241797356532/",
@@ -10146,7 +10144,9 @@
   "https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418",
   "https://www.newsweek.com/pope-leo-warning-power-new-year-message-12908413",
   "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
-  "https://abcnews.com/International/wireStory/flash-floods-hit-indonesias-sulawesi-island-leaving-4-139296098"
+  "https://abcnews.com/International/wireStory/flash-floods-hit-indonesias-sulawesi-island-leaving-4-139296098",
+  "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving",
+  "https://www.newsweek.com/trump-says-iran-is-misbehaving-as-us-denies-new-year-strikes-12908190"
  ],
  "recent_topics": [
   [
@@ -13042,19 +13042,32 @@
     "sulawesi"
    ],
    "1d093f2f9f"
+  ],
+  [
+   "2027-01-01T12:31:13.831539+00:00",
+   [
+    "accus",
+    "deny",
+    "explosion",
+    "iran",
+    "misbehav",
+    "mystery",
+    "night",
+    "rock",
+    "strik",
+    "tehran",
+    "trump"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2027-01-01T12:15:36.309909+00:00",
+ "last_draft_at": "2027-01-01T12:30:39.615442+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 12,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-01T11:45:41.885967+00:00",
  "run_log": [
-  "01-01 10:07:49 run start",
-  "01-01 10:08:09 listening 11 min",
-  "01-01 10:19:27 listening done",
-  "01-01 10:19:27 run end after 697 s",
   "01-01 10:20:00 run start",
   "01-01 10:20:09 listening 11 min",
   "01-01 10:31:29 listening done",
@@ -13090,7 +13103,11 @@
   "01-01 12:15:36 run start",
   "01-01 12:15:45 listening 11 min",
   "01-01 12:27:03 listening done",
-  "01-01 12:27:03 run end after 687 s"
+  "01-01 12:27:03 run end after 687 s",
+  "01-01 12:30:39 run start",
+  "01-01 12:31:13 listening 11 min",
+  "01-01 12:42:27 listening done",
+  "01-01 12:42:27 run end after 708 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
