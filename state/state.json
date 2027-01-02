@@ -8055,13 +8055,93 @@
     "shares": 0
    },
    "stats_at": "2027-01-02T10:15:34.487117+00:00"
+  },
+  "66cb3f0104": {
+   "id": "66cb3f0104",
+   "headline": "US military drops large non-nuclear bomb on Iranian island",
+   "summary": "The United States used its largest non-nuclear bomb, the GBU-43, against an Iranian island in the Strait of Hormuz. The weapon weighs nearly 10 tonnes and has a 150-metre destruction radius.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "The GBU-43 is the largest non-nuclear bomb in the US arsenal.",
+    "This marks only the second combat use of the weapon.",
+    "The first use occurred in 2017 in Afghanistan."
+   ],
+   "breaking": true,
+   "hashtags": [
+    "#USMilitary",
+    "#Iran",
+    "#WorldNews"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "France 24"
+   ],
+   "link": "https://www.france24.com/en/middle-east/20270102-gbu-43-what-is-the-mother-of-all-bombs-used-in-iran",
+   "links": [
+    [
+     "France 24",
+     "https://www.france24.com/en/middle-east/20270102-gbu-43-what-is-the-mother-of-all-bombs-used-in-iran"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss"
+    ]
+   ],
+   "bg": {
+    "type": "map",
+    "photos": [],
+    "location": "Tehran, Iran",
+    "lat": 35.6889,
+    "lon": 51.3897,
+    "country": "Iran",
+    "state": "",
+    "_loaded": 0
+   },
+   "img_post": {
+    "headline": "US military drops large non-nuclear bomb on Iranian island",
+    "people": [],
+    "image_query": "Strait of Hormuz",
+    "image_queries": [
+     "US military base",
+     "Strait of Hormuz coastline",
+     "Persian Gulf waters",
+     "military aircraft"
+    ],
+    "image_style": "incident",
+    "location": "Strait of Hormuz, Iran",
+    "nearby_city": "Tehran, Iran",
+    "event_query": "GBU-43 bomb strike",
+    "topic_photo": "military aircraft",
+    "label": "CONFLICT",
+    "action_subject": "GBU-43 bomb",
+    "news_time": "2027-01-02T08:48:47+00:00"
+   },
+   "created_at": "2027-01-02T11:11:12.262730+00:00",
+   "news_time": "2027-01-02T08:48:47+00:00",
+   "news_latest": "2027-01-02T11:05:05+00:00",
+   "importance": 9,
+   "caption": "🚨 BREAKING: US military drops large non-nuclear bomb on Iranian island\n\nThe United States used its largest non-nuclear bomb, the GBU-43, against an Iranian island in the Strait of Hormuz. The weapon weighs nearly 10 tonnes and has a 150-metre destruction radius.\n\nWhat we know so far:\n• The GBU-43 is the largest non-nuclear bomb in the US arsenal.\n• This marks only the second combat use of the weapon.\n• The first use occurred in 2017 in Afghanistan.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#USMilitary #Iran #WorldNews #7SeasNews",
+   "photo_line": "📷 news map (no fitting photo)",
+   "status": "posted",
+   "tg_message_id": 2204,
+   "tg_file_id": "AgACAgUAAxkDAAIInGs421OyziUFQnbSuoMI3Frgs7lAAAKZFWsb3TPIVXouL0YwKqTyAQADAgADdwADPQQ",
+   "queued_at": "2027-01-02T11:11:15.316177+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2027-01-02T11:11:15.316198+00:00",
+   "post_label": "🤖 Auto-posting + Reel",
+   "fb_post_id": "1413030521900096_122125960209548584",
+   "posted_at": "2027-01-02T11:11:15.637312+00:00",
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122125960209548584_29083177954695439",
+   "fb_story_id": "1703543754512840",
+   "fb_reel_id": "2665496660591377",
+   "reel_status": "live"
   }
  },
  "seen_links": [
-  "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
-  "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
-  "https://www.france24.com/en/asia-pacific/20261216-australian-woolworths-says-cyberattack-hit-online-shopping-won-t-be-fixed-until-2027",
-  "https://www.euronews.com/2026/12/16/north-korea-fires-at-least-one-unidentified-projectile-into-sea-seouls-military-says",
   "https://abcnews.com/International/wireStory/south-korea-north-korea-launched-unidentified-projectile-sea-138966204",
   "https://www.independent.co.uk/news/world/americas/ice-false-statements-judges-b3103646.html",
   "https://abcnews.com/Politics/wireStory/false-testimony-fabricated-records-us-judges-call-ice-138964927",
@@ -10057,87 +10137,13 @@
   "https://www.independent.co.uk/news/world/middle-east/us-bombs-iran-gbu43-b3111264.html",
   "https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point?traffic_source=rss",
   "https://www.nytimes.com/2027/01/02/world/middleeast/gulf-states-are-under-fire-again-despite-efforts-to-win-over-trump.html",
-  "https://www.washingtonexaminer.com/opinion/editorials/4847620/trump-rescues-america-franchises-again/"
+  "https://www.washingtonexaminer.com/opinion/editorials/4847620/trump-rescues-america-franchises-again/",
+  "https://www.france24.com/en/israel-and-the-united-states-launched-joint-strikes-against-iran",
+  "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+  "https://www.france24.com/en/middle-east/20270102-gbu-43-what-is-the-mother-of-all-bombs-used-in-iran",
+  "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss"
  ],
  "recent_topics": [
-  [
-   "2026-12-30T11:16:18.495695+00:00",
-   [
-    "activat",
-    "amsterdam",
-    "army",
-    "built",
-    "condemn",
-    "cuba",
-    "draw",
-    "energy",
-    "expert",
-    "justification",
-    "loyal",
-    "military",
-    "protester",
-    "shipp",
-    "skepticism",
-    "strik",
-    "trump"
-   ],
-   "skipped"
-  ],
-  [
-   "2026-12-30T11:16:37.977980+00:00",
-   [
-    "cold",
-    "defund",
-    "democrat",
-    "flex",
-    "newfound",
-    "power",
-    "prepar",
-    "rekindl",
-    "threat",
-    "trump",
-    "war"
-   ],
-   "73df7ff403"
-  ],
-  [
-   "2026-12-30T11:17:07.100550+00:00",
-   [
-    "affirm",
-    "break",
-    "cuba",
-    "cuban",
-    "diaspora",
-    "leo",
-    "plea",
-    "pop",
-    "react",
-    "respect",
-    "silenc",
-    "sovereignty",
-    "strik",
-    "talk",
-    "urg",
-    "urgent",
-    "xiv"
-   ],
-   "e73f0fb143"
-  ],
-  [
-   "2026-12-30T11:17:19.706805+00:00",
-   [
-    "agenda",
-    "big",
-    "castor",
-    "congress",
-    "democrat",
-    "four",
-    "healthcar",
-    "item",
-    "lay"
-   ],
-   "1f0ea540bf"
-  ],
   [
    "2026-12-30T11:28:13.025468+00:00",
    [
@@ -12860,19 +12866,52 @@
     "wav"
    ],
    "skipped"
+  ],
+  [
+   "2027-01-02T11:10:54.995098+00:00",
+   [
+    "fresh",
+    "iran",
+    "israel",
+    "joint",
+    "launch",
+    "stat",
+    "strik",
+    "unit"
+   ],
+   "skipped"
+  ],
+  [
+   "2027-01-02T11:11:15.316053+00:00",
+   [
+    "43",
+    "all",
+    "bomb",
+    "gbu",
+    "influenc",
+    "iran",
+    "iraq",
+    "lebanon",
+    "mark",
+    "mother",
+    "point",
+    "reason",
+    "regional",
+    "turn",
+    "use",
+    "used",
+    "war"
+   ],
+   "66cb3f0104"
   ]
  ],
- "last_draft_at": "2027-01-02T10:58:18.046471+00:00",
+ "last_draft_at": "2027-01-02T11:10:21.060599+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 13,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-02T10:15:34.487117+00:00",
  "run_log": [
-  "01-02 08:45:39 run start",
-  "01-02 08:46:20 listening 11 min",
-  "01-02 08:57:15 listening done",
-  "01-02 08:57:15 run end after 696 s",
   "01-02 09:00:41 run start",
   "01-02 09:01:01 listening 11 min",
   "01-02 09:12:19 listening done",
@@ -12908,7 +12947,11 @@
   "01-02 10:58:17 run start",
   "01-02 10:58:28 listening 11 min",
   "01-02 11:09:46 listening done",
-  "01-02 11:09:46 run end after 689 s"
+  "01-02 11:09:46 run end after 689 s",
+  "01-02 11:10:20 run start",
+  "01-02 11:12:08 listening 10 min",
+  "01-02 11:21:46 listening done",
+  "01-02 11:21:46 run end after 685 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -19430,10 +19473,10 @@
   "2026-12-30": 24,
   "2026-12-31": 23,
   "2027-01-01": 22,
-  "2027-01-02": 2
+  "2027-01-02": 3
  },
- "last_auto_at": "2027-01-02T09:17:01.526557+00:00",
- "last_post_at": "2027-01-02T09:17:05.585715+00:00",
+ "last_auto_at": "2027-01-02T11:11:15.637312+00:00",
+ "last_post_at": "2027-01-02T11:11:20.215963+00:00",
  "reels_count": {
   "2026-12-27": 3,
   "2026-12-28": 3,
@@ -19441,7 +19484,7 @@
   "2026-12-30": 3,
   "2026-12-31": 3,
   "2027-01-01": 3,
-  "2027-01-02": 1
+  "2027-01-02": 2
  },
  "roundup": {
   "2026-12-25": {
