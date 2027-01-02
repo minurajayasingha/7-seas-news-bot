@@ -10500,21 +10500,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-30T06:34:42.621512+00:00",
-   [
-    "cuba",
-    "daily",
-    "deliver",
-    "hold",
-    "rubio",
-    "strik",
-    "talk",
-    "term",
-    "trump"
-   ],
-   "51780aa5e0"
-  ],
-  [
    "2026-12-30T07:18:59.915120+00:00",
    [
     "again",
@@ -13337,17 +13322,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2027-01-02T06:16:43.071363+00:00",
+ "last_draft_at": "2027-01-02T06:30:35.821769+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 13,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-02T06:16:12.035725+00:00",
  "run_log": [
-  "01-02 04:00:40 run start",
-  "01-02 04:01:09 listening 11 min",
-  "01-02 04:12:27 listening done",
-  "01-02 04:12:27 run end after 707 s",
   "01-02 04:15:37 run start",
   "01-02 04:16:22 listening 11 min",
   "01-02 04:27:17 listening done",
@@ -13383,7 +13364,11 @@
   "01-02 06:16:11 run start",
   "01-02 06:18:10 listening 10 min",
   "01-02 06:27:49 listening done",
-  "01-02 06:27:49 run end after 698 s"
+  "01-02 06:27:49 run end after 698 s",
+  "01-02 06:30:35 run start",
+  "01-02 06:31:09 listening 11 min",
+  "01-02 06:42:03 listening done",
+  "01-02 06:42:03 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
