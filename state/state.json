@@ -7934,11 +7934,96 @@
    "cleared": true,
    "fb_comment_id": "122125849083548584_3315738305296758",
    "fb_story_id": "1739601457871194"
+  },
+  "f2224ab3d1": {
+   "id": "f2224ab3d1",
+   "headline": "Russia and Ukraine accuse each other of New Year ceasefire violations",
+   "summary": "Both Russia and Ukraine accused each other of thousands of violations during the New Year ceasefire. The 48-hour truce involved drone attacks and shelling, though reports noted no major airstrikes occurred.",
+   "label": "CONFLICT",
+   "hook": "",
+   "key_points": [
+    "The 48-hour truce appeared to have largely held.",
+    "Missile alerts were issued across Ukraine after the ceasefire ended."
+   ],
+   "breaking": false,
+   "hashtags": [
+    "#Ukraine",
+    "#Russia",
+    "#WorldNews"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "France 24"
+   ],
+   "link": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+   "links": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
+    ],
+    [
+     "France 24",
+     "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends"
+    ]
+   ],
+   "bg": {
+    "type": "photo",
+    "photos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Starstreak_launcher_on_Dartmoor.jpg/1920px-Starstreak_launcher_on_Dartmoor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Nilfanion / Wikimedia Commons (CC BY-SA 3.0)",
+      "short": "WIKIMEDIA COMMONS",
+      "score": 8,
+      "shows": "missile launcher system and soldier"
+     }
+    ],
+    "file_photo": true
+   },
+   "img_post": {
+    "headline": "Russia and Ukraine accuse each other of New Year ceasefire violations",
+    "people": [],
+    "image_query": "Kyiv city",
+    "image_queries": [
+     "Kyiv street",
+     "Moscow city",
+     "Ukrainian flag",
+     "military checkpoint"
+    ],
+    "image_style": "incident",
+    "location": "Ukraine",
+    "nearby_city": "Kyiv, Ukraine",
+    "event_query": "Ukraine Russia ceasefire",
+    "topic_photo": "air raid siren",
+    "label": "CONFLICT",
+    "action_subject": "missile launch",
+    "news_time": "2027-01-01T21:59:01+00:00"
+   },
+   "created_at": "2027-01-02T00:05:48.186909+00:00",
+   "news_time": "2027-01-01T21:59:01+00:00",
+   "news_latest": "2027-01-01T23:37:25+00:00",
+   "importance": 7,
+   "caption": "Russia and Ukraine accuse each other of New Year ceasefire violations\n\nBoth Russia and Ukraine accused each other of thousands of violations during the New Year ceasefire. The 48-hour truce involved drone attacks and shelling, though reports noted no major airstrikes occurred.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Ukraine #Russia #WorldNews #7SeasNews",
+   "photo_line": "📷 8/10 missile launcher system and soldier · FILE PHOTO",
+   "status": "posted",
+   "tg_message_id": 2195,
+   "tg_file_id": "AgACAgUAAxkDAAIIk2s4P12UUTRSIfhuQkqknFaJZC3sAAILFGsb3TPIVZZ1IyTGhe26AQADAgADdwADPQQ",
+   "queued_at": "2027-01-02T00:05:50.106331+00:00",
+   "post_now": true,
+   "auto": true,
+   "post_at": "2027-01-02T00:05:50.106366+00:00",
+   "post_label": "🤖 Auto-posting",
+   "fb_post_id": "1413030521900096_122125850319548584",
+   "posted_at": "2027-01-02T00:05:50.391962+00:00",
+   "log_text": "⚠️ <b>Published, but it looks like an earlier post</b>\n\n<b>Russia and Ukraine accuse each other of New Year ceasefire violations</b>\nEarlier: <i>Ukraine and Russia begin New Year ceasefire after prisoner exchange</i>\n🔗 <a href=\"https://www.facebook.com/1413030521900096_122125850319548584\">Open on Facebook</a>\nSame news? Tap 🗑 Delete.",
+   "log_chat": "8136351758",
+   "log_msg_id": 2196,
+   "log_photo": false,
+   "extra_msgs": [],
+   "cleared": true,
+   "fb_comment_id": "122125850319548584_1374213038112159"
   }
  },
  "seen_links": [
-  "https://www.washingtonexaminer.com/news/house/4835161/four-house-republicans-sink-ndaa-college-sports-bill-advances/",
-  "https://thehill.com/homenews/house/6283316-house-passes-pcsa-procedural-rule/",
   "https://www.axios.com/2026/12/15/mike-johnson-ndaa-failed-rule-vote-gop-revolt",
   "https://thehill.com/homenews/house/6282801-conservatives-block-ndaa-progress/",
   "https://www.foxnews.com/world/colombia-expels-cuban-nicaraguan-diplomats-deadline-trump-warns-failed-nation",
@@ -9936,7 +10021,9 @@
   "https://www.axios.com/2027/01/01/trump-iran-war-new-strikes",
   "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-heard-around-iran",
-  "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss"
+  "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+  "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+  "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends"
  ],
  "recent_topics": [
   [
@@ -12730,19 +12817,34 @@
     "tehran"
    ],
    "07f25cd275"
+  ],
+  [
+   "2027-01-02T00:05:50.106166+00:00",
+   [
+    "accus",
+    "across",
+    "alert",
+    "ceasefir",
+    "each",
+    "end",
+    "fragil",
+    "issu",
+    "missil",
+    "other",
+    "russia",
+    "ukrain",
+    "violation"
+   ],
+   "f2224ab3d1"
   ]
  ],
- "last_draft_at": "2027-01-01T23:53:14.988029+00:00",
+ "last_draft_at": "2027-01-02T00:05:02.834762+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 13,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-01T23:52:37.845389+00:00",
  "run_log": [
-  "01-01 21:45:36 run start",
-  "01-01 21:46:11 listening 11 min",
-  "01-01 21:57:06 listening done",
-  "01-01 21:57:06 run end after 690 s",
   "01-01 22:00:43 run start",
   "01-01 22:00:53 listening 11 min",
   "01-01 22:12:11 listening done",
@@ -12778,13 +12880,15 @@
   "01-01 23:52:37 run start",
   "01-01 23:57:33 listening 7 min",
   "01-02 00:04:16 listening done",
-  "01-02 00:04:16 run end after 698 s"
+  "01-02 00:04:16 run end after 698 s",
+  "01-02 00:05:02 run start",
+  "01-02 00:06:19 listening 10 min",
+  "01-02 00:16:47 listening done",
+  "01-02 00:16:47 run end after 704 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
   "recent": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/20181208_Kawasaki_C-2_landing_Naha_Air_Show_2018-2.jpg/1920px-20181208_Kawasaki_C-2_landing_Naha_Air_Show_2018-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg/1920px-Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Police_car_of_Turkey_01.jpg/1920px-Police_car_of_Turkey_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/2019-05-30_Karlspreistr%C3%A4ger_2019_Ant%C3%B3nio_Guterres-6352.jpg/1280px-2019-05-30_Karlspreistr%C3%A4ger_2019_Ant%C3%B3nio_Guterres-6352.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Margitszigeti_t%C3%A1bor_2.jpg/1920px-Margitszigeti_t%C3%A1bor_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -12822,7 +12926,9 @@
    "https://upload.wikimedia.org/wikipedia/commons/a/ae/North_of_Tehran_Skyline_view.jpg",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Skyline_Amsterdam_Zuidas.jpg/1920px-Skyline_Amsterdam_Zuidas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/%D9%85%D9%88%D8%B4%DA%A9-%D9%85%D9%88%D8%B2%D9%87_%D8%AC%D9%86%DA%AF-_missile.jpg/1920px-%D9%85%D9%88%D8%B4%DA%A9-%D9%85%D9%88%D8%B2%D9%87_%D8%AC%D9%86%DA%AF-_missile.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Donald_Trump_official_portrait_%28cropped%29.jpg/1280px-Donald_Trump_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Donald_Trump_official_portrait_%28cropped%29.jpg/1280px-Donald_Trump_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Starstreak_launcher_on_Dartmoor.jpg/1920px-Starstreak_launcher_on_Dartmoor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "https://upload.wikimedia.org/wikipedia/commons/5/56/Tehran_skyline_view_from_top_of_Milad_Tower_2011-09-28.jpg"
   ],
   "pools": {
    "donald trump": {
@@ -16776,7 +16882,6 @@
    }
   },
   "recent_ideas": [
-   "shipping containers",
    "military vehicles",
    "capitol hill",
    "voters at polling station",
@@ -16787,19 +16892,10 @@
    "house of representatives chamber",
    "lightning",
    "golf course",
+   "missile launch",
    "missile launch"
   ],
   "checked": {
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Perth_CBD_skyline%2C_Western_Australia%2C_2022%2C_14.jpg/1920px-Perth_CBD_skyline%2C_Western_Australia%2C_2022%2C_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|1b8d6abd": {
-    "s": 5,
-    "w": "Australia city skyline",
-    "p": "City skyline for cyberattack story"
-   },
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Soldiers_of_Kremlin_Regiment_at_Tomb_of_Unknown_Soldiers_in_Moscow.jpg/1920px-Soldiers_of_Kremlin_Regiment_at_Tomb_of_Unknown_Soldiers_in_Moscow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|3dcbd94d": {
-    "s": 8,
-    "w": "military soldiers on duty",
-    "p": ""
-   },
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Tarbes-Lourdes-Pyr%C3%A9n%C3%A9es_Airport_gas_station_for_general_aviation.jpg/1920px-Tarbes-Lourdes-Pyr%C3%A9n%C3%A9es_Airport_gas_station_for_general_aviation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|c5e03c1d": {
     "s": 4,
     "w": "airport fuel station",
@@ -19289,6 +19385,16 @@
     "s": 8,
     "w": "missiles on a launcher",
     "p": ""
+   },
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Starstreak_launcher_on_Dartmoor.jpg/1920px-Starstreak_launcher_on_Dartmoor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|a4a13578|2": {
+    "s": 8,
+    "w": "missile launcher system and soldier",
+    "p": ""
+   },
+   "https://upload.wikimedia.org/wikipedia/commons/5/56/Tehran_skyline_view_from_top_of_Milad_Tower_2011-09-28.jpg|ff4bf235|2": {
+    "s": 5,
+    "w": "Tehran skyline",
+    "p": "shows a calm skyline instead of explosions or jets"
    }
   }
  },
@@ -19300,10 +19406,10 @@
   "2026-12-29": 22,
   "2026-12-30": 24,
   "2026-12-31": 23,
-  "2027-01-01": 17
+  "2027-01-01": 18
  },
- "last_auto_at": "2027-01-01T23:55:57.908785+00:00",
- "last_post_at": "2027-01-01T23:56:46.353234+00:00",
+ "last_auto_at": "2027-01-02T00:05:50.391962+00:00",
+ "last_post_at": "2027-01-02T00:05:55.748065+00:00",
  "reels_count": {
   "2026-12-26": 3,
   "2026-12-27": 3,
@@ -20669,6 +20775,33 @@
       "fact": "Strikes previously occurred from late February to early April."
      },
      "source": "0 00 001 01 03 0500 0735 09 1 10 10019 115 1200 13 18 1927 2 2026 2027 23 3 300 305 320 34 369 370 4 4203 428 45 457 47 4762 48 524 569 57 574 60 630 7 751608 8 888 9 91 9115 9400 9468"
+    },
+    "07f25cd275": {
+     "sentences": [
+      {
+       "say": "Al Jazeera correspondents report that dozens of Israeli warplanes took off from northern bases.",
+       "show": "Israeli warplanes take off"
+      },
+      {
+       "say": "According to the Wall Street Journal citing US officials, President Donald Trump held meetings on Friday regarding attacks on Iran.",
+       "show": "US officials report meetings"
+      },
+      {
+       "say": "Iranian state television says armed forces started launching missiles towards the enemy.",
+       "show": "Missiles launched towards enemy"
+      },
+      {
+       "say": "Israeli Army Radio announced that a proactive alert was issued to prepare the public for possible incoming missiles.",
+       "show": ""
+      }
+     ],
+     "raw": {
+      "topic": "IRAN EXPLOSIONS",
+      "card_title": "IRAN BLASTS",
+      "numbers": [],
+      "fact": "Explosions heard in Tehran and Mashhad"
+     },
+     "source": "1 2026 2027 22 3 7"
     }
    },
    "photo2": {
@@ -20710,6 +20843,18 @@
       }
      ],
      "file_photo": true
+    },
+    "07f25cd275": {
+     "type": "photo",
+     "photos": [
+      {
+       "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Tehran_skyline_view_from_top_of_Milad_Tower_2011-09-28.jpg",
+       "credit": "Simisa / Wikimedia Commons (CC BY-SA 3.0)",
+       "short": "WIKIMEDIA COMMONS",
+       "score": 5,
+       "shows": "Tehran skyline"
+      }
+     ]
     }
    },
    "extra": [
