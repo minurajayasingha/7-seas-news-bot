@@ -8402,8 +8402,6 @@
   }
  },
  "seen_links": [
-  "https://www.independent.co.uk/news/world/americas/us-politics/trump-g20-cnn-kaitlan-collins-corruption-affordability-b3103453.html",
-  "https://thehill.com/homenews/senate/6283869-rand-paul-vance-socialism-clash/",
   "https://www.washingtonexaminer.com/news/senate/4835497/rand-paul-jabs-jd-vance-socialism-early-2028-preview/",
   "https://www.france24.com/en/americas/20261216-cuba-pardons-more-than-700-prisoners-in-agreement-with-vatican",
   "https://abcnews.com/International/wireStory/cuba-pardon-700-people-unclear-people-imprisoned-political-138960157",
@@ -10401,7 +10399,9 @@
   "https://www.washingtonexaminer.com/policy/defense/4849940/us-mother-of-all-bombs-moab-iran-first-time/",
   "https://www.axios.com/2027/01/02/us-iran-island-moab-c130",
   "https://www.foxnews.com/world/iran-fires-us-israeli-targets-khamenei-plan-we-decide-when-it-ends-not-you",
-  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran"
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
+  "https://www.foxnews.com/politics/mother-all-bombs-unleashed-iran-trump-warns-conflict-far-over",
+  "https://thehill.com/policy/defense/6312471-us-mother-all-bombs-iran-irgc/"
  ],
  "recent_topics": [
   [
@@ -13239,17 +13239,13 @@
    "032b37e73e"
   ]
  ],
- "last_draft_at": "2027-01-02T03:46:17.152619+00:00",
+ "last_draft_at": "2027-01-02T04:00:40.670918+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 13,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-02T03:19:04.575316+00:00",
  "run_log": [
-  "01-02 01:16:01 listening 11 min",
-  "01-02 01:27:21 listening done",
-  "01-02 01:27:21 run end after 698 s",
-  "01-02 01:31:10 run start",
   "01-02 01:32:34 listening 10 min",
   "01-02 01:42:38 listening done",
   "01-02 01:42:38 run end after 687 s",
@@ -13285,7 +13281,11 @@
   "01-02 03:46:16 run start",
   "01-02 03:46:26 listening 11 min",
   "01-02 03:57:45 listening done",
-  "01-02 03:57:45 run end after 688 s"
+  "01-02 03:57:45 run end after 688 s",
+  "01-02 04:00:40 run start",
+  "01-02 04:01:09 listening 11 min",
+  "01-02 04:12:27 listening done",
+  "01-02 04:12:27 run end after 707 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
