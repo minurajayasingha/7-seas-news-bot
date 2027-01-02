@@ -1,95 +1,6 @@
 {
  "tg_offset": 495893098,
  "drafts": {
-  "a55ec0276f": {
-   "id": "a55ec0276f",
-   "headline": "Ukraine states Russia will target London as financial center",
-   "summary": "Ukraine states that Russia will target London as a global financial hub. Experts warn that potential actions against U.K. banks could impact ordinary American citizens.",
-   "label": "CONFLICT",
-   "hook": "",
-   "key_points": [
-    "Experts say Russia is targeting London as a financial hub",
-    "CBS News reports potential impact on ordinary Americans",
-    "Outlook for the war in Ukraine remains uncertain"
-   ],
-   "breaking": false,
-   "hashtags": [
-    "#UKBanks",
-    "#UkraineWar",
-    "#GlobalFinance"
-   ],
-   "sources": [
-    "CBS News",
-    "Kyiv Independent"
-   ],
-   "link": "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/",
-   "links": [
-    [
-     "CBS News",
-     "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/"
-    ],
-    [
-     "Kyiv Independent",
-     "https://kyivindependent.com/we-asked-military-experts-what-to-expect-from-russias-war-in-ukraine-in-2027-here-is-their-outlook/"
-    ]
-   ],
-   "bg": {
-    "type": "photo",
-    "photos": [
-     {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/City_of_London_skyline_from_London_City_Hall_-_Oct_2008.jpg/1920px-City_of_London_skyline_from_London_City_Hall_-_Oct_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "Diliff / Wikimedia Commons (CC BY-SA 3.0)",
-      "short": "WIKIMEDIA COMMONS",
-      "score": 7,
-      "shows": "London skyline financial district"
-     }
-    ]
-   },
-   "img_post": {
-    "headline": "Ukraine states Russia will target London as financial center",
-    "people": [],
-    "image_query": "London financial district",
-    "image_queries": [
-     "London skyline",
-     "Bank of England",
-     "London financial hub",
-     "financial district buildings"
-    ],
-    "image_style": "scene",
-    "location": "London, United Kingdom",
-    "nearby_city": "London, United Kingdom",
-    "event_query": "",
-    "topic_photo": "bank building",
-    "label": "CONFLICT",
-    "action_subject": "bank building",
-    "news_time": "2026-12-29T07:18:16+00:00"
-   },
-   "created_at": "2026-12-29T07:31:22.973886+00:00",
-   "news_time": "2026-12-29T07:18:16+00:00",
-   "news_latest": "2026-12-29T07:25:23+00:00",
-   "importance": 7,
-   "caption": "Ukraine states Russia will target London as financial center\n\nUkraine states that Russia will target London as a global financial hub. Experts warn that potential actions against U.K. banks could impact ordinary American citizens.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#UKBanks #UkraineWar #GlobalFinance #7SeasNews",
-   "photo_line": "📷 7/10 London skyline financial district",
-   "status": "posted",
-   "tg_message_id": 2079,
-   "tg_file_id": "AgACAgUAAxkDAAIIH2szYc07Fh6OYOkXBHoHDebXA0obAAJ7E2sbuCKYVQABJvO3kGBqaAEAAwIAA3cAAz0E",
-   "queued_at": "2026-12-29T07:31:25.434600+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-29T07:31:25.434618+00:00",
-   "post_label": "🤖 Auto-posting",
-   "fb_post_id": "1413030521900096_122124719523548584",
-   "posted_at": "2026-12-29T07:31:25.813725+00:00",
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122124719523548584_2156108765778713",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2027-01-01T06:45:55.274313+00:00"
-  },
   "125b7a1ffb": {
    "id": "125b7a1ffb",
    "headline": "Officials reveal unarmed woman was fatally shot by Oregon police",
@@ -13219,17 +13130,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2027-01-02T07:18:20.600930+00:00",
+ "last_draft_at": "2027-01-02T07:30:42.721487+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 13,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-02T07:17:48.496170+00:00",
  "run_log": [
-  "01-02 05:01:16 run start",
-  "01-02 05:01:24 listening 11 min",
-  "01-02 05:12:44 listening done",
-  "01-02 05:12:44 run end after 687 s",
   "01-02 05:15:36 run start",
   "01-02 05:16:19 listening 11 min",
   "01-02 05:27:13 listening done",
@@ -13265,7 +13172,11 @@
   "01-02 07:17:47 run start",
   "01-02 07:18:29 listening 11 min",
   "01-02 07:29:24 listening done",
-  "01-02 07:29:24 run end after 696 s"
+  "01-02 07:29:24 run end after 696 s",
+  "01-02 07:30:42 run start",
+  "01-02 07:31:02 listening 11 min",
+  "01-02 07:42:21 listening done",
+  "01-02 07:42:21 run end after 699 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
