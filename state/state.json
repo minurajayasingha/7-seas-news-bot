@@ -1,95 +1,6 @@
 {
  "tg_offset": 495893098,
  "drafts": {
-  "7cf3dcac75": {
-   "id": "7cf3dcac75",
-   "headline": "Four people die in plane crash in southeastern Nigeria",
-   "summary": "A twin-engine aircraft crashed while approaching an airport in Imo State, Nigeria. Nigerian aviation officials reported that four people died in the incident.",
-   "label": "WORLD",
-   "hook": "",
-   "key_points": [
-    "The crash occurred in southeastern Nigeria.",
-    "The plane was approaching an airport when it went down."
-   ],
-   "breaking": true,
-   "hashtags": [
-    "#Nigeria",
-    "#PlaneCrash",
-    "#WorldNews"
-   ],
-   "sources": [
-    "ABC News",
-    "UPI"
-   ],
-   "link": "https://www.upi.com/Top_News/World-News/2026/12/29/nigeria-plane-crash-kills-four/5411798525977/",
-   "links": [
-    [
-     "UPI",
-     "https://www.upi.com/Top_News/World-News/2026/12/29/nigeria-plane-crash-kills-four/5411798525977/"
-    ],
-    [
-     "ABC News",
-     "https://abcnews.com/International/wireStory/plane-crashes-nigeria-killing-4-139227146"
-    ]
-   ],
-   "bg": {
-    "type": "map",
-    "photos": [],
-    "location": "Imo State, Nigeria",
-    "lat": 5.48333333,
-    "lon": 7.03333333,
-    "country": "Nigeria",
-    "state": "",
-    "_loaded": 0
-   },
-   "img_post": {
-    "headline": "Four people die in plane crash in southeastern Nigeria",
-    "people": [],
-    "image_query": "Nigerian airport runway",
-    "image_queries": [
-     "airport control tower",
-     "aviation authority building",
-     "airplane on tarmac",
-     "airport terminal exterior"
-    ],
-    "image_style": "incident",
-    "location": "Imo State, Nigeria",
-    "nearby_city": "Owerri, Nigeria",
-    "event_query": "Nigeria plane crash",
-    "topic_photo": "airport runway",
-    "label": "WORLD",
-    "action_subject": "airplane wreckage",
-    "news_time": "2026-12-29T04:56:03+00:00"
-   },
-   "created_at": "2026-12-29T07:16:20.153228+00:00",
-   "news_time": "2026-12-29T04:56:03+00:00",
-   "news_latest": "2026-12-29T07:14:58+00:00",
-   "importance": 7,
-   "caption": "🚨 BREAKING: Four people die in plane crash in southeastern Nigeria\n\nA twin-engine aircraft crashed while approaching an airport in Imo State, Nigeria. Nigerian aviation officials reported that four people died in the incident.\n\nWhat we know so far:\n• The crash occurred in southeastern Nigeria.\n• The plane was approaching an airport when it went down.\n\n🔗 Source in the comments 👇\n\nFollow 7 Seas News for US & world news every day 🇺🇸🌍\n\n#Nigeria #PlaneCrash #WorldNews #7SeasNews",
-   "photo_line": "📷 news map (no fitting photo)",
-   "status": "posted",
-   "tg_message_id": 2078,
-   "tg_file_id": "AgACAgUAAxkDAAIIHmszXkXVldpD-y1-GW6Su9AJ744gAAJyE2sbuCKYVbYhukypCaT7AQADAgADdwADPQQ",
-   "queued_at": "2026-12-29T07:16:22.180843+00:00",
-   "post_now": true,
-   "auto": true,
-   "post_at": "2026-12-29T07:16:22.180873+00:00",
-   "post_label": "🤖 Auto-posting + Reel",
-   "fb_post_id": "1413030521900096_122124717297548584",
-   "posted_at": "2026-12-29T07:16:22.490061+00:00",
-   "extra_msgs": [],
-   "cleared": true,
-   "fb_comment_id": "122124717297548584_29583225228003230",
-   "fb_story_id": "4751803601716349",
-   "fb_reel_id": "2150871602967782",
-   "reel_status": "live",
-   "stats": {
-    "likes": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   "stats_at": "2027-01-01T06:45:55.274313+00:00"
-  },
   "a55ec0276f": {
    "id": "a55ec0276f",
    "headline": "Ukraine states Russia will target London as financial center",
@@ -13322,17 +13233,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2027-01-02T06:45:39.941156+00:00",
+ "last_draft_at": "2027-01-02T07:05:44.988676+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 13,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-02T06:16:12.035725+00:00",
  "run_log": [
-  "01-02 04:30:43 run start",
-  "01-02 04:31:17 listening 11 min",
-  "01-02 04:42:10 listening done",
-  "01-02 04:42:10 run end after 686 s",
   "01-02 04:45:34 run start",
   "01-02 04:45:54 listening 11 min",
   "01-02 04:57:12 listening done",
@@ -13368,7 +13275,11 @@
   "01-02 06:45:39 run start",
   "01-02 06:45:59 listening 11 min",
   "01-02 06:57:17 listening done",
-  "01-02 06:57:17 run end after 697 s"
+  "01-02 06:57:17 run end after 697 s",
+  "01-02 07:05:44 run start",
+  "01-02 07:06:17 listening 11 min",
+  "01-02 07:17:11 listening done",
+  "01-02 07:17:11 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
