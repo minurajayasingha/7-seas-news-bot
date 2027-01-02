@@ -4860,6 +4860,9 @@ def tiktok_how(tt):
     if tt.get("caption"):                             # new style: the same video as the Shorts, caption ready to copy
         copy_ = (f"\n\n<b>Title</b> (tap to copy):\n<code>{html.escape(tt.get('title', ''))}</code>\n\n"
                  f"<b>Caption</b> (tap to copy):\n<code>{html.escape(tt['caption'])}</code>\n")
+        if st == "inbox" and tt.get("text_sent"):     # roundup.send_tiktok_texts() sent it right after the upload
+            return ("📥 TikTok app → 🔔 Inbox → <b>System notifications</b> → tap the 7 Seas News video → "
+                    "paste the description → <b>Post</b>.\n📝 The description is in this chat: \"TikTok descriptions\".")
         if st == "inbox":
             return ("📥 TikTok app → 🔔 Inbox → <b>System notifications</b> → tap the 7 Seas News video → "
                     "paste the caption → <b>Post</b>." + copy_)

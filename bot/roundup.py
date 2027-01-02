@@ -326,6 +326,22 @@ def send_tiktok_video(ch, p, why=""):
         f"<b>Caption</b> (tap to copy):\n<code>{esc(p['texts']['tiktok_caption'])}</code>"))
 
 
+def send_tiktok_texts(day, parts, results):
+    """TikTok takes no text with a video draft: the descriptions, ready to copy, in the bot chat as soon as the drafts are there.
+    Marks a part with tt["text_sent"] only if Telegram took it (then the reminder is short; else the reminder has the text)."""
+    todo = [(f"<b>Part {p['n']}/{p['part'].get('of', 3)} · {esc(p['name'])}</b> · post at {when(p['at'])}\n<code>{esc(r['tt']['caption'])}</code>", r["tt"])
+            for p, r in zip(parts, results) if r["tt"].get("state") == "inbox" and r["tt"].get("caption")]
+    if not todo:
+        return
+    head = (f"📝 <b>TikTok descriptions</b> · news of {day:%A, %b} {day.day}\nThe drafts are in your TikTok inbox. "
+            "Tap a text to copy it, then paste it into the draft.")
+    groups = [todo] if len(head) + sum(len(t) + 2 for t, _ in todo) < 3900 else [[x] for x in todo]    # Telegram's limit: 4096
+    for g in groups:
+        if M.tg_text("\n\n".join([head] + [t for t, _ in g])).get("ok"):
+            for _, tt in g:
+                tt["text_sent"] = True
+
+
 def send_notice(state, p, r):
     """After the upload: thumbnail + title + time + links to the Notices channel (no channel: bot chat). True = sent."""
     fb, yt, tt = r.get("fb") or {}, r.get("yt") or {}, r.get("tt") or {}
@@ -493,6 +509,8 @@ def run(day_s, test=False):
         except Exception as e:
             log("TikTok slides to Telegram failed:", e)
             tt["slides"] = "error: " + str(e)[:100]
+    if not test:
+        send_tiktok_texts(day, parts_out, results)
     if ROUNDUP_ZIP:
         zip_name, zip_data, full = backup_zip(day, parts_out)
         M.tg("sendDocument", chat_id=ch, parse_mode="HTML",

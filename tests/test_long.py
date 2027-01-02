@@ -333,14 +333,15 @@ class Web:
 
 def test_facebook_upload():
     texts = {"fb_title": "t", "fb_caption": "c"}
+    early = NOW - datetime.timedelta(hours=1)        # a fixed clock: the real one is past NOW since 2 Jan 2027
     web = Web()
-    with Swap((M, "HTTP", web), (M, "fb_reel_cover", lambda v, j: "set")):
+    with Swap((M, "HTTP", web), (M, "fb_reel_cover", lambda v, j: "set"), (M, "now_utc", lambda: early)):
         r = U.facebook_long_upload(b"0123456789", b"jpg", texts, NOW)
     last = web.calls[-1]
     assert web.got == b"0123456789" and r["state"] == "scheduled" and r["id"] == "77" and "/videos/77" in r["url"]
     assert last["published"] == "false" and last["scheduled_publish_time"] == str(int(NOW.timestamp()))
     web = Web("finish")
-    with Swap((M, "HTTP", web), (M, "fb_reel_cover", lambda v, j: "set")):
+    with Swap((M, "HTTP", web), (M, "fb_reel_cover", lambda v, j: "set"), (M, "now_utc", lambda: early)):
         try:
             U.facebook_long_upload(b"0123456789", b"jpg", texts, NOW)
             raise AssertionError("must fail")

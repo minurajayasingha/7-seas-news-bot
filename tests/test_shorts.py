@@ -219,6 +219,15 @@ def test_whole_job():
         assert not [m for m, _ in SENT if m == "sendDocument"]                 # no zip
         tt = res[0]["tt"]
         assert "Natural Earth" in tt["caption"] and "without the voice" in res[0]["note"]
+        texts = [d for m, d in SENT if m == "sendMessage"]                      # one message with both descriptions
+        assert len(texts) == 1 and texts[0]["text"].count("<code>") == 2 and "Part 2/2" in texts[0]["text"]
+        assert texts[0]["chat_id"] == M.TG_CHAT and M.html.escape(tt["caption"]) in texts[0]["text"]
+        assert tt["text_sent"] and "TikTok descriptions" in M.tiktok_how(tt) and "<code>" not in M.tiktok_how(tt)
+        SENT.clear()                                                           # very long ones: a message each, never cut
+        two = [{"tt": {"state": "inbox", "caption": "é" * 2200}} for _ in range(2)]
+        R.send_tiktok_texts(DAY, [p for k, p in up if k == "tt"], two)
+        assert len(SENT) == 2 and all(len(d["text"]) < 4000 and d["text"].endswith("</code>") for _, d in SENT)
+        tt.pop("text_sent")                                                    # Telegram failed: the reminder has the text
         how = M.tiktok_how(tt)
         assert "tap to copy" in how and "sound" not in how.lower() and "trending" not in how
         info = {"status": "built"}

@@ -135,7 +135,8 @@ Never South Asia news. Real, verified news only: a story needs 2+ different outl
   checked_page() (AI looks at a still at 4 s; bad → other camera/no box, looked at once more) → Film (ffmpeg).
 - where(): pin only if the town is in the news text, else the whole country. bot/voice.py: Kokoro, files in voice/ (gitignored,
   SHA-256 pinned, actions/cache). Voice fails → same video without voice + "note" in roundup.json + daily report. New Short fails → old style.
-- TikTok on new-style days = video (tiktok_mode(day)), reminder has title + caption to copy, no "add a sound".
+- TikTok on new-style days = video (tiktok_mode(day)), no "add a sound". TikTok takes no text with a video draft → roundup.send_tiktok_texts():
+  ONE bot-chat message with all descriptions right after the upload (tt["text_sent"] → short reminder; not sent → the reminder has the text).
 - Samples: RUN_ONCE "shorts_preview:YYYY-MM-DD" or roundup.yml day "shorts YYYY-MM-DD" → bot chat only.
 - Tests: tests/test_newyear_design.py (golden, --make only after an approved change), tests/test_shorts.py + tests/test_long.py (offline);
   requirements-voice.txt; both also run in roundup.yml, not blocking (a new Short that fails becomes an old-style one).
