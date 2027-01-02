@@ -8058,8 +8058,6 @@
   }
  },
  "seen_links": [
-  "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
-  "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
   "https://kyivindependent.com/russian-firm-used-ai-to-lure-foreign-recruits-into-war-against-ukraine-tech-companies-say/",
   "https://www.independent.co.uk/news/world/australasia/new-zealand-cyberattacks-essentials-nema-emergency-b3103528.html",
   "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
@@ -10057,30 +10055,11 @@
   "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran",
   "https://www.independent.co.uk/news/world/middle-east/iran-blackout-gas-shortage-economy-b3108157.html",
-  "https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss"
+  "https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss",
+  "https://www.independent.co.uk/news/world/middle-east/us-bombs-iran-gbu43-b3111264.html",
+  "https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point?traffic_source=rss"
  ],
  "recent_topics": [
-  [
-   "2026-12-30T10:45:59.458733+00:00",
-   [
-    "cuba",
-    "defend",
-    "donald",
-    "island",
-    "key",
-    "meet",
-    "player",
-    "push",
-    "really",
-    "regim",
-    "run",
-    "strik",
-    "summit",
-    "toppl",
-    "trump"
-   ],
-   "skipped"
-  ],
   [
    "2026-12-30T11:16:18.495695+00:00",
    [
@@ -12883,17 +12862,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2027-01-02T10:30:37.930423+00:00",
+ "last_draft_at": "2027-01-02T10:46:09.796314+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 13,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-02T10:15:34.487117+00:00",
  "run_log": [
-  "01-02 08:15:35 run start",
-  "01-02 08:16:24 listening 11 min",
-  "01-02 08:27:18 listening done",
-  "01-02 08:27:18 run end after 703 s",
   "01-02 08:30:40 run start",
   "01-02 08:30:49 listening 11 min",
   "01-02 08:42:08 listening done",
@@ -12929,7 +12904,11 @@
   "01-02 10:30:37 run start",
   "01-02 10:30:47 listening 11 min",
   "01-02 10:42:05 listening done",
-  "01-02 10:42:05 run end after 688 s"
+  "01-02 10:42:05 run end after 688 s",
+  "01-02 10:46:09 run start",
+  "01-02 10:46:11 listening 11 min",
+  "01-02 10:57:54 listening done",
+  "01-02 10:57:54 run end after 705 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
