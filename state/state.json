@@ -10411,29 +10411,6 @@
  ],
  "recent_topics": [
   [
-   "2026-12-30T05:02:08.701739+00:00",
-   [
-    "apologiz",
-    "chief",
-    "context",
-    "entirety",
-    "exec",
-    "hollow",
-    "human",
-    "leak",
-    "meta",
-    "remark",
-    "replac",
-    "slowly",
-    "slur",
-    "society",
-    "taken",
-    "tech",
-    "warn"
-   ],
-   "skipped"
-  ],
-  [
    "2026-12-30T05:16:36.103377+00:00",
    [
     "arsenal",
@@ -13245,17 +13222,13 @@
    "032b37e73e"
   ]
  ],
- "last_draft_at": "2027-01-02T04:45:34.639060+00:00",
+ "last_draft_at": "2027-01-02T05:01:23.344417+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 13,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-02T04:15:38.003511+00:00",
  "run_log": [
-  "01-02 02:16:41 listening 10 min",
-  "01-02 02:27:09 listening done",
-  "01-02 02:27:09 run end after 691 s",
-  "01-02 02:30:38 run start",
   "01-02 02:30:57 listening 11 min",
   "01-02 02:42:16 listening done",
   "01-02 02:42:16 run end after 698 s",
@@ -13291,7 +13264,11 @@
   "01-02 04:45:34 run start",
   "01-02 04:45:54 listening 11 min",
   "01-02 04:57:12 listening done",
-  "01-02 04:57:12 run end after 698 s"
+  "01-02 04:57:12 run end after 698 s",
+  "01-02 05:01:16 run start",
+  "01-02 05:01:24 listening 11 min",
+  "01-02 05:12:44 listening done",
+  "01-02 05:12:44 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
@@ -19827,125 +19804,6 @@
   "2027-01-01": 3
  },
  "roundup": {
-  "2026-12-24": {
-   "status": "built",
-   "plan": {
-    "parts": [
-     {
-      "name": "US NEWS",
-      "tag": "#usnews",
-      "stories": [
-       2,
-       3,
-       13,
-       14,
-       15,
-       16,
-       7
-      ],
-      "hook": "Senate blocks Trump deal. Congress launches scrutiny.",
-      "title": "Senate Republicans plan to block Donald Trump Red Cross deal",
-      "question": "",
-      "hashtags": [],
-      "tags": [],
-      "of": 2
-     },
-     {
-      "name": "WORLD NEWS",
-      "tag": "#worldnews",
-      "stories": [
-       1,
-       4,
-       5,
-       6,
-       8,
-       9,
-       10,
-       12,
-       17,
-       11
-      ],
-      "hook": "Three children found dead. Rescuers free miners.",
-      "title": "Three children found dead in missing boat search off Tasmani",
-      "question": "",
-      "hashtags": [],
-      "tags": [],
-      "of": 2
-     }
-    ],
-    "dropped": [],
-    "ids": [
-     "f942e0f6a3",
-     "b860e2d42f",
-     "6d3049b440",
-     "7dde755e4b",
-     "4eee31fee8",
-     "b4fd0fd843",
-     "1d21dfdbfd",
-     "66f4dcb654",
-     "8f792e8f0a",
-     "baba3f798f",
-     "ab229f3a46",
-     "c61da89663",
-     "2aa2b8022b",
-     "a94b7562a7",
-     "de0518b15a",
-     "c81ff290f6",
-     "ebc5f6a75f"
-    ]
-   },
-   "heads": [
-    "Three children found dead in missing boat search off Tasmania",
-    "Senate Republicans plan to block Donald Trump Red Cross deal",
-    "Congress plans scrutiny of Trump administration policies and finances",
-    "UK announces funding for mothers and newborn babies in Gaza and the West Bank",
-    "Dutch court bans Meta smart glasses in the Netherlands",
-    "Bolivian rescuers free twenty-six miners trapped underground for two days",
-    "Talk of potential US military action against Cuba increases",
-    "Singapore faces criminal charges against Megaspeed in chip scandal",
-    "Winter weather brings travel disruptions across the United States",
-    "Zimbabwe activist Rutendo Matinyarare killed in South Africa double murder",
-    "Russia and Ukraine trade holiday truce violation accusations",
-    "Lightning strike kills six people in South Africa",
-    "US wildlife officials surprised by endangered species law proposal",
-    "Defense Secretary Pete Hegseth approves Pentagon assistance to ICE",
-    "Judge blocks ICE from removing online locator for detainees",
-    "Judges rule against ICE in separate detention and arrest cases",
-    "Christmas Eve storms bring floods and travel disruption across US"
-   ],
-   "asked_at": "2026-12-25T05:03:12.073760+00:00",
-   "test": false,
-   "msg_id": 1950,
-   "approved_by": "auto",
-   "approved_at": "2026-12-25T08:15:44.001644+00:00",
-   "dispatch_at": "2026-12-25T08:15:44.001651+00:00",
-   "dispatch_tries": 1,
-   "headlines": [
-    "Senate Republicans plan to block Donald Trump Red Cross deal",
-    "Congress plans scrutiny of Trump administration policies and finances",
-    "US wildlife officials surprised by endangered species law proposal",
-    "Defense Secretary Pete Hegseth approves Pentagon assistance to ICE",
-    "Judge blocks ICE from removing online locator for detainees",
-    "Judges rule against ICE in separate detention and arrest cases",
-    "Talk of potential US military action against Cuba increases",
-    "Three children found dead in missing boat search off Tasmania",
-    "UK announces funding for mothers and newborn babies in Gaza and the West Bank",
-    "Dutch court bans Meta smart glasses in the Netherlands",
-    "Bolivian rescuers free twenty-six miners trapped underground for two days",
-    "Singapore faces criminal charges against Megaspeed in chip scandal",
-    "Winter weather brings travel disruptions across the United States",
-    "Zimbabwe activist Rutendo Matinyarare killed in South Africa double murder",
-    "Lightning strike kills six people in South Africa",
-    "Christmas Eve storms bring floods and travel disruption across US",
-    "Russia and Ukraine trade holiday truce violation accusations"
-   ],
-   "done": {
-    "tt1": true,
-    "log1": true,
-    "tt2": true,
-    "log2": true
-   }
-  },
   "2026-12-25": {
    "status": "skipped",
    "why": "only 8 posts",
@@ -21004,6 +20862,183 @@
     "tt2": true,
     "tt3": true
    }
+  },
+  "2027-01-01": {
+   "status": "building",
+   "plan": {
+    "parts": [
+     {
+      "name": "WAR & CONFLICT",
+      "tag": "#warnews",
+      "stories": [
+       16,
+       19,
+       22,
+       17,
+       6,
+       18,
+       12
+      ],
+      "hook": "US strikes Iran. Missiles hit Israel.",
+      "title": "US launches airstrikes on Iran as missiles hit Israel",
+      "question": "How will international allies respond to the escalating conflict?",
+      "hashtags": [
+       "#iran",
+       "#conflict"
+      ],
+      "tags": [
+       "iran strikes",
+       "israel missiles",
+       "us military",
+       "ukraine truce",
+       "middle east conflict",
+       "world news"
+      ],
+      "of": 3
+     },
+     {
+      "name": "US NEWS",
+      "tag": "#usnews",
+      "stories": [
+       20,
+       1,
+       7,
+       8,
+       11,
+       5,
+       13
+      ],
+      "hook": "House plans impeachment. Trump targets Cuba.",
+      "title": "House Democrats announce impeachment articles against Trump",
+      "question": "Will the impeachment effort gain bipartisan support in Congress?",
+      "hashtags": [
+       "#trump",
+       "#politics"
+      ],
+      "tags": [
+       "trump impeachment",
+       "us politics",
+       "supreme court",
+       "cuba ties",
+       "house democrats",
+       "washington news"
+      ],
+      "of": 3
+     },
+     {
+      "name": "WORLD NEWS",
+      "tag": "#worldnews",
+      "stories": [
+       9,
+       14,
+       21,
+       15,
+       3,
+       4,
+       2
+      ],
+      "hook": "China drafts AI law. Cars face ban.",
+      "title": "China releases AI draft law amid US car ban threats",
+      "question": "Can new regulations effectively manage artificial intelligence?",
+      "hashtags": [
+       "#china",
+       "#worldnews"
+      ],
+      "tags": [
+       "china ai law",
+       "trade tensions",
+       "nyc explosion",
+       "jetblue landing",
+       "taiwan reunification",
+       "global news"
+      ],
+      "of": 3
+     }
+    ],
+    "dropped": [
+     {
+      "n": 10,
+      "why": "Covered by major conflict updates"
+     }
+    ],
+    "ids": [
+     "fa2b74a106",
+     "3751139e26",
+     "f00d096789",
+     "1d093f2f9f",
+     "b94c9b53fa",
+     "9780264c24",
+     "240e50f898",
+     "bce43b9419",
+     "35031bdc4b",
+     "8a939be080",
+     "cace4d077f",
+     "4279fc2c71",
+     "a7e4a9dd50",
+     "f148ca0553",
+     "872adbebc2",
+     "0ddb7ee2e1",
+     "07f25cd275",
+     "f2224ab3d1",
+     "e83dbf6224",
+     "2977d407a8",
+     "c884acafba",
+     "032b37e73e"
+    ]
+   },
+   "heads": [
+    "Trump directs attorney general to review Communist Control Act for Cuba ties",
+    "Mourners mark anniversary of deadly Swiss ski resort fire",
+    "Chinese President Xi Jinping urges Taiwan reunification",
+    "Flash floods kill at least four on Indonesia island",
+    "Supreme Court prepares to hear major cases in 2027",
+    "Ukraine reports six deaths during New Year truce",
+    "US intelligence chiefs warn Congress of Cuba drone development",
+    "US Supreme Court Chief Justice John Roberts warns of pressure",
+    "China releases new draft law to control artificial intelligence",
+    "Trump addresses tensions with Iran and Cuba in Florida",
+    "Trump calls for bipartisanship in New Year message",
+    "Pope Leo condemns recent slaughter of Christians in Mozambique",
+    "Celebratory gunfire leaves one dead and multiple injured across US",
+    "China threatens countermeasures after United States bans Chinese cars",
+    "JetBlue flight lands without nose gear at Florida airport",
+    "US launches renewed airstrikes on Iran, President Trump confirms",
+    "Sounds of explosions heard across Iranian cities",
+    "Russia and Ukraine accuse each other of New Year ceasefire violations",
+    "Iranian missiles strike Tel Aviv and Jerusalem",
+    "House Democrats announce upcoming impeachment articles against President Trump",
+    "Eight people are injured in New York City truck explosion",
+    "Iran fires ballistic missile waves targeting US and Israel"
+   ],
+   "asked_at": "2027-01-02T05:01:23.343946+00:00",
+   "test": false,
+   "approved_by": "auto",
+   "approved_at": "2027-01-02T05:01:23.343962+00:00",
+   "dispatch_at": "2027-01-02T05:01:23.343964+00:00",
+   "dispatch_tries": 1,
+   "headlines": [
+    "US launches renewed airstrikes on Iran, President Trump confirms",
+    "Iranian missiles strike Tel Aviv and Jerusalem",
+    "Iran fires ballistic missile waves targeting US and Israel",
+    "Sounds of explosions heard across Iranian cities",
+    "Ukraine reports six deaths during New Year truce",
+    "Russia and Ukraine accuse each other of New Year ceasefire violations",
+    "Pope Leo condemns recent slaughter of Christians in Mozambique",
+    "House Democrats announce upcoming impeachment articles against President Trump",
+    "Trump directs attorney general to review Communist Control Act for Cuba ties",
+    "US intelligence chiefs warn Congress of Cuba drone development",
+    "US Supreme Court Chief Justice John Roberts warns of pressure",
+    "Trump calls for bipartisanship in New Year message",
+    "Supreme Court prepares to hear major cases in 2027",
+    "Celebratory gunfire leaves one dead and multiple injured across US",
+    "China releases new draft law to control artificial intelligence",
+    "China threatens countermeasures after United States bans Chinese cars",
+    "Eight people are injured in New York City truck explosion",
+    "JetBlue flight lands without nose gear at Florida airport",
+    "Chinese President Xi Jinping urges Taiwan reunification",
+    "Flash floods kill at least four on Indonesia island",
+    "Mourners mark anniversary of deadly Swiss ski resort fire"
+   ]
   }
  },
  "run_once_done": [
