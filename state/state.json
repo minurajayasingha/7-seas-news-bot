@@ -8053,8 +8053,6 @@
   }
  },
  "seen_links": [
-  "https://abcnews.com/International/wireStory/south-korea-north-korea-launched-unidentified-projectile-sea-138966204",
-  "https://www.independent.co.uk/news/world/americas/ice-false-statements-judges-b3103646.html",
   "https://abcnews.com/Politics/wireStory/false-testimony-fabricated-records-us-judges-call-ice-138964927",
   "https://www.washingtonpost.com/politics/2026/12/16/netanyahu-is-gone-democrats-are-still-divided-over-israel/",
   "https://www.aljazeera.com/opinions/2026/12/16/genocide-is-israels-crime-not-netanyahus-alone?traffic_source=rss",
@@ -10052,29 +10050,11 @@
   "https://www.france24.com/en/israel-and-the-united-states-launched-joint-strikes-against-iran",
   "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
   "https://www.france24.com/en/middle-east/20270102-gbu-43-what-is-the-mother-of-all-bombs-used-in-iran",
-  "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss"
+  "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+  "https://thehill.com/business/6296867-democrats-face-impending-debt-ceiling/",
+  "https://www.washingtonpost.com/politics/2027/01/02/democrats-are-taking-control-congress-heres-what-they-plan-tackle-first/"
  ],
  "recent_topics": [
-  [
-   "2026-12-30T11:40:10.068519+00:00",
-   [
-    "communist",
-    "cuba",
-    "dictatorship",
-    "end",
-    "hit",
-    "military",
-    "missil",
-    "now",
-    "regim",
-    "reign",
-    "shot",
-    "trump",
-    "turn",
-    "warn"
-   ],
-   "skipped"
-  ],
   [
    "2026-12-30T11:53:29.885050+00:00",
    [
@@ -12794,19 +12774,34 @@
     "war"
    ],
    "66cb3f0104"
+  ],
+  [
+   "2027-01-02T11:34:28.625910+00:00",
+   [
+    "balloon",
+    "ceil",
+    "congress",
+    "control",
+    "debt",
+    "deficit",
+    "democrat",
+    "fight",
+    "highlight",
+    "loom",
+    "plan",
+    "tackl",
+    "tak"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2027-01-02T11:22:39.117477+00:00",
+ "last_draft_at": "2027-01-02T11:34:07.681051+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 13,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-02T11:22:12.472352+00:00",
  "run_log": [
-  "01-02 09:15:33 run start",
-  "01-02 09:17:15 listening 10 min",
-  "01-02 09:27:18 listening done",
-  "01-02 09:27:18 run end after 704 s",
   "01-02 09:30:40 run start",
   "01-02 09:30:59 listening 11 min",
   "01-02 09:42:19 listening done",
@@ -12842,7 +12837,11 @@
   "01-02 11:22:12 run start",
   "01-02 11:22:47 listening 11 min",
   "01-02 11:33:40 listening done",
-  "01-02 11:33:40 run end after 688 s"
+  "01-02 11:33:40 run end after 688 s",
+  "01-02 11:34:07 run start",
+  "01-02 11:34:28 listening 11 min",
+  "01-02 11:45:48 listening done",
+  "01-02 11:45:48 run end after 700 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
