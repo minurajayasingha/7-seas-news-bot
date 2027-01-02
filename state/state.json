@@ -8325,8 +8325,6 @@
   }
  },
  "seen_links": [
-  "https://abcnews.com/International/wireStory/manslaughter-charges-filed-2010-new-zealand-mine-explosion-138959078",
-  "https://www.upi.com/Top_News/US/2026/12/15/grand-jury-declines-James-Comey/6811797387769/",
   "https://thehill.com/regulation/court-battles/6283812-grand-jury-rejects-comey-indictment/",
   "https://www.washingtonpost.com/national-security/2026/12/15/grand-jury-rejected-justice-dept-attempt-prosecute-james-comey-judge-says/",
   "https://www.nytimes.com/2026/12/15/us/politics/justice-dept-ethics-inquiry-golf.html",
@@ -10324,7 +10322,9 @@
   "https://www.independent.co.uk/news/world/middle-east/iran-us-war-trump-israel-live-updates-strikes-middle-east-b3111181.html",
   "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
   "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
-  "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb"
+  "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb",
+  "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+  "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-moab-mother-of-all-bombs.html"
  ],
  "recent_topics": [
   [
@@ -13128,19 +13128,30 @@
     "trump"
    ],
    "skipped"
+  ],
+  [
+   "2027-01-02T08:01:16.139049+00:00",
+   [
+    "bomb",
+    "dropp",
+    "iran",
+    "israel",
+    "know",
+    "massiv",
+    "moab",
+    "strik",
+    "trump"
+   ],
+   "skipped"
   ]
  ],
- "last_draft_at": "2027-01-02T07:45:58.879902+00:00",
+ "last_draft_at": "2027-01-02T08:00:41.865096+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 13,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-02T07:17:48.496170+00:00",
  "run_log": [
-  "01-02 05:30:36 run start",
-  "01-02 05:30:56 listening 11 min",
-  "01-02 05:42:15 listening done",
-  "01-02 05:42:15 run end after 699 s",
   "01-02 05:46:02 run start",
   "01-02 05:46:04 listening 11 min",
   "01-02 05:57:49 listening done",
@@ -13176,7 +13187,11 @@
   "01-02 07:45:58 run start",
   "01-02 07:45:59 listening 11 min",
   "01-02 07:57:42 listening done",
-  "01-02 07:57:42 run end after 704 s"
+  "01-02 07:57:42 run end after 704 s",
+  "01-02 08:00:41 run start",
+  "01-02 08:01:16 listening 11 min",
+  "01-02 08:12:09 listening done",
+  "01-02 08:12:09 run end after 687 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
