@@ -8058,8 +8058,6 @@
   }
  },
  "seen_links": [
-  "https://kyivindependent.com/russian-firm-used-ai-to-lure-foreign-recruits-into-war-against-ukraine-tech-companies-say/",
-  "https://www.independent.co.uk/news/world/australasia/new-zealand-cyberattacks-essentials-nema-emergency-b3103528.html",
   "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
   "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
   "https://www.france24.com/en/asia-pacific/20261216-australian-woolworths-says-cyberattack-hit-online-shopping-won-t-be-fixed-until-2027",
@@ -10057,7 +10055,9 @@
   "https://www.independent.co.uk/news/world/middle-east/iran-blackout-gas-shortage-economy-b3108157.html",
   "https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss",
   "https://www.independent.co.uk/news/world/middle-east/us-bombs-iran-gbu43-b3111264.html",
-  "https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point?traffic_source=rss"
+  "https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point?traffic_source=rss",
+  "https://www.nytimes.com/2027/01/02/world/middleeast/gulf-states-are-under-fire-again-despite-efforts-to-win-over-trump.html",
+  "https://www.washingtonexaminer.com/opinion/editorials/4847620/trump-rescues-america-franchises-again/"
  ],
  "recent_topics": [
   [
@@ -12862,17 +12862,13 @@
    "skipped"
   ]
  ],
- "last_draft_at": "2027-01-02T10:46:09.796314+00:00",
+ "last_draft_at": "2027-01-02T10:58:18.046471+00:00",
  "last_slot": "2026-11-10T20:30:00-05:00",
  "commands_set": 13,
  "log_channel": -1004367532135,
  "tiktok_channel": -1004466914706,
  "last_stats_at": "2027-01-02T10:15:34.487117+00:00",
  "run_log": [
-  "01-02 08:30:40 run start",
-  "01-02 08:30:49 listening 11 min",
-  "01-02 08:42:08 listening done",
-  "01-02 08:42:08 run end after 688 s",
   "01-02 08:45:39 run start",
   "01-02 08:46:20 listening 11 min",
   "01-02 08:57:15 listening done",
@@ -12908,7 +12904,11 @@
   "01-02 10:46:09 run start",
   "01-02 10:46:11 listening 11 min",
   "01-02 10:57:54 listening done",
-  "01-02 10:57:54 run end after 705 s"
+  "01-02 10:57:54 run end after 705 s",
+  "01-02 10:58:17 run start",
+  "01-02 10:58:28 listening 11 min",
+  "01-02 11:09:46 listening done",
+  "01-02 11:09:46 run end after 689 s"
  ],
  "day_pack_done": "2026-11-16",
  "photo_memory": {
